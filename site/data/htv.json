@@ -17,15 +17,15 @@
   "registration_opens": "2026-11-10",
   "registration_closes": "2026-11-20",
   "source_url": "https://www.vec.vic.gov.au/voting/2026-state-election/how-to-vote-cards",
-  "last_checked": "2026-11-28T09:47:22Z",
-  "pending": 2,
+  "last_checked": "2026-11-28T19:43:37Z",
+  "pending": 0,
   "coverage": {
     "cards": 1425,
     "listings": 4817,
-    "orders_read": 4549,
+    "orders_read": 4550,
     "orders_image": 556,
     "orders_same_as": 154,
-    "orders_unreadable": 112,
+    "orders_unreadable": 113,
     "districts_with_cards": 88,
     "regions_with_cards": 8,
     "by_party": {
@@ -81187,6 +81187,7 @@
       ],
       "party": "GRN",
       "candidate": null,
+      "read_on": "2026-11-29",
       "orders": {
         "albert-park": {
           "status": "read",
@@ -82033,9 +82034,25 @@
           }
         },
         "laverton": {
-          "status": "pending",
-          "tried": "2026-11-28",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "NGUYEN, Lucy",
+            "RUDD, Van Thanh",
+            "MANSOURI JAJAEE, Shohre",
+            "MENDELSOHN, Emma",
+            "CONNOLLY, Sarah",
+            "NOUNE, Ghada",
+            "CHITTEDI, Suchithra",
+            "GARCIA, Jo",
+            "PAREDES, Rufo"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 6,
+            "ONP": 9
+          }
         },
         "lowan": {
           "status": "read",
@@ -83068,9 +83085,8 @@
           }
         },
         "western-victoria": {
-          "status": "pending",
-          "tried": "2026-11-28",
-          "note": "the VEC's link to this card didn't open"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
