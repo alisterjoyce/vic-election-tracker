@@ -17,7 +17,7 @@
    Bump VERSION when the shell list changes or to make every installed copy refresh at once: the new
    worker precaches, the page offers "Update available, tap to refresh", and old caches are deleted
    when it activates. */
-const VERSION = "v44";
+const VERSION = "v45";
 const PREFIX = "vet-";
 const CACHES = {
   shell: `${PREFIX}shell-${VERSION}`,
@@ -142,7 +142,7 @@ self.addEventListener("fetch", (event) => {
   if (!url.href.startsWith(BASE)) return;   // outside the app's scope
   const path = url.href.slice(BASE.length).split("?")[0];
 
-  if (/^data\/results(_lc|_history)?\.json$/.test(path) || path.startsWith("data/results_2026/")) {
+  if (/^data\/results(_lc|_history|_runs)?\.json$/.test(path) || path.startsWith("data/results_2026/")) {
     return event.respondWith(fresh(event, 0, new Request(url.origin + url.pathname)));   // network first, one cached copy
   }
   if (path === "data/news.json") return event.respondWith(fresh(event, 0));

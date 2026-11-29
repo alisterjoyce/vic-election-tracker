@@ -6,7 +6,7 @@ name: Election-night results
 #
 # Run it by hand at any time ("Run workflow" on this workflow's page in the Actions tab, on the web or in the GitHub
 # mobile app, or: gh workflow run results.yml --ref main [-f pass=fast]). A manual run is a slow pass unless you pick fast.
-run-name: ${{ github.event_name == 'workflow_dispatch' && format('Results, {0} pass, run by hand ({1})', inputs.pass, github.actor) || (github.event.schedule == '3 * * * *' && 'Results, hourly slow pass' || 'Results, fast pass') }}
+run-name: ${{ github.event_name == 'workflow_dispatch' && (inputs.trigger == 'heartbeat' && format('Results, {0} pass, heartbeat', inputs.pass) || format('Results, {0} pass, run by hand ({1})', inputs.pass, github.actor)) || (github.event.schedule == '3 * * * *' && 'Results, hourly slow pass' || 'Results, fast pass') }}
 
 on:
   # Counting after election night (postal, absent and provisional votes, rechecks, recounts). Times are UTC; Melbourne
@@ -17,8 +17,10 @@ on:
   #     more than 12 seats changed.
   # The pass is chosen from the schedule that started the run (github.event.schedule, below): change both together.
   # GitHub starts scheduled runs late, or drops them, when it's busy (28-29 Nov 2026: the */5 schedule ran about every
-  # 45 minutes, then not at all for 7 hours), so run it by hand to fill a gap. Comment the schedule out once the count
-  # is final.
+  # 45 minutes, then not at all for 7 hours). So from 29 Nov a heartbeat at cron-job.org calls the GitHub API's
+  # workflow_dispatch for this workflow on the same timetable (inputs: pass, trigger=heartbeat; CLAUDE.md, "Results
+  # heartbeat"), and this schedule stays as the backup: "Choose the pass" skips a run that would repeat one that has
+  # just happened. Comment the schedule out (and switch the heartbeat off) once the count is final.
   schedule:
     - cron: "3 * * * *"
     - cron: "8-58/5 21-23,0-10 * * *"
@@ -29,6 +31,11 @@ on:
         type: choice
         options: [slow, fast]
         default: slow
+      trigger:
+        description: "What started this run (the cron-job.org heartbeat sends heartbeat)"
+        type: choice
+        options: [manual, heartbeat]
+        default: manual
       deploy:
         description: "Publish the site even if the results haven't changed (e.g. after a failed deploy)"
         type: boolean
@@ -60,25 +67,35 @@ jobs:
         with:
           fetch-depth: 50   # enough history to see when results.json was last committed
 
-      # Fast or slow: by the schedule that started the run, or the manual run's choice. A scheduled fast run skips if
-      # results.json was committed in the last 2 minutes (a run, or the local loop scripts/results_loop.py if it is
-      # ever started again, has just read the same pages). Slow and manual runs always run.
+      # Fast or slow: by the schedule that started the run, or the dispatch's input (the heartbeat or a run by hand).
+      # Two triggers (the heartbeat and GitHub's own schedule) share one timetable, so a heartbeat or scheduled run skips
+      # if it would repeat one that has just happened (from site/data/results_runs.json, which every run commits): a
+      # fast pass when any pass started in the last 4 minutes, a slow pass when a slow pass started in the last 30.
+      # A run by hand always runs.
       - name: Choose the pass
         id: skip
         run: |
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then pass="${{ inputs.pass }}"
-          elif [ "${{ github.event.schedule }}" = "3 * * * *" ]; then pass=slow
-          else pass=fast; fi
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            pass="${{ inputs.pass }}"; trigger="${{ inputs.trigger }}"
+          elif [ "${{ github.event.schedule }}" = "3 * * * *" ]; then pass=slow; trigger=schedule
+          else pass=fast; trigger=schedule; fi
           echo "pass=$pass" >> "$GITHUB_OUTPUT"
-          last=$(git log -1 --format=%ct -- site/data/results.json || echo 0)
-          age=$(( $(date +%s) - ${last:-0} ))
-          if [ "${{ github.event_name }}" = "schedule" ] && [ "$pass" = "fast" ] && [ "$age" -lt 120 ]; then
-            echo "results.json was committed ${age}s ago: skipping this fast pass."
-            echo "skip=true" >> "$GITHUB_OUTPUT"
-          else
-            echo "$pass pass; results.json last committed ${age}s ago."
-            echo "skip=false" >> "$GITHUB_OUTPUT"
+          echo "trigger=$trigger" >> "$GITHUB_OUTPUT"
+          echo "started=$(date -u +%Y-%m-%dT%H:%M:%SZ)" >> "$GITHUB_OUTPUT"
+          now=$(date +%s)
+          age() {   # seconds since a run of that pass started, from the committed run record (large if none)
+            t=$(jq -r ".last_by_pass.$1.started // empty" site/data/results_runs.json 2>/dev/null || true)
+            if [ -n "$t" ]; then echo $(( now - $(date -d "$t" +%s) )); else echo 999999; fi
+          }
+          fast_age=$(age fast); slow_age=$(age slow)
+          skip=false
+          if [ "$trigger" != "manual" ]; then
+            if [ "$pass" = "fast" ] && { [ "$fast_age" -lt 240 ] || [ "$slow_age" -lt 240 ]; }; then skip=true; fi
+            if [ "$pass" = "slow" ] && [ "$slow_age" -lt 1800 ]; then skip=true; fi
           fi
+          echo "$pass pass, started by $trigger; last fast pass ${fast_age}s ago, last slow pass ${slow_age}s ago."
+          if [ "$skip" = "true" ]; then echo "A run has just done this: skipping."; fi
+          echo "skip=$skip" >> "$GITHUB_OUTPUT"
 
       - uses: actions/setup-python@v6
         if: steps.skip.outputs.skip != 'true'
@@ -92,7 +109,7 @@ jobs:
 
       - name: Read the VEC results pages (${{ steps.skip.outputs.pass }} pass)
         if: steps.skip.outputs.skip != 'true'
-        run: python scripts/results.py --workers 4 ${{ steps.skip.outputs.pass == 'fast' && '--fast' || '' }}
+        run: python scripts/results.py --workers 4 ${{ steps.skip.outputs.pass == 'fast' && '--fast' || '' }} --trigger ${{ steps.skip.outputs.trigger }} --started ${{ steps.skip.outputs.started }}
 
       - name: Commit and push if the results changed
         if: steps.skip.outputs.skip != 'true'
@@ -100,16 +117,21 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          # Only the results files are ever staged or committed.
-          git add site/data/results.json site/data/results_lc.json site/data/results_history.json site/data/results_2026
-          # _fetch.json (page hashes) changes with any page; commit only when the results themselves did.
-          if git diff --cached --quiet -- site/data/results.json site/data/results_lc.json site/data/results_history.json ':(glob)site/data/results_2026/[!_]*'; then
-            echo "No results changes."
+          # Only the results files are ever staged or committed. Every run that read the pages commits its record
+          # (results_runs.json), so the site's "Results checked <time>" and the next run's duplicate check are current;
+          # _fetch.json (page hashes) goes with it.
+          git add site/data/results.json site/data/results_lc.json site/data/results_history.json site/data/results_runs.json site/data/results_2026
+          if git diff --cached --quiet; then
+            echo "Nothing to commit."
             echo "changed=false" >> "$GITHUB_OUTPUT"
-            git reset -q
             exit 0
           fi
-          git commit -q -m "Results $(date -u +'%Y-%m-%d %H:%M UTC') (${{ steps.skip.outputs.pass }} pass)"
+          if git diff --cached --quiet -- site/data/results.json site/data/results_lc.json site/data/results_history.json ':(glob)site/data/results_2026/[!_]*'; then
+            msg="Results checked $(date -u +'%Y-%m-%d %H:%M UTC') (${{ steps.skip.outputs.pass }} pass, ${{ steps.skip.outputs.trigger }}): no change"
+          else
+            msg="Results $(date -u +'%Y-%m-%d %H:%M UTC') (${{ steps.skip.outputs.pass }} pass, ${{ steps.skip.outputs.trigger }})"
+          fi
+          git commit -q -m "$msg"
           # The four-a-day data refresh (or a hand edit) may have pushed meanwhile: rebase onto it and push again,
           # up to 3 times. If the rebase conflicts (someone changed a results file by hand), push nothing: the next
           # run redoes this one's results on top of their commit.

@@ -1,0 +1,46 @@
+{
+  "_schema": {
+    "description": "Each results run that read the VEC's pages (scripts/results.py --trigger, from .github/workflows/results.yml): what started it and when, newest first. The footer shows 'Results checked <time>' from 'last'; the Results page shows 'Updates delayed' when no run has started for COUNTING_GAP_MINUTES during counting hours (8 am to 10 pm Melbourne time). The workflow reads last_by_pass to skip a run that would repeat one that has just happened.",
+    "fields": {
+      "updated": "When this file was written (UTC)",
+      "last": "The latest run: {trigger (heartbeat: cron-job.org's call to the GitHub API; schedule: GitHub's own schedule; manual: run by hand; local: the local loop), pass (fast | slow), started, finished (UTC), pages (pages fetched), changed (the results files it changed)}",
+      "last_by_pass": "{fast: run, slow: run}: the latest of each pass",
+      "recent": "The last RUNS_KEPT runs, newest first (same fields)",
+      "counting_hours": "{from, to (hours, Melbourne time), max_gap_minutes}: when the Results page expects a run at least every max_gap_minutes"
+    }
+  },
+  "updated": "2026-11-29T09:52:22Z",
+  "last": {
+    "trigger": "local",
+    "pass": "fast",
+    "started": "2026-11-29T09:51:57Z",
+    "finished": "2026-11-29T09:52:22Z",
+    "pages": 91,
+    "changed": []
+  },
+  "last_by_pass": {
+    "fast": {
+      "trigger": "local",
+      "pass": "fast",
+      "started": "2026-11-29T09:51:57Z",
+      "finished": "2026-11-29T09:52:22Z",
+      "pages": 91,
+      "changed": []
+    }
+  },
+  "recent": [
+    {
+      "trigger": "local",
+      "pass": "fast",
+      "started": "2026-11-29T09:51:57Z",
+      "finished": "2026-11-29T09:52:22Z",
+      "pages": 91,
+      "changed": []
+    }
+  ],
+  "counting_hours": {
+    "from": 8,
+    "to": 22,
+    "max_gap_minutes": 20
+  }
+}

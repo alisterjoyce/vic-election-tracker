@@ -1653,6 +1653,39 @@
       + `${link("privacy.html", "Privacy")} · ${link("terms.html", "Terms of use")}</p><p class="footer-auth">Authorised by Alister Joyce, Melbourne</p>`);
   }
 
+  // "Results checked 9:45 pm" under the footer's data line: when a results run last read the VEC's pages
+  // (data/results_runs.json, written by every run of results.yml). Shown only while that's recent (the count is on),
+  // loaded after the first paint.
+  function footerResultsChecked(footer) {
+    afterPaint(() => loadJSON("results_runs")).then((runs) => {
+      const t = runs && runs.last && Date.parse(runs.last.started);
+      if (!t || Date.now() - t > 3 * DAY) return;
+      const p = document.createElement("p");
+      p.className = "footer-results";
+      p.innerHTML = `<a href="${new URL("results.html", ROOT).href}">Results</a> checked <time datetime="${escapeHtml(runs.last.started)}">${escapeHtml(resultsCheckedText(t))}</time>`;
+      footer.after(p);
+    }, () => {});
+  }
+  // "9:45 pm" today, else "Sun 29 Nov, 9:45 pm" (Melbourne time)
+  function resultsCheckedText(t) {
+    const opts = { timeZone: "Australia/Melbourne", hour: "numeric", minute: "2-digit" };
+    const day = (d) => new Date(d).toLocaleDateString("en-AU", { timeZone: "Australia/Melbourne" });
+    const time = new Date(t).toLocaleTimeString("en-AU", opts).replace(/\s+/g, " ").toLowerCase();
+    if (day(t) === day(Date.now())) return time;
+    return `${new Date(t).toLocaleDateString("en-AU", { timeZone: "Australia/Melbourne", weekday: "short", day: "numeric", month: "short" }).replace(",", "")}, ${time}`;
+  }
+  // The Results page's "Updates delayed": no results run has started for runs.counting_hours.max_gap_minutes (20)
+  // between counting_hours.from and .to (8 am to 10 pm Melbourne time), or for 90 minutes overnight (hourly runs).
+  function resultsDelayed(runs, now = Date.now()) {
+    const t = runs && runs.last && Date.parse(runs.last.started);
+    if (!t) return null;
+    const ch = runs.counting_hours || { from: 8, to: 22, max_gap_minutes: 20 };
+    const hour = Number(new Date(now).toLocaleString("en-AU", { timeZone: "Australia/Melbourne", hour: "numeric", hourCycle: "h23" }));
+    const limit = hour >= ch.from && hour < ch.to ? ch.max_gap_minutes : 90;
+    const mins = Math.floor((now - t) / 60000);
+    return mins > limit ? { mins, limit, text: resultsCheckedText(t) } : null;
+  }
+
   function renderChrome(meta) {
     ensureFooterLegal();
     const footer = document.getElementById("last-updated");
@@ -1672,6 +1705,7 @@
           `${rec.only_in_tracker} only in the tracker, ${rec.only_on_abc} only on the ABC list`;
         footer.after(p);
       }
+      footerResultsChecked(footer);
     }
 
     const banner = document.getElementById("sample-banner");
@@ -1945,7 +1979,7 @@
 
   window.App = {
     PARTIES, STATUSES, COALITION, partyOrder, byValue, candidateOrder, surnameOf, loadJSON, escapeHtml, partyName, partyShort, partyVar, partyColor, partyBadge, statusBadge,
-    loadFresh, pollJSON, RESULTS_POLL_MS, updatedLabel,
+    loadFresh, pollJSON, RESULTS_POLL_MS, updatedLabel, resultsDelayed, resultsCheckedText,
     slugify, parseDate, fmtDate, fmtMonth, fmtDateTime, dataUpdatedText, fmtPrice, fmtMargin, fmtSwing, melbourneToday, daysBetween,
     hashId, cssVar, currentTheme, showError, copyLink, ui, section, setSectionSummary, jumpPills, initSections, moreMenu, phoneView, keyDateNext, GLOSSARY, glossarize, abcResultsLink,
     DAY, preparePolls, pollExclusion, commissionLabel, AVG_MIN_SAMPLE, smoothedSeries, smoothedLatest, fmtRange, pollRecords, statewideSwing, swingAdjusted, projectSeats, modelSeats, currentModel, replacedIn, seatCalls, apportion, hemicycle, seatRangeChart, modelsHemicycle, BLOC_LABEL, BLOC_COLOR, BLOCS, blocOf, modelLink, quotaBars,

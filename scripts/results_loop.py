@@ -32,7 +32,7 @@ CACHE_DIR = ROOT / ".cache"
 SUB_CACHE = CACHE_DIR / "results_sub.pkl"
 STOP = CACHE_DIR / "results_loop.stop"
 LOG = CACHE_DIR / "results_loop.log"
-FILES = ["site/data/results.json", "site/data/results_lc.json", "site/data/results_history.json", "site/data/results_2026"]
+FILES = ["site/data/results.json", "site/data/results_lc.json", "site/data/results_history.json", "site/data/results_runs.json", "site/data/results_2026"]
 INTERVAL, SLOW_EVERY, WORKERS = 120, 5, 4
 log = logging.getLogger("results_loop")
 
@@ -78,7 +78,9 @@ def cycle(n: int, slow: bool) -> dict:
     cfg = R.load_config(None)
     stats = {}
     t0 = time.monotonic()
+    started = R.now_iso()
     R.run(cfg, R.DEFAULT_DATA_DIR, fast=not slow, workers=WORKERS, sub_cache=cache, stats=stats)
+    R.record_run(R.DEFAULT_DATA_DIR, "local", "slow" if slow else "fast", started, stats)
     took = time.monotonic() - t0
     SUB_CACHE.write_bytes(pickle.dumps(cache))
     pushed = publish()

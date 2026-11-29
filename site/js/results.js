@@ -104,6 +104,20 @@
     $("res-lc-card").hidden = false;
   }
 
+  // "Updates delayed": the latest results run (data/results_runs.json) is older than expected. Checked every minute.
+  function checkDelay() {
+    App.loadFresh("results_runs").then((runs) => {
+      const late = App.resultsDelayed(runs);
+      const box = $("res-delayed");
+      box.hidden = !late;
+      if (late) {
+        box.innerHTML = `<strong>Updates delayed.</strong> The VEC's pages were last checked at ${escapeHtml(late.text)} (${late.mins} minutes ago); this site
+          normally checks every 5 minutes from 8 am to 10 pm and every hour overnight. The figures below may be behind the
+          <a href="https://www.vec.vic.gov.au/results/2026-results" rel="noopener" target="_blank">VEC's own pages</a>.`;
+      }
+    }).catch(() => {});
+  }
+
   function render() {
     $("res-updated").textContent = [App.updatedLabel(res.updated), res.vec_updated ? `VEC figures as at ${res.vec_updated}` : ""].filter(Boolean).join(" · ");
     $("res-summary").innerHTML = C.summary(res);
@@ -135,6 +149,8 @@
     $("res-reset").addEventListener("click", () => { writeState(DEFAULTS); renderControls(DEFAULTS); renderList(); });
     window.addEventListener("hashchange", () => { renderControls(readState()); renderList(); });
     render();
+    checkDelay();
+    setInterval(() => { if (!document.hidden) checkDelay(); }, App.RESULTS_POLL_MS);
     // New figures: checked every minute while the page is open, redrawn in place (the choices are kept).
     App.pollJSON("results", App.RESULTS_POLL_MS, (doc) => {
       res = doc;

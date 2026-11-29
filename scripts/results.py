@@ -1186,6 +1186,39 @@ def backfill_history(data_dir: Path) -> int:
     return 0
 
 
+# ---------------------------------------------------------------- each run's record (results_runs.json): the heartbeat check
+RUNS_SCHEMA = {
+    "description": ("Each results run that read the VEC's pages (scripts/results.py --trigger, from .github/workflows/results.yml): what "
+                    "started it and when, newest first. The footer shows 'Results checked <time>' from 'last'; the Results page shows "
+                    "'Updates delayed' when no run has started for COUNTING_GAP_MINUTES during counting hours (8 am to 10 pm Melbourne "
+                    "time). The workflow reads last_by_pass to skip a run that would repeat one that has just happened."),
+    "fields": {
+        "updated": "When this file was written (UTC)",
+        "last": "The latest run: {trigger (heartbeat: cron-job.org's call to the GitHub API; schedule: GitHub's own schedule; manual: run "
+                "by hand; local: the local loop), pass (fast | slow), started, finished (UTC), pages (pages fetched), changed (the "
+                "results files it changed)}",
+        "last_by_pass": "{fast: run, slow: run}: the latest of each pass",
+        "recent": "The last RUNS_KEPT runs, newest first (same fields)",
+        "counting_hours": "{from, to (hours, Melbourne time), max_gap_minutes}: when the Results page expects a run at least every max_gap_minutes",
+    },
+}
+RUNS_KEPT = 40
+COUNTING_GAP_MINUTES = 20
+
+
+def record_run(data_dir: Path, trigger: str, pass_: str, started: str, stats: dict) -> None:
+    path = data_dir / "results_runs.json"
+    doc = read_json(path, {}) or {}
+    entry = {"trigger": trigger, "pass": pass_, "started": started, "finished": now_iso(),
+             "pages": stats.get("fetched"), "changed": stats.get("changed") or []}
+    by_pass = dict(doc.get("last_by_pass") or {})
+    by_pass[pass_] = entry
+    write_json(path, {"_schema": RUNS_SCHEMA, "updated": now_iso(), "last": entry, "last_by_pass": by_pass,
+                      "recent": ([entry] + list(doc.get("recent") or []))[:RUNS_KEPT],
+                      "counting_hours": {"from": 8, "to": 22, "max_gap_minutes": COUNTING_GAP_MINUTES}})
+    log.info("Run recorded: %s %s pass, started %s", trigger, pass_, started)
+
+
 # ---------------------------------------------------------------- the VEC's media releases: recounts and declarations
 def media_notices(fetcher, seen: dict, districts: list) -> dict:
     """The VEC's media releases from election day on (slow pass only; robots.txt allows /about-us/): each new release is
@@ -1558,6 +1591,9 @@ def main(argv=None) -> int:
     ap.add_argument("--fast", action="store_true", help="fast pass: district pages only (booths from the last contest files)")
     ap.add_argument("--workers", type=int, default=1, help="requests in flight (1 = one a second; at most 4)")
     ap.add_argument("--backfill-history", action="store_true", help="rebuild results_history.json from the git history of results.json")
+    ap.add_argument("--trigger", choices=["heartbeat", "schedule", "manual", "local"],
+                    help="record this run (what started it) in results_runs.json: the workflow passes it; tests leave it out")
+    ap.add_argument("--started", help="when the run started (ISO, UTC); default: now")
     a = ap.parse_args(argv)
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
     if hasattr(sys.stdout, "reconfigure"):
@@ -1578,7 +1614,12 @@ def main(argv=None) -> int:
         return 1
     if a.check_urls:
         return check_urls(cfg, data_dir)
-    return run(cfg, data_dir, set(a.only.split(",")) if a.only else None, fast=a.fast, workers=max(1, min(4, a.workers)))
+    started = a.started or now_iso()
+    stats = {}
+    code = run(cfg, data_dir, set(a.only.split(",")) if a.only else None, fast=a.fast, workers=max(1, min(4, a.workers)), stats=stats)
+    if a.trigger and code == 0:
+        record_run(data_dir, a.trigger, "fast" if a.fast else "slow", started, stats)
+    return code
 
 
 if __name__ == "__main__":

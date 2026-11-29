@@ -222,7 +222,7 @@ python scripts/results.py --workers 4 [--fast]   # locally
 python scripts/results.py --backfill-history     # rebuild results_history.json from git history
 ```
 
-GitHub drops or delays scheduled runs when busy (28-29 Nov 2026: about one run every 45 minutes, then none for 7 hours), so run it by hand to fill a gap.
+GitHub drops or delays scheduled runs when busy (28-29 Nov 2026: about one run every 45 minutes, then none for 7 hours), so a heartbeat at cron-job.org starts the runs through the GitHub API (`workflow_dispatch` with `trigger: heartbeat`), with GitHub's schedule as the backup; a run that would repeat one that has just happened skips. Every run records itself in `site/data/results_runs.json`; the footer shows "Results checked <time>" and the Results page shows "Updates delayed" after 20 minutes without a run between 8 am and 10 pm. Setup, the token's limits and switching it off: `CLAUDE.md`, "Results heartbeat".
 
 Each seat gets this site's assessment: **Won** when the leader's 2CP margin is larger than every vote that could still change it (votes still to come plus formal votes not yet in the 2CP count) plus a buffer (the larger of 250 votes and 1% of enrolment); **In doubt** when the trailing candidate would need to do no more than 10 points better on what's left than on the 2CP so far, or there's no 2CP count, or a third candidate is within 2 points of the VEC's pair on first preferences; **Leading** otherwise; **Recount** when the VEC says so; **Declared** is the VEC's. See `about.html#results`.
 
