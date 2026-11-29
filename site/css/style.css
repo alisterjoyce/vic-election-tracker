@@ -25,6 +25,8 @@
   --border: #dde2ea;
   --accent: #1d4ed8;
   --accent-text: #ffffff;
+  --doubt-bg: #fde68a;   /* the In doubt and Recount tags (counting.js); text on it: --doubt-ink (9.6:1) */
+  --doubt-ink: #713f12;
   --search-h: 48px;
   --search-bg: var(--surface);
   --search-ring: rgba(29, 78, 216, 0.28);
@@ -90,6 +92,8 @@
     --border: #2b323c;
     --accent: #7aa2ff;
     --accent-text: #0f1216;
+    --doubt-bg: #5b4708;
+    --doubt-ink: #fde68a;
   --search-bg: var(--surface-2);
   --search-ring: rgba(122, 162, 255, 0.4);
   --search-shadow: 0 2px 12px rgba(0, 0, 0, 0.45);
@@ -130,6 +134,8 @@
   --border: #2b323c;
   --accent: #7aa2ff;
   --accent-text: #0f1216;
+  --doubt-bg: #5b4708;
+  --doubt-ink: #fde68a;
   --search-bg: var(--surface-2);
   --search-ring: rgba(122, 162, 255, 0.4);
   --search-shadow: 0 2px 12px rgba(0, 0, 0, 0.45);
@@ -1601,3 +1607,112 @@ html.has-hash #yb-view:empty { min-height: 2400px; }   /* room for the papers be
   .yb-col, .yb-la-list li, .htv-matrix tr { break-inside: avoid; }
   a { color: #000; text-decoration: none; }
 }
+
+/* ---- Counting after election night (js/counting.js, results.html, doubtful.html, the home page's #res-home) ---- */
+.st { display: inline-block; padding: 1px 8px; border-radius: 999px; font-size: 0.78rem; font-weight: 700; white-space: nowrap; line-height: 1.5; border: 1px solid transparent; }
+.st-declared { background: var(--text); color: var(--surface); }
+.st-won { background: var(--accent); color: var(--accent-text); }
+.st-leading { background: var(--surface-2); color: var(--text); border-color: var(--border); }
+.st-in_doubt { background: var(--doubt-bg); color: var(--doubt-ink); }
+.st-recount { background: var(--doubt-bg); color: var(--doubt-ink); border-color: var(--doubt-ink); }
+.st-none { color: var(--muted); }
+.st-change { color: var(--text); border-color: var(--text); font-weight: 600; margin-left: 4px; }
+.cs-verdict { margin: 4px 0 8px; }
+.cs-grid { display: grid; grid-template-columns: minmax(0, 340px) minmax(0, 1fr); gap: 8px 24px; align-items: center; }
+.cs-hemi { margin: 0; }
+.cs-hemi figcaption { text-align: center; font-size: 0.78rem; color: var(--muted); }
+.cs-parties { list-style: none; margin: 0 0 4px; padding: 0; }
+.cs-parties li { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "name total" "split total"; gap: 0 10px; padding: 4px 0 4px 10px; border-left: 4px solid var(--party-color); margin-bottom: 4px; }
+.cs-name { grid-area: name; font-weight: 600; }
+.cs-split { grid-area: split; font-size: 0.82rem; color: var(--muted); }
+.cs-total { grid-area: total; font-family: var(--font-display); font-size: 1.6rem; font-weight: 700; align-self: center; line-height: 1; }
+.cs-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin: 10px 0 6px; }
+.cs-stat { display: flex; flex-direction: column; padding: 8px 10px; border-radius: 10px; background: var(--surface-2); color: var(--text); text-decoration: none; min-width: 0; }
+a.cs-stat:hover { outline: 2px solid var(--accent); }
+.cs-stat-v { font-family: var(--font-display); font-size: 1.5rem; font-weight: 700; line-height: 1.1; }
+.cs-stat-l { font-size: 0.8rem; color: var(--muted); }
+a.cs-stat .cs-stat-l { color: var(--accent); }
+.cs-doubt { background: var(--doubt-bg); }
+.cs-doubt .cs-stat-v, a.cs-doubt .cs-stat-l { color: var(--doubt-ink); }
+.cs-note { margin: 4px 0 0; }
+@media (max-width: 640px) {
+  .cs-grid { grid-template-columns: minmax(0, 1fr); }
+  .cs-hemi { max-width: 300px; margin: 0 auto; }
+  .cs-stat-v { font-size: 1.3rem; }
+}
+/* Home page: the count leads the headline card while counting continues. Height reserved (below, by width) so nothing
+   moves when it fills; re-measure if the summary changes. */
+.res-home { margin: 6px 0 14px; padding-bottom: 12px; border-bottom: 1px solid var(--border); }
+.res-home h2.hero-block-title { margin: 0; font-family: inherit; }
+.res-home .cs-compact .cs-hemi { max-width: 300px; }
+/* the shortest it fills in each width band (29 Nov 2026, five blocs, the verdict on two lines) */
+html.js .res-home-body { min-height: 451px; }
+@media (max-width: 999px) { html.js .res-home-body { min-height: 472px; } }
+@media (max-width: 640px) { html.js .res-home-body { min-height: 383px; } }
+@media (max-width: 519px) { html.js .res-home-body { min-height: 421px; } }
+@media (max-width: 411px) { html.js .res-home-body { min-height: 484px; } }
+@media (max-width: 389px) { html.js .res-home-body { min-height: 504px; } }
+.res-home .hero-block-head, .res-home .cs-verdict { padding-right: 52px; }   /* clear of the share button (.hero-share) */
+@media (max-width: 640px) {
+  .res-home .cs-compact .cs-hemi { display: none; }   /* phones: the bar and the counts carry it */
+  .res-home .cs-parties { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 12px; }
+  .res-home .cs-total { font-size: 1.35rem; }
+}
+.res-home p.cs-verdict { margin: 4px 0 8px; }
+.res-home p.res-home-links { margin: 6px 0 0; }
+/* Results page: controls, and the seat list (a row per seat from 900px, a card per seat below) */
+.res-controls { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: end; margin: 0 0 12px; }
+.res-controls label { display: flex; flex-direction: column; gap: 2px; font-size: 0.8rem; color: var(--muted); }
+@media (max-width: 640px) { .res-controls { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); } .res-controls select { width: 100%; } }
+.res-controls select { min-height: 40px; font: inherit; font-size: 0.95rem; color: var(--text); background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 4px 8px; max-width: 100%; }
+.seat-rows { list-style: none; margin: 0; padding: 0; }
+.seat-row { display: grid; gap: 4px 10px; padding: 10px 12px; color: var(--text); text-decoration: none; border: 1px solid var(--border); border-radius: 12px; margin-bottom: 8px; align-items: center;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-areas: "seat seat" "status status" "lead lead" "margin swing" "count count" "tocount upd"; }
+.seat-row:hover { background: var(--surface-2); }
+.sr-seat { grid-area: seat; display: flex; flex-direction: column; min-width: 0; }
+.sr-name { font-weight: 700; }
+.sr-region, .sr-upd, .sr-swing { font-size: 0.8rem; color: var(--muted); }
+.sr-lead { grid-area: lead; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.sr-cand { font-size: 0.9rem; }
+.sr-margin { grid-area: margin; font-size: 0.9rem; font-weight: 600; }
+.sr-count { grid-area: count; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px; align-items: center; font-size: 0.8rem; color: var(--muted); }
+.sr-swing { grid-area: swing; text-align: right; }
+.sr-status { grid-area: status; display: flex; flex-wrap: wrap; gap: 4px; }
+.sr-status .st-change { margin-left: 0; }
+.sr-tocount { grid-area: tocount; font-size: 0.85rem; }
+.sr-upd { grid-area: upd; text-align: right; }
+.seat-rows-head { display: none; }
+@media (min-width: 900px) {
+  .seat-rows-head, .seat-row { grid-template-columns: 1.3fr 1.7fr 1.25fr 1fr 0.85fr 1.25fr 1.2fr 0.95fr; grid-template-areas: "seat lead margin count swing status tocount upd"; }
+  .seat-rows-head { display: grid; gap: 4px 10px; padding: 0 13px 6px; font-size: 0.78rem; color: var(--muted); font-weight: 600; }
+  .seat-row { border-radius: 0; border-width: 0 0 1px; margin: 0; padding: 8px 12px; }
+  .seat-rows li:first-child .seat-row { border-top: 1px solid var(--border); }
+  .sr-count { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+  .sr-swing, .sr-upd { text-align: left; }
+  .sr-status { flex-direction: column; align-items: flex-start; }
+  .sr-lead { white-space: normal; }
+}
+.res-notices { list-style: none; padding: 0; margin: 0; }
+.res-notices li { padding: 6px 0; border-top: 1px solid var(--border); }
+.res-notices li:first-child { border-top: 0; }
+.res-rule-card summary { cursor: pointer; font-weight: 600; }
+.lc-region h3 .st { vertical-align: middle; margin-left: 4px; }
+.lc-region .count-progress { margin: 4px 0 2px; }
+/* Doubtful seats */
+.dbt-lead { margin: 0 0 8px; }
+.dbt-jump { display: flex; flex-wrap: wrap; gap: 6px; }
+.dbt-jump a { padding: 4px 10px; border-radius: 999px; background: var(--surface-2); font-size: 0.85rem; text-decoration: none; }
+.dbt-card { scroll-margin-top: 80px; }
+.dbt-card h2 { font-size: 1.25rem; }
+.dbt-card h2 a { color: inherit; }
+.dbt-tags .st { margin-left: 4px; }
+.dbt-sub { margin: -4px 0 6px; }
+.dbt-sentence { font-size: 1.02rem; margin: 0 0 10px; }
+.dbt-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 24px; margin: 6px 0 10px; }
+.dbt-h3 { font-size: 0.95rem; margin: 6px 0 4px; }
+@media (max-width: 640px) { .dbt-grid { grid-template-columns: minmax(0, 1fr); } }
+.spark { margin: 0; }
+.spark svg { display: block; max-width: 100%; height: auto; overflow: visible; }
+.spark-zero { stroke: var(--border); stroke-width: 1; stroke-dasharray: 3 3; }
+.spark-line { fill: none; stroke-width: 2; }
+.spark figcaption { margin-top: 2px; }

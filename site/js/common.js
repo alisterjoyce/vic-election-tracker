@@ -1281,7 +1281,7 @@
   /* ---- Main navigation: four groups, dropdowns on desktop, a menu button on phones ---- */
   // The single source of the site's navigation; pages carry only a no-JS fallback.
   const NAV = [
-    { label: "Overview", items: [["Home", "index.html"], ["Voting", "voting.html"], ["Results", "results.html"], ["Map", "index.html#state-map"], ["Key contests", "contests.html"], ["Pendulum", "pendulum.html"],
+    { label: "Overview", items: [["Home", "index.html"], ["Voting", "voting.html"], ["Results", "results.html"], ["Doubtful seats", "doubtful.html"], ["Map", "index.html#state-map"], ["Key contests", "contests.html"], ["Pendulum", "pendulum.html"],
       ["Scenarios", "pendulum.html#scenarios"], ["Build your own prediction", "predict.html"], ["Timeline", "timeline.html"]] },
     { label: "Lower house", items: [["Seats", "lower.html"], ["Your ballot", "ballot.html"], ["Candidates", "candidate.html"], ["My seats", "myseats.html"]] },
     { label: "Upper house", items: [["Regions", "upper.html"], ["Quota calculator", "upper.html#quota"]] },
@@ -1360,15 +1360,15 @@
     initInstall(nav);
   }
 
-  // "Results" stays out of the menu until results.json has votes in it (scripts/results.py, from 6 pm on 28 Nov),
-  // except on the results page itself. Checked after the first paint, so it costs the page nothing.
+  // "Results" and "Doubtful seats" stay out of the menu until results.json has votes in it (scripts/results.py, from
+  // 6 pm on 28 Nov), except on those pages themselves. Checked after the first paint, so it costs the page nothing.
   function initResultsNav(nav, page) {
-    const link = [...nav.querySelectorAll("a")].find((a) => /results\.html$/.test(a.getAttribute("href") || ""));
-    if (!link || page === "results.html") return;
-    const li = link.closest("li");
-    li.hidden = true;
+    const items = [...nav.querySelectorAll("a")].filter((a) => /^(results|doubtful)\.html$/.test(a.getAttribute("href") || ""))
+      .filter((a) => a.getAttribute("href") !== page).map((a) => a.closest("li"));
+    if (!items.length || page === "results.html" || page === "doubtful.html") return;
+    items.forEach((li) => { li.hidden = true; });
     afterPaint(() => loadJSON("results")).then((r) => {
-      if (Object.values((r && r.districts) || {}).some((d) => d.total)) li.hidden = false;
+      if (Object.values((r && r.districts) || {}).some((d) => d.total)) items.forEach((li) => { li.hidden = false; });
     }, () => {});
   }
 

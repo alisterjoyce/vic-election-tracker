@@ -61,15 +61,25 @@
     if (!c || !c.total) {
       return '<p class="r26-wait small">2026 count: from 6 pm Sat 28 Nov.</p>';
     }
-    const groups = c.groups.filter((g) => g.quotas >= 0.05);
+    // Unnamed groups (independents) have no name on the VEC's page: "Group B".
+    const groups = c.groups.filter((g) => g.quotas >= 0.05).map((g) => ({ ...g, name: g.name || `Group ${g.group}` }));
+    const stage = c.declared ? '<span class="st st-declared">Declared</span>' : c.recount ? '<span class="st st-recount">Recount</span>'
+      : `<span class="st st-leading">${escapeHtml(c.vec_stage ? `${c.vec_stage} count` : "Counting")}</span>`;
+    const atl = c.groups.reduce((a, g) => a + (g.ticket_votes || 0), 0);
     return `<section class="region-count" aria-labelledby="rc-h">
-      <h3 id="rc-h">2026 count: quotas filled <span class="muted small">${escapeHtml(App.updatedLabel(resultsLc.updated))}</span></h3>
+      <h3 id="rc-h">2026 count ${stage} <span class="muted small">${escapeHtml(App.updatedLabel(resultsLc.updated))}</span></h3>
       ${App.abcResultsLink("region", r)}
-      <p class="muted small" style="margin-top:0">${c.counted_pct.toFixed(1)}% of enrolment counted · ${c.formal.toLocaleString("en-AU")} formal votes ·
-        quota ${c.quota.toLocaleString("en-AU")} (${c.quota_source === "vec" ? "as published by the VEC" : "formal votes ÷ 6, plus 1"})${c.elected.length
-        ? ` · elected: ${c.elected.map((n) => escapeHtml(n)).join(", ")}` : ""}</p>
+      <div class="count-progress" role="img" aria-label="${c.counted_pct.toFixed(1)}% of enrolment counted"><span style="width:${Math.min(100, c.counted_pct)}%"></span></div>
+      <p class="muted small" style="margin-top:4px">${c.counted_pct.toFixed(1)}% of enrolment counted · ${c.formal.toLocaleString("en-AU")} formal votes${
+        atl && c.formal ? ` (${((100 * atl) / c.formal).toFixed(1)}% above the line)` : ""} ·
+        quota ${c.quota.toLocaleString("en-AU")} (${c.quota_source === "vec" ? "as published by the VEC" : "formal votes ÷ 6, plus 1"})</p>
+      ${c.elected.length ? `<p><strong>Elected${c.elected.length < c.positions ? ` so far (${c.elected.length} of ${c.positions})` : ", in order"}:</strong>
+        ${c.elected.map((n, i) => `${i + 1}. ${escapeHtml(App.ui.niceName(n))}`).join(", ")}</p>` : ""}
+      <h4 class="small" style="margin:10px 0 0">Quotas filled on first preferences</h4>
       ${App.quotaBars(groups)}
-      <p class="muted small">A group with a full quota (the first tick) wins a seat on its own; the rest are decided by preferences. First preferences only, before the distribution.
+      <p class="muted small">A group with a full quota (the first tick) wins a seat on its own; the rest are decided by preferences.
+        ${c.dop_url ? `<a href="${escapeHtml(c.dop_url)}" rel="noopener" target="_blank">The VEC's distribution of preferences ↗</a>.`
+          : "First preferences only: the VEC publishes the distribution of preferences, which decides the five, once the count is complete."}
         Source: <a href="${escapeHtml(c.url)}" rel="noopener" target="_blank">Victorian Electoral Commission</a>${c.vec_updated ? `, updated ${escapeHtml(c.vec_updated)}` : ""}.</p>
     </section>`;
   }

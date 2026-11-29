@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Results · Vic Election 2026</title>
-  <meta name="description" content="2026 Victorian state election results as the count comes in: seats called, leading and undecided, seats changing hands, swings, and upper-house quotas, from the Victorian Electoral Commission.">
+  <meta name="description" content="2026 Victorian state election results as the count goes on: every seat's margin, votes still to count, seats in doubt and changing hands, swings, and the upper-house count, from the Victorian Electoral Commission.">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231d4ed8'/%3E%3Cpath d='M8 17l5 5 11-12' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
@@ -41,26 +41,36 @@
 
     <section class="hero">
       <h1>Results</h1>
-      <p class="muted">The 2026 count as the Victorian Electoral Commission publishes it, read every 2 minutes; this page checks for new figures every minute.</p>
+      <p class="muted">The 2026 count as the Victorian Electoral Commission publishes it. Counting goes on through the week, with postal, absent and provisional votes, rechecks and any recounts; this page checks for new figures every minute.</p>
     </section>
 
     <section class="card res-head" aria-labelledby="tally-h">
       <div class="card-head"><h2 id="tally-h">Legislative Assembly</h2><span class="small muted" id="res-updated"></span></div>
-      <div id="res-tally"><p class="empty">Loading…</p></div>
-      <p class="muted small" id="res-rule"></p>
+      <div id="res-summary"><p class="empty">Loading…</p></div>
     </section>
 
-    <section class="card" aria-labelledby="changes-h" id="res-changes-card" hidden>
-      <div class="card-head"><h2 id="changes-h">Seats changing hands</h2><span class="small muted" id="res-changes-count"></span></div>
-      <div id="res-changes"></div>
+    <section class="card" aria-labelledby="notices-h" id="res-notices" hidden>
+      <div class="card-head"><h2 id="notices-h">Recounts and declarations</h2><span class="small muted">From the VEC's media releases</span></div>
+      <div id="res-notices-list"></div>
     </section>
 
     <section class="card" aria-labelledby="seats-h" id="res-seats-card" hidden>
-      <div class="card-head"><h2 id="seats-h">Every seat</h2>
-        <label class="small">Show <select id="res-filter">
-          <option value="">all seats</option><option value="called">called</option><option value="leading">leading</option>
-          <option value="undecided">undecided</option><option value="changes">changing hands</option></select></label></div>
-      <div class="table-scroll" id="res-seats"></div>
+      <div class="card-head"><h2 id="seats-h">Every seat</h2><span class="small muted" id="res-count"></span></div>
+      <form class="res-controls" onsubmit="return false" aria-label="Sort and filter the seats">
+        <label>Sort by <select id="f-sort">
+          <option value="updated">Latest update</option><option value="margin">Margin (closest first)</option>
+          <option value="name">Seat name</option><option value="counted">% counted</option></select></label>
+        <label>Show <select id="f-status">
+          <option value="all">All seats</option><option value="doubt">In doubt</option>
+          <option value="changed">Changing hands</option><option value="won">Won or declared</option></select></label>
+        <label>Region <select id="f-region"><option value="">All regions</option></select></label>
+        <label>Ahead <select id="f-lead"><option value="">Any party</option></select></label>
+        <label>Held before <select id="f-held"><option value="">Any party</option></select></label>
+        <button type="button" class="link-btn small" id="res-reset" hidden>Clear choices</button>
+      </form>
+      <div class="seat-rows-head" aria-hidden="true"><span>Seat</span><span>Ahead</span><span>2CP margin</span><span>Counted</span><span>Swing</span><span>Status</span><span>Still to come</span><span>Updated</span></div>
+      <div id="res-list"></div>
+      <p class="muted small">Tap a seat for its full count, booths and the ABC's results. <a href="doubtful.html">Doubtful seats</a> has the close ones in more detail.</p>
     </section>
 
     <section class="card" aria-labelledby="lc-h" id="res-lc-card" hidden>
@@ -68,19 +78,26 @@
       <div id="res-lc"></div>
     </section>
 
-    <p class="muted small" id="res-credit">Source: <a href="https://www.vec.vic.gov.au/results" rel="noopener" target="_blank">Victorian Electoral Commission</a>. Calls marked "called by this site" are this site's projection, not the VEC's.</p>
+    <details class="card res-rule-card">
+      <summary>How this site assesses each seat</summary>
+      <p class="small" id="res-rule"></p>
+      <p class="small">"About N votes to count" is an estimate: enrolment times the seat's 2022 turnout, less the votes counted, or more where the VEC's own figures for early and postal votes say more are waiting. We never predict how those votes will fall.</p>
+    </details>
+
+    <p class="muted small" id="res-credit">Source: <a href="https://www.vec.vic.gov.au/results/2026-results" rel="noopener" target="_blank">Victorian Electoral Commission</a>. Won, Leading and In doubt are this site's assessment of the VEC's figures, not the VEC's call.</p>
   </main>
 
   <footer class="site-footer">
     <div class="container">
       <p id="last-updated">Data last updated: loading…</p>
-      <p><a href="about.html#results">How results are called</a> · Results source: Victorian Electoral Commission. Corrections welcome.</p>
+      <p><a href="about.html#results">How seats are assessed</a> · <a href="doubtful.html">Doubtful seats</a> · Results source: Victorian Electoral Commission. Corrections welcome.</p>
       <p class="footer-legal"><a href="independence.html">Independence</a> · <a href="disclaimer.html">Disclaimer</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms of use</a></p>
       <p class="footer-auth">Authorised by Alister Joyce, Melbourne</p>
     </div>
   </footer>
 
   <script defer src="js/common.js"></script>
+  <script defer src="js/counting.js"></script>
   <script defer src="js/results.js"></script>
 </body>
 </html>

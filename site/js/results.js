@@ -1,140 +1,145 @@
-/* Results page: the 2026 count from data/results.json and data/results_lc.json (scripts/results.py, from the
-   VEC's public results pages). "Called" is this site's projection unless the VEC has declared the seat. */
+/* Results page: the 2026 count from data/results.json and data/results_lc.json (scripts/results.py, from the VEC's
+   public results pages). A summary, then every seat as a sortable, filterable list (App.Counting.seatRow: a row on wider
+   screens, a card on phones) and each region's count. The choices live in the hash, so a view can be shared:
+   results.html#sort=margin&status=doubt&region=northern-victoria&lead=LIB&held=ALP.
+   Won, Leading and In doubt are this site's assessment, never the VEC's call; Declared is the VEC's. */
 (function () {
   "use strict";
   const App = window.App;
-  const { loadJSON, escapeHtml, partyBadge, partyShort, partyName } = App;
+  const C = App.Counting;
+  const { loadJSON, escapeHtml } = App;
   const $ = (id) => document.getElementById(id);
-  const SEATS = 88, MAJORITY = 45;
-  const BLOC_NAMES = { LNP: "Coalition", ALP: "Labor", GRN: "Greens", ONP: "One Nation", OTH: "Others" };
-  const BLOC_CODE = { LNP: "LNP", ALP: "ALP", GRN: "GRN", ONP: "ONP", OTH: "IND" };   // colours, as on the home page
-  const fmt1 = (n) => Number(n).toFixed(1);
-  const statusLabel = (d) => (d.called_by === "vec" ? "Declared (VEC)" : d.status === "called" ? "Called by this site" : d.status === "leading" ? "Leading" : "Undecided");
+  const DEFAULTS = { sort: "updated", status: "all", region: "", lead: "", held: "" };
+  const SORTS = {
+    updated: (a, b) => (Date.parse(b[1].changed_at || 0) || 0) - (Date.parse(a[1].changed_at || 0) || 0) || a[1].name.localeCompare(b[1].name),
+    margin: (a, b) => (a[1].margin_votes ?? Infinity) - (b[1].margin_votes ?? Infinity) || a[1].name.localeCompare(b[1].name),
+    name: (a, b) => a[1].name.localeCompare(b[1].name),
+    counted: (a, b) => (b[1].counted_pct || 0) - (a[1].counted_pct || 0) || a[1].name.localeCompare(b[1].name),
+  };
+  const STATUS = {
+    all: () => true,
+    doubt: (d) => C.isDoubt(d),
+    changed: (d) => d.changes_hands,
+    won: (d) => C.isWon(d),
+  };
+  let res = null, lc = null, districts = {}, regions = {};
 
-  function tallyBar(t) {
-    const blocs = Object.keys(BLOC_NAMES).map((b) => ({ b, called: (t.called || {})[b] || 0, leading: (t.leading || {})[b] || 0 }))
-      .filter((x) => x.called + x.leading > 0).sort(App.byValue((x) => x.called + x.leading, (x) => x.b));   // most seats (called and leading) first
-    const segs = blocs.map((x) => {
-      const style = `background:var(${App.partyVar(BLOC_CODE[x.b])});color:${App.inkVar(BLOC_CODE[x.b])}`;
-      return `${x.called ? `<span class="hb-seg" style="flex:${x.called} 0 0;${style}" title="${BLOC_NAMES[x.b]}: ${x.called} called">${x.called >= 4 ? x.called : ""}</span>` : ""}`
-        + `${x.leading ? `<span class="hb-seg hb-lead" style="flex:${x.leading} 0 0;${style}" title="${BLOC_NAMES[x.b]}: ${x.leading} leading"></span>` : ""}`;
-    }).join("") + (t.undecided ? `<span class="hb-seg hb-und" style="flex:${t.undecided} 0 0" title="${t.undecided} undecided"></span>` : "");
-    const lead = blocs[0];
-    const verdict = lead && lead.called >= MAJORITY ? `${BLOC_NAMES[lead.b]} has won a majority on these calls`
-      : lead && lead.called + lead.leading >= MAJORITY ? `${BLOC_NAMES[lead.b]} is called or leading in enough seats for a majority`
-      : "No party is called or leading in 45 seats";
-    const key = blocs.map((x) => `<li><span class="swatch" style="background:var(${App.partyVar(BLOC_CODE[x.b])})"></span>${BLOC_NAMES[x.b]}
-      <b>${x.called + x.leading}</b> <span class="muted small">(${x.called} called, ${x.leading} leading)</span></li>`).join("")
-      + `<li><span class="swatch hb-und"></span>Undecided <b>${t.undecided}</b></li><li class="hb-maj-key"><span class="hb-maj-mark"></span>${MAJORITY} for a majority</li>`;
-    // The hemicycle: each party's called seats solid, then its leading seats outlined; undecided grey.
-    const segments = [];
-    blocs.forEach((x) => {
-      if (x.called) segments.push({ code: BLOC_CODE[x.b], n: x.called });
-      if (x.leading) segments.push({ code: BLOC_CODE[x.b], n: x.leading, outline: true });
-    });
-    const hemi = App.hemicycle({ segments, className: "res-hemi-svg",
-      label: `Hemicycle of the 88 seats: ${blocs.map((x) => `${BLOC_NAMES[x.b]} ${x.called} called, ${x.leading} leading`).join("; ")}; ${t.undecided} undecided. ${MAJORITY} seats needed for a majority.` });
-    return `<p class="res-verdict"><strong>${escapeHtml(verdict)}.</strong></p>
-      <figure class="res-hemi">${hemi}<figcaption>Solid dots: called. Outlined: leading. Grey: no clear leader yet.</figcaption></figure>
-      <div class="hb-track res-track" role="img" aria-label="${escapeHtml(`${blocs.map((x) => `${BLOC_NAMES[x.b]} ${x.called} called, ${x.leading} leading`).join("; ")}; ${t.undecided} undecided. ${MAJORITY} seats needed.`)}">
-        ${segs}<span class="hb-majority" style="left:${(100 * MAJORITY) / SEATS}%"></span></div>
-      <ul class="hb-key">${key}</ul>
-      <p class="muted small">Solid: called (by the VEC's declaration or this site's projection). Lighter: leading, not yet called. Hatched: no clear leader yet.</p>`;
+  function readState() {
+    const p = new URLSearchParams(location.hash.slice(1));
+    const s = { ...DEFAULTS };
+    Object.keys(DEFAULTS).forEach((k) => { if (p.get(k)) s[k] = p.get(k); });
+    if (!SORTS[s.sort]) s.sort = DEFAULTS.sort;
+    if (!STATUS[s.status]) s.status = DEFAULTS.status;
+    return s;
+  }
+  function writeState(s) {
+    const p = new URLSearchParams();
+    Object.keys(DEFAULTS).forEach((k) => { if (s[k] && s[k] !== DEFAULTS[k]) p.set(k, s[k]); });
+    const hash = p.toString();
+    history.replaceState(null, "", hash ? `#${hash}` : location.pathname + location.search);
   }
 
-  function leaderPct(d) {
-    return d.leader && d.tcp ? (d.tcp.find((r) => r.id === d.leader.id) || {}).pct : null;
+  // Party filters list the parties actually leading (or that held seats), in the fixed party order.
+  function partyOptions(codes, current) {
+    return `<option value="">Any party</option>${[...new Set(codes)].sort(App.partyOrder).map((c) =>
+      `<option value="${escapeHtml(c)}"${c === current ? " selected" : ""}>${escapeHtml(C.partyLabel(c))}</option>`).join("")}`;
+  }
+  function renderControls(s) {
+    const ds = Object.values(res.districts).filter((d) => d.total);
+    $("f-sort").value = s.sort;
+    $("f-status").value = s.status;
+    $("f-region").innerHTML = `<option value="">All regions</option>${Object.values(regions).sort((a, b) => a.name.localeCompare(b.name))
+      .map((r) => `<option value="${escapeHtml(r.id)}"${r.id === s.region ? " selected" : ""}>${escapeHtml(r.name)}</option>`).join("")}`;
+    $("f-lead").innerHTML = partyOptions(ds.filter((d) => d.leader).map((d) => d.leader.party), s.lead);
+    $("f-held").innerHTML = partyOptions(ds.map((d) => d.holder).filter(Boolean), s.held);
   }
 
-  function seatRow(id, d) {
-    const pct = leaderPct(d);
-    return `<tr data-status="${escapeHtml(d.status)}" data-changes="${d.changes_hands ? 1 : 0}">
-      <td><a href="lower.html#${escapeHtml(id)}">${escapeHtml(d.name)}</a></td>
-      <td>${d.holder ? partyBadge(d.holder, { full: false }) : "–"}</td>
-      <td>${d.leader ? `${partyBadge(d.leader.party, { full: false })} <span class="small">${escapeHtml(d.leader.name)}</span>` : '<span class="muted">–</span>'}</td>
-      <td><span class="call ${d.called_by === "vec" ? "call-vec" : d.status === "called" ? "call-site" : d.status === "leading" ? "call-lead" : "call-und"}">${escapeHtml(statusLabel(d))}</span></td>
-      <td class="num" data-csv="${pct ?? ""}">${pct != null ? `${fmt1(pct)}%` : (d.leader ? '<span class="muted small">1st prefs</span>' : "–")}</td>
-      <td class="num" data-csv="${d.swing_2cp ?? ""}">${d.swing_2cp != null ? App.fmtSwing(d.swing_2cp) : "–"}</td>
-      <td class="num" data-csv="${d.counted_pct}">${fmt1(d.counted_pct || 0)}%${d.centres_total ? `<div class="muted small">${d.centres_counted}/${d.centres_total} centres</div>` : ""}${
-        d.declaration_votes && d.declaration_votes.outstanding ? `<div class="muted small" title="Early and postal votes the VEC reported before election day that aren't counted yet">~${d.declaration_votes.outstanding.toLocaleString("en-AU")} early/postal to come</div>` : ""}</td>
-    </tr>`;
+  function renderList() {
+    const s = readState();
+    const all = Object.entries(res.districts).filter(([, d]) => d.total);
+    const rows = all.filter(([id, d]) => STATUS[s.status](d)
+      && (!s.region || (districts[id] || {}).region === s.region)
+      && (!s.lead || (d.leader && d.leader.party === s.lead))
+      && (!s.held || d.holder === s.held)).sort(SORTS[s.sort]);
+    $("res-count").textContent = `${rows.length} of ${all.length} seat${all.length === 1 ? "" : "s"}`;
+    $("res-list").innerHTML = rows.length
+      ? `<ol class="seat-rows">${rows.map(([id, d]) => C.seatRow(id, d, (regions[(districts[id] || {}).region] || {}).name)).join("")}</ol>`
+      : '<p class="empty">No seat matches these choices.</p>';
+    $("res-reset").hidden = Object.keys(DEFAULTS).every((k) => s[k] === DEFAULTS[k]);
   }
 
-  function renderSeats(res) {
-    const rows = Object.entries(res.districts).sort((a, b) => a[1].name.localeCompare(b[1].name));
-    $("res-seats").innerHTML = `<table>
-      <thead><tr><th>Seat</th><th>Held by</th><th>Leading candidate</th><th>Status</th><th class="num">Leader 2CP</th><th class="num" title="Change in the leading party's 2CP share since 2022, same two parties only">Swing to leader</th><th class="num">Counted</th></tr></thead>
-      <tbody>${rows.map(([id, d]) => seatRow(id, d)).join("")}</tbody></table>`;
-    const filter = () => {
-      const v = $("res-filter").value;
-      $("res-seats").querySelectorAll("tbody tr").forEach((tr) => {
-        tr.hidden = v === "changes" ? tr.dataset.changes !== "1" : v ? tr.dataset.status !== v : false;
-      });
-    };
-    $("res-filter").onchange = filter;   // re-rendered every minute on election night: one handler, not one per render
-    filter();
-    $("res-seats-card").hidden = false;
+  function onControl() {
+    writeState({ sort: $("f-sort").value, status: $("f-status").value, region: $("f-region").value, lead: $("f-lead").value, held: $("f-held").value });
+    renderList();
   }
 
-  function renderChanges(res) {
-    const list = Object.entries(res.districts).filter(([, d]) => d.changes_hands && d.leader)
-      .sort((a, b) => (a[1].status === "called" ? 0 : 1) - (b[1].status === "called" ? 0 : 1) || a[1].name.localeCompare(b[1].name));
-    $("res-changes-count").textContent = list.length ? `${list.length} seat${list.length === 1 ? "" : "s"}` : "";
-    $("res-changes").innerHTML = list.length ? `<ul class="res-changes">${list.map(([id, d]) => {
-      const pct = leaderPct(d);
-      return `<li><a href="lower.html#${escapeHtml(id)}">${escapeHtml(d.name)}</a>: ${partyBadge(d.holder, { full: false })} → ${partyBadge(d.leader.party, { full: false })}
-        <span class="call ${d.called_by === "vec" ? "call-vec" : d.status === "called" ? "call-site" : "call-lead"}">${escapeHtml(statusLabel(d))}</span>
-        <span class="muted small">${pct != null ? `${fmt1(pct)}% 2CP` : "on first preferences"}${d.swing_2cp != null ? `, swing ${App.fmtSwing(d.swing_2cp)}` : ""}, ${fmt1(d.counted_pct)}% counted</span></li>`;
-    }).join("")}</ul>` : '<p class="muted">No seat is changing hands on the figures so far.</p>';
-    $("res-changes-card").hidden = false;
+  function renderNotices() {
+    const list = (res.notices || []).filter((x) => (x.recount || []).length || (x.declared || []).length);
+    $("res-notices").hidden = !list.length;
+    if (!list.length) return;
+    const names = (ids) => ids.map((id) => `<a href="lower.html#${escapeHtml(id)}/results">${escapeHtml((res.districts[id] || districts[id] || { name: id }).name)}</a>`).join(", ");
+    $("res-notices-list").innerHTML = `<ul class="res-notices">${list.map((x) => `<li><a href="${escapeHtml(x.url)}" rel="noopener" target="_blank">${escapeHtml(x.title)}</a>
+      <span class="muted small">${escapeHtml(App.fmtDate(x.date))}</span>${x.recount.length ? `<br><span class="small">Recount: ${names(x.recount)}</span>` : ""}${
+      x.declared.length ? `<br><span class="small">Declared: ${names(x.declared)}</span>` : ""}</li>`).join("")}</ul>`;
   }
 
-  function renderCouncil(lc) {
-    const regions = Object.entries((lc && lc.regions) || {}).filter(([, r]) => r.total);
-    if (!regions.length) return;
-    $("res-lc").innerHTML = `<div class="lc-grid">${regions.sort((a, b) => a[1].name.localeCompare(b[1].name)).map(([id, r]) => {
-      const groups = r.groups.filter((g) => g.quotas >= 0.15).slice(0, 7);
-      return `<div class="lc-region"><h3><a href="upper.html#${escapeHtml(id)}">${escapeHtml(r.name)}</a></h3>
-        <p class="muted small">${fmt1(r.counted_pct)}% of enrolment counted · quota ${r.quota ? r.quota.toLocaleString("en-AU") : "–"}${r.elected.length ? ` · ${r.elected.length} of ${r.positions} elected` : ""}</p>
-        ${App.quotaBars(groups)}</div>`;
+  // The Legislative Council: each region's progress, quotas filled on first preferences, and once the VEC publishes
+  // them, the five elected (in order) and its distribution of preferences.
+  function renderCouncil() {
+    const list = Object.entries((lc && lc.regions) || {}).filter(([, r]) => r.total);
+    if (!list.length) return;
+    $("res-lc").innerHTML = `<div class="lc-grid">${list.sort((a, b) => a[1].name.localeCompare(b[1].name)).map(([id, r]) => {
+      const groups = r.groups.filter((g) => g.quotas >= 0.15).slice(0, 7).map((g) => ({ ...g, name: g.name || `Group ${g.group}` }));
+      const stage = r.declared ? '<span class="st st-declared">Declared</span>' : r.recount ? '<span class="st st-recount">Recount</span>'
+        : `<span class="st st-leading">${escapeHtml(r.vec_stage ? `${r.vec_stage} count` : "Counting")}</span>`;
+      return `<div class="lc-region"><h3><a href="upper.html#${escapeHtml(id)}">${escapeHtml(r.name)}</a> ${stage}</h3>
+        <div class="count-progress" role="img" aria-label="${r.counted_pct.toFixed(1)}% of enrolment counted"><span style="width:${Math.min(100, r.counted_pct)}%"></span></div>
+        <p class="muted small">${r.counted_pct.toFixed(1)}% of enrolment counted · quota ${r.quota ? r.quota.toLocaleString("en-AU") : "–"}${
+          r.quota_source === "computed" ? " (formal votes ÷ 6, plus 1)" : ""}</p>
+        ${r.elected.length ? `<p class="small"><strong>Elected${r.elected.length < r.positions ? ` so far (${r.elected.length} of ${r.positions})` : ""}:</strong> ${r.elected.map((x, i) => `${i + 1}. ${escapeHtml(App.ui.niceName(x))}`).join(", ")}</p>` : ""}
+        ${App.quotaBars(groups)}
+        ${r.dop_url ? `<p class="small"><a href="${escapeHtml(r.dop_url)}" rel="noopener" target="_blank">Distribution of preferences (VEC) ↗</a></p>`
+          : '<p class="muted small">First preferences only: the VEC publishes the distribution of preferences once the count is complete.</p>'}</div>`;
     }).join("")}</div>`;
     $("res-lc-card").hidden = false;
   }
 
-  async function init() {
-    let res, lc;
-    try {
-      [res, lc] = await Promise.all([loadJSON("results"), loadJSON("results_lc").catch(() => null)]);
-    } catch (err) {
-      App.showError($("res-tally"), err);
-      return;
-    }
-    const counting = Object.values(res.districts || {}).some((d) => d.total);
-    $("res-rule").textContent = res.call_rule ? `How seats are called: ${res.call_rule.text}` : "";
-    if (!counting) {
-      $("res-tally").innerHTML = `<div class="res-wait"><p class="res-wait-big">Counting begins 6 pm Sat 28 Nov</p>
-        <p class="muted">Results will appear here as the Victorian Electoral Commission publishes them; this page checks for new figures every minute.</p></div>`;
-      App.pollJSON("results", App.RESULTS_POLL_MS, (doc) => {
-        if (Object.values(doc.districts || {}).some((d) => d.total)) location.reload();
-      }, res.updated);
-      return;
-    }
-    render(res, lc);
-    // Election night: check for new figures every minute and redraw in place.
-    let lcNow = lc;
-    App.pollJSON("results", App.RESULTS_POLL_MS, (doc) => {
-      App.loadFresh("results_lc").then((l) => { lcNow = l; }).catch(() => {}).finally(() => render(doc, lcNow));
-    }, res.updated);
+  function render() {
+    $("res-updated").textContent = [App.updatedLabel(res.updated), res.vec_updated ? `VEC figures as at ${res.vec_updated}` : ""].filter(Boolean).join(" · ");
+    $("res-summary").innerHTML = C.summary(res);
+    $("res-seats-card").hidden = false;
+    renderList();
+    renderNotices();
+    renderCouncil();
   }
 
-  function render(res, lc) {
-    const counting = Object.values(res.districts || {}).some((d) => d.total);
-    if (!counting) return;
-    $("res-updated").textContent = [App.updatedLabel(res.updated), res.vec_updated ? `VEC figures as at ${res.vec_updated}` : ""].filter(Boolean).join(" · ");
-    $("res-tally").innerHTML = tallyBar(res.tally);
-    renderChanges(res);
-    renderSeats(res);
-    renderCouncil(lc);
+  async function init() {
+    try {
+      [res, lc] = await Promise.all([loadJSON("results"), loadJSON("results_lc").catch(() => null)]);
+      const [ds, rs] = await Promise.all([loadJSON("districts"), loadJSON("regions")]);
+      ds.districts.forEach((d) => { districts[d.id] = d; });
+      rs.regions.forEach((r) => { regions[r.id] = r; });
+    } catch (err) {
+      App.showError($("res-summary"), err);
+      return;
+    }
+    $("res-rule").textContent = res.call_rule ? res.call_rule.text : "";
+    if (!C.counting(res)) {
+      $("res-summary").innerHTML = `<div class="res-wait"><p class="res-wait-big">Counting begins 6 pm Sat 28 Nov</p>
+        <p class="muted">Results will appear here as the Victorian Electoral Commission publishes them; this page checks for new figures every minute.</p></div>`;
+      App.pollJSON("results", App.RESULTS_POLL_MS, (doc) => { if (C.counting(doc)) location.reload(); }, res.updated);
+      return;
+    }
+    renderControls(readState());
+    ["f-sort", "f-status", "f-region", "f-lead", "f-held"].forEach((id) => $(id).addEventListener("change", onControl));
+    $("res-reset").addEventListener("click", () => { writeState(DEFAULTS); renderControls(DEFAULTS); renderList(); });
+    window.addEventListener("hashchange", () => { renderControls(readState()); renderList(); });
+    render();
+    // New figures: checked every minute while the page is open, redrawn in place (the choices are kept).
+    App.pollJSON("results", App.RESULTS_POLL_MS, (doc) => {
+      res = doc;
+      App.loadFresh("results_lc").then((l) => { lc = l; }).catch(() => {}).finally(render);
+    }, res.updated);
   }
 
   init();

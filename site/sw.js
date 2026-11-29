@@ -17,7 +17,7 @@
    Bump VERSION when the shell list changes or to make every installed copy refresh at once: the new
    worker precaches, the page offers "Update available, tap to refresh", and old caches are deleted
    when it activates. */
-const VERSION = "v43";
+const VERSION = "v44";
 const PREFIX = "vet-";
 const CACHES = {
   shell: `${PREFIX}shell-${VERSION}`,
@@ -32,12 +32,12 @@ const FETCHED_AT = "x-sw-fetched-at"; // stamped on cached data responses
 
 const SHELL = [
   "./", "index.html", "lower.html", "upper.html", "candidate.html", "pendulum.html", "poll.html",
-  "timeline.html", "myseats.html", "about.html", "results.html", "policies.html", "ballot.html", "voting.html", "predict.html", "contests.html", "glossary.html",
+  "timeline.html", "myseats.html", "about.html", "results.html", "doubtful.html", "policies.html", "ballot.html", "voting.html", "predict.html", "contests.html", "glossary.html",
   "independence.html", "disclaimer.html", "privacy.html", "terms.html", "data/",
   "css/style.css",
   "js/common.js", "js/home.js", "js/lower.js", "js/upper.js", "js/candidate.js", "js/pendulum.js",
   "js/poll.js", "js/timeline.js", "js/myseats.js", "js/datafiles.js", "js/maps.js", "js/sharecard.js",
-  "js/htv.js", "js/quota.js", "js/results.js", "js/policies.js", "js/ballot.js", "js/voting.js", "js/predict.js", "js/forecasts.js", "js/contests.js",
+  "js/htv.js", "js/quota.js", "js/results.js", "js/counting.js", "js/doubtful.js", "js/policies.js", "js/ballot.js", "js/voting.js", "js/predict.js", "js/forecasts.js", "js/contests.js",
   "fonts/inter-latin.woff2", "fonts/archivo-latin.woff2",
   "icons/icon-192.png", "icons/icon-512.png", "icons/icon-maskable-512.png", "icons/apple-touch-icon.png",
   "manifest.webmanifest",
@@ -142,7 +142,7 @@ self.addEventListener("fetch", (event) => {
   if (!url.href.startsWith(BASE)) return;   // outside the app's scope
   const path = url.href.slice(BASE.length).split("?")[0];
 
-  if (/^data\/results(_lc)?\.json$/.test(path) || path.startsWith("data/results_2026/")) {
+  if (/^data\/results(_lc|_history)?\.json$/.test(path) || path.startsWith("data/results_2026/")) {
     return event.respondWith(fresh(event, 0, new Request(url.origin + url.pathname)));   // network first, one cached copy
   }
   if (path === "data/news.json") return event.respondWith(fresh(event, 0));

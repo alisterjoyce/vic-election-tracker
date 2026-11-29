@@ -73,6 +73,16 @@ SEATS, MAJORITY = 88, 45
 REGION_POSITIONS = 5
 CALL_BUFFER_PCT = 1.0     # % of enrolment
 CALL_BUFFER_MIN = 250     # votes
+# "In doubt" (this site's assessment): a seat not yet won where the trailing candidate would need to do no more than
+# DOUBT_POINTS better on the votes still to come than on the two-candidate count so far; or led on first preferences
+# only; or where the VEC's two-candidate pair may be the wrong pair (a third candidate within FINAL_TWO_POINTS of it).
+DOUBT_POINTS = 10.0
+FINAL_TWO_POINTS = 2.0
+FAST_BOOTHS = 12          # fast pass: read the booth pages too when no more than this many seats changed
+MAX_SNAPSHOTS = 96        # results_history.json: snapshots kept per seat (the oldest thinned out first)
+VEC_ROOT = "https://www.vec.vic.gov.au/"
+MEDIA_PAGE = VEC_ROOT + "about-us/media/media-releases"   # the VEC's media releases (robots.txt allows /about-us/)
+ELECTION_DAY = "2026-11-28"
 TURNOUT_DEFAULT = 0.89    # share of enrolment expected to vote, when the 2022 figure isn't available
 BLOCS = {"LIB": "LNP", "NAT": "LNP", "LNP": "LNP", "ALP": "ALP", "GRN": "GRN", "ONP": "ONP"}
 # Row labels on the voting-centre pages -> media-feed vote types
@@ -101,15 +111,27 @@ RESULTS_SCHEMA = {
         "updated": "When this file last changed (UTC)",
         "vec_updated": "The latest 'last updated' time shown on any VEC page read (raw text as published)",
         "call_rule": "{buffer_pct_of_enrolment, buffer_min_votes, turnout_default, text}",
-        "tally": "{called: {bloc: seats}, leading: {bloc: seats}, undecided, counted_seats, majority}; blocs ALP, LNP, GRN, ONP, OTH",
+        "tally": ("{called: {bloc: seats}, leading: {bloc: seats}, undecided, counted_seats, majority, assessed {bloc: {declared, won, "
+                  "leading, in_doubt, recount}}, counts {declared, won, leading, in_doubt, recount, changed_hands}}; blocs ALP, LNP, GRN, ONP, OTH"),
         "districts": ("{district id: {name, url, vec_updated, fetched, enrolment, formal, informal, total, counted_pct (of enrolment), "
                       "centres_counted, centres_total, declared, elected {name, party}, candidates [{id, name, party, party_name, votes, pct}], "
                       "tcp [{id, name, party, votes, pct}] or null, tcp_basis (2cp | distribution), leader {id, name, party, basis}, "
                       "margin_votes, uncounted_estimate, status (called | leading | undecided), called_by (vec | site | null), "
                       "holder (party before the election), changes_hands, swing_2cp (leader's 2CP change since 2022, same pair only), "
-                      "declaration_votes {early_cast, postal_returned, as_of (the VEC's pre-election figures, early_votes.json), "
+                      "declaration_votes {early_cast, postal_returned, postal_applications, as_of (the VEC's pre-election figures, early_votes.json), "
                       "early_counted, postal_counted (formal first preferences of those types so far), outstanding} or null "
-                      "when the VEC published no district figures}}"),
+                      "when the VEC published no district figures, "
+                      "assessment (this site's, see call_rule: declared | won | leading | in_doubt | recount | none), doubt_reason "
+                      "(close | first_preferences | final_two | null), trail_needs_pct (share of the votes that could still move the "
+                      "margin the trailing candidate would need), tcp_counted, tcp_pending (formal votes not yet in the 2CP count), "
+                      "to_count {total (votes still to come, the estimate above), postal (returned, not counted), early (cast, not "
+                      "counted), other (absent, provisional, late postal and the rest: estimate), postal_not_returned (applied for, "
+                      "not returned by election day)} or null, tcp_types {vote type: [votes for tcp[0], votes for tcp[1]]} (as at "
+                      "booths_read_at), vec_stage (the page's 'Provisional' / 'Final' results), recount (the VEC's page or a media "
+                      "release mentions a recount), recount_source, dop_url (the VEC's distribution of preferences, once linked), "
+                      "vec_updated_iso, changed_at (when this seat's figures last changed, UTC), booths_read_at (when its booth "
+                      "pages were last read)}"),
+        "notices": "VEC media releases from election day that name a recount or a declaration: [{url, date, title, recount [ids], declared [ids]}]",
     },
 }
 LC_SCHEMA = {
@@ -118,8 +140,10 @@ LC_SCHEMA = {
     "fields": {
         "updated": "When this file last changed (UTC)",
         "regions": ("{region id: {name, url, vec_updated, fetched, enrolment, formal, informal, total, counted_pct, positions, quota, "
-                    "quota_source (vec | computed), elected [names], groups [{group, name, party, votes, pct, quotas, ticket_votes, "
-                    "candidates [{name, votes}]}], ungrouped [{name, party, votes, pct, quotas}]}}"),
+                    "quota_source (vec | computed), elected [ballot names, in order of election], declared (all five elected), "
+                    "vec_stage, recount, dop_url (the VEC's distribution of preferences, once linked), vec_updated_iso, "
+                    "groups [{group, name (null for an unnamed group), party, votes (total), pct, quotas, ticket_votes (above the line), "
+                    "candidates [{name, votes}] (empty: the 2026 summary pages give group totals only)}], ungrouped [{name, party, votes, pct, quotas}]}}"),
     },
 }
 
@@ -189,8 +213,11 @@ def heading_before(el) -> str:
     return clean(h[0].text_content()) if h else ""
 
 
+# "Last updated: 7:42 pm, Saturday 28 November 2026" (2022) or "Last updated: Sunday, 29 November 2026 20:05:07" (2026: a
+# 24-hour time with seconds, after the date)
 VEC_TIME = re.compile(r"(?:last updated|results updated|updated|as at)\s*:?\s*"
-                      r"((?:\d{1,2}[:.]\d{2}\s*[ap]\.?m\.?,?\s*)?(?:\w+day,?\s*)?\d{1,2}\s+[A-Za-z]+\s+\d{4}(?:,?\s*(?:at\s*)?\d{1,2}[:.]\d{2}\s*[ap]\.?m\.?)?)",
+                      r"((?:\d{1,2}[:.]\d{2}\s*[ap]\.?m\.?,?\s*)?(?:\w+day,?\s*)?\d{1,2}\s+[A-Za-z]+\s+\d{4}"
+                      r"(?:,?\s*(?:at\s*)?\d{1,2}[:.]\d{2}(?:[:.]\d{2})?(?:\s*[ap]\.?m\.?)?)?)",
                       re.I)
 
 
@@ -200,15 +227,15 @@ def vec_updated(text: str):
         raw = clean(m.group(1))
         if "close of rolls" in text[max(0, m.start() - 40):m.start() + 5].lower():
             continue
-        t = re.search(r"(\d{1,2})[:.](\d{2})\s*([ap])", raw, re.I)
+        t = re.search(r"(\d{1,2})[:.](\d{2})(?:[:.](\d{2}))?\s*([ap])?", raw, re.I)
         d = re.search(r"(\d{1,2})\s+([A-Za-z]+)\s+(\d{4})", raw)
         iso = None
         if d:
             try:
                 day = datetime.strptime(f"{d.group(1)} {d.group(2)[:3]} {d.group(3)}", "%d %b %Y")
                 if t:
-                    hh = int(t.group(1)) % 12 + (12 if t.group(3).lower() == "p" else 0)
-                    day = day.replace(hour=hh, minute=int(t.group(2)))
+                    hh = int(t.group(1)) % 12 + (12 if t.group(4).lower() == "p" else 0) if t.group(4) else int(t.group(1))
+                    day = day.replace(hour=hh, minute=int(t.group(2)), second=int(t.group(3) or 0))
                 iso = day.replace(tzinfo=MELBOURNE).isoformat()
             except ValueError:
                 pass
@@ -217,6 +244,12 @@ def vec_updated(text: str):
 
 
 # ---------------------------------------------------------------- fetching
+def page_sha(html: str) -> str:
+    """A hash of the page's <main> text without its 'Last updated' stamps: the VEC regenerates every page every few
+    minutes with a new stamp, and only a change in the figures should count as a change."""
+    return hashlib.sha256(VEC_TIME.sub("", clean(main_el(html).text_content())).encode()).hexdigest()
+
+
 class Fetcher:
     """One request per DELAY seconds; conditional requests where the server offers validators; a hash of each
     page's <main> text to tell whether it changed when it doesn't."""
@@ -275,7 +308,7 @@ class Fetcher:
             return None, False
         resp.raise_for_status()
         html = resp.text
-        sha = hashlib.sha256(clean(main_el(html).text_content()).encode()).hexdigest()
+        sha = page_sha(html)
         changed = sha != st.get("sha")
         self.state[url] = {"etag": resp.headers.get("ETag"), "last_modified": resp.headers.get("Last-Modified"),
                            "sha": sha, "fetched": now_iso()}
@@ -323,7 +356,7 @@ class Fetcher:
             except requests.HTTPError as exc:
                 return url, exc
             html = resp.text
-            sha = hashlib.sha256(clean(main_el(html).text_content()).encode()).hexdigest()
+            sha = page_sha(html)
             with lock:
                 changed = sha != self.state.get(url, {}).get("sha")
                 self.state[url] = {"etag": resp.headers.get("ETag"), "last_modified": resp.headers.get("Last-Modified"),
@@ -354,14 +387,21 @@ def parse_district_page(html: str) -> dict:
     if mm:
         out["centres_counted"], out["centres_total"] = int(mm.group(1)), int(mm.group(2))
     out["vec_updated"], out["vec_updated_iso"] = vec_updated(text)
+    out.update(page_status(m, text))
     for t in m.xpath(".//table"):
-        heads = " | ".join(clean(th.text_content()) for th in t.xpath(".//thead//th")).lower()
+        head_cells = [clean(th.text_content()).lower() for th in t.xpath(".//thead//th")]
+        heads = " | ".join(head_cells)
         section = heading_before(t).lower()
+        # Columns by their labels: the 2026 first-preference table is Candidate | Party | 1st pref. votes, its 2CP table
+        # Party | Candidate | Preferred votes (2022: Candidate first in both).
+        ncol = next((i for i, h in enumerate(head_cells) if "candidate" in h), 0)
+        pcol = next((i for i, h in enumerate(head_cells) if "party" in h), 1 if ncol == 0 else 0)
+        vcol = next((i for i, h in enumerate(head_cells) if "votes" in h and "%" not in h), 2)
         rows = []
         for r in t.xpath(".//tbody/tr"):
             c = cells(r)
-            if len(c) >= 3 and num(c[2]) is not None:
-                rows.append({"name": c[0], "party_name": c[1], "votes": num(c[2])})
+            if len(c) > max(ncol, pcol, vcol) and num(c[vcol]) is not None:
+                rows.append({"name": c[ncol], "party_name": c[pcol], "votes": num(c[vcol])})
         if not rows:
             continue
         if "1st pref" in heads or "first pref" in heads:
@@ -377,20 +417,38 @@ def parse_district_page(html: str) -> dict:
 
 
 def elected_from(text: str, rows: list[dict]) -> list[dict]:
-    """Elected members, in order, from the text after 'Elected member(s)': each matched against the table's
-    candidate names (a name alone can't be told apart from the party that follows it)."""
-    m = re.search(r"Elected members?\b(.*?)(?:Votes counted|First preference|$)", text, re.S)
+    """Elected members, in order, from the text after 'Elected member(s)' (2022) or 'Successful candidate(s)' (2026: until
+    the result is known it holds only "The successful candidate's name will display here ..."): every candidate name
+    (from the table, or for a region the VEC's nominations) found there, in the order printed. A name alone can't be
+    told apart from the party that follows it, so names are matched, not read."""
+    m = re.search(r"(?:Elected members?|Successful candidates?)\b(.*?)(?:Votes counted|First preference|$)", text, re.S)
     if not m:
         return []
-    chunks = [c for c in re.split(r"\d+(?:st|nd|rd|th) elected:", m.group(1)) if c.strip()] or [m.group(1)]
-    found = []
-    for chunk in chunks:
-        key = name_key(chunk)
-        row = max((r for r in rows if name_key(r["name"]) and key.startswith(name_key(r["name"]))),
-                  key=lambda r: len(name_key(r["name"])), default=None)
-        if row and row not in found:
-            found.append(row)
+    key = name_key(m.group(1))
+    hits = []
+    for r in rows:
+        k = name_key(r["name"])
+        pos = key.find(k) if len(k) >= 4 else -1
+        if pos >= 0:
+            hits.append((pos, -len(k), r))
+    found, taken = [], []
+    for pos, neg, r in sorted(hits, key=lambda h: (h[0], h[1])):
+        if any(a <= pos < b for a, b in taken):
+            continue   # a shorter name inside one already found
+        taken.append((pos, pos - neg))
+        found.append(r)
     return [{"name": r["name"], "party_name": r.get("party_name")} for r in found]
+
+
+def page_status(m, text: str) -> dict:
+    """What the top of a district or region page says about the count: the VEC's stage ('Provisional results', later
+    'Final results'), whether it mentions a recount, and its link to a distribution of preferences once published."""
+    head = text.split("Votes counted")[0]
+    stage = re.search(r"\b(Provisional|Final|Declared)\s+results\b", head, re.I)
+    dop = next((urljoin(VEC_ROOT, a.get("href").strip()) for a in m.xpath(".//a[@href]")
+                if re.search(r"distribution of preferences", clean(a.text_content()), re.I)), None)
+    return {"vec_stage": stage.group(1).capitalize() if stage else None,
+            "recount": bool(re.search(r"\bre-?count(?:ing|ed)?\b", head, re.I)), "dop_url": dop}
 
 
 def _head_rows(table) -> list[list[str]]:
@@ -482,13 +540,39 @@ def parse_region_page(html: str) -> dict:
     name = re.sub(r"\s*Region results.*$", "", h1, flags=re.I).strip()
     if not name:
         raise ValueError("no 'Region results' heading")
-    out = {"name": name}
+    out = {"name": name, "layout": "rows"}
+    # "Quota: 12,345" only: the 2026 table's "Indicative quota" column holds each group's quotas (0.70), not the quota.
     for key, pat in [("enrolment", ENROLMENT_RE), ("formal", r"Formal votes:\s*([\d,]+)"),
                      ("informal", r"Informal votes:\s*([\d,]+)"), ("total", r"Total votes:\s*([\d,]+)"),
-                     ("quota", r"Quota[^:\d]*:?\s*([\d,]+)")]:
+                     ("quota", r"(?<!indicative )\bQuota\s*:\s*([\d,]+)")]:
         mm = re.search(pat, text, re.I)
         out[key] = num(mm.group(1)) if mm else None
     out["vec_updated"], out["vec_updated_iso"] = vec_updated(text)
+    out.update(page_status(m, text))
+    out["text"] = text
+    # 2026 region summary page: one row per group (letter | Group Name | Above the line | Below the line | Total votes
+    # counted | % | Indicative quota), then each ungrouped candidate with no letter. No candidate figures within groups.
+    for t in m.xpath(".//table"):
+        heads = [clean(th.text_content()).lower() for th in t.xpath(".//thead//th")]
+        if not any("above the line" in h for h in heads):
+            continue
+        col = lambda *words: next((i for i, h in enumerate(heads) if any(w in h for w in words)), None)
+        atl, btl, tot, nm = col("above the line"), col("below the line"), col("total votes"), col("name")
+        groups, ungrouped = [], []
+        for r in t.xpath(".//tbody/tr"):
+            c = cells(r)
+            if not c or tot is None or tot >= len(c) or num(c[tot]) is None:
+                continue
+            letter = c[0] if re.fullmatch(r"[A-Z]{1,2}", c[0] or "") else None
+            row = {"name": c[nm if nm is not None else 1], "atl": num(c[atl]) if atl is not None else None,
+                   "btl": num(c[btl]) if btl is not None else None, "votes": num(c[tot])}
+            if letter:
+                groups.append({"group": letter, **row})
+            else:
+                ungrouped.append(row)
+        if groups:
+            out.update(layout="summary", groups=groups, ungrouped=ungrouped)
+            return out
     rows, group = [], None
     for t in m.xpath(".//table"):
         heads = [clean(th.text_content()).lower() for th in t.xpath(".//thead//th")]
@@ -545,8 +629,17 @@ def tcp_2022(data_dir: Path, did: str) -> dict:
 def build_contest(did: str, event: dict, page: dict, vc: dict | None, tcp: dict | None, old_booths: dict, url: str, phase: str,
                   prefer_page_tcp: bool = False) -> dict:
     """The district in vec-contest-v1, the shape results_2022/ and the booth map use."""
-    # Candidates in ballot order: the voting-centre page's columns, else the first-preference table's rows.
-    order = vc["candidates"] if vc else [(r["name"], r["party_name"]) for r in page["fp"]]
+    # Candidates in ballot order: the voting-centre page's columns, else the first-preference table's rows. The booth
+    # pages' headers cut a hyphenated surname short ("ADIN" for "ADIN-JAMES, Fiona", 2026), so each header name is
+    # matched to the district page's full name (the same name, else the only one it starts).
+    fp_names = [r["name"] for r in page["fp"]]
+
+    def full(n):
+        k = name_key(n)
+        same = [f for f in fp_names if name_key(f) == k]
+        starts = [f for f in fp_names if k and len(k) >= 3 and name_key(f).startswith(k)]
+        return same[0] if same else starts[0] if len(starts) == 1 else n
+    order = [(full(n), p) for n, p in vc["candidates"]] if vc else [(r["name"], r["party_name"]) for r in page["fp"]]
     candidates, by_key = [], {}
     for i, (name, party_name) in enumerate(order, 1):
         cid = f"c{i}"
@@ -562,7 +655,7 @@ def build_contest(did: str, event: dict, page: dict, vc: dict | None, tcp: dict 
             fp_by_type[t] = {f"c{vc['cols'].index(i) + 1}": v for i, v in vals.items()}
     tcp_out = None
     if tcp:
-        pair_ids = [by_key.get(name_key(n)) for n, _ in tcp["candidates"]]
+        pair_ids = [by_key.get(name_key(full(n))) for n, _ in tcp["candidates"]]
         if all(pair_ids):
             col_id = dict(zip(tcp["cols"], pair_ids))
             by_type = {t: {col_id[i]: v for i, v in vals.items()} for t, vals in tcp["by_type"].items()}
@@ -592,7 +685,7 @@ def build_contest(did: str, event: dict, page: dict, vc: dict | None, tcp: dict 
     for b in (tcp or {}).get("booths", []):
         key = name_key(b["name"])
         if key in places and b["votes"]:
-            col_id = dict(zip(tcp["cols"], [by_key.get(name_key(n)) for n, _ in tcp["candidates"]]))
+            col_id = dict(zip(tcp["cols"], [by_key.get(name_key(full(n))) for n, _ in tcp["candidates"]]))
             places[key]["tcp"] = {col_id[i]: v for i, v in b["votes"].items() if col_id.get(i)}
     # Fast pass: vc and tcp are the booth pages as last read (cached); the district page's own 2CP summary is fresher.
     if prefer_page_tcp and page.get("tcp"):
@@ -640,7 +733,7 @@ def declaration_votes(data_dir: Path, did: str, fp: dict) -> dict | None:
     early_counted, postal_counted = counted(EARLY_TYPES), counted(("Postal",))
     early, postal = cast.get("early"), cast.get("postal_returned")
     outstanding = max(0, (early or 0) - early_counted) + max(0, (postal or 0) - postal_counted)
-    return {"early_cast": early, "postal_returned": postal, "as_of": cast.get("as_of"),
+    return {"early_cast": early, "postal_returned": postal, "postal_applications": cast.get("postal_applications"), "as_of": cast.get("as_of"),
             "early_counted": early_counted, "postal_counted": postal_counted, "outstanding": outstanding}
 
 
@@ -697,7 +790,80 @@ def summarise(did: str, contest: dict, page: dict, url: str, holder: str | None,
         out["leader"] = {"id": e["id"], "name": e["name"], "party": e["party"], "basis": out["leader"]["basis"] if out["leader"] else "declared"}
         out["status"], out["called_by"] = "called", "vec"
     out["changes_hands"] = bool(holder and out["leader"] and out["leader"]["party"] != holder)
+    assess(out, page, contest, decl, uncounted, buffer)
     return out
+
+
+def assess(out: dict, page: dict, contest: dict, decl: dict | None, uncounted, buffer: int) -> None:
+    """This site's assessment of the seat (labelled so wherever it's shown; never the VEC's call), the votes still to
+    count by type, and the 2CP by vote type. Adds: assessment, doubt_reason, trail_needs_pct, tcp_counted, tcp_pending,
+    to_count, tcp_types, vec_stage, recount, dop_url.
+      declared  the VEC has declared the seat (a successful candidate shown)
+      recount   the VEC's page says the seat is being recounted (or its media release does: see recounts_from_media)
+      won       the leader's 2CP margin is larger than every vote that could still change it (votes still to come, plus
+                formal votes not yet in the 2CP count) plus the buffer: the call rule above
+      in_doubt  not won, and the trailing candidate would need to do no more than DOUBT_POINTS better on what's left than
+                on the 2CP so far; or there is no 2CP count yet; or a third candidate is within FINAL_TWO_POINTS of the
+                VEC's pair on first preferences (the final two may differ)
+      leading   not won, and none of the above
+      none      no votes counted"""
+    out.update(vec_stage=page.get("vec_stage"), recount=bool(page.get("recount")), dop_url=page.get("dop_url"),
+               assessment="none", doubt_reason=None, trail_needs_pct=None, tcp_counted=None, tcp_pending=None, tcp_types=None)
+    # Votes still to come, by type where the VEC publishes the figures it's built from (early_votes.json); the rest is
+    # absent, provisional and late postal votes and anything else, estimated from 2022 turnout.
+    if uncounted is not None:
+        postal = max(0, (decl or {}).get("postal_returned", 0) - (decl or {}).get("postal_counted", 0)) if decl and decl.get("postal_returned") is not None else None
+        early = max(0, (decl or {}).get("early_cast", 0) - (decl or {}).get("early_counted", 0)) if decl and decl.get("early_cast") is not None else None
+        out["to_count"] = {"total": uncounted, "postal": postal, "early": early,
+                           "other": max(0, uncounted - (postal or 0) - (early or 0)),
+                           "postal_not_returned": max(0, (decl or {}).get("postal_applications", 0) - (decl or {}).get("postal_returned", 0))
+                           if decl and decl.get("postal_applications") else None}
+    else:
+        out["to_count"] = None
+    tcp = out.get("tcp")
+    if tcp:
+        out["tcp_counted"] = sum(r["votes"] for r in tcp)
+        out["tcp_pending"] = max(0, (out.get("formal") or 0) - out["tcp_counted"]) if out.get("tcp_basis") == "2cp" else 0
+        by_type = (contest.get("tcp") or {}).get("by_type") or {}
+        ids = [r["id"] for r in tcp]
+        types = {t: [v.get(ids[0], 0), v.get(ids[1], 0)] for t, v in by_type.items() if sum(v.values())}
+        out["tcp_types"] = types or None
+    if not out.get("total"):
+        return
+    if out.get("elected"):
+        out["assessment"] = "declared"
+        return
+    if out["recount"]:
+        out["assessment"] = "recount"
+        return
+    if not tcp:
+        out["assessment"], out["doubt_reason"] = "in_doubt", "first_preferences"
+        return
+    # Every vote that could still move the 2CP margin: votes still to come plus formal votes not yet in the 2CP count.
+    could_move = (uncounted or 0) + (out["tcp_pending"] or 0)
+    margin = out["margin_votes"] or 0
+    if uncounted is not None and margin > could_move + buffer:
+        out["assessment"] = "won"
+    else:
+        out["assessment"] = "leading"
+        trail_pct = tcp[1]["pct"] or 0
+        if could_move > 0:
+            needs = 100 * (0.5 + margin / (2 * could_move))
+            out["trail_needs_pct"] = round(needs, 1)
+            if needs - trail_pct <= DOUBT_POINTS:
+                out["assessment"], out["doubt_reason"] = "in_doubt", "close"
+        if out["assessment"] == "leading":
+            pair = {r["id"] for r in tcp}
+            fp = out["candidates"]
+            pair_fp = [r["pct"] or 0 for r in fp if r["id"] in pair]
+            third = next((r for r in fp if r["id"] not in pair), None)
+            if third and pair_fp and (third["pct"] or 0) >= min(pair_fp) - FINAL_TWO_POINTS:
+                out["assessment"], out["doubt_reason"] = "in_doubt", "final_two"
+    # status (called | leading) follows the assessment, so "called by this site" and "won" are one test
+    if out["assessment"] == "won":
+        out["status"], out["called_by"] = "called", "site"
+    elif out.get("called_by") == "site":
+        out["status"], out["called_by"] = "leading", None
 
 
 def tally(districts: dict) -> dict:
@@ -710,10 +876,54 @@ def tally(districts: dict) -> dict:
         t[d["status"]][b] = t[d["status"]].get(b, 0) + 1
         t["counted_seats"] += 1
     t["undecided"] += SEATS - len(districts)   # districts with no page yet
+    # This site's assessment by bloc ({bloc: {declared, won, leading, in_doubt, recount}}) and the counts across blocs
+    t["assessed"], t["counts"] = {}, {"declared": 0, "won": 0, "leading": 0, "in_doubt": 0, "recount": 0, "changed_hands": 0}
+    for d in districts.values():
+        a = d.get("assessment")
+        if not d.get("leader") or a not in t["counts"]:
+            continue
+        b = BLOCS.get(d["leader"]["party"], "OTH")
+        t["assessed"].setdefault(b, {})[a] = t["assessed"].get(b, {}).get(a, 0) + 1
+        t["counts"][a] += 1
+        t["counts"]["changed_hands"] += 1 if d.get("changes_hands") else 0
     return t
 
 
-def build_region(rid: str, page: dict, url: str) -> dict:
+def nominations_region(data_dir: Path, rid: str) -> dict:
+    """The region's ballot from vec_nominations.json: {'groups': {letter: party code}, 'candidates': [{name (ballot name),
+    party, group}]}, for group parties and for matching the names of the elected."""
+    reg = (((read_json(data_dir / "vec_nominations.json", {}) or {}).get("regions")) or {}).get(rid) or {}
+    cands = reg.get("candidates") or []
+    groups = {}
+    for c in cands:
+        if c.get("group"):
+            groups.setdefault(c["group"], set()).add(c.get("party") or "OTH")
+    codes = {g: ("LNP" if {"LIB", "NAT"} & ps and ps <= {"LIB", "NAT", "LNP"} else next(iter(ps)) if len(ps) == 1 else "OTH")
+             for g, ps in groups.items()}
+    return {"groups": codes, "candidates": [{"name": c.get("ballot_name") or c.get("name") or "", "party": c.get("party"),
+                                             "group": c.get("group")} for c in cands]}
+
+
+def build_region_summary(page: dict, noms: dict) -> tuple[list, list]:
+    """Groups and ungrouped candidates from the 2026 summary layout (group totals only)."""
+    groups = []
+    for g in page["groups"]:
+        party = noms["groups"].get(g["group"]) or party_code(g["name"], g["name"].lower().startswith("group "))
+        groups.append({"group": g["group"], "name": None if re.fullmatch(r"Group [A-Z]{1,2}", g["name"]) else g["name"],
+                       "party": party, "votes": g["votes"], "ticket_votes": g["atl"] or 0,
+                       "candidates": []})
+    by_name = {name_key(c["name"]): c for c in noms["candidates"]}
+    ungrouped = [{"name": u["name"], "party": (by_name.get(name_key(u["name"])) or {}).get("party") or "IND", "votes": u["votes"]}
+                 for u in page["ungrouped"]]
+    return groups, ungrouped
+
+
+def build_region(rid: str, page: dict, url: str, data_dir: Path | None = None) -> dict:
+    noms = nominations_region(data_dir, rid) if data_dir else {"groups": {}, "candidates": []}
+    if page.get("layout") == "summary":
+        groups, ungrouped = build_region_summary(page, noms)
+        elected = [e["name"] for e in elected_from(page.get("text", ""), noms["candidates"])]
+        return region_out(page, url, groups, ungrouped, elected or page.get("elected") or [])
     groups, ungrouped, current = [], [], None
     for r in page["rows"]:
         party = party_code(r["party_name"], not r["party_name"])
@@ -734,12 +944,17 @@ def build_region(rid: str, page: dict, url: str) -> dict:
             current["ticket_votes"] += r["votes"]
         else:
             current["candidates"].append({"name": r["name"], "votes": r["votes"]})
-    formal = page["formal"] or sum(g["votes"] for g in groups) + sum(u["votes"] for u in ungrouped)
-    quota = page.get("quota") or (formal // (REGION_POSITIONS + 1) + 1 if formal else None)
     for g in groups:
         g.pop("_key")
         if {"LIB", "NAT"} <= g.pop("_parties", set()):   # a joint Coalition ticket
             g["party"], g["name"] = "LNP", g["name"] if g["group"] else "Liberal/Nationals (joint ticket)"
+    return region_out(page, url, groups, ungrouped, page.get("elected") or [])
+
+
+def region_out(page: dict, url: str, groups: list, ungrouped: list, elected: list) -> dict:
+    formal = page["formal"] or sum(g["votes"] for g in groups) + sum(u["votes"] for u in ungrouped)
+    quota = page.get("quota") or (formal // (REGION_POSITIONS + 1) + 1 if formal else None)
+    for g in groups:
         g["pct"] = round(100 * g["votes"] / formal, 2) if formal else None
         g["quotas"] = round(g["votes"] / quota, 3) if quota else None
     for u in ungrouped:
@@ -747,11 +962,12 @@ def build_region(rid: str, page: dict, url: str) -> dict:
         u["quotas"] = round(u["votes"] / quota, 3) if quota else None
     groups.sort(key=lambda g: -g["votes"])
     enrol, total = page.get("enrolment"), page.get("total")
-    return {"name": page["name"], "url": url, "vec_updated": page.get("vec_updated"), "fetched": now_iso(),
-            "enrolment": enrol, "formal": formal, "informal": page.get("informal"), "total": total,
+    return {"name": page["name"], "url": url, "vec_updated": page.get("vec_updated"), "vec_updated_iso": page.get("vec_updated_iso"),
+            "fetched": now_iso(), "enrolment": enrol, "formal": formal, "informal": page.get("informal"), "total": total,
             "counted_pct": round(100 * total / enrol, 1) if enrol and total else 0.0,
             "positions": REGION_POSITIONS, "quota": quota, "quota_source": "vec" if page.get("quota") else "computed",
-            "elected": page.get("elected") or [], "groups": groups, "ungrouped": ungrouped}
+            "elected": elected, "declared": len(elected) >= REGION_POSITIONS, "vec_stage": page.get("vec_stage"),
+            "recount": bool(page.get("recount")), "dop_url": page.get("dop_url"), "groups": groups, "ungrouped": ungrouped}
 
 
 # ---------------------------------------------------------------- the run
@@ -842,10 +1058,182 @@ def discover(cfg: dict, fetcher, districts: list, regions: list) -> None:
              index, len(found), len(districts) + len(regions), pattern)
 
 
+def patch_contest(old: dict, page: dict) -> dict | None:
+    """Fast pass without the booth pages (GitHub runs): the district's last contest file (results_2026/<id>.json, from
+    the last slow pass) with the district page's fresh first preferences, totals, 2CP and declaration. Booth figures and
+    votes by type stay as last read; the 2CP by type is kept only while the VEC's pair is the same pair (and dropped,
+    with the booths' 2CP, if it changed). None if the page's candidates don't match the file's (then booths are read)."""
+    by_key = {name_key(c["name"]): c["id"] for c in old.get("candidates", [])}
+    ids = lambda rows: {by_key[name_key(r["name"])]: r["votes"] for r in rows or [] if name_key(r["name"]) in by_key}
+    fp = ids(page["fp"])
+    if len(fp) != len(page["fp"]) or not fp:
+        return None
+    c = json.loads(json.dumps(old))
+    elected = page.get("elected")
+    for cand in c["candidates"]:
+        cand["elected"] = bool(elected) and name_key(elected["name"]) == name_key(cand["name"])
+    c["contest"]["enrolment"] = page["enrolment"] or c["contest"].get("enrolment")
+    c["contest"]["declared"] = bool(elected)
+    c["updated"] = page.get("vec_updated_iso") or now_iso()
+    c["first_preferences"].update(candidates=fp, formal=page["formal"], informal=page["informal"], total=page["total"])
+    fresh = ids(page.get("tcp"))
+    if len(fresh) == 2:
+        same = bool(c.get("tcp")) and set(c["tcp"]["candidates"]) == set(fresh)
+        c["tcp"] = {"candidates": fresh, "by_type": c["tcp"]["by_type"] if same else {}}
+        if not same:
+            for p in c["polling_places"]:
+                p["tcp"] = None
+    dist = ids(page.get("distribution"))
+    c["distribution"] = {"candidates": dist} if dist else c.get("distribution")
+    return c
+
+
+def page_from_summary(s: dict) -> dict:
+    """The page-level facts summarise() needs, from a seat's last summary (a seat whose page didn't change this run is
+    summarised again from its contest file, so a change of rule or of early_votes.json reaches every seat)."""
+    return {k: s.get(k) for k in ("centres_counted", "centres_total", "vec_updated", "vec_updated_iso", "vec_stage", "recount", "dop_url")}
+
+
+KEY_FIGURES = ("total", "formal", "margin_votes", "tcp", "elected", "recount", "leader")
+
+
+def key_changed(a: dict | None, b: dict) -> bool:
+    return not a or any(strip_volatile(a.get(k)) != strip_volatile(b.get(k)) for k in KEY_FIGURES)
+
+
+# ---------------------------------------------------------------- snapshots for trends (results_history.json)
+HISTORY_SCHEMA = {
+    "description": ("Snapshots of each seat's key figures whenever they change, from results.json (scripts/results.py), so "
+                    "pages can draw how a seat's count has moved. At most MAX_SNAPSHOTS per seat (96), the oldest thinned first."),
+    "fields": {
+        "updated": "When this file last changed (UTC)",
+        "columns": "The order of each snapshot's values",
+        "districts": ("{district id: [[t (when the figures changed, UTC), leader's party, leader's ballot name, margin_votes (2CP; null on "
+                      "first preferences), counted_pct (of enrolment), assessment (declared | won | leading | in_doubt | recount), "
+                      "leader's 2CP % or null, votes still to come (estimate) or null], ...]} oldest first"),
+    },
+}
+HISTORY_COLUMNS = ["t", "party", "name", "margin", "counted_pct", "assessment", "lead_pct", "to_count"]
+
+
+def snapshot(s: dict) -> list | None:
+    lead = s.get("leader")
+    if not lead or not s.get("total"):
+        return None
+    pct = next((r["pct"] for r in (s.get("tcp") or []) if r["id"] == lead["id"]), None)
+    a = s.get("assessment") or ("declared" if s.get("called_by") == "vec" else "won" if s.get("status") == "called" else "leading")
+    return [s.get("changed_at") or s.get("fetched"), lead["party"], lead["name"], s.get("margin_votes") if s.get("tcp") else None,
+            s.get("counted_pct"), a, pct, (s.get("to_count") or {}).get("total", s.get("uncounted_estimate"))]
+
+
+def thin(snaps: list, cap: int = MAX_SNAPSHOTS) -> list:
+    """Drop every second snapshot from the oldest half until the list fits, so the trend keeps its shape."""
+    while len(snaps) > cap:
+        half = len(snaps) // 2
+        snaps = snaps[:half][::2] + snaps[half:]
+    return snaps
+
+
+def add_snapshots(hist: dict, districts: dict) -> bool:
+    changed = False
+    for did, s in districts.items():
+        snap = snapshot(s)
+        if not snap:
+            continue
+        rows = hist.setdefault(did, [])
+        if rows and rows[-1][1:6] == snap[1:6] and rows[-1][7] == snap[7]:
+            continue   # same leader, margin, count, assessment and votes to come: nothing new to draw
+        if rows and snap[0] and rows[-1][0] and snap[0] < rows[-1][0]:
+            continue
+        rows.append(snap)
+        hist[did] = thin(rows)
+        changed = True
+    return changed
+
+
+def write_history(data_dir: Path, districts: dict) -> bool:
+    path = data_dir / "results_history.json"
+    doc = read_json(path, {}) or {}
+    hist = doc.get("districts") or {}
+    if not add_snapshots(hist, districts) and doc.get("_schema") == HISTORY_SCHEMA:
+        return False
+    write_json(path, {"_schema": HISTORY_SCHEMA, "updated": now_iso(), "columns": HISTORY_COLUMNS,
+                      "districts": dict(sorted(hist.items()))}, compact=True)
+    return True
+
+
+def backfill_history(data_dir: Path) -> int:
+    """results_history.json from every committed version of results.json (git history), oldest first."""
+    import subprocess
+    rel = "site/data/results.json"
+    log_out = subprocess.run(["git", "log", "--reverse", "--format=%H", "--", rel], cwd=ROOT, capture_output=True, text=True, check=True).stdout.split()
+    hist = {}
+    for h in log_out:
+        try:
+            doc = json.loads(subprocess.run(["git", "show", f"{h}:{rel}"], cwd=ROOT, capture_output=True, text=True, encoding="utf-8", check=True).stdout)
+        except (subprocess.CalledProcessError, json.JSONDecodeError):
+            continue
+        ds = doc.get("districts") or {}
+        for s in ds.values():
+            s.setdefault("changed_at", doc.get("updated"))
+        add_snapshots(hist, ds)
+    cur = read_json(data_dir / "results.json", {}) or {}
+    add_snapshots(hist, cur.get("districts") or {})
+    write_json(data_dir / "results_history.json", {"_schema": HISTORY_SCHEMA, "updated": now_iso(), "columns": HISTORY_COLUMNS,
+                                                    "districts": dict(sorted(hist.items()))}, compact=True)
+    log.info("results_history.json: %d versions of results.json read, %d snapshots for %d seats", len(log_out),
+             sum(len(v) for v in hist.values()), len(hist))
+    return 0
+
+
+# ---------------------------------------------------------------- the VEC's media releases: recounts and declarations
+def media_notices(fetcher, seen: dict, districts: list) -> dict:
+    """The VEC's media releases from election day on (slow pass only; robots.txt allows /about-us/): each new release is
+    read once and kept in _fetch.json ('media'). Returns {url: {date, title, recount [district ids], declared [ids]}}:
+    a district is in 'recount' when a sentence of the release names it (as '<Name> District' or 'District of <Name>')
+    and a recount; in 'declared' when such a sentence names it and a declaration."""
+    try:
+        html, _ = fetcher.get(MEDIA_PAGE, conditional=False)
+    except Exception as exc:  # noqa: BLE001
+        log.warning("VEC media releases unreadable (%s): %s", MEDIA_PAGE, str(exc)[:200])
+        return seen
+    names = [(d["id"], re.escape(d["name"])) for d in districts]
+    for text, href in _main_links(html, MEDIA_PAGE):
+        m = re.match(r"(\d{1,2} [A-Za-z]+ \d{4})\s*[-–]\s*(.+)$", text)
+        if not m or href in seen:
+            continue
+        try:
+            date = datetime.strptime(m.group(1), "%d %B %Y").date().isoformat()
+        except ValueError:
+            continue
+        if date < ELECTION_DAY:
+            continue
+        try:
+            body_html, _ = fetcher.get(href, conditional=False)
+        except Exception as exc:  # noqa: BLE001
+            log.warning("VEC media release unreadable (%s): %s", href, str(exc)[:200])
+            continue
+        body = clean(main_el(body_html).text_content())
+        recount, declared = set(), set()
+        for sentence in re.split(r"(?<=[.!?])\s+", body):
+            for did, pat in names:
+                if re.search(rf"\b{pat}\s+District\b|\bDistrict of {pat}\b", sentence):
+                    if re.search(r"\bre-?count", sentence, re.I):
+                        recount.add(did)
+                    if re.search(r"\bdeclar", sentence, re.I):
+                        declared.add(did)
+        seen[href] = {"date": date, "title": clean(m.group(2)), "recount": sorted(recount), "declared": sorted(declared)}
+        if recount or declared:
+            log.warning("VEC media release %s (%s): recount %s, declared %s", m.group(2)[:80], date, sorted(recount), sorted(declared))
+            warn_ci(f"VEC media release '{m.group(2)[:80]}': recount {sorted(recount) or 'none'}, declared {sorted(declared) or 'none'}")
+    return seen
+
+
 def strip_volatile(d):
-    """Compare outputs without fetch times, so an unchanged count doesn't rewrite files."""
+    """Compare outputs without fetch times or the VEC's 'last updated' stamps (it regenerates every page every few
+    minutes), so an unchanged count doesn't rewrite files."""
     if isinstance(d, dict):
-        return {k: strip_volatile(v) for k, v in d.items() if k not in ("fetched", "updated")}
+        return {k: strip_volatile(v) for k, v in d.items() if k not in ("fetched", "updated", "vec_updated", "vec_updated_iso", "changed_at")}
     if isinstance(d, list):
         return [strip_volatile(x) for x in d]
     return d
@@ -862,17 +1250,25 @@ def run(cfg: dict, data_dir: Path, only: set | None = None, fast: bool = False, 
     fetch_path = out_dir / "_fetch.json"
     old = read_json(res_path, {}) or {}
     old_lc = read_json(lc_path, {}) or {}
-    state = (read_json(fetch_path, {}) or {}).get("pages", {})
+    fetch_doc = read_json(fetch_path, {}) or {}
+    state = fetch_doc.get("pages", {})
+    booths_read = fetch_doc.get("booths_read", {})   # district id -> its page's hash when its booth pages were last read
+    media = fetch_doc.get("media", {})               # the VEC's media releases read so far (media_notices)
     phase = "final" if cfg["profile"] != "2026" else "ElectionNight"
     res = {"_schema": RESULTS_SCHEMA, "source": {"name": "Victorian Electoral Commission", "url": cfg.get("base")},
            "profile": cfg["profile"], "counting_starts": cfg["counting_starts"], "updated": old.get("updated"),
            "vec_updated": old.get("vec_updated"),
            "call_rule": {"buffer_pct_of_enrolment": CALL_BUFFER_PCT, "buffer_min_votes": CALL_BUFFER_MIN, "turnout_default": TURNOUT_DEFAULT,
-                         "text": ("Called by this site when the leader's two-candidate-preferred margin is larger than the estimated uncounted "
-                                  "vote plus a buffer (the larger of 250 votes and 1% of enrolment), so the trailing candidate couldn't catch "
-                                  "up even with every remaining vote. Uncounted = enrolment x the seat's 2022 turnout - votes counted, or, if larger, "
-                                  "the early and postal votes the VEC says were cast that aren't in the count yet. "
-                                  "A seat the VEC has declared is called by the VEC.")},
+                         "doubt_points": DOUBT_POINTS, "final_two_points": FINAL_TWO_POINTS,
+                         "text": ("Won (this site's assessment, not the VEC's): the leader's two-candidate-preferred margin is larger than every "
+                                  "vote that could still change it plus a buffer (the larger of 250 votes and 1% of enrolment), so the trailing "
+                                  "candidate couldn't catch up even with every remaining vote. Votes that could still change it = votes still to "
+                                  "come (enrolment x the seat's 2022 turnout - votes counted, or, if larger, the early and postal votes the VEC "
+                                  "says were cast that aren't counted yet) plus formal votes not yet in the two-candidate count. In doubt: not "
+                                  f"won, and the trailing candidate would need to do no more than {DOUBT_POINTS:g} points better on the votes "
+                                  "still to come than on the two-candidate count so far; or there's no two-candidate count yet; or a third "
+                                  f"candidate is within {FINAL_TWO_POINTS:g} points of the VEC's pair on first preferences. Leading: neither. "
+                                  "Declared: the VEC has declared the seat.")},
            "tally": None, "districts": dict(old.get("districts") or {})}
     lc = {"_schema": LC_SCHEMA, "source": res["source"], "profile": cfg["profile"], "updated": old_lc.get("updated"),
           "regions": dict(old_lc.get("regions") or {})}
@@ -882,24 +1278,26 @@ def run(cfg: dict, data_dir: Path, only: set | None = None, fast: bool = False, 
         log.info("No results page addresses yet (profile %s has no base URL): nothing to fetch. Fill scripts/results_urls.json.", cfg["profile"])
     # Close-of-roll enrolment by district (early_votes.json), used only where a results page prints none we can read
     roll = (((read_json(data_dir / "early_votes.json", {}) or {}).get("enrolment") or {}).get("districts")) or {}
-    skipped, parsed, no_enrolment = [], 0, []
+    skipped, parsed, no_enrolment, rebuilt = [], 0, [], set()
     holders = {d["id"]: (d.get("margin") or {}).get("party") or d.get("party") for d in districts}
     index = {}
-    # sub_cache (the local election-night loop only): each district's booth pages as last parsed, and the district page's
-    # hash when they were read. Fast pass: district pages only, booths from the cache. Slow pass: booth pages too, for
-    # every district whose page changed since its booths were last read. Without a cache (GitHub runs): as before.
+    # Fast pass: district pages only. A changed seat is rebuilt from its page plus, for its booths and votes by type,
+    # sub_cache (the local loop's booth pages as last parsed) or else its last contest file (patch_contest). Slow pass:
+    # booth pages too, for every district whose page changed since its booths were last read (booths_read, kept in
+    # _fetch.json; the local loop's sub_cache keeps its own), and the region pages and the VEC's media releases.
     cache = sub_cache if sub_cache is not None else {}
     targets = [(d["id"], page_url(cfg, "district", d["id"])) for d in districts if not only or d["id"] in only]
     targets = [(did, url) for did, url in targets if url]
     pre = fetcher.get_many([u for _, u in targets], workers) if workers > 1 else {}
-    work = []   # (did, url, page, sub urls to read or None to use the cache)
+    work = []   # (did, url, page, sub urls to read or None, the patched contest (fast pass) or None)
     for did, url in targets:
         try:
             got = pre.get(url)
             if isinstance(got, Exception):
                 raise got
             html, changed = got if got else fetcher.get(url)
-            subs_stale = sub_cache is not None and cache.get(did, {}).get("main_sha") != fetcher.state.get(url, {}).get("sha")
+            sha = fetcher.state.get(url, {}).get("sha")
+            subs_stale = (cache.get(did, {}).get("main_sha") if sub_cache is not None else booths_read.get(did)) != sha
             if not changed and did in res["districts"] and (out_dir / f"{did}.json").exists() and not (subs_stale and not fast):
                 continue   # page unchanged since the last run: keep its figures, skip the voting-centre pages
             if html is None:
@@ -913,15 +1311,32 @@ def run(cfg: dict, data_dir: Path, only: set | None = None, fast: bool = False, 
             page["enrolment"] = roll[did]   # the page printed none we could read: the VEC's close-of-roll figure
             no_enrolment.append(did)
         if fast and did in cache:
-            work.append((did, url, page, None))
+            work.append((did, url, page, None, None))
             continue
         found = sub_links(html, url)
         subs = {kind: found.get(kind) or page_url(cfg, kind, did) for kind in ("district_vc", "district_tcp")}
-        work.append((did, url, page, {k: u for k, u in subs.items() if u}))
-    sub_urls = [u for *_, subs in work if subs for u in subs.values()]
+        subs = {k: u for k, u in subs.items() if u}
+        if fast and sub_cache is None and (out_dir / f"{did}.json").exists():
+            patched = patch_contest(read_json(out_dir / f"{did}.json", {}) or {}, page)
+            if patched is not None:
+                work.append((did, url, page, subs, patched))
+                continue
+            log.info("%s: the page's candidates don't match its last contest file: reading its booth pages", did)
+        work.append((did, url, page, subs, None))
+    # Fast pass: when only a few seats changed (the usual case once election night is over), read their booth pages too,
+    # so their votes by type (and the early and postal votes still to come) stay current; a big batch is patched from
+    # the last contest files and left to the hourly slow pass.
+    patched_n = sum(1 for w in work if w[4] is not None)
+    if fast and patched_n <= FAST_BOOTHS:
+        work = [(did, url, page, subs, None if subs else contest) for did, url, page, subs, contest in work]
+    else:
+        work = [(did, url, page, None if contest is not None else subs, contest) for did, url, page, subs, contest in work]
+    sub_urls = [u for *_, subs, _p in work if subs for u in subs.values()]
     sub_pre = fetcher.get_many(sub_urls, workers, conditional=False) if workers > 1 else {}
-    for did, url, page, subs in work:
-        if subs is None:
+    for did, url, page, subs, contest in work:
+        if contest is not None:
+            vc = tcp = None
+        elif subs is None:
             vc, tcp = cache[did].get("vc"), cache[did].get("tcp")
         else:
             vc = tcp = None
@@ -940,8 +1355,11 @@ def run(cfg: dict, data_dir: Path, only: set | None = None, fast: bool = False, 
                     log.warning("%s: %s page skipped (%s): %s", did, kind.split("_")[1], sub, str(exc)[:200])
             if sub_cache is not None and (vc or tcp):
                 sub_cache[did] = {"vc": vc, "tcp": tcp, "main_sha": fetcher.state.get(url, {}).get("sha")}
+            if vc and tcp:
+                booths_read[did] = fetcher.state.get(url, {}).get("sha")
         try:
-            contest = build_contest(did, cfg, page, vc, tcp, booths_2022(data_dir, did), url, phase, prefer_page_tcp=subs is None)
+            if contest is None:
+                contest = build_contest(did, cfg, page, vc, tcp, booths_2022(data_dir, did), url, phase, prefer_page_tcp=subs is None)
             summary = summarise(did, contest, page, url, holders.get(did), data_dir)
         except Exception as exc:  # noqa: BLE001
             log.warning("%s: couldn't build the result (%s)", did, str(exc)[:200])
@@ -950,8 +1368,42 @@ def run(cfg: dict, data_dir: Path, only: set | None = None, fast: bool = False, 
         old_contest = read_json(out_dir / f"{did}.json")
         if strip_volatile(old_contest) != strip_volatile(contest):
             write_json(out_dir / f"{did}.json", contest, compact=True)
+        prev = res["districts"].get(did)
+        summary["changed_at"] = now_iso() if key_changed(prev, summary) else (prev.get("changed_at") or prev.get("fetched"))
+        summary["booths_read_at"] = now_iso() if subs and (vc or tcp) else (prev or {}).get("booths_read_at")
         res["districts"][did] = summary
+        rebuilt.add(did)
         parsed += 1
+    # Seats whose page didn't change: summarised again from their contest file, so a new rule, new early_votes.json
+    # figures or a media release reach them too (no fetching).
+    for did, prev in list(res["districts"].items()):
+        if did in rebuilt or not prev.get("total"):
+            continue
+        contest = read_json(out_dir / f"{did}.json")
+        if not contest:
+            continue
+        try:
+            summary = summarise(did, contest, page_from_summary(prev), prev.get("url"), holders.get(did), data_dir)
+        except Exception as exc:  # noqa: BLE001
+            log.warning("%s: couldn't re-summarise (%s)", did, str(exc)[:200])
+            continue
+        summary["fetched"] = prev.get("fetched")
+        summary["changed_at"] = now_iso() if key_changed(prev, summary) else (prev.get("changed_at") or prev.get("fetched"))
+        summary["booths_read_at"] = prev.get("booths_read_at")
+        res["districts"][did] = summary
+    # Recounts and declarations from the VEC's media releases (slow pass): a recount stands until the seat is declared.
+    if not fast and cfg["profile"] == "2026" and not only:
+        media = media_notices(fetcher, media, districts)
+    recounts = {did: url for url, n in media.items() for did in n.get("recount", [])}
+    for did, s in res["districts"].items():
+        if did in recounts and not s.get("elected") and s.get("total"):
+            s["recount"], s["recount_source"] = True, recounts[did]
+            if s.get("assessment") != "recount":
+                s["assessment"], s["doubt_reason"] = "recount", None
+                if s.get("called_by") == "site":
+                    s["status"], s["called_by"] = "leading", None
+    res["notices"] = [{"url": u, **n} for u, n in sorted(media.items(), key=lambda kv: kv[1]["date"], reverse=True)
+                      if n.get("recount") or n.get("declared")]
     for r in regions:
         rid = r["id"]
         if (only and rid not in only) or fast:
@@ -965,7 +1417,7 @@ def run(cfg: dict, data_dir: Path, only: set | None = None, fast: bool = False, 
                 continue
             if html is None:
                 html, _ = fetcher.get(url, conditional=False)
-            lc["regions"][rid] = build_region(rid, parse_region_page(html), url)
+            lc["regions"][rid] = build_region(rid, parse_region_page(html), url, data_dir)
         except Exception as exc:  # noqa: BLE001
             log.warning("%s: region page skipped (%s): %s", rid, url, str(exc)[:200])
             skipped.append(rid)
@@ -987,6 +1439,8 @@ def run(cfg: dict, data_dir: Path, only: set | None = None, fast: bool = False, 
         res["updated"] = now_iso()
         write_json(res_path, res)
         changed_files.append(res_path.name)
+    if write_history(data_dir, res["districts"]):
+        changed_files.append("results_history.json")
     if strip_volatile(old_lc) != strip_volatile(lc):
         lc["updated"] = now_iso()
         write_json(lc_path, lc)
@@ -997,7 +1451,9 @@ def run(cfg: dict, data_dir: Path, only: set | None = None, fast: bool = False, 
     if idx_old.get("districts") != index:
         write_json(idx_path, idx)
         changed_files.append("results_2026/index.json")
-    write_json(fetch_path, {"_note": "results.py fetch bookkeeping: validators and page hashes. Not data; not shown.", "pages": state})
+    write_json(fetch_path, {"_note": "results.py fetch bookkeeping: validators and page hashes, when each district's booth pages "
+                                     "were last read, the VEC media releases read. Not data; not shown.",
+                            "pages": state, "booths_read": booths_read, "media": media})
     t = res["tally"]
     log.info("Results (%s): %d pages fetched, %d districts parsed, %d skipped; called %s, leading %s, undecided %d; changed: %s",
              cfg["profile"], fetcher.count, parsed, len(skipped), t["called"], t["leading"], t["undecided"], changed_files or "nothing")
@@ -1099,6 +1555,9 @@ def main(argv=None) -> int:
     ap.add_argument("--only", help="comma-separated district/region ids (testing)")
     ap.add_argument("--check-urls", action="store_true", help="fetch every page in the URL map once and report")
     ap.add_argument("--selftest-samples", type=Path, help="compare the data folder's results with the VEC's 2026 sample XML")
+    ap.add_argument("--fast", action="store_true", help="fast pass: district pages only (booths from the last contest files)")
+    ap.add_argument("--workers", type=int, default=1, help="requests in flight (1 = one a second; at most 4)")
+    ap.add_argument("--backfill-history", action="store_true", help="rebuild results_history.json from the git history of results.json")
     a = ap.parse_args(argv)
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
     if hasattr(sys.stdout, "reconfigure"):
@@ -1107,6 +1566,8 @@ def main(argv=None) -> int:
     data_dir = a.data_dir.resolve()
     if a.selftest_samples:
         return selftest_samples(a.selftest_samples, data_dir)
+    if a.backfill_history:
+        return backfill_history(data_dir)
     try:
         cfg = load_config(a.profile)
     except (OSError, KeyError, json.JSONDecodeError) as exc:
@@ -1117,7 +1578,7 @@ def main(argv=None) -> int:
         return 1
     if a.check_urls:
         return check_urls(cfg, data_dir)
-    return run(cfg, data_dir, set(a.only.split(",")) if a.only else None)
+    return run(cfg, data_dir, set(a.only.split(",")) if a.only else None, fast=a.fast, workers=max(1, min(4, a.workers)))
 
 
 if __name__ == "__main__":

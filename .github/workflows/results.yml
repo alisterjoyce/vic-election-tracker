@@ -1,20 +1,34 @@
 name: Election-night results
 
-# Reads the VEC's public results pages (scripts/results.py) and publishes results.json, results_lc.json and
-# results_2026/ when they change. Election-night checklist: CLAUDE.md, "Election-night results".
+# Reads the VEC's public results pages (scripts/results.py) and publishes results.json, results_lc.json,
+# results_history.json and results_2026/ when they change. CLAUDE.md: "Election-night results" and "Counting after
+# election night".
 #
 # Run it by hand at any time ("Run workflow" on this workflow's page in the Actions tab, on the web or in the GitHub
-# mobile app, or: gh workflow run results.yml --ref main). A manual run does exactly what a scheduled one does.
-run-name: ${{ github.event_name == 'workflow_dispatch' && format('Results, run by hand ({0})', github.actor) || 'Results, every 5 minutes' }}
+# mobile app, or: gh workflow run results.yml --ref main [-f pass=fast]). A manual run is a slow pass unless you pick fast.
+run-name: ${{ github.event_name == 'workflow_dispatch' && format('Results, {0} pass, run by hand ({1})', inputs.pass, github.actor) || (github.event.schedule == '3 * * * *' && 'Results, hourly slow pass' || 'Results, fast pass') }}
 
 on:
-  # Every 5 minutes from election night. To turn it on, remove the "# " in front of the next two lines (keep the
-  # indentation) and push; comment them out again once the count is final. GitHub may start scheduled runs a few
-  # minutes late at busy times: a manual run fills the gap.
+  # Counting after election night (postal, absent and provisional votes, rechecks, recounts). Times are UTC; Melbourne
+  # is UTC+11 until daylight saving ends:
+  #   slow pass every hour at :03: district pages, the booth pages of every seat changed since its booths were last
+  #     read, the eight region pages and the VEC's media releases. Overnight it is the only run.
+  #   fast pass every 5 minutes from 8:08 am to 9:58 pm Melbourne time: district pages, plus the booth pages when no
+  #     more than 12 seats changed.
+  # The pass is chosen from the schedule that started the run (github.event.schedule, below): change both together.
+  # GitHub starts scheduled runs late, or drops them, when it's busy (28-29 Nov 2026: the */5 schedule ran about every
+  # 45 minutes, then not at all for 7 hours), so run it by hand to fill a gap. Comment the schedule out once the count
+  # is final.
   schedule:
-    - cron: "*/5 * * * *"
+    - cron: "3 * * * *"
+    - cron: "8-58/5 21-23,0-10 * * *"
   workflow_dispatch:
     inputs:
+      pass:
+        description: "Slow (booths, regions, media releases) or fast (district pages)"
+        type: choice
+        options: [slow, fast]
+        default: slow
       deploy:
         description: "Publish the site even if the results haven't changed (e.g. after a failed deploy)"
         type: boolean
@@ -28,7 +42,7 @@ permissions:
 
 # One run at a time. A run that starts while another is going waits; if a second one arrives while one is waiting
 # (a manual run while a scheduled one is queued, or the schedule outpacing a slow run), GitHub cancels the waiting
-# one and keeps the newer: both would do the same work, so nothing is lost.
+# one and keeps the newer: both would do much the same work, so nothing is lost.
 concurrency:
   group: results
   cancel-in-progress: false
@@ -36,8 +50,8 @@ concurrency:
 jobs:
   results:
     runs-on: ubuntu-latest
-    # ~2 s a page at one request a second (VEC pages are ~150 KB): ~3 min when nothing changed (98 pages),
-    # ~9 min when every seat did (~274 pages); measured 26 Nov 2026 against the 2022 pages
+    # Up to 4 requests in flight, starts 0.25 s apart: fast ~30 s (91 pages), slow ~90 s when every seat changed
+    # (~275 pages); measured 29 Nov 2026 on the live pages
     timeout-minutes: 15
     outputs:
       changed: ${{ steps.commit.outputs.changed }}
@@ -46,19 +60,23 @@ jobs:
         with:
           fetch-depth: 50   # enough history to see when results.json was last committed
 
-      # Election night: scripts/results_loop.py runs on a laptop every 2 minutes and commits results.json whenever the
-      # count moves. A scheduled run steps in only if that loop has gone quiet: it skips when results.json was committed
-      # in the last 4 minutes. A run by hand always runs.
-      - name: Skip if the local loop published in the last 4 minutes
+      # Fast or slow: by the schedule that started the run, or the manual run's choice. A scheduled fast run skips if
+      # results.json was committed in the last 2 minutes (a run, or the local loop scripts/results_loop.py if it is
+      # ever started again, has just read the same pages). Slow and manual runs always run.
+      - name: Choose the pass
         id: skip
         run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then pass="${{ inputs.pass }}"
+          elif [ "${{ github.event.schedule }}" = "3 * * * *" ]; then pass=slow
+          else pass=fast; fi
+          echo "pass=$pass" >> "$GITHUB_OUTPUT"
           last=$(git log -1 --format=%ct -- site/data/results.json || echo 0)
           age=$(( $(date +%s) - ${last:-0} ))
-          if [ "${{ github.event_name }}" = "schedule" ] && [ "$age" -lt 240 ]; then
-            echo "results.json was committed ${age}s ago (the local loop is running): skipping this scheduled run."
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$pass" = "fast" ] && [ "$age" -lt 120 ]; then
+            echo "results.json was committed ${age}s ago: skipping this fast pass."
             echo "skip=true" >> "$GITHUB_OUTPUT"
           else
-            echo "results.json last committed ${age}s ago: running."
+            echo "$pass pass; results.json last committed ${age}s ago."
             echo "skip=false" >> "$GITHUB_OUTPUT"
           fi
 
@@ -72,9 +90,9 @@ jobs:
         if: steps.skip.outputs.skip != 'true'
         run: pip install -r requirements.txt
 
-      - name: Read the VEC results pages
+      - name: Read the VEC results pages (${{ steps.skip.outputs.pass }} pass)
         if: steps.skip.outputs.skip != 'true'
-        run: python scripts/results.py
+        run: python scripts/results.py --workers 4 ${{ steps.skip.outputs.pass == 'fast' && '--fast' || '' }}
 
       - name: Commit and push if the results changed
         if: steps.skip.outputs.skip != 'true'
@@ -83,15 +101,15 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           # Only the results files are ever staged or committed.
-          git add site/data/results.json site/data/results_lc.json site/data/results_2026
+          git add site/data/results.json site/data/results_lc.json site/data/results_history.json site/data/results_2026
           # _fetch.json (page hashes) changes with any page; commit only when the results themselves did.
-          if git diff --cached --quiet -- site/data/results.json site/data/results_lc.json ':(glob)site/data/results_2026/[!_]*'; then
+          if git diff --cached --quiet -- site/data/results.json site/data/results_lc.json site/data/results_history.json ':(glob)site/data/results_2026/[!_]*'; then
             echo "No results changes."
             echo "changed=false" >> "$GITHUB_OUTPUT"
             git reset -q
             exit 0
           fi
-          git commit -q -m "Results $(date -u +'%Y-%m-%d %H:%M UTC')"
+          git commit -q -m "Results $(date -u +'%Y-%m-%d %H:%M UTC') (${{ steps.skip.outputs.pass }} pass)"
           # The four-a-day data refresh (or a hand edit) may have pushed meanwhile: rebase onto it and push again,
           # up to 3 times. If the rebase conflicts (someone changed a results file by hand), push nothing: the next
           # run redoes this one's results on top of their commit.

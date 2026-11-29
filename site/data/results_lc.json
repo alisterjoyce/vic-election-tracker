@@ -3,7 +3,7 @@
     "description": "2026 Legislative Council results by region from the VEC's public results website (scripts/results.py). Quota = formal votes / (positions + 1) + 1, rounded down, unless the VEC publishes one. Source: Victorian Electoral Commission.",
     "fields": {
       "updated": "When this file last changed (UTC)",
-      "regions": "{region id: {name, url, vec_updated, fetched, enrolment, formal, informal, total, counted_pct, positions, quota, quota_source (vec | computed), elected [names], groups [{group, name, party, votes, pct, quotas, ticket_votes, candidates [{name, votes}]}], ungrouped [{name, party, votes, pct, quotas}]}}"
+      "regions": "{region id: {name, url, vec_updated, fetched, enrolment, formal, informal, total, counted_pct, positions, quota, quota_source (vec | computed), elected [ballot names, in order of election], declared (all five elected), vec_stage, recount, dop_url (the VEC's distribution of preferences, once linked), vec_updated_iso, groups [{group, name (null for an unnamed group), party, votes (total), pct, quotas, ticket_votes (above the line), candidates [{name, votes}] (empty: the 2026 summary pages give group totals only)}], ungrouped [{name, party, votes, pct, quotas}]}}"
     }
   },
   "source": {
@@ -11,187 +11,137 @@
     "url": "https://www.vec.vic.gov.au/results/2026-results"
   },
   "profile": "2026",
-  "updated": "2026-11-29T09:20:24Z",
+  "updated": "2026-11-29T09:27:05Z",
   "regions": {
     "eastern-victoria": {
       "name": "Eastern Victoria",
       "url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Eastern-Victoria-Region-results",
-      "vec_updated": "Sunday, 29 November 2026",
-      "fetched": "2026-11-29T09:20:09Z",
+      "vec_updated": "Sunday, 29 November 2026 20:25:04",
+      "vec_updated_iso": "2026-11-29T20:25:04+11:00",
+      "fetched": "2026-11-29T09:26:56Z",
       "enrolment": 583167,
-      "formal": 165664,
-      "informal": 5853,
-      "total": 171517,
-      "counted_pct": 29.4,
+      "formal": 167517,
+      "informal": 5880,
+      "total": 173397,
+      "counted_pct": 29.7,
       "positions": 5,
-      "quota": 3782,
-      "quota_source": "vec",
+      "quota": 27920,
+      "quota_source": "computed",
       "elected": [],
+      "declared": false,
+      "vec_stage": "Provisional",
+      "recount": false,
+      "dop_url": null,
       "groups": [
         {
-          "group": "Liberal / The Nationals",
+          "group": "C",
           "name": "Liberal / The Nationals",
-          "party": "LIB",
-          "votes": 51849,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "C",
-              "votes": 51849
-            }
-          ],
-          "pct": 31.3,
-          "quotas": 13.709
+          "party": "LNP",
+          "votes": 54691,
+          "ticket_votes": 52507,
+          "candidates": [],
+          "pct": 32.65,
+          "quotas": 1.959
         },
         {
-          "group": "One Nation Victoria",
+          "group": "B",
           "name": "One Nation Victoria",
           "party": "ONP",
-          "votes": 49797,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "B",
-              "votes": 49797
-            }
-          ],
-          "pct": 30.06,
-          "quotas": 13.167
+          "votes": 52070,
+          "ticket_votes": 50185,
+          "candidates": [],
+          "pct": 31.08,
+          "quotas": 1.865
         },
         {
-          "group": "The Greens",
+          "group": "K",
           "name": "The Greens",
           "party": "GRN",
-          "votes": 19484,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "K",
-              "votes": 19484
-            }
-          ],
-          "pct": 11.76,
-          "quotas": 5.152
+          "votes": 21388,
+          "ticket_votes": 19716,
+          "candidates": [],
+          "pct": 12.77,
+          "quotas": 0.766
         },
         {
-          "group": "Australian Labor Party",
+          "group": "G",
           "name": "Australian Labor Party",
           "party": "ALP",
-          "votes": 18873,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "G",
-              "votes": 18873
-            }
-          ],
-          "pct": 11.39,
-          "quotas": 4.99
-        },
-        {
-          "group": "Legalise Cannabis Victoria",
-          "name": "Legalise Cannabis Victoria",
-          "party": "LCV",
-          "votes": 4650,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "D",
-              "votes": 4650
-            }
-          ],
-          "pct": 2.81,
-          "quotas": 1.23
-        },
-        {
-          "group": "Victorian Socialists",
-          "name": "Victorian Socialists",
-          "party": "VS",
-          "votes": 3782,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "A",
-              "votes": 3782
-            }
-          ],
-          "pct": 2.28,
-          "quotas": 1.0
-        },
-        {
-          "group": "Animal Justice Party",
-          "name": "Animal Justice Party",
-          "party": "AJP",
-          "votes": 2738,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "F",
-              "votes": 2738
-            }
-          ],
-          "pct": 1.65,
+          "votes": 20223,
+          "ticket_votes": 19119,
+          "candidates": [],
+          "pct": 12.07,
           "quotas": 0.724
         },
         {
-          "group": "Shooters, Fishers and Farmers Party Victoria",
+          "group": "D",
+          "name": "Legalise Cannabis Victoria",
+          "party": "LCV",
+          "votes": 4888,
+          "ticket_votes": 4667,
+          "candidates": [],
+          "pct": 2.92,
+          "quotas": 0.175
+        },
+        {
+          "group": "A",
+          "name": "Victorian Socialists",
+          "party": "VS",
+          "votes": 4261,
+          "ticket_votes": 3822,
+          "candidates": [],
+          "pct": 2.54,
+          "quotas": 0.153
+        },
+        {
+          "group": "F",
+          "name": "Animal Justice Party",
+          "party": "AJP",
+          "votes": 3031,
+          "ticket_votes": 2785,
+          "candidates": [],
+          "pct": 1.81,
+          "quotas": 0.109
+        },
+        {
+          "group": "I",
           "name": "Shooters, Fishers and Farmers Party Victoria",
           "party": "SFF",
-          "votes": 2165,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "I",
-              "votes": 2165
-            }
-          ],
-          "pct": 1.31,
-          "quotas": 0.572
+          "votes": 2391,
+          "ticket_votes": 2178,
+          "candidates": [],
+          "pct": 1.43,
+          "quotas": 0.086
         },
         {
-          "group": "Labour DLP",
+          "group": "E",
           "name": "Labour DLP",
-          "party": "DLP",
-          "votes": 1595,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "E",
-              "votes": 1595
-            }
-          ],
-          "pct": 0.96,
-          "quotas": 0.422
+          "party": "OTH",
+          "votes": 1748,
+          "ticket_votes": 1610,
+          "candidates": [],
+          "pct": 1.04,
+          "quotas": 0.063
         },
         {
-          "group": "Affordable Housing Now – Sustainable Australia Party",
+          "group": "H",
           "name": "Affordable Housing Now – Sustainable Australia Party",
           "party": "SUS",
-          "votes": 1439,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "H",
-              "votes": 1439
-            }
-          ],
-          "pct": 0.87,
-          "quotas": 0.38
+          "votes": 1586,
+          "ticket_votes": 1457,
+          "candidates": [],
+          "pct": 0.95,
+          "quotas": 0.057
         },
         {
-          "group": "Group J",
-          "name": "Group J",
-          "party": "OTH",
-          "votes": 806,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "J",
-              "votes": 806
-            }
-          ],
-          "pct": 0.49,
-          "quotas": 0.213
+          "group": "J",
+          "name": null,
+          "party": "IND",
+          "votes": 1240,
+          "ticket_votes": 822,
+          "candidates": [],
+          "pct": 0.74,
+          "quotas": 0.044
         }
       ],
       "ungrouped": []
@@ -199,197 +149,142 @@
     "north-eastern-metropolitan": {
       "name": "North-Eastern Victoria",
       "url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/North-Eastern-Metropolitan-Region-results",
-      "vec_updated": "Sunday, 29 November 2026",
-      "fetched": "2026-11-29T09:20:11Z",
+      "vec_updated": "Sunday, 29 November 2026 20:25:08",
+      "vec_updated_iso": "2026-11-29T20:25:08+11:00",
+      "fetched": "2026-11-29T09:26:57Z",
       "enrolment": 566998,
       "formal": 162647,
       "informal": 5280,
       "total": 167927,
       "counted_pct": 29.6,
       "positions": 5,
-      "quota": 4242,
-      "quota_source": "vec",
+      "quota": 27108,
+      "quota_source": "computed",
       "elected": [],
+      "declared": false,
+      "vec_stage": "Provisional",
+      "recount": false,
+      "dop_url": null,
       "groups": [
         {
-          "group": "Liberal",
+          "group": "H",
           "name": "Liberal",
-          "party": "LIB",
-          "votes": 60452,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "H",
-              "votes": 60452
-            }
-          ],
-          "pct": 37.17,
-          "quotas": 14.251
+          "party": "LNP",
+          "votes": 62631,
+          "ticket_votes": 60452,
+          "candidates": [],
+          "pct": 38.51,
+          "quotas": 2.31
         },
         {
-          "group": "Australian Labor Party",
+          "group": "C",
           "name": "Australian Labor Party",
           "party": "ALP",
-          "votes": 29298,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "C",
-              "votes": 29298
-            }
-          ],
-          "pct": 18.01,
-          "quotas": 6.907
+          "votes": 30981,
+          "ticket_votes": 29298,
+          "candidates": [],
+          "pct": 19.05,
+          "quotas": 1.143
         },
         {
-          "group": "The Greens",
+          "group": "K",
           "name": "The Greens",
           "party": "GRN",
-          "votes": 24363,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "K",
-              "votes": 24363
-            }
-          ],
-          "pct": 14.98,
-          "quotas": 5.743
+          "votes": 26448,
+          "ticket_votes": 24363,
+          "candidates": [],
+          "pct": 16.26,
+          "quotas": 0.976
         },
         {
-          "group": "One Nation Victoria",
+          "group": "G",
           "name": "One Nation Victoria",
           "party": "ONP",
-          "votes": 23083,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "G",
-              "votes": 23083
-            }
-          ],
-          "pct": 14.19,
-          "quotas": 5.442
+          "votes": 23941,
+          "ticket_votes": 23083,
+          "candidates": [],
+          "pct": 14.72,
+          "quotas": 0.883
         },
         {
-          "group": "Victorian Socialists",
+          "group": "B",
           "name": "Victorian Socialists",
           "party": "VS",
-          "votes": 5243,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "B",
-              "votes": 5243
-            }
-          ],
-          "pct": 3.22,
-          "quotas": 1.236
+          "votes": 5862,
+          "ticket_votes": 5243,
+          "candidates": [],
+          "pct": 3.6,
+          "quotas": 0.216
         },
         {
-          "group": "Legalise Cannabis Victoria",
+          "group": "A",
           "name": "Legalise Cannabis Victoria",
           "party": "LCV",
-          "votes": 4242,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "A",
-              "votes": 4242
-            }
-          ],
-          "pct": 2.61,
-          "quotas": 1.0
+          "votes": 4566,
+          "ticket_votes": 4242,
+          "candidates": [],
+          "pct": 2.81,
+          "quotas": 0.168
         },
         {
-          "group": "Family First",
+          "group": "F",
           "name": "Family First",
           "party": "FF",
-          "votes": 2577,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "F",
-              "votes": 2577
-            }
-          ],
-          "pct": 1.58,
-          "quotas": 0.607
+          "votes": 2871,
+          "ticket_votes": 2577,
+          "candidates": [],
+          "pct": 1.77,
+          "quotas": 0.106
         },
         {
-          "group": "Affordable Housing Now – Sustainable Australia Party",
+          "group": "D",
           "name": "Affordable Housing Now – Sustainable Australia Party",
           "party": "SUS",
-          "votes": 1540,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "D",
-              "votes": 1540
-            }
-          ],
-          "pct": 0.95,
-          "quotas": 0.363
+          "votes": 1664,
+          "ticket_votes": 1540,
+          "candidates": [],
+          "pct": 1.02,
+          "quotas": 0.061
         },
         {
-          "group": "Labour DLP",
+          "group": "E",
           "name": "Labour DLP",
-          "party": "DLP",
-          "votes": 1011,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "E",
-              "votes": 1011
-            }
-          ],
-          "pct": 0.62,
-          "quotas": 0.238
+          "party": "OTH",
+          "votes": 1152,
+          "ticket_votes": 1011,
+          "candidates": [],
+          "pct": 0.71,
+          "quotas": 0.042
         },
         {
-          "group": "Australian Democrats",
+          "group": "L",
           "name": "Australian Democrats",
           "party": "OTH",
-          "votes": 884,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "L",
-              "votes": 884
-            }
-          ],
-          "pct": 0.54,
-          "quotas": 0.208
+          "votes": 1089,
+          "ticket_votes": 884,
+          "candidates": [],
+          "pct": 0.67,
+          "quotas": 0.04
         },
         {
-          "group": "Libertarian (formerly Liberal Democrats)",
+          "group": "I",
           "name": "Libertarian (formerly Liberal Democrats)",
           "party": "LBT",
-          "votes": 761,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "I",
-              "votes": 761
-            }
-          ],
-          "pct": 0.47,
-          "quotas": 0.179
+          "votes": 847,
+          "ticket_votes": 761,
+          "candidates": [],
+          "pct": 0.52,
+          "quotas": 0.031
         },
         {
-          "group": "Group J",
-          "name": "Group J",
-          "party": "OTH",
-          "votes": 418,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "J",
-              "votes": 418
-            }
-          ],
-          "pct": 0.26,
-          "quotas": 0.099
+          "group": "J",
+          "name": null,
+          "party": "IND",
+          "votes": 595,
+          "ticket_votes": 418,
+          "candidates": [],
+          "pct": 0.37,
+          "quotas": 0.022
         }
       ],
       "ungrouped": []
@@ -397,851 +292,605 @@
     "northern-metropolitan": {
       "name": "Northern Metropolitan",
       "url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Northern-Metropolitan-Region-results",
-      "vec_updated": "Sunday, 29 November 2026",
-      "fetched": "2026-11-29T09:20:14Z",
+      "vec_updated": "Sunday, 29 November 2026 20:25:10",
+      "vec_updated_iso": "2026-11-29T20:25:10+11:00",
+      "fetched": "2026-11-29T09:26:59Z",
       "enrolment": 610433,
       "formal": 139687,
       "informal": 6830,
       "total": 146517,
       "counted_pct": 24.0,
       "positions": 5,
-      "quota": 4257,
-      "quota_source": "vec",
+      "quota": 23282,
+      "quota_source": "computed",
       "elected": [],
+      "declared": false,
+      "vec_stage": "Provisional",
+      "recount": false,
+      "dop_url": null,
       "groups": [
         {
-          "group": "The Greens",
+          "group": "D",
           "name": "The Greens",
           "party": "GRN",
-          "votes": 32387,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "D",
-              "votes": 32387
-            }
-          ],
-          "pct": 23.19,
-          "quotas": 7.608
+          "votes": 35305,
+          "ticket_votes": 32387,
+          "candidates": [],
+          "pct": 25.27,
+          "quotas": 1.516
         },
         {
-          "group": "Liberal",
+          "group": "C",
           "name": "Liberal",
-          "party": "LIB",
-          "votes": 29110,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "C",
-              "votes": 29110
-            }
-          ],
-          "pct": 20.84,
-          "quotas": 6.838
+          "party": "LNP",
+          "votes": 30525,
+          "ticket_votes": 29110,
+          "candidates": [],
+          "pct": 21.85,
+          "quotas": 1.311
         },
         {
-          "group": "Australian Labor Party",
+          "group": "K",
           "name": "Australian Labor Party",
           "party": "ALP",
-          "votes": 25754,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "K",
-              "votes": 25754
-            }
-          ],
-          "pct": 18.44,
-          "quotas": 6.05
+          "votes": 27438,
+          "ticket_votes": 25754,
+          "candidates": [],
+          "pct": 19.64,
+          "quotas": 1.179
         },
         {
-          "group": "One Nation Victoria",
+          "group": "E",
           "name": "One Nation Victoria",
           "party": "ONP",
-          "votes": 17400,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "E",
-              "votes": 17400
-            }
-          ],
-          "pct": 12.46,
-          "quotas": 4.087
+          "votes": 18197,
+          "ticket_votes": 17400,
+          "candidates": [],
+          "pct": 13.03,
+          "quotas": 0.782
         },
         {
-          "group": "Victorian Socialists",
+          "group": "L",
           "name": "Victorian Socialists",
           "party": "VS",
-          "votes": 12530,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "L",
-              "votes": 12530
-            }
-          ],
-          "pct": 8.97,
-          "quotas": 2.943
+          "votes": 13984,
+          "ticket_votes": 12530,
+          "candidates": [],
+          "pct": 10.01,
+          "quotas": 0.601
         },
         {
-          "group": "Legalise Cannabis Victoria",
+          "group": "A",
           "name": "Legalise Cannabis Victoria",
           "party": "LCV",
-          "votes": 4257,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "A",
-              "votes": 4257
-            }
-          ],
-          "pct": 3.05,
-          "quotas": 1.0
+          "votes": 4657,
+          "ticket_votes": 4257,
+          "candidates": [],
+          "pct": 3.33,
+          "quotas": 0.2
         },
         {
-          "group": "Labour DLP",
+          "group": "H",
           "name": "Labour DLP",
-          "party": "DLP",
-          "votes": 2199,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "H",
-              "votes": 2199
-            }
-          ],
-          "pct": 1.57,
-          "quotas": 0.517
-        },
-        {
-          "group": "Group J",
-          "name": "Group J",
           "party": "OTH",
-          "votes": 1483,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "J",
-              "votes": 1483
-            }
-          ],
-          "pct": 1.06,
-          "quotas": 0.348
+          "votes": 2350,
+          "ticket_votes": 2199,
+          "candidates": [],
+          "pct": 1.68,
+          "quotas": 0.101
         },
         {
-          "group": "Family First",
+          "group": "J",
+          "name": null,
+          "party": "IND",
+          "votes": 1816,
+          "ticket_votes": 1483,
+          "candidates": [],
+          "pct": 1.3,
+          "quotas": 0.078
+        },
+        {
+          "group": "M",
           "name": "Family First",
           "party": "FF",
-          "votes": 1457,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "M",
-              "votes": 1457
-            }
-          ],
-          "pct": 1.04,
-          "quotas": 0.342
+          "votes": 1581,
+          "ticket_votes": 1457,
+          "candidates": [],
+          "pct": 1.13,
+          "quotas": 0.068
         },
         {
-          "group": "Affordable Housing Now – Sustainable Australia Party",
+          "group": "F",
           "name": "Affordable Housing Now – Sustainable Australia Party",
           "party": "SUS",
-          "votes": 1147,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "F",
-              "votes": 1147
-            }
-          ],
-          "pct": 0.82,
-          "quotas": 0.269
+          "votes": 1270,
+          "ticket_votes": 1147,
+          "candidates": [],
+          "pct": 0.91,
+          "quotas": 0.055
         },
         {
-          "group": "Socialist Alliance",
+          "group": "G",
           "name": "Socialist Alliance",
           "party": "SAL",
-          "votes": 976,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "G",
-              "votes": 976
-            }
-          ],
-          "pct": 0.7,
-          "quotas": 0.229
+          "votes": 1094,
+          "ticket_votes": 976,
+          "candidates": [],
+          "pct": 0.78,
+          "quotas": 0.047
         },
         {
-          "group": "Australian Democrats",
+          "group": "I",
           "name": "Australian Democrats",
           "party": "OTH",
-          "votes": 873,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "I",
-              "votes": 873
-            }
-          ],
-          "pct": 0.62,
-          "quotas": 0.205
+          "votes": 1060,
+          "ticket_votes": 873,
+          "candidates": [],
+          "pct": 0.76,
+          "quotas": 0.046
         },
         {
-          "group": "Group B",
-          "name": "Group B",
-          "party": "OTH",
-          "votes": 259,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "B",
-              "votes": 259
-            }
-          ],
-          "pct": 0.19,
-          "quotas": 0.061
-        },
-        {
-          "group": "RAZOS, Peter",
-          "name": "RAZOS, Peter",
-          "party": "OTH",
-          "votes": 0,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "",
-              "votes": 0
-            }
-          ],
-          "pct": 0.0,
-          "quotas": 0.0
+          "group": "B",
+          "name": null,
+          "party": "IND",
+          "votes": 368,
+          "ticket_votes": 259,
+          "candidates": [],
+          "pct": 0.26,
+          "quotas": 0.016
         }
       ],
-      "ungrouped": []
+      "ungrouped": [
+        {
+          "name": "RAZOS, Peter",
+          "party": "IND",
+          "votes": 42,
+          "pct": 0.03,
+          "quotas": 0.002
+        }
+      ]
     },
     "northern-victoria": {
       "name": "Northern Victoria",
       "url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Northern-Victoria-Region-results",
-      "vec_updated": "Sunday, 29 November 2026",
-      "fetched": "2026-11-29T09:20:15Z",
+      "vec_updated": "Sunday, 29 November 2026 20:25:10",
+      "vec_updated_iso": "2026-11-29T20:25:10+11:00",
+      "fetched": "2026-11-29T09:27:00Z",
       "enrolment": 570598,
       "formal": 154433,
       "informal": 5871,
       "total": 160304,
       "counted_pct": 28.1,
       "positions": 5,
-      "quota": 812,
-      "quota_source": "vec",
+      "quota": 25739,
+      "quota_source": "computed",
       "elected": [],
+      "declared": false,
+      "vec_stage": "Provisional",
+      "recount": false,
+      "dop_url": null,
       "groups": [
         {
-          "group": "One Nation Victoria",
+          "group": "H",
           "name": "One Nation Victoria",
           "party": "ONP",
-          "votes": 50257,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "H",
-              "votes": 50257
-            }
-          ],
-          "pct": 32.54,
-          "quotas": 61.893
+          "votes": 52029,
+          "ticket_votes": 50257,
+          "candidates": [],
+          "pct": 33.69,
+          "quotas": 2.021
         },
         {
-          "group": "Liberal / The Nationals",
+          "group": "J",
           "name": "Liberal / The Nationals",
-          "party": "LIB",
-          "votes": 45743,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "J",
-              "votes": 45743
-            }
-          ],
-          "pct": 29.62,
-          "quotas": 56.334
+          "party": "LNP",
+          "votes": 47596,
+          "ticket_votes": 45743,
+          "candidates": [],
+          "pct": 30.82,
+          "quotas": 1.849
         },
         {
-          "group": "Australian Labor Party",
+          "group": "C",
           "name": "Australian Labor Party",
           "party": "ALP",
-          "votes": 16986,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "C",
-              "votes": 16986
-            }
-          ],
-          "pct": 11.0,
-          "quotas": 20.919
+          "votes": 18071,
+          "ticket_votes": 16986,
+          "candidates": [],
+          "pct": 11.7,
+          "quotas": 0.702
         },
         {
-          "group": "The Greens",
+          "group": "K",
           "name": "The Greens",
           "party": "GRN",
-          "votes": 14449,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "K",
-              "votes": 14449
-            }
-          ],
-          "pct": 9.36,
-          "quotas": 17.794
+          "votes": 15686,
+          "ticket_votes": 14449,
+          "candidates": [],
+          "pct": 10.16,
+          "quotas": 0.609
         },
         {
-          "group": "Animal Justice Party",
+          "group": "I",
           "name": "Animal Justice Party",
           "party": "AJP",
-          "votes": 3717,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "I",
-              "votes": 3717
-            }
-          ],
-          "pct": 2.41,
-          "quotas": 4.578
+          "votes": 4447,
+          "ticket_votes": 3717,
+          "candidates": [],
+          "pct": 2.88,
+          "quotas": 0.173
         },
         {
-          "group": "Legalise Cannabis Victoria",
+          "group": "L",
           "name": "Legalise Cannabis Victoria",
           "party": "LCV",
-          "votes": 3280,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "L",
-              "votes": 3280
-            }
-          ],
-          "pct": 2.12,
-          "quotas": 4.039
+          "votes": 3458,
+          "ticket_votes": 3280,
+          "candidates": [],
+          "pct": 2.24,
+          "quotas": 0.134
         },
         {
-          "group": "Shooters, Fishers and Farmers Party Victoria",
+          "group": "E",
           "name": "Shooters, Fishers and Farmers Party Victoria",
           "party": "SFF",
-          "votes": 3033,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "E",
-              "votes": 3033
-            }
-          ],
-          "pct": 1.96,
-          "quotas": 3.735
+          "votes": 3270,
+          "ticket_votes": 3033,
+          "candidates": [],
+          "pct": 2.12,
+          "quotas": 0.127
         },
         {
-          "group": "Family First",
+          "group": "D",
           "name": "Family First",
           "party": "FF",
-          "votes": 2516,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "D",
-              "votes": 2516
-            }
-          ],
-          "pct": 1.63,
-          "quotas": 3.099
+          "votes": 2784,
+          "ticket_votes": 2516,
+          "candidates": [],
+          "pct": 1.8,
+          "quotas": 0.108
         },
         {
-          "group": "Victorian Socialists",
+          "group": "M",
           "name": "Victorian Socialists",
           "party": "VS",
-          "votes": 2375,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "M",
-              "votes": 2375
-            }
-          ],
-          "pct": 1.54,
-          "quotas": 2.925
+          "votes": 2640,
+          "ticket_votes": 2375,
+          "candidates": [],
+          "pct": 1.71,
+          "quotas": 0.103
         },
         {
-          "group": "Affordable Housing Now – Sustainable Australia Party",
+          "group": "G",
           "name": "Affordable Housing Now – Sustainable Australia Party",
           "party": "SUS",
-          "votes": 1471,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "G",
-              "votes": 1471
-            }
-          ],
-          "pct": 0.95,
-          "quotas": 1.812
+          "votes": 1562,
+          "ticket_votes": 1471,
+          "candidates": [],
+          "pct": 1.01,
+          "quotas": 0.061
         },
         {
-          "group": "Citizens Party",
+          "group": "B",
+          "name": null,
+          "party": "IND",
+          "votes": 1062,
+          "ticket_votes": 740,
+          "candidates": [],
+          "pct": 0.69,
+          "quotas": 0.041
+        },
+        {
+          "group": "A",
           "name": "Citizens Party",
           "party": "OTH",
-          "votes": 812,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "A",
-              "votes": 812
-            }
-          ],
-          "pct": 0.53,
-          "quotas": 1.0
+          "votes": 974,
+          "ticket_votes": 812,
+          "candidates": [],
+          "pct": 0.63,
+          "quotas": 0.038
         },
         {
-          "group": "Group B",
-          "name": "Group B",
-          "party": "OTH",
-          "votes": 740,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "B",
-              "votes": 740
-            }
-          ],
-          "pct": 0.48,
-          "quotas": 0.911
-        },
-        {
-          "group": "Labour DLP",
+          "group": "F",
           "name": "Labour DLP",
-          "party": "DLP",
-          "votes": 696,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "F",
-              "votes": 696
-            }
-          ],
-          "pct": 0.45,
-          "quotas": 0.857
-        },
-        {
-          "group": "McHUGH, Nick",
-          "name": "McHUGH, Nick",
           "party": "OTH",
-          "votes": 0,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "",
-              "votes": 0
-            }
-          ],
-          "pct": 0.0,
-          "quotas": 0.0
+          "votes": 769,
+          "ticket_votes": 696,
+          "candidates": [],
+          "pct": 0.5,
+          "quotas": 0.03
         }
       ],
-      "ungrouped": []
+      "ungrouped": [
+        {
+          "name": "McHUGH, Nick",
+          "party": "IND",
+          "votes": 85,
+          "pct": 0.06,
+          "quotas": 0.003
+        }
+      ]
     },
     "south-eastern-metropolitan": {
       "name": "South-Eastern Metropolitan",
       "url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/South-Eastern-Metropolitan-Region-results",
-      "vec_updated": "Sunday, 29 November 2026",
-      "fetched": "2026-11-29T09:20:17Z",
+      "vec_updated": "Sunday, 29 November 2026 20:25:12",
+      "vec_updated_iso": "2026-11-29T20:25:12+11:00",
+      "fetched": "2026-11-29T09:27:01Z",
       "enrolment": 598816,
       "formal": 148923,
       "informal": 7918,
       "total": 156841,
       "counted_pct": 26.2,
       "positions": 5,
-      "quota": 30482,
-      "quota_source": "vec",
+      "quota": 24821,
+      "quota_source": "computed",
       "elected": [],
+      "declared": false,
+      "vec_stage": "Provisional",
+      "recount": false,
+      "dop_url": null,
       "groups": [
         {
-          "group": "Liberal",
+          "group": "K",
           "name": "Liberal",
-          "party": "LIB",
-          "votes": 45975,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "K",
-              "votes": 45975
-            }
-          ],
-          "pct": 30.87,
-          "quotas": 1.508
+          "party": "LNP",
+          "votes": 47333,
+          "ticket_votes": 45975,
+          "candidates": [],
+          "pct": 31.78,
+          "quotas": 1.907
         },
         {
-          "group": "Australian Labor Party",
+          "group": "D",
           "name": "Australian Labor Party",
           "party": "ALP",
-          "votes": 31399,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "D",
-              "votes": 31399
-            }
-          ],
-          "pct": 21.08,
-          "quotas": 1.03
+          "votes": 32622,
+          "ticket_votes": 31399,
+          "candidates": [],
+          "pct": 21.91,
+          "quotas": 1.314
         },
         {
-          "group": "One Nation Victoria",
+          "group": "A",
           "name": "One Nation Victoria",
           "party": "ONP",
-          "votes": 30482,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "A",
-              "votes": 30482
-            }
-          ],
-          "pct": 20.47,
-          "quotas": 1.0
+          "votes": 31554,
+          "ticket_votes": 30482,
+          "candidates": [],
+          "pct": 21.19,
+          "quotas": 1.271
         },
         {
-          "group": "The Greens",
+          "group": "H",
           "name": "The Greens",
           "party": "GRN",
-          "votes": 20095,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "H",
-              "votes": 20095
-            }
-          ],
-          "pct": 13.49,
-          "quotas": 0.659
+          "votes": 21314,
+          "ticket_votes": 20095,
+          "candidates": [],
+          "pct": 14.31,
+          "quotas": 0.859
         },
         {
-          "group": "Legalise Cannabis Victoria",
+          "group": "F",
           "name": "Legalise Cannabis Victoria",
           "party": "LCV",
-          "votes": 4420,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "F",
-              "votes": 4420
-            }
-          ],
-          "pct": 2.97,
-          "quotas": 0.145
+          "votes": 4656,
+          "ticket_votes": 4420,
+          "candidates": [],
+          "pct": 3.13,
+          "quotas": 0.188
         },
         {
-          "group": "Victorian Socialists",
+          "group": "E",
           "name": "Victorian Socialists",
           "party": "VS",
-          "votes": 3134,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "E",
-              "votes": 3134
-            }
-          ],
-          "pct": 2.1,
-          "quotas": 0.103
+          "votes": 3456,
+          "ticket_votes": 3134,
+          "candidates": [],
+          "pct": 2.32,
+          "quotas": 0.139
         },
         {
-          "group": "Libertarian (formerly Liberal Democrats)",
+          "group": "I",
           "name": "Libertarian (formerly Liberal Democrats)",
           "party": "LBT",
-          "votes": 1847,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "I",
-              "votes": 1847
-            }
-          ],
-          "pct": 1.24,
-          "quotas": 0.061
+          "votes": 2055,
+          "ticket_votes": 1847,
+          "candidates": [],
+          "pct": 1.38,
+          "quotas": 0.083
         },
         {
-          "group": "Affordable Housing Now – Sustainable Australia Party",
+          "group": "G",
           "name": "Affordable Housing Now – Sustainable Australia Party",
           "party": "SUS",
-          "votes": 1500,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "G",
-              "votes": 1500
-            }
-          ],
-          "pct": 1.01,
-          "quotas": 0.049
+          "votes": 1620,
+          "ticket_votes": 1500,
+          "candidates": [],
+          "pct": 1.09,
+          "quotas": 0.065
         },
         {
-          "group": "Labour DLP",
-          "name": "Labour DLP",
-          "party": "DLP",
-          "votes": 1277,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "L",
-              "votes": 1277
-            }
-          ],
-          "pct": 0.86,
-          "quotas": 0.042
-        },
-        {
-          "group": "Christian Alliance Party - Reform AU",
+          "group": "B",
           "name": "Christian Alliance Party - Reform AU",
           "party": "OTH",
-          "votes": 1234,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "B",
-              "votes": 1234
-            }
-          ],
-          "pct": 0.83,
-          "quotas": 0.04
+          "votes": 1373,
+          "ticket_votes": 1234,
+          "candidates": [],
+          "pct": 0.92,
+          "quotas": 0.055
         },
         {
-          "group": "Citizens Party",
-          "name": "Citizens Party",
+          "group": "L",
+          "name": "Labour DLP",
           "party": "OTH",
-          "votes": 661,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "C",
-              "votes": 661
-            }
-          ],
-          "pct": 0.44,
-          "quotas": 0.022
+          "votes": 1347,
+          "ticket_votes": 1277,
+          "candidates": [],
+          "pct": 0.9,
+          "quotas": 0.054
         },
         {
-          "group": "Australian Democrats",
+          "group": "J",
           "name": "Australian Democrats",
           "party": "OTH",
-          "votes": 633,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "J",
-              "votes": 633
-            }
-          ],
-          "pct": 0.43,
-          "quotas": 0.021
+          "votes": 752,
+          "ticket_votes": 633,
+          "candidates": [],
+          "pct": 0.5,
+          "quotas": 0.03
         },
         {
-          "group": "ABEYSINGHE, Susantha",
-          "name": "ABEYSINGHE, Susantha",
+          "group": "C",
+          "name": "Citizens Party",
           "party": "OTH",
-          "votes": 0,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "",
-              "votes": 0
-            }
-          ],
-          "pct": 0.0,
-          "quotas": 0.0
+          "votes": 743,
+          "ticket_votes": 661,
+          "candidates": [],
+          "pct": 0.5,
+          "quotas": 0.03
         }
       ],
-      "ungrouped": []
+      "ungrouped": [
+        {
+          "name": "ABEYSINGHE, Susantha",
+          "party": "IND",
+          "votes": 98,
+          "pct": 0.07,
+          "quotas": 0.004
+        }
+      ]
     },
     "southern-metropolitan": {
       "name": "Southern Metropolitan",
       "url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Southern-Metropolitan-Region-results",
-      "vec_updated": "Sunday, 29 November 2026",
-      "fetched": "2026-11-29T09:20:20Z",
+      "vec_updated": "Sunday, 29 November 2026 20:25:12",
+      "vec_updated_iso": "2026-11-29T20:25:12+11:00",
+      "fetched": "2026-11-29T09:27:02Z",
       "enrolment": 567082,
       "formal": 139329,
       "informal": 3446,
       "total": 142775,
       "counted_pct": 25.2,
       "positions": 5,
-      "quota": 22169,
-      "quota_source": "vec",
+      "quota": 23222,
+      "quota_source": "computed",
       "elected": [],
+      "declared": false,
+      "vec_stage": "Provisional",
+      "recount": false,
+      "dop_url": null,
       "groups": [
         {
-          "group": "Liberal",
+          "group": "F",
           "name": "Liberal",
-          "party": "LIB",
-          "votes": 59218,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "F",
-              "votes": 59218
-            }
-          ],
-          "pct": 42.5,
-          "quotas": 2.671
+          "party": "LNP",
+          "votes": 61893,
+          "ticket_votes": 59218,
+          "candidates": [],
+          "pct": 44.42,
+          "quotas": 2.665
         },
         {
-          "group": "The Greens",
+          "group": "K",
           "name": "The Greens",
           "party": "GRN",
-          "votes": 25027,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "K",
-              "votes": 25027
-            }
-          ],
-          "pct": 17.96,
-          "quotas": 1.129
+          "votes": 27491,
+          "ticket_votes": 25027,
+          "candidates": [],
+          "pct": 19.73,
+          "quotas": 1.184
         },
         {
-          "group": "Australian Labor Party",
+          "group": "A",
           "name": "Australian Labor Party",
           "party": "ALP",
-          "votes": 22169,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "A",
-              "votes": 22169
-            }
-          ],
-          "pct": 15.91,
-          "quotas": 1.0
+          "votes": 23871,
+          "ticket_votes": 22169,
+          "candidates": [],
+          "pct": 17.13,
+          "quotas": 1.028
         },
         {
-          "group": "One Nation Victoria",
+          "group": "D",
           "name": "One Nation Victoria",
           "party": "ONP",
-          "votes": 11790,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "D",
-              "votes": 11790
-            }
-          ],
-          "pct": 8.46,
-          "quotas": 0.532
+          "votes": 12415,
+          "ticket_votes": 11790,
+          "candidates": [],
+          "pct": 8.91,
+          "quotas": 0.535
         },
         {
-          "group": "Victorian Socialists",
+          "group": "G",
           "name": "Victorian Socialists",
           "party": "VS",
-          "votes": 4121,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "G",
-              "votes": 4121
-            }
-          ],
-          "pct": 2.96,
-          "quotas": 0.186
+          "votes": 4728,
+          "ticket_votes": 4121,
+          "candidates": [],
+          "pct": 3.39,
+          "quotas": 0.204
         },
         {
-          "group": "Legalise Cannabis Victoria",
+          "group": "C",
           "name": "Legalise Cannabis Victoria",
           "party": "LCV",
-          "votes": 2748,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "C",
-              "votes": 2748
-            }
-          ],
-          "pct": 1.97,
-          "quotas": 0.124
+          "votes": 3015,
+          "ticket_votes": 2748,
+          "candidates": [],
+          "pct": 2.16,
+          "quotas": 0.13
         },
         {
-          "group": "Family First",
+          "group": "J",
+          "name": null,
+          "party": "IND",
+          "votes": 1790,
+          "ticket_votes": 1104,
+          "candidates": [],
+          "pct": 1.28,
+          "quotas": 0.077
+        },
+        {
+          "group": "E",
           "name": "Family First",
           "party": "FF",
-          "votes": 1145,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "E",
-              "votes": 1145
-            }
-          ],
-          "pct": 0.82,
-          "quotas": 0.052
+          "votes": 1341,
+          "ticket_votes": 1145,
+          "candidates": [],
+          "pct": 0.96,
+          "quotas": 0.058
         },
         {
-          "group": "Group J",
-          "name": "Group J",
-          "party": "OTH",
-          "votes": 1104,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "J",
-              "votes": 1104
-            }
-          ],
-          "pct": 0.79,
-          "quotas": 0.05
-        },
-        {
-          "group": "Affordable Housing Now – Sustainable Australia Party",
-          "name": "Affordable Housing Now – Sustainable Australia Party",
-          "party": "SUS",
-          "votes": 1044,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "H",
-              "votes": 1044
-            }
-          ],
-          "pct": 0.75,
-          "quotas": 0.047
-        },
-        {
-          "group": "Australian Democrats",
+          "group": "B",
           "name": "Australian Democrats",
           "party": "OTH",
-          "votes": 1021,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "B",
-              "votes": 1021
-            }
-          ],
-          "pct": 0.73,
-          "quotas": 0.046
+          "votes": 1194,
+          "ticket_votes": 1021,
+          "candidates": [],
+          "pct": 0.86,
+          "quotas": 0.051
         },
         {
-          "group": "Labour DLP",
+          "group": "H",
+          "name": "Affordable Housing Now – Sustainable Australia Party",
+          "party": "SUS",
+          "votes": 1147,
+          "ticket_votes": 1044,
+          "candidates": [],
+          "pct": 0.82,
+          "quotas": 0.049
+        },
+        {
+          "group": "I",
           "name": "Labour DLP",
-          "party": "DLP",
-          "votes": 393,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "I",
-              "votes": 393
-            }
-          ],
-          "pct": 0.28,
-          "quotas": 0.018
+          "party": "OTH",
+          "votes": 444,
+          "ticket_votes": 393,
+          "candidates": [],
+          "pct": 0.32,
+          "quotas": 0.019
         }
       ],
       "ungrouped": []
@@ -1249,473 +898,334 @@
     "western-metropolitan": {
       "name": "Western Metropolitan",
       "url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Western-Metropolitan-Region-results",
-      "vec_updated": "Sunday, 29 November 2026",
-      "fetched": "2026-11-29T09:20:22Z",
+      "vec_updated": "Sunday, 29 November 2026 20:25:14",
+      "vec_updated_iso": "2026-11-29T20:25:14+11:00",
+      "fetched": "2026-11-29T09:27:03Z",
       "enrolment": 616432,
       "formal": 88228,
       "informal": 4434,
       "total": 92662,
       "counted_pct": 15.0,
       "positions": 5,
-      "quota": 2325,
-      "quota_source": "vec",
+      "quota": 14705,
+      "quota_source": "computed",
       "elected": [],
+      "declared": false,
+      "vec_stage": "Provisional",
+      "recount": false,
+      "dop_url": null,
       "groups": [
         {
-          "group": "Liberal",
+          "group": "C",
           "name": "Liberal",
-          "party": "LIB",
-          "votes": 22860,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "C",
-              "votes": 22860
-            }
-          ],
-          "pct": 25.91,
-          "quotas": 9.832
+          "party": "LNP",
+          "votes": 23600,
+          "ticket_votes": 22860,
+          "candidates": [],
+          "pct": 26.75,
+          "quotas": 1.605
         },
         {
-          "group": "Australian Labor Party",
+          "group": "E",
           "name": "Australian Labor Party",
           "party": "ALP",
-          "votes": 17494,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "E",
-              "votes": 17494
-            }
-          ],
-          "pct": 19.83,
-          "quotas": 7.524
+          "votes": 18341,
+          "ticket_votes": 17494,
+          "candidates": [],
+          "pct": 20.79,
+          "quotas": 1.247
         },
         {
-          "group": "One Nation Victoria",
+          "group": "K",
           "name": "One Nation Victoria",
           "party": "ONP",
-          "votes": 15893,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "K",
-              "votes": 15893
-            }
-          ],
-          "pct": 18.01,
-          "quotas": 6.836
+          "votes": 16420,
+          "ticket_votes": 15893,
+          "candidates": [],
+          "pct": 18.61,
+          "quotas": 1.117
         },
         {
-          "group": "The Greens",
+          "group": "I",
           "name": "The Greens",
           "party": "GRN",
-          "votes": 12617,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "I",
-              "votes": 12617
-            }
-          ],
-          "pct": 14.3,
-          "quotas": 5.427
+          "votes": 13401,
+          "ticket_votes": 12617,
+          "candidates": [],
+          "pct": 15.19,
+          "quotas": 0.911
         },
         {
-          "group": "Victorian Socialists",
+          "group": "D",
           "name": "Victorian Socialists",
           "party": "VS",
-          "votes": 5223,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "D",
-              "votes": 5223
-            }
-          ],
-          "pct": 5.92,
-          "quotas": 2.246
+          "votes": 5704,
+          "ticket_votes": 5223,
+          "candidates": [],
+          "pct": 6.47,
+          "quotas": 0.388
         },
         {
-          "group": "Legalise Cannabis Victoria",
+          "group": "B",
           "name": "Legalise Cannabis Victoria",
           "party": "LCV",
-          "votes": 2774,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "B",
-              "votes": 2774
-            }
-          ],
-          "pct": 3.14,
-          "quotas": 1.193
+          "votes": 2927,
+          "ticket_votes": 2774,
+          "candidates": [],
+          "pct": 3.32,
+          "quotas": 0.199
         },
         {
-          "group": "Labour DLP",
+          "group": "A",
           "name": "Labour DLP",
-          "party": "DLP",
-          "votes": 2325,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "A",
-              "votes": 2325
-            }
-          ],
-          "pct": 2.64,
-          "quotas": 1.0
+          "party": "OTH",
+          "votes": 2501,
+          "ticket_votes": 2325,
+          "candidates": [],
+          "pct": 2.83,
+          "quotas": 0.17
         },
         {
-          "group": "Family First",
+          "group": "H",
           "name": "Family First",
           "party": "FF",
-          "votes": 1887,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "H",
-              "votes": 1887
-            }
-          ],
-          "pct": 2.14,
-          "quotas": 0.812
+          "votes": 2015,
+          "ticket_votes": 1887,
+          "candidates": [],
+          "pct": 2.28,
+          "quotas": 0.137
         },
         {
-          "group": "The West Party",
+          "group": "L",
           "name": "The West Party",
           "party": "WEST",
-          "votes": 1753,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "L",
-              "votes": 1753
-            }
-          ],
-          "pct": 1.99,
-          "quotas": 0.754
+          "votes": 1940,
+          "ticket_votes": 1753,
+          "candidates": [],
+          "pct": 2.2,
+          "quotas": 0.132
         },
         {
-          "group": "Affordable Housing Now – Sustainable Australia Party",
+          "group": "G",
           "name": "Affordable Housing Now – Sustainable Australia Party",
           "party": "SUS",
-          "votes": 667,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "G",
-              "votes": 667
-            }
-          ],
-          "pct": 0.76,
-          "quotas": 0.287
+          "votes": 712,
+          "ticket_votes": 667,
+          "candidates": [],
+          "pct": 0.81,
+          "quotas": 0.048
         },
         {
-          "group": "Australian Democrats",
+          "group": "F",
           "name": "Australian Democrats",
           "party": "OTH",
-          "votes": 379,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "F",
-              "votes": 379
-            }
-          ],
-          "pct": 0.43,
-          "quotas": 0.163
+          "votes": 423,
+          "ticket_votes": 379,
+          "candidates": [],
+          "pct": 0.48,
+          "quotas": 0.029
         },
         {
-          "group": "The Republican",
+          "group": "J",
           "name": "The Republican",
           "party": "OTH",
-          "votes": 199,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "J",
-              "votes": 199
-            }
-          ],
-          "pct": 0.23,
-          "quotas": 0.086
-        },
-        {
-          "group": "RAIZADA, Rakesh",
-          "name": "RAIZADA, Rakesh",
-          "party": "OTH",
-          "votes": 0,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "",
-              "votes": 0
-            }
-          ],
-          "pct": 0.0,
-          "quotas": 0.0
+          "votes": 217,
+          "ticket_votes": 199,
+          "candidates": [],
+          "pct": 0.25,
+          "quotas": 0.015
         }
       ],
-      "ungrouped": []
+      "ungrouped": [
+        {
+          "name": "RAIZADA, Rakesh",
+          "party": "IND",
+          "votes": 27,
+          "pct": 0.03,
+          "quotas": 0.002
+        }
+      ]
     },
     "western-victoria": {
       "name": "Western Victoria",
       "url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Western-Victoria-Region-results",
-      "vec_updated": "Sunday, 29 November 2026",
-      "fetched": "2026-11-29T09:20:24Z",
+      "vec_updated": "Sunday, 29 November 2026 20:25:14",
+      "vec_updated_iso": "2026-11-29T20:25:14+11:00",
+      "fetched": "2026-11-29T09:27:05Z",
       "enrolment": 613399,
       "formal": 144872,
       "informal": 6422,
       "total": 151294,
       "counted_pct": 24.7,
       "positions": 5,
-      "quota": 22851,
-      "quota_source": "vec",
+      "quota": 24146,
+      "quota_source": "computed",
       "elected": [],
+      "declared": false,
+      "vec_stage": "Provisional",
+      "recount": false,
+      "dop_url": null,
       "groups": [
         {
-          "group": "Liberal / The Nationals",
+          "group": "F",
           "name": "Liberal / The Nationals",
-          "party": "LIB",
-          "votes": 40742,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "F",
-              "votes": 40742
-            }
-          ],
-          "pct": 28.12,
-          "quotas": 1.783
+          "party": "LNP",
+          "votes": 41963,
+          "ticket_votes": 40742,
+          "candidates": [],
+          "pct": 28.97,
+          "quotas": 1.738
         },
         {
-          "group": "One Nation Victoria",
+          "group": "K",
           "name": "One Nation Victoria",
           "party": "ONP",
-          "votes": 37019,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "K",
-              "votes": 37019
-            }
-          ],
-          "pct": 25.55,
-          "quotas": 1.62
+          "votes": 38083,
+          "ticket_votes": 37019,
+          "candidates": [],
+          "pct": 26.29,
+          "quotas": 1.577
         },
         {
-          "group": "The Greens",
+          "group": "A",
           "name": "The Greens",
           "party": "GRN",
-          "votes": 22851,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "A",
-              "votes": 22851
-            }
-          ],
-          "pct": 15.77,
-          "quotas": 1.0
+          "votes": 24654,
+          "ticket_votes": 22851,
+          "candidates": [],
+          "pct": 17.02,
+          "quotas": 1.021
         },
         {
-          "group": "Australian Labor Party",
+          "group": "C",
           "name": "Australian Labor Party",
           "party": "ALP",
-          "votes": 21179,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "C",
-              "votes": 21179
-            }
-          ],
-          "pct": 14.62,
-          "quotas": 0.927
+          "votes": 22164,
+          "ticket_votes": 21179,
+          "candidates": [],
+          "pct": 15.3,
+          "quotas": 0.918
         },
         {
-          "group": "Legalise Cannabis Victoria",
+          "group": "D",
           "name": "Legalise Cannabis Victoria",
           "party": "LCV",
-          "votes": 4669,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "D",
-              "votes": 4669
-            }
-          ],
-          "pct": 3.22,
-          "quotas": 0.204
+          "votes": 4896,
+          "ticket_votes": 4669,
+          "candidates": [],
+          "pct": 3.38,
+          "quotas": 0.203
         },
         {
-          "group": "Victorian Socialists",
+          "group": "G",
           "name": "Victorian Socialists",
           "party": "VS",
-          "votes": 2370,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "G",
-              "votes": 2370
-            }
-          ],
-          "pct": 1.64,
-          "quotas": 0.104
+          "votes": 2589,
+          "ticket_votes": 2370,
+          "candidates": [],
+          "pct": 1.79,
+          "quotas": 0.107
         },
         {
-          "group": "Family First",
+          "group": "N",
           "name": "Family First",
           "party": "FF",
-          "votes": 1986,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "N",
-              "votes": 1986
-            }
-          ],
-          "pct": 1.37,
-          "quotas": 0.087
+          "votes": 2374,
+          "ticket_votes": 1986,
+          "candidates": [],
+          "pct": 1.64,
+          "quotas": 0.098
         },
         {
-          "group": "Affordable Housing Now – Sustainable Australia Party",
+          "group": "B",
           "name": "Affordable Housing Now – Sustainable Australia Party",
           "party": "SUS",
-          "votes": 1868,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "B",
-              "votes": 1868
-            }
-          ],
-          "pct": 1.29,
+          "votes": 1972,
+          "ticket_votes": 1868,
+          "candidates": [],
+          "pct": 1.36,
           "quotas": 0.082
         },
         {
-          "group": "Shooters, Fishers and Farmers Party Victoria",
+          "group": "M",
           "name": "Shooters, Fishers and Farmers Party Victoria",
           "party": "SFF",
-          "votes": 1756,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "M",
-              "votes": 1756
-            }
-          ],
-          "pct": 1.21,
-          "quotas": 0.077
+          "votes": 1903,
+          "ticket_votes": 1756,
+          "candidates": [],
+          "pct": 1.31,
+          "quotas": 0.079
         },
         {
-          "group": "Group H",
-          "name": "Group H",
+          "group": "H",
+          "name": null,
+          "party": "IND",
+          "votes": 1224,
+          "ticket_votes": 819,
+          "candidates": [],
+          "pct": 0.84,
+          "quotas": 0.051
+        },
+        {
+          "group": "E",
+          "name": "Australian Democrats",
           "party": "OTH",
-          "votes": 819,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "H",
-              "votes": 819
-            }
-          ],
-          "pct": 0.57,
-          "quotas": 0.036
+          "votes": 785,
+          "ticket_votes": 660,
+          "candidates": [],
+          "pct": 0.54,
+          "quotas": 0.033
         },
         {
-          "group": "Libertarian (formerly Liberal Democrats)",
+          "group": "I",
           "name": "Libertarian (formerly Liberal Democrats)",
           "party": "LBT",
-          "votes": 676,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "I",
-              "votes": 676
-            }
-          ],
-          "pct": 0.47,
+          "votes": 749,
+          "ticket_votes": 676,
+          "candidates": [],
+          "pct": 0.52,
+          "quotas": 0.031
+        },
+        {
+          "group": "L",
+          "name": "Labour DLP",
+          "party": "OTH",
+          "votes": 715,
+          "ticket_votes": 666,
+          "candidates": [],
+          "pct": 0.49,
           "quotas": 0.03
         },
         {
-          "group": "Labour DLP",
-          "name": "Labour DLP",
-          "party": "DLP",
-          "votes": 666,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "L",
-              "votes": 666
-            }
-          ],
-          "pct": 0.46,
-          "quotas": 0.029
-        },
-        {
-          "group": "Australian Democrats",
-          "name": "Australian Democrats",
-          "party": "OTH",
-          "votes": 660,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "E",
-              "votes": 660
-            }
-          ],
-          "pct": 0.46,
-          "quotas": 0.029
-        },
-        {
-          "group": "Socialist Alliance",
+          "group": "J",
           "name": "Socialist Alliance",
           "party": "SAL",
-          "votes": 532,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "J",
-              "votes": 532
-            }
-          ],
-          "pct": 0.37,
-          "quotas": 0.023
+          "votes": 583,
+          "ticket_votes": 532,
+          "candidates": [],
+          "pct": 0.4,
+          "quotas": 0.024
         },
         {
-          "group": "The Republican",
+          "group": "O",
           "name": "The Republican",
           "party": "OTH",
-          "votes": 131,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "O",
-              "votes": 131
-            }
-          ],
-          "pct": 0.09,
+          "votes": 144,
+          "ticket_votes": 131,
+          "candidates": [],
+          "pct": 0.1,
           "quotas": 0.006
-        },
-        {
-          "group": "FISHER, Eve",
-          "name": "FISHER, Eve",
-          "party": "OTH",
-          "votes": 0,
-          "ticket_votes": 0,
-          "candidates": [
-            {
-              "name": "",
-              "votes": 0
-            }
-          ],
-          "pct": 0.0,
-          "quotas": 0.0
         }
       ],
-      "ungrouped": []
+      "ungrouped": [
+        {
+          "name": "FISHER, Eve",
+          "party": "IND",
+          "votes": 74,
+          "pct": 0.05,
+          "quotas": 0.003
+        }
+      ]
     }
   }
 }

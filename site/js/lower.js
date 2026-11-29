@@ -580,6 +580,7 @@
   // The seat's entry in results.json once votes are being counted, else null.
   function liveResult(d) {
     const r = results && results.districts && results.districts[d.id];
+    if (r) r._id = d.id;   // for links (statusLine)
     return r && r.total ? r : null;
   }
 
@@ -588,19 +589,24 @@
       <span class="muted small r26-upd">${escapeHtml(App.updatedLabel(results && results.updated))}</span>`;
   }
 
+  // The seat's status: Declared (the VEC's), else this site's assessment (results.py: Won, Leading, In doubt, Recount).
+  const ASSESS = { won: "Won", leading: "Leading", in_doubt: "In doubt", recount: "Recount" };
   function statusLine(live) {
     const leader = live.leader;
     if (!leader) return '<span class="muted">No votes counted yet.</span>';
     const who = `${partyBadge(leader.party)} ${escapeHtml(leader.name)}`;
-    if (live.called_by === "vec") return `<span class="call call-vec">Declared by the VEC</span> ${who}`;
-    if (live.status === "called") {
-      return `<span class="call call-site">Called by this site</span> ${who}
-        <span class="muted small">(this site's projection, not the VEC's: the ${escapeHtml(leader.basis === "distribution" ? "preference count" : "2CP")} margin of
-        ${live.margin_votes.toLocaleString("en-AU")} is more than the ~${(live.uncounted_estimate || 0).toLocaleString("en-AU")} votes left to count plus a safety buffer)</span>`;
-    }
-    return `<span class="call call-lead">Leading</span> ${who} <span class="muted small">${leader.basis === "first preferences"
-      ? "on first preferences (no two-candidate count yet)"
-      : `by ${(live.margin_votes || 0).toLocaleString("en-AU")} votes on the ${leader.basis === "distribution" ? "preference count" : "2CP count"}, with ~${(live.uncounted_estimate || 0).toLocaleString("en-AU")} still to count`}</span>`;
+    const left = (live.to_count ? live.to_count.total : live.uncounted_estimate) || 0;
+    if (live.called_by === "vec") return `<span class="st st-declared">Declared by the VEC</span> ${who}`;
+    const a = live.assessment || (live.status === "called" ? "won" : "leading");
+    const on = leader.basis === "first preferences" ? "on first preferences (no two-candidate count yet)"
+      : `by ${(live.margin_votes || 0).toLocaleString("en-AU")} votes on the ${leader.basis === "distribution" ? "preference count" : "2CP count"}`;
+    const why = a === "won" ? ", more than every vote that could still change it plus a safety buffer"
+      : a === "recount" ? "; the VEC is recounting the seat"
+      : a === "in_doubt" ? `, with about ${left.toLocaleString("en-AU")} votes still to come: the result could still change`
+      : `, with about ${left.toLocaleString("en-AU")} votes still to come`;
+    return `<span class="st st-${escapeHtml(a)}">${escapeHtml(ASSESS[a] || "Leading")}</span> ${who}
+      <span class="muted small">${on}${why} (this site's assessment, not the VEC's).${a === "in_doubt" || a === "recount"
+        ? ` <a href="doubtful.html#${escapeHtml(live._id || "")}">Doubtful seats</a>` : ""}</span>`;
   }
 
   function intro2026(r) {

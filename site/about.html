@@ -121,17 +121,23 @@
     </section>
 
     <section class="card" id="results" aria-labelledby="results-h">
-      <h2 id="results-h">Election-night results</h2>
-      <p>From 6 pm on Saturday 28 November the tracker reads the <a href="https://www.vec.vic.gov.au/results">Victorian Electoral Commission's results pages</a> every 5 minutes: each district's first preferences, its two-candidate-preferred (2CP) count and the figures for every voting centre, and each region's upper-house first preferences. All the figures are the VEC's; the tracker adds three things of its own, each labelled as such.</p>
+      <h2 id="results-h">Results and the count</h2>
+      <p>From 6 pm on Saturday 28 November the tracker reads the <a href="https://www.vec.vic.gov.au/results/2026-results">Victorian Electoral Commission's results pages</a>: each district's first preferences, its two-candidate-preferred (2CP) count and the figures for every voting centre, and each region's upper-house first preferences. Counting goes on for about two weeks after election night, with postal, absent and provisional votes, rechecks and any recounts, so it reads the district pages every 5 minutes from 8 am to 10 pm and everything, including the region pages and the VEC's media releases about recounts and declarations, every hour. All the figures are the VEC's. Each seat's status is the tracker's own assessment of them, labelled as such, except "Declared", which is the VEC's.</p>
       <dl class="defs">
-        <dt>Called by this site</dt>
-        <dd>A seat is called when the leading candidate's 2CP margin, in votes, is larger than the votes still to be counted plus a safety buffer. The trailing candidate couldn't catch up even if every remaining vote went their way. Votes still to count are estimated as the seat's enrolment times its 2022 turnout, minus the votes counted so far; the buffer is the larger of 250 votes and 1% of enrolment, to allow for rechecks and for the chance that the VEC's indicative 2CP count is between the wrong two candidates. This is the tracker's projection, not the VEC's. A seat the VEC has declared is marked "Declared (VEC)".</dd>
-        <dt>Leading and undecided</dt>
-        <dd>"Leading" means votes are in but the seat isn't called: the leader is the 2CP leader, or the first-preference leader before the 2CP count starts. "Undecided" means no votes have been counted yet.</dd>
+        <dt>Declared</dt>
+        <dd>The VEC has declared the seat.</dd>
+        <dt>Won</dt>
+        <dd>The leading candidate's 2CP margin, in votes, is larger than every vote that could still change it plus a safety buffer: the trailing candidate couldn't catch up even if every remaining vote went their way. Votes that could still change it are the votes still to come (below) plus the formal votes already counted but not yet in the 2CP count. The buffer is the larger of 250 votes and 1% of enrolment, for rechecks and for the chance that the VEC's indicative 2CP count is between the wrong two candidates. This is the tracker's assessment, not the VEC's.</dd>
+        <dt>In doubt</dt>
+        <dd>Not won, and the result could realistically still change: the trailing candidate would need to do no more than 10 points better on the votes still to come than on the 2CP count so far; or there's no 2CP count yet; or a third candidate is within 2 points of the VEC's 2CP pair on first preferences, so the final two may differ. The <a href="doubtful.html">Doubtful seats</a> page lists them, closest first.</dd>
+        <dt>Leading</dt>
+        <dd>Ahead, not won, and not in doubt by those tests. "Recount" means the VEC's page or a media release says the seat is being recounted.</dd>
+        <dt>Votes still to come</dt>
+        <dd>An estimate: the seat's enrolment times its 2022 turnout, minus the votes counted so far, or, if larger, the early and postal votes the VEC reported before election day that aren't counted yet. Where the VEC's figures allow, it is split into postal votes returned but not counted, early votes, and the rest (absent, provisional, late postal and other votes). Postal votes count if they arrive by 6 pm on Friday 4 December. The tracker never predicts how these votes will fall; the Doubtful seats page shows how postal votes counted so far have split, as a fact about the count.</dd>
         <dt>Swing and seats changing hands</dt>
         <dd>The 2CP swing compares the leader's 2CP share with their party's 2022 share in the same seat, and is shown only when the two parties in the count are the same two as in 2022. A seat is "changing hands" when its leader is from a different party from the one that holds it.</dd>
         <dt>Upper-house quotas</dt>
-        <dd>A region elects five members, so a group with one-sixth of the formal vote plus one (a quota) wins a seat on its own. The region pages show each group's quotas filled on first preferences; the rest of the seats are decided by preferences, which the VEC distributes after election night.</dd>
+        <dd>A region elects five members, so a group with one-sixth of the formal vote plus one (a quota) wins a seat on its own. The region pages show each group's quotas filled on first preferences; the rest of the seats are decided by preferences, which the VEC distributes once the count is complete. The tracker then shows the five elected, in order, and links the VEC's distribution of preferences.</dd>
       </dl>
       <p class="muted small">Voting-centre circles on the seat maps use the 2022 locations; centres that are new in 2026 are listed in the table but not mapped.</p>
     </section>

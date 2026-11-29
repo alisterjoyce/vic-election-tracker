@@ -32,7 +32,7 @@ CACHE_DIR = ROOT / ".cache"
 SUB_CACHE = CACHE_DIR / "results_sub.pkl"
 STOP = CACHE_DIR / "results_loop.stop"
 LOG = CACHE_DIR / "results_loop.log"
-FILES = ["site/data/results.json", "site/data/results_lc.json", "site/data/results_2026"]
+FILES = ["site/data/results.json", "site/data/results_lc.json", "site/data/results_history.json", "site/data/results_2026"]
 INTERVAL, SLOW_EVERY, WORKERS = 120, 5, 4
 log = logging.getLogger("results_loop")
 
@@ -44,7 +44,7 @@ def git(*args, check=False):
 def publish() -> str:
     """Commit the results files if the results (not just _fetch.json) changed; rebase onto main and push."""
     git("add", "--", *FILES)
-    if git("diff", "--cached", "--quiet", "--", "site/data/results.json", "site/data/results_lc.json",
+    if git("diff", "--cached", "--quiet", "--", "site/data/results.json", "site/data/results_lc.json", "site/data/results_history.json",
            ":(glob)site/data/results_2026/[!_]*").returncode == 0:
         git("reset", "-q", "--", *FILES)
         return "no results change"
@@ -118,6 +118,9 @@ def main(argv=None) -> int:
             cycle(n, slow=a.slow if a.once else n % SLOW_EVERY == 0)
         except Exception as exc:  # noqa: BLE001 - never let one bad cycle end the night
             log.exception("cycle %d failed: %s", n, exc)
+            # In the log file too: on 28 Nov 2026 the loop stopped after cycle 1 with nothing in the file to say why.
+            with LOG.open("a", encoding="utf-8") as f:
+                f.write(f"{datetime.now().astimezone().strftime('%H:%M:%S')} cycle {n} failed: {type(exc).__name__}: {str(exc)[:300]}\n")
         if a.once:
             return 0
         n += 1
