@@ -19,7 +19,7 @@
   },
   "profile": "2026",
   "counting_starts": "2026-11-28T18:00:00+11:00",
-  "updated": "2026-11-30T01:14:14Z",
+  "updated": "2026-11-30T02:42:21Z",
   "vec_updated": "Sunday, 29 November 2026 22:37:27",
   "call_rule": {
     "buffer_pct_of_enrolment": 1.0,
@@ -35,9 +35,9 @@
       "GRN": 2
     },
     "leading": {
-      "LNP": 57,
+      "LNP": 58,
       "OTH": 1,
-      "ALP": 5,
+      "ALP": 4,
       "GRN": 6,
       "ONP": 4
     },
@@ -46,8 +46,8 @@
     "majority": 45,
     "assessed": {
       "LNP": {
-        "in_doubt": 39,
-        "leading": 18,
+        "in_doubt": 38,
+        "leading": 20,
         "won": 13
       },
       "OTH": {
@@ -59,7 +59,7 @@
         "in_doubt": 5
       },
       "ALP": {
-        "in_doubt": 4,
+        "in_doubt": 3,
         "leading": 1
       },
       "ONP": {
@@ -69,23 +69,23 @@
     "counts": {
       "declared": 0,
       "won": 15,
-      "leading": 20,
-      "in_doubt": 53,
+      "leading": 22,
+      "in_doubt": 51,
       "recount": 0,
-      "changed_hands": 52
+      "changed_hands": 53
     }
   },
   "districts": {
     "albert-park": {
       "name": "Albert Park",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Albert-Park-District-results",
-      "vec_updated": "Monday, 30 November 2026 12:00:01",
-      "fetched": "2026-11-30T01:13:55Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:01",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 51117,
-      "formal": 34443,
-      "informal": 1441,
-      "total": 35884,
-      "counted_pct": 70.2,
+      "formal": 33856,
+      "informal": 1430,
+      "total": 35286,
+      "counted_pct": 69.0,
       "centres_counted": 18,
       "centres_total": 18,
       "declared": false,
@@ -96,68 +96,85 @@
           "name": "COOK, Andrew",
           "party": "LIB",
           "party_name": "Liberal",
-          "votes": 13229,
-          "pct": 38.41
+          "votes": 13274,
+          "pct": 39.21
         },
         {
           "id": "c2",
           "name": "SEMMENS, Sonya",
           "party": "GRN",
           "party_name": "The Greens",
-          "votes": 7740,
-          "pct": 22.47
+          "votes": 7451,
+          "pct": 22.01
         },
         {
           "id": "c4",
           "name": "TAYLOR, Nina",
           "party": "ALP",
           "party_name": "Australian Labor Party",
-          "votes": 6109,
-          "pct": 17.74
+          "votes": 5924,
+          "pct": 17.5
         },
         {
           "id": "c6",
           "name": "LINDRUM, Tam",
           "party": "ONP",
           "party_name": "One Nation Victoria",
-          "votes": 3326,
-          "pct": 9.66
+          "votes": 3315,
+          "pct": 9.79
         },
         {
           "id": "c1",
           "name": "DRAGWIDGE, Georgie",
           "party": "IND",
           "party_name": null,
-          "votes": 1972,
-          "pct": 5.73
+          "votes": 1949,
+          "pct": 5.76
         },
         {
           "id": "c7",
           "name": "BOLGER, Colleen",
           "party": "VS",
           "party_name": "Victorian Socialists",
-          "votes": 1390,
-          "pct": 4.04
+          "votes": 1275,
+          "pct": 3.77
         },
         {
           "id": "c5",
           "name": "KING, Adrian William",
           "party": "IND",
           "party_name": null,
-          "votes": 677,
+          "votes": 668,
           "pct": 1.97
         }
       ],
-      "tcp": null,
-      "tcp_basis": null,
+      "tcp": [
+        {
+          "id": "c3",
+          "name": "COOK, Andrew",
+          "party": "LIB",
+          "party_name": "Liberal",
+          "votes": 404,
+          "pct": 51.93
+        },
+        {
+          "id": "c2",
+          "name": "SEMMENS, Sonya",
+          "party": "GRN",
+          "party_name": "The Greens",
+          "votes": 374,
+          "pct": 48.07
+        }
+      ],
+      "tcp_basis": "2cp",
       "leader": {
         "id": "c3",
         "name": "COOK, Andrew",
         "party": "LIB",
-        "basis": "first preferences"
+        "basis": "2cp"
       },
-      "margin_votes": null,
-      "uncounted_estimate": 6543,
+      "margin_votes": 30,
+      "uncounted_estimate": 7141,
       "status": "leading",
       "called_by": null,
       "holder": "ALP",
@@ -176,26 +193,26 @@
       "recount": false,
       "dop_url": null,
       "assessment": "in_doubt",
-      "doubt_reason": "first_preferences",
-      "trail_needs_pct": null,
-      "tcp_counted": null,
-      "tcp_pending": null,
+      "doubt_reason": "close",
+      "trail_needs_pct": 50.0,
+      "tcp_counted": 778,
+      "tcp_pending": 33078,
       "tcp_types": null,
       "to_count": {
-        "total": 6543,
+        "total": 7141,
         "postal": 328,
         "early": 4458,
-        "other": 1757,
+        "other": 2355,
         "postal_not_returned": 5627
       },
-      "changed_at": "2026-11-30T01:13:55Z",
+      "changed_at": "2026-11-30T02:42:21Z",
       "booths_read_at": "2026-11-30T01:13:55Z"
     },
     "ashwood": {
       "name": "Ashwood",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ashwood-District-results",
-      "vec_updated": "Monday, 30 November 2026 12:00:01",
-      "fetched": "2026-11-30T01:13:55Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:01",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 53131,
       "formal": 36621,
       "informal": 1324,
@@ -476,11 +493,11 @@
     "bayswater": {
       "name": "Bayswater",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Bayswater-District-results",
-      "vec_updated": "Sunday, 29 November 2026 20:25:02",
-      "fetched": "2026-11-29T09:26:48Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:01",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 51511,
-      "formal": 36905,
-      "informal": 2190,
+      "formal": 36929,
+      "informal": 2166,
       "total": 39095,
       "counted_pct": 75.9,
       "centres_counted": 18,
@@ -493,15 +510,15 @@
           "name": "KITCHEN, David",
           "party": "LIB",
           "party_name": "Liberal",
-          "votes": 14130,
-          "pct": 38.29
+          "votes": 14135,
+          "pct": 38.28
         },
         {
           "id": "c1",
           "name": "BLEAKNEY, Kayte",
           "party": "ONP",
           "party_name": "One Nation Victoria",
-          "votes": 7387,
+          "votes": 7394,
           "pct": 20.02
         },
         {
@@ -509,15 +526,15 @@
           "name": "BUXTON, Julie",
           "party": "ALP",
           "party_name": "Australian Labor Party",
-          "votes": 7005,
-          "pct": 18.98
+          "votes": 7011,
+          "pct": 18.99
         },
         {
           "id": "c2",
           "name": "KENNEDY, Jess",
           "party": "GRN",
           "party_name": "The Greens",
-          "votes": 5335,
+          "votes": 5340,
           "pct": 14.46
         },
         {
@@ -541,8 +558,8 @@
           "name": "CLARKE, Mathew",
           "party": "IND",
           "party_name": null,
-          "votes": 522,
-          "pct": 1.41
+          "votes": 523,
+          "pct": 1.42
         },
         {
           "id": "c6",
@@ -559,16 +576,16 @@
           "name": "KITCHEN, David",
           "party": "LIB",
           "party_name": "Liberal",
-          "votes": 23099,
-          "pct": 62.69
+          "votes": 23085,
+          "pct": 62.61
         },
         {
           "id": "c3",
           "name": "BUXTON, Julie",
           "party": "ALP",
           "party_name": "Australian Labor Party",
-          "votes": 13750,
-          "pct": 37.31
+          "votes": 13788,
+          "pct": 37.39
         }
       ],
       "tcp_basis": "2cp",
@@ -578,13 +595,13 @@
         "party": "LIB",
         "basis": "2cp"
       },
-      "margin_votes": 9349,
+      "margin_votes": 9297,
       "uncounted_estimate": 7660,
       "status": "called",
       "called_by": "site",
       "holder": "ALP",
       "changes_hands": true,
-      "swing_2cp": 16.9,
+      "swing_2cp": 16.8,
       "declaration_votes": {
         "early_cast": 24843,
         "postal_returned": 4204,
@@ -600,7 +617,7 @@
       "assessment": "won",
       "doubt_reason": null,
       "trail_needs_pct": null,
-      "tcp_counted": 36849,
+      "tcp_counted": 36873,
       "tcp_pending": 56,
       "tcp_types": {
         "Ordinary": [
@@ -623,18 +640,18 @@
         "other": 2149,
         "postal_not_returned": 4600
       },
-      "changed_at": "2026-11-29T09:26:48Z",
+      "changed_at": "2026-11-30T02:42:21Z",
       "booths_read_at": "2026-11-29T09:26:48Z"
     },
     "bellarine": {
       "name": "Bellarine",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Bellarine-District-results",
-      "vec_updated": "Sunday, 29 November 2026 20:25:02",
-      "fetched": "2026-11-29T09:26:48Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:01",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 59824,
       "formal": 44860,
-      "informal": 2198,
-      "total": 47058,
+      "informal": 2199,
+      "total": 47059,
       "counted_pct": 78.7,
       "centres_counted": 15,
       "centres_total": 15,
@@ -646,16 +663,16 @@
           "name": "WHITEHEAD, Callum",
           "party": "LIB",
           "party_name": "Liberal",
-          "votes": 16403,
-          "pct": 36.56
+          "votes": 16407,
+          "pct": 36.57
         },
         {
           "id": "c2",
           "name": "MARCHANT, Alison",
           "party": "ALP",
           "party_name": "Australian Labor Party",
-          "votes": 10208,
-          "pct": 22.76
+          "votes": 10206,
+          "pct": 22.75
         },
         {
           "id": "c3",
@@ -670,8 +687,8 @@
           "name": "POPE, Mitch",
           "party": "GRN",
           "party_name": "The Greens",
-          "votes": 7593,
-          "pct": 16.93
+          "votes": 7592,
+          "pct": 16.92
         },
         {
           "id": "c5",
@@ -686,7 +703,7 @@
           "name": "MANUELL, Guy",
           "party": "FF",
           "party_name": "Family First",
-          "votes": 601,
+          "votes": 600,
           "pct": 1.34
         },
         {
@@ -732,7 +749,7 @@
         "basis": "2cp"
       },
       "margin_votes": 2356,
-      "uncounted_estimate": 6496,
+      "uncounted_estimate": 6495,
       "status": "leading",
       "called_by": null,
       "holder": "ALP",
@@ -770,23 +787,23 @@
         ]
       },
       "to_count": {
-        "total": 6496,
+        "total": 6495,
         "postal": 352,
         "early": 4374,
-        "other": 1770,
+        "other": 1769,
         "postal_not_returned": 6495
       },
-      "changed_at": "2026-11-29T09:26:48Z",
+      "changed_at": "2026-11-30T02:42:21Z",
       "booths_read_at": "2026-11-29T09:26:48Z"
     },
     "benambra": {
       "name": "Benambra",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Benambra-District-results",
-      "vec_updated": "Sunday, 29 November 2026 20:25:02",
-      "fetched": "2026-11-29T09:26:48Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:01",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 51973,
-      "formal": 38405,
-      "informal": 2313,
+      "formal": 38398,
+      "informal": 2320,
       "total": 40718,
       "counted_pct": 78.3,
       "centres_counted": 24,
@@ -799,7 +816,7 @@
           "name": "McKEEMAN, Lachie",
           "party": "IND",
           "party_name": null,
-          "votes": 12382,
+          "votes": 12378,
           "pct": 32.24
         },
         {
@@ -807,7 +824,7 @@
           "name": "MARTIN, Steve",
           "party": "LIB",
           "party_name": "Liberal",
-          "votes": 10762,
+          "votes": 10761,
           "pct": 28.02
         },
         {
@@ -815,7 +832,7 @@
           "name": "SHEPPARD, Kellie",
           "party": "ONP",
           "party_name": "One Nation Victoria",
-          "votes": 10294,
+          "votes": 10292,
           "pct": 26.8
         },
         {
@@ -823,16 +840,16 @@
           "name": "PARTON, Graham",
           "party": "GRN",
           "party_name": "The Greens",
-          "votes": 1583,
-          "pct": 4.12
+          "votes": 1584,
+          "pct": 4.13
         },
         {
           "id": "c3",
           "name": "YOUNG, Oliver",
           "party": "ALP",
           "party_name": "Australian Labor Party",
-          "votes": 1478,
-          "pct": 3.85
+          "votes": 1476,
+          "pct": 3.84
         },
         {
           "id": "c1",
@@ -847,7 +864,7 @@
           "name": "PEPPER, Evette",
           "party": "FF",
           "party_name": "Family First",
-          "votes": 499,
+          "votes": 500,
           "pct": 1.3
         },
         {
@@ -915,7 +932,7 @@
       "doubt_reason": "close",
       "trail_needs_pct": 51.6,
       "tcp_counted": 38396,
-      "tcp_pending": 9,
+      "tcp_pending": 2,
       "tcp_types": {
         "Ordinary": [
           7012,
@@ -937,19 +954,19 @@
         "other": 1375,
         "postal_not_returned": 5590
       },
-      "changed_at": "2026-11-29T09:26:48Z",
+      "changed_at": "2026-11-30T02:42:21Z",
       "booths_read_at": "2026-11-29T09:26:48Z"
     },
     "bendigo-east": {
       "name": "Bendigo East",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Bendigo-East-District-results",
-      "vec_updated": "Monday, 30 November 2026 12:00:01",
-      "fetched": "2026-11-30T01:13:55Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:01",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 56152,
-      "formal": 44041,
-      "informal": 2535,
-      "total": 46576,
-      "counted_pct": 82.9,
+      "formal": 44259,
+      "informal": 2557,
+      "total": 46816,
+      "counted_pct": 83.4,
       "centres_counted": 28,
       "centres_total": 28,
       "declared": false,
@@ -960,23 +977,23 @@
           "name": "LETHLEAN, Andrew",
           "party": "NAT",
           "party_name": "The Nationals",
-          "votes": 17257,
-          "pct": 39.18
+          "votes": 17322,
+          "pct": 39.14
         },
         {
           "id": "c4",
           "name": "HAWKEN, Cheryl",
           "party": "ONP",
           "party_name": "One Nation Victoria",
-          "votes": 9648,
-          "pct": 21.91
+          "votes": 9718,
+          "pct": 21.96
         },
         {
           "id": "c8",
           "name": "RICKWOOD, Tim",
           "party": "ALP",
           "party_name": "Australian Labor Party",
-          "votes": 7473,
+          "votes": 7510,
           "pct": 16.97
         },
         {
@@ -984,7 +1001,7 @@
           "name": "TOLHURST, Michael",
           "party": "GRN",
           "party_name": "The Greens",
-          "votes": 5190,
+          "votes": 5212,
           "pct": 11.78
         },
         {
@@ -992,7 +1009,7 @@
           "name": "JOHN, Des",
           "party": "FF",
           "party_name": "Family First",
-          "votes": 1241,
+          "votes": 1249,
           "pct": 2.82
         },
         {
@@ -1000,15 +1017,15 @@
           "name": "DUNN, Bonnie",
           "party": "AJP",
           "party_name": "Animal Justice Party",
-          "votes": 1164,
-          "pct": 2.64
+          "votes": 1172,
+          "pct": 2.65
         },
         {
           "id": "c3",
           "name": "NORSEN, Denali",
           "party": "VS",
           "party_name": "Victorian Socialists",
-          "votes": 1068,
+          "votes": 1074,
           "pct": 2.43
         },
         {
@@ -1016,7 +1033,7 @@
           "name": "WRIGHT, Liz",
           "party": "IND",
           "party_name": null,
-          "votes": 790,
+          "votes": 792,
           "pct": 1.79
         },
         {
@@ -1025,7 +1042,7 @@
           "party": "IND",
           "party_name": null,
           "votes": 210,
-          "pct": 0.48
+          "pct": 0.47
         }
       ],
       "tcp": [
@@ -1034,7 +1051,7 @@
           "name": "LETHLEAN, Andrew",
           "party": "NAT",
           "party_name": "The Nationals",
-          "votes": 25324,
+          "votes": 25468,
           "pct": 66.98
         },
         {
@@ -1042,7 +1059,7 @@
           "name": "RICKWOOD, Tim",
           "party": "ALP",
           "party_name": "Australian Labor Party",
-          "votes": 12483,
+          "votes": 12557,
           "pct": 33.02
         }
       ],
@@ -1053,7 +1070,7 @@
         "party": "NAT",
         "basis": "2cp"
       },
-      "margin_votes": 12841,
+      "margin_votes": 12911,
       "uncounted_estimate": 3952,
       "status": "called",
       "called_by": "site",
@@ -1075,7 +1092,7 @@
       "assessment": "won",
       "doubt_reason": null,
       "trail_needs_pct": null,
-      "tcp_counted": 37807,
+      "tcp_counted": 38025,
       "tcp_pending": 6234,
       "tcp_types": {
         "Ordinary": [
@@ -1098,18 +1115,18 @@
         "other": 0,
         "postal_not_returned": 2822
       },
-      "changed_at": "2026-11-30T01:13:55Z",
+      "changed_at": "2026-11-30T02:42:21Z",
       "booths_read_at": "2026-11-30T01:13:55Z"
     },
     "bendigo-west": {
       "name": "Bendigo West",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Bendigo-West-District-results",
-      "vec_updated": "Monday, 30 November 2026 12:00:01",
-      "fetched": "2026-11-30T01:13:55Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:01",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 49735,
-      "formal": 39098,
-      "informal": 1959,
-      "total": 41057,
+      "formal": 39094,
+      "informal": 1966,
+      "total": 41060,
       "counted_pct": 82.6,
       "centres_counted": 22,
       "centres_total": 22,
@@ -1121,24 +1138,24 @@
           "name": "HUTCHINGS, David",
           "party": "NAT",
           "party_name": "The Nationals",
-          "votes": 11064,
-          "pct": 28.3
+          "votes": 11058,
+          "pct": 28.29
         },
         {
           "id": "c7",
           "name": "MORGAN, Ellen",
           "party": "ONP",
           "party_name": "One Nation Victoria",
-          "votes": 9139,
-          "pct": 23.37
+          "votes": 9140,
+          "pct": 23.38
         },
         {
           "id": "c4",
           "name": "BALDWIN, Brenton",
           "party": "ALP",
           "party_name": "Australian Labor Party",
-          "votes": 7709,
-          "pct": 19.72
+          "votes": 7712,
+          "pct": 19.73
         },
         {
           "id": "c5",
@@ -1153,8 +1170,8 @@
           "name": "SHALEVSKI, Tayne",
           "party": "VS",
           "party_name": "Victorian Socialists",
-          "votes": 1966,
-          "pct": 5.03
+          "votes": 1964,
+          "pct": 5.02
         },
         {
           "id": "c3",
@@ -1179,16 +1196,16 @@
           "name": "HUTCHINGS, David",
           "party": "NAT",
           "party_name": "The Nationals",
-          "votes": 17515,
-          "pct": 54.36
+          "votes": 17624,
+          "pct": 54.71
         },
         {
           "id": "c4",
           "name": "BALDWIN, Brenton",
           "party": "ALP",
           "party_name": "Australian Labor Party",
-          "votes": 14705,
-          "pct": 45.64
+          "votes": 14592,
+          "pct": 45.29
         }
       ],
       "tcp_basis": "2cp",
@@ -1198,8 +1215,8 @@
         "party": "NAT",
         "basis": "2cp"
       },
-      "margin_votes": 2810,
-      "uncounted_estimate": 3305,
+      "margin_votes": 3032,
+      "uncounted_estimate": 3302,
       "status": "leading",
       "called_by": null,
       "holder": "ALP",
@@ -1219,8 +1236,8 @@
       "dop_url": null,
       "assessment": "in_doubt",
       "doubt_reason": "final_two",
-      "trail_needs_pct": 63.8,
-      "tcp_counted": 32220,
+      "trail_needs_pct": 64.9,
+      "tcp_counted": 32216,
       "tcp_pending": 6878,
       "tcp_types": {
         "Ordinary": [
@@ -1237,13 +1254,13 @@
         ]
       },
       "to_count": {
-        "total": 3305,
+        "total": 3302,
         "postal": 281,
         "early": 2211,
-        "other": 813,
+        "other": 810,
         "postal_not_returned": 2750
       },
-      "changed_at": "2026-11-30T01:13:55Z",
+      "changed_at": "2026-11-30T02:42:21Z",
       "booths_read_at": "2026-11-30T01:13:55Z"
     },
     "bentleigh": {
@@ -1386,12 +1403,12 @@
     "berwick": {
       "name": "Berwick",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Berwick-District-results",
-      "vec_updated": "Monday, 30 November 2026 12:00:01",
-      "fetched": "2026-11-30T01:13:55Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:01",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 67010,
-      "formal": 44738,
-      "informal": 2416,
-      "total": 47154,
+      "formal": 44733,
+      "informal": 2422,
+      "total": 47155,
       "counted_pct": 70.4,
       "centres_counted": 19,
       "centres_total": 19,
@@ -1403,24 +1420,24 @@
           "name": "BATTIN, Brad",
           "party": "LIB",
           "party_name": "Liberal",
-          "votes": 21845,
-          "pct": 48.83
+          "votes": 21828,
+          "pct": 48.8
         },
         {
           "id": "c4",
           "name": "PIASTRINO, Michael",
           "party": "ONP",
           "party_name": "One Nation Victoria",
-          "votes": 8355,
-          "pct": 18.68
+          "votes": 8359,
+          "pct": 18.69
         },
         {
           "id": "c1",
           "name": "KHAN, Rana",
           "party": "ALP",
           "party_name": "Australian Labor Party",
-          "votes": 6633,
-          "pct": 14.83
+          "votes": 6643,
+          "pct": 14.85
         },
         {
           "id": "c2",
@@ -1451,8 +1468,8 @@
           "name": "KING, Ethelyn",
           "party": "LBT",
           "party_name": "Libertarian (formerly Liberal Democrats)",
-          "votes": 347,
-          "pct": 0.78
+          "votes": 345,
+          "pct": 0.77
         },
         {
           "id": "c7",
@@ -1477,16 +1494,16 @@
           "name": "BATTIN, Brad",
           "party": "LIB",
           "party_name": "Liberal",
-          "votes": 32176,
-          "pct": 71.96
+          "votes": 32336,
+          "pct": 72.34
         },
         {
           "id": "c1",
           "name": "KHAN, Rana",
           "party": "ALP",
           "party_name": "Australian Labor Party",
-          "votes": 12538,
-          "pct": 28.04
+          "votes": 12362,
+          "pct": 27.66
         }
       ],
       "tcp_basis": "2cp",
@@ -1496,13 +1513,13 @@
         "party": "LIB",
         "basis": "2cp"
       },
-      "margin_votes": 19638,
-      "uncounted_estimate": 12392,
+      "margin_votes": 19974,
+      "uncounted_estimate": 12391,
       "status": "called",
       "called_by": "site",
       "holder": "LIB",
       "changes_hands": false,
-      "swing_2cp": 17.2,
+      "swing_2cp": 17.6,
       "declaration_votes": {
         "early_cast": 31566,
         "postal_returned": 6006,
@@ -1518,8 +1535,8 @@
       "assessment": "won",
       "doubt_reason": null,
       "trail_needs_pct": null,
-      "tcp_counted": 44714,
-      "tcp_pending": 24,
+      "tcp_counted": 44698,
+      "tcp_pending": 35,
       "tcp_types": {
         "Ordinary": [
           10576,
@@ -1535,20 +1552,20 @@
         ]
       },
       "to_count": {
-        "total": 12392,
+        "total": 12391,
         "postal": 542,
         "early": 7863,
-        "other": 3987,
+        "other": 3986,
         "postal_not_returned": 8042
       },
-      "changed_at": "2026-11-30T01:13:55Z",
+      "changed_at": "2026-11-30T02:42:21Z",
       "booths_read_at": "2026-11-30T01:13:55Z"
     },
     "box-hill": {
       "name": "Box Hill",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Box-Hill-District-results",
-      "vec_updated": "Monday, 30 November 2026 12:00:01",
-      "fetched": "2026-11-30T01:13:55Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:02",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 52758,
       "formal": 38938,
       "informal": 1382,
@@ -1630,16 +1647,16 @@
           "name": "HOUGUET, Sally",
           "party": "LIB",
           "party_name": "Liberal",
-          "votes": 17629,
-          "pct": 61.18
+          "votes": 18061,
+          "pct": 60.98
         },
         {
           "id": "c6",
           "name": "HAMER, Paul",
           "party": "ALP",
           "party_name": "Australian Labor Party",
-          "votes": 11188,
-          "pct": 38.82
+          "votes": 11555,
+          "pct": 39.02
         }
       ],
       "tcp_basis": "2cp",
@@ -1649,13 +1666,13 @@
         "party": "LIB",
         "basis": "2cp"
       },
-      "margin_votes": 6441,
+      "margin_votes": 6506,
       "uncounted_estimate": 7434,
       "status": "leading",
       "called_by": null,
       "holder": "ALP",
       "changes_hands": true,
-      "swing_2cp": 18.4,
+      "swing_2cp": 18.2,
       "declaration_votes": {
         "early_cast": 24788,
         "postal_returned": 6073,
@@ -1670,9 +1687,9 @@
       "dop_url": null,
       "assessment": "leading",
       "doubt_reason": null,
-      "trail_needs_pct": 68.3,
-      "tcp_counted": 28817,
-      "tcp_pending": 10121,
+      "trail_needs_pct": 69.4,
+      "tcp_counted": 29616,
+      "tcp_pending": 9322,
       "tcp_types": {
         "Ordinary": [
           5371,
@@ -1694,18 +1711,18 @@
         "other": 2547,
         "postal_not_returned": 5129
       },
-      "changed_at": "2026-11-30T01:13:55Z",
+      "changed_at": "2026-11-30T02:42:21Z",
       "booths_read_at": "2026-11-30T01:13:55Z"
     },
     "brighton": {
       "name": "Brighton",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Brighton-District-results",
-      "vec_updated": "Monday, 30 November 2026 12:00:01",
-      "fetched": "2026-11-30T01:13:55Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:02",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 50950,
-      "formal": 35291,
-      "informal": 1333,
-      "total": 36624,
+      "formal": 35281,
+      "informal": 1331,
+      "total": 36612,
       "counted_pct": 71.9,
       "centres_counted": 15,
       "centres_total": 15,
@@ -1717,23 +1734,23 @@
           "name": "NEWBURY, James",
           "party": "LIB",
           "party_name": "Liberal",
-          "votes": 20554,
-          "pct": 58.24
+          "votes": 20551,
+          "pct": 58.25
         },
         {
           "id": "c8",
           "name": "BAIN, Ebony",
           "party": "GRN",
           "party_name": "The Greens",
-          "votes": 6211,
-          "pct": 17.6
+          "votes": 6207,
+          "pct": 17.59
         },
         {
           "id": "c4",
           "name": "MULLAHY, Bridget",
           "party": "ALP",
           "party_name": "Australian Labor Party",
-          "votes": 4315,
+          "votes": 4316,
           "pct": 12.23
         },
         {
@@ -1741,8 +1758,8 @@
           "name": "FAGAN, Alexander",
           "party": "ONP",
           "party_name": "One Nation Victoria",
-          "votes": 2781,
-          "pct": 7.88
+          "votes": 2777,
+          "pct": 7.87
         },
         {
           "id": "c5",
@@ -1777,16 +1794,33 @@
           "pct": 0.5
         }
       ],
-      "tcp": null,
-      "tcp_basis": null,
+      "tcp": [
+        {
+          "id": "c6",
+          "name": "NEWBURY, James",
+          "party": "LIB",
+          "party_name": "Liberal",
+          "votes": 1120,
+          "pct": 69.22
+        },
+        {
+          "id": "c8",
+          "name": "BAIN, Ebony",
+          "party": "GRN",
+          "party_name": "The Greens",
+          "votes": 498,
+          "pct": 30.78
+        }
+      ],
+      "tcp_basis": "2cp",
       "leader": {
         "id": "c6",
         "name": "NEWBURY, James",
         "party": "LIB",
-        "basis": "first preferences"
+        "basis": "2cp"
       },
-      "margin_votes": null,
-      "uncounted_estimate": 8746,
+      "margin_votes": 622,
+      "uncounted_estimate": 8758,
       "status": "leading",
       "called_by": null,
       "holder": "LIB",
@@ -1804,27 +1838,27 @@
       "vec_stage": "Provisional",
       "recount": false,
       "dop_url": null,
-      "assessment": "in_doubt",
-      "doubt_reason": "first_preferences",
-      "trail_needs_pct": null,
-      "tcp_counted": null,
-      "tcp_pending": null,
+      "assessment": "leading",
+      "doubt_reason": null,
+      "trail_needs_pct": 50.7,
+      "tcp_counted": 1618,
+      "tcp_pending": 33663,
       "tcp_types": null,
       "to_count": {
-        "total": 8746,
+        "total": 8758,
         "postal": 2711,
         "early": 4097,
-        "other": 1938,
+        "other": 1950,
         "postal_not_returned": 4970
       },
-      "changed_at": "2026-11-30T01:13:55Z",
+      "changed_at": "2026-11-30T02:42:21Z",
       "booths_read_at": "2026-11-30T01:13:55Z"
     },
     "broadmeadows": {
       "name": "Broadmeadows",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Broadmeadows-District-results",
-      "vec_updated": "Monday, 30 November 2026 12:00:01",
-      "fetched": "2026-11-30T01:13:55Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:02",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 51575,
       "formal": 30160,
       "informal": 3147,
@@ -1856,7 +1890,7 @@
           "name": "KEIRS, Ethan",
           "party": "ONP",
           "party_name": "One Nation Victoria",
-          "votes": 5294,
+          "votes": 5293,
           "pct": 17.55
         },
         {
@@ -1864,8 +1898,8 @@
           "name": "NASIM, Maryam",
           "party": "GRN",
           "party_name": "The Greens",
-          "votes": 5098,
-          "pct": 16.9
+          "votes": 5099,
+          "pct": 16.91
         },
         {
           "id": "c1",
@@ -1922,7 +1956,7 @@
           "name": "MATTHEWS-WARD, Kathleen",
           "party": "OTH",
           "party_name": "WARD, Kathleen",
-          "votes": 17009,
+          "votes": 17004,
           "pct": 56.48
         },
         {
@@ -1941,7 +1975,7 @@
         "party": "OTH",
         "basis": "2cp"
       },
-      "margin_votes": 3905,
+      "margin_votes": 3900,
       "uncounted_estimate": 8203,
       "status": "leading",
       "called_by": null,
@@ -1962,9 +1996,9 @@
       "dop_url": null,
       "assessment": "in_doubt",
       "doubt_reason": "final_two",
-      "trail_needs_pct": 73.7,
-      "tcp_counted": 30113,
-      "tcp_pending": 47,
+      "trail_needs_pct": 73.6,
+      "tcp_counted": 30108,
+      "tcp_pending": 52,
       "tcp_types": {
         "Ordinary": [
           6641,
@@ -1986,18 +2020,18 @@
         "other": 1726,
         "postal_not_returned": 5677
       },
-      "changed_at": "2026-11-30T01:13:55Z",
+      "changed_at": "2026-11-30T02:42:21Z",
       "booths_read_at": "2026-11-30T01:13:55Z"
     },
     "brunswick": {
       "name": "Brunswick",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Brunswick-District-results",
-      "vec_updated": "Monday, 30 November 2026 12:00:01",
-      "fetched": "2026-11-30T01:13:55Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:02",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 56194,
-      "formal": 37559,
-      "informal": 1720,
-      "total": 39279,
+      "formal": 37551,
+      "informal": 1731,
+      "total": 39282,
       "counted_pct": 69.9,
       "centres_counted": 20,
       "centres_total": 20,
@@ -2009,32 +2043,32 @@
           "name": "PULFORD, Adam",
           "party": "GRN",
           "party_name": "The Greens",
-          "votes": 16643,
-          "pct": 44.31
+          "votes": 16642,
+          "pct": 44.32
         },
         {
           "id": "c1",
           "name": "FARMER, Naomi",
           "party": "VS",
           "party_name": "Victorian Socialists",
-          "votes": 6909,
-          "pct": 18.4
+          "votes": 6907,
+          "pct": 18.39
         },
         {
           "id": "c6",
           "name": "STEGER, Gabe",
           "party": "ALP",
           "party_name": "Australian Labor Party",
-          "votes": 6044,
-          "pct": 16.09
+          "votes": 6045,
+          "pct": 16.1
         },
         {
           "id": "c2",
           "name": "MARGELIS, John",
           "party": "LIB",
           "party_name": "Liberal",
-          "votes": 4759,
-          "pct": 12.67
+          "votes": 4752,
+          "pct": 12.65
         },
         {
           "id": "c4",
@@ -2049,7 +2083,7 @@
           "name": "ROSE, India",
           "party": "AJP",
           "party_name": "Animal Justice Party",
-          "votes": 637,
+          "votes": 638,
           "pct": 1.7
         },
         {
@@ -2075,16 +2109,16 @@
           "name": "PULFORD, Adam",
           "party": "GRN",
           "party_name": "The Greens",
-          "votes": 27709,
-          "pct": 73.83
+          "votes": 27693,
+          "pct": 73.79
         },
         {
           "id": "c6",
           "name": "STEGER, Gabe",
           "party": "ALP",
           "party_name": "Australian Labor Party",
-          "votes": 9824,
-          "pct": 26.17
+          "votes": 9835,
+          "pct": 26.21
         }
       ],
       "tcp_basis": "2cp",
@@ -2094,13 +2128,13 @@
         "party": "GRN",
         "basis": "2cp"
       },
-      "margin_votes": 17885,
-      "uncounted_estimate": 9398,
+      "margin_votes": 17858,
+      "uncounted_estimate": 9395,
       "status": "called",
       "called_by": "site",
       "holder": "GRN",
       "changes_hands": false,
-      "swing_2cp": 10.4,
+      "swing_2cp": 10.3,
       "declaration_votes": {
         "early_cast": 26819,
         "postal_returned": 3041,
@@ -2116,8 +2150,8 @@
       "assessment": "won",
       "doubt_reason": null,
       "trail_needs_pct": null,
-      "tcp_counted": 37533,
-      "tcp_pending": 26,
+      "tcp_counted": 37528,
+      "tcp_pending": 23,
       "tcp_types": {
         "Ordinary": [
           11436,
@@ -2133,23 +2167,23 @@
         ]
       },
       "to_count": {
-        "total": 9398,
+        "total": 9395,
         "postal": 257,
         "early": 7033,
-        "other": 2108,
+        "other": 2105,
         "postal_not_returned": 4544
       },
-      "changed_at": "2026-11-30T01:13:55Z",
+      "changed_at": "2026-11-30T02:42:21Z",
       "booths_read_at": "2026-11-30T01:13:55Z"
     },
     "bulleen": {
       "name": "Bulleen",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Bulleen-District-results",
-      "vec_updated": "Sunday, 29 November 2026 20:25:02",
-      "fetched": "2026-11-29T09:26:49Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:02",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 51233,
-      "formal": 35871,
-      "informal": 2053,
+      "formal": 35867,
+      "informal": 2057,
       "total": 37924,
       "counted_pct": 74.0,
       "centres_counted": 19,
@@ -2162,7 +2196,7 @@
           "name": "GUY, Matthew",
           "party": "LIB",
           "party_name": "Liberal",
-          "votes": 19633,
+          "votes": 19630,
           "pct": 54.73
         },
         {
@@ -2179,14 +2213,14 @@
           "party": "ONP",
           "party_name": "One Nation Victoria",
           "votes": 4507,
-          "pct": 12.56
+          "pct": 12.57
         },
         {
           "id": "c2",
           "name": "LIGHTBODY, Tomas",
           "party": "GRN",
           "party_name": "The Greens",
-          "votes": 4207,
+          "votes": 4206,
           "pct": 11.73
         },
         {
@@ -2229,15 +2263,15 @@
           "party": "LIB",
           "party_name": "Liberal",
           "votes": 24552,
-          "pct": 68.47
+          "pct": 68.48
         },
         {
           "id": "c7",
           "name": "DALE, Tim",
           "party": "ALP",
           "party_name": "Australian Labor Party",
-          "votes": 11305,
-          "pct": 31.53
+          "votes": 11301,
+          "pct": 31.52
         }
       ],
       "tcp_basis": "2cp",
@@ -2247,7 +2281,7 @@
         "party": "LIB",
         "basis": "2cp"
       },
-      "margin_votes": 13247,
+      "margin_votes": 13251,
       "uncounted_estimate": 8024,
       "status": "called",
       "called_by": "site",
@@ -2269,7 +2303,7 @@
       "assessment": "won",
       "doubt_reason": null,
       "trail_needs_pct": null,
-      "tcp_counted": 35857,
+      "tcp_counted": 35853,
       "tcp_pending": 14,
       "tcp_types": {
         "Ordinary": [
@@ -2292,7 +2326,7 @@
         "other": 2080,
         "postal_not_returned": 5532
       },
-      "changed_at": "2026-11-29T09:26:49Z",
+      "changed_at": "2026-11-30T02:42:21Z",
       "booths_read_at": "2026-11-29T09:26:49Z"
     },
     "bundoora": {
@@ -2451,8 +2485,8 @@
     "carrum": {
       "name": "Carrum",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Carrum-District-results",
-      "vec_updated": "Monday, 30 November 2026 12:00:03",
-      "fetched": "2026-11-30T01:13:55Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:03",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 54535,
       "formal": 38257,
       "informal": 1954,
@@ -2534,7 +2568,7 @@
           "name": "SHELLEY, Jeff",
           "party": "LIB",
           "party_name": "Liberal",
-          "votes": 23226,
+          "votes": 23224,
           "pct": 60.77
         },
         {
@@ -2542,7 +2576,7 @@
           "name": "KILKENNY, Sonya",
           "party": "ALP",
           "party_name": "Australian Labor Party",
-          "votes": 14992,
+          "votes": 14993,
           "pct": 39.23
         }
       ],
@@ -2553,7 +2587,7 @@
         "party": "LIB",
         "basis": "2cp"
       },
-      "margin_votes": 8234,
+      "margin_votes": 8231,
       "uncounted_estimate": 8159,
       "status": "leading",
       "called_by": null,
@@ -2575,8 +2609,8 @@
       "assessment": "in_doubt",
       "doubt_reason": "final_two",
       "trail_needs_pct": 100.2,
-      "tcp_counted": 38218,
-      "tcp_pending": 39,
+      "tcp_counted": 38217,
+      "tcp_pending": 40,
       "tcp_types": {
         "Ordinary": [
           7482,
@@ -2598,18 +2632,18 @@
         "other": 1602,
         "postal_not_returned": 4397
       },
-      "changed_at": "2026-11-30T01:13:55Z",
+      "changed_at": "2026-11-30T02:42:21Z",
       "booths_read_at": "2026-11-30T01:13:55Z"
     },
     "caulfield": {
       "name": "Caulfield",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Caulfield-District-results",
-      "vec_updated": "Monday, 30 November 2026 12:00:04",
-      "fetched": "2026-11-30T01:13:55Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:04",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 51087,
-      "formal": 32620,
-      "informal": 1184,
-      "total": 33804,
+      "formal": 32624,
+      "informal": 1187,
+      "total": 33811,
       "counted_pct": 66.2,
       "centres_counted": 18,
       "centres_total": 18,
@@ -2622,7 +2656,7 @@
           "party": "LIB",
           "party_name": "Liberal",
           "votes": 17471,
-          "pct": 53.56
+          "pct": 53.55
         },
         {
           "id": "c1",
@@ -2637,31 +2671,31 @@
           "name": "STAFRACE, Mikaela",
           "party": "ALP",
           "party_name": "Australian Labor Party",
-          "votes": 4566,
-          "pct": 14.0
+          "votes": 4571,
+          "pct": 14.01
         },
         {
           "id": "c7",
           "name": "ABELMAN, Michael",
           "party": "ONP",
           "party_name": "One Nation Victoria",
-          "votes": 2571,
-          "pct": 7.88
+          "votes": 2567,
+          "pct": 7.87
         },
         {
           "id": "c3",
           "name": "ABABNEH, Malak",
           "party": "VS",
           "party_name": "Victorian Socialists",
-          "votes": 1296,
-          "pct": 3.97
+          "votes": 1298,
+          "pct": 3.98
         },
         {
           "id": "c2",
           "name": "SHROOT, Yaakov Ziv",
           "party": "IND",
           "party_name": null,
-          "votes": 405,
+          "votes": 406,
           "pct": 1.24
         },
         {
@@ -2679,16 +2713,16 @@
           "name": "SOUTHWICK, David",
           "party": "LIB",
           "party_name": "Liberal",
-          "votes": 457,
-          "pct": 53.14
+          "votes": 1646,
+          "pct": 53.37
         },
         {
           "id": "c1",
           "name": "DOLEJŠÍ, Angel",
           "party": "GRN",
           "party_name": "The Greens",
-          "votes": 403,
-          "pct": 46.86
+          "votes": 1438,
+          "pct": 46.63
         }
       ],
       "tcp_basis": "2cp",
@@ -2698,8 +2732,8 @@
         "party": "LIB",
         "basis": "2cp"
       },
-      "margin_votes": 54,
-      "uncounted_estimate": 10538,
+      "margin_votes": 208,
+      "uncounted_estimate": 10531,
       "status": "leading",
       "called_by": null,
       "holder": "LIB",
@@ -2719,9 +2753,9 @@
       "dop_url": null,
       "assessment": "in_doubt",
       "doubt_reason": "close",
-      "trail_needs_pct": 50.1,
-      "tcp_counted": 860,
-      "tcp_pending": 31760,
+      "trail_needs_pct": 50.3,
+      "tcp_counted": 3084,
+      "tcp_pending": 29540,
       "tcp_types": {
         "Ordinary": [
           247,
@@ -2733,20 +2767,20 @@
         ]
       },
       "to_count": {
-        "total": 10538,
+        "total": 10531,
         "postal": 1361,
         "early": 5508,
-        "other": 3669,
+        "other": 3662,
         "postal_not_returned": 7074
       },
-      "changed_at": "2026-11-30T01:13:55Z",
+      "changed_at": "2026-11-30T02:42:21Z",
       "booths_read_at": "2026-11-30T01:13:55Z"
     },
     "clarinda": {
       "name": "Clarinda",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Clarinda-District-results",
-      "vec_updated": "Monday, 30 November 2026 12:00:04",
-      "fetched": "2026-11-30T01:13:55Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:04",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 49578,
       "formal": 33806,
       "informal": 1785,
@@ -2820,16 +2854,16 @@
           "name": "PAGANIS, John",
           "party": "LIB",
           "party_name": "Liberal",
-          "votes": 18147,
-          "pct": 53.69
+          "votes": 18150,
+          "pct": 53.71
         },
         {
           "id": "c3",
           "name": "TAK, Meng Heang",
           "party": "ALP",
           "party_name": "Australian Labor Party",
-          "votes": 15650,
-          "pct": 46.31
+          "votes": 15640,
+          "pct": 46.29
         }
       ],
       "tcp_basis": "2cp",
@@ -2839,7 +2873,7 @@
         "party": "LIB",
         "basis": "2cp"
       },
-      "margin_votes": 2497,
+      "margin_votes": 2510,
       "uncounted_estimate": 8453,
       "status": "leading",
       "called_by": null,
@@ -2861,8 +2895,8 @@
       "assessment": "leading",
       "doubt_reason": null,
       "trail_needs_pct": 64.8,
-      "tcp_counted": 33797,
-      "tcp_pending": 9,
+      "tcp_counted": 33790,
+      "tcp_pending": 16,
       "tcp_types": {
         "Ordinary": [
           5640,
@@ -2884,17 +2918,17 @@
         "other": 1603,
         "postal_not_returned": 3948
       },
-      "changed_at": "2026-11-30T01:13:55Z",
+      "changed_at": "2026-11-30T02:42:21Z",
       "booths_read_at": "2026-11-30T01:13:55Z"
     },
     "cranbourne": {
       "name": "Cranbourne",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Cranbourne-District-results",
-      "vec_updated": "Monday, 30 November 2026 12:00:04",
-      "fetched": "2026-11-30T01:13:55Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:04",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 58761,
-      "formal": 36958,
-      "informal": 2456,
+      "formal": 36953,
+      "informal": 2461,
       "total": 39414,
       "counted_pct": 67.1,
       "centres_counted": 17,
@@ -2907,16 +2941,16 @@
           "name": "TRIPODI, Gino",
           "party": "LIB",
           "party_name": "Liberal",
-          "votes": 10953,
-          "pct": 29.64
+          "votes": 10951,
+          "pct": 29.63
         },
         {
           "id": "c5",
           "name": "RICHARDS, Pauline",
           "party": "ALP",
           "party_name": "Australian Labor Party",
-          "votes": 9379,
-          "pct": 25.38
+          "votes": 9376,
+          "pct": 25.37
         },
         {
           "id": "c7",
@@ -2932,7 +2966,7 @@
           "party": "GRN",
           "party_name": "The Greens",
           "votes": 4359,
-          "pct": 11.79
+          "pct": 11.8
         },
         {
           "id": "c1",
@@ -3007,18 +3041,18 @@
         "other": 1665,
         "postal_not_returned": 4917
       },
-      "changed_at": "2026-11-30T01:13:55Z",
+      "changed_at": "2026-11-30T02:42:21Z",
       "booths_read_at": "2026-11-30T01:13:55Z"
     },
     "croydon": {
       "name": "Croydon",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Croydon-District-results",
-      "vec_updated": "Monday, 30 November 2026 12:00:04",
-      "fetched": "2026-11-30T01:13:55Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:04",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 55612,
       "formal": 39061,
-      "informal": 2005,
-      "total": 41066,
+      "informal": 2006,
+      "total": 41067,
       "counted_pct": 73.8,
       "centres_counted": 21,
       "centres_total": 21,
@@ -3030,7 +3064,7 @@
           "name": "WOOLDRIDGE, Toby",
           "party": "LIB",
           "party_name": "Liberal",
-          "votes": 15854,
+          "votes": 15855,
           "pct": 40.59
         },
         {
@@ -3046,8 +3080,8 @@
           "name": "FARR, Richard",
           "party": "ALP",
           "party_name": "Australian Labor Party",
-          "votes": 6299,
-          "pct": 16.13
+          "votes": 6298,
+          "pct": 16.12
         },
         {
           "id": "c8",
@@ -3096,16 +3130,16 @@
           "name": "WOOLDRIDGE, Toby",
           "party": "LIB",
           "party_name": "Liberal",
-          "votes": 21985,
-          "pct": 63.16
+          "votes": 21972,
+          "pct": 63.13
         },
         {
           "id": "c1",
           "name": "FARR, Richard",
           "party": "ALP",
           "party_name": "Australian Labor Party",
-          "votes": 12821,
-          "pct": 36.84
+          "votes": 12833,
+          "pct": 36.87
         }
       ],
       "tcp_basis": "2cp",
@@ -3115,8 +3149,8 @@
         "party": "LIB",
         "basis": "2cp"
       },
-      "margin_votes": 9164,
-      "uncounted_estimate": 9260,
+      "margin_votes": 9139,
+      "uncounted_estimate": 9259,
       "status": "leading",
       "called_by": null,
       "holder": "LIB",
@@ -3136,9 +3170,9 @@
       "dop_url": null,
       "assessment": "in_doubt",
       "doubt_reason": "final_two",
-      "trail_needs_pct": 83.9,
-      "tcp_counted": 34806,
-      "tcp_pending": 4255,
+      "trail_needs_pct": 83.8,
+      "tcp_counted": 34805,
+      "tcp_pending": 4256,
       "tcp_types": {
         "Ordinary": [
           8680,
@@ -3154,20 +3188,20 @@
         ]
       },
       "to_count": {
-        "total": 9260,
+        "total": 9259,
         "postal": 457,
         "early": 6074,
-        "other": 2729,
+        "other": 2728,
         "postal_not_returned": 5576
       },
-      "changed_at": "2026-11-30T01:13:55Z",
+      "changed_at": "2026-11-30T02:42:21Z",
       "booths_read_at": "2026-11-30T01:13:55Z"
     },
     "dandenong": {
       "name": "Dandenong",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Dandenong-District-results",
-      "vec_updated": "Monday, 30 November 2026 12:00:04",
-      "fetched": "2026-11-30T01:13:55Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:04",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 54251,
       "formal": 35438,
       "informal": 3844,
@@ -3289,12 +3323,12 @@
     "eildon": {
       "name": "Eildon",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Eildon-District-results",
-      "vec_updated": "Monday, 30 November 2026 12:00:04",
-      "fetched": "2026-11-30T01:13:55Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:04",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 51711,
-      "formal": 33404,
-      "informal": 1683,
-      "total": 35087,
+      "formal": 33401,
+      "informal": 1687,
+      "total": 35088,
       "counted_pct": 67.9,
       "centres_counted": 39,
       "centres_total": 39,
@@ -3314,7 +3348,7 @@
           "name": "BARBER, Tim",
           "party": "ONP",
           "party_name": "One Nation Victoria",
-          "votes": 10269,
+          "votes": 10267,
           "pct": 30.74
         },
         {
@@ -3330,7 +3364,7 @@
           "name": "GIBSON, Kevin",
           "party": "ALP",
           "party_name": "Australian Labor Party",
-          "votes": 3201,
+          "votes": 3200,
           "pct": 9.58
         },
         {
@@ -3338,8 +3372,8 @@
           "name": "WARD, Tom",
           "party": "IND",
           "party_name": null,
-          "votes": 2172,
-          "pct": 6.5
+          "votes": 2173,
+          "pct": 6.51
         },
         {
           "id": "c8",
@@ -3354,7 +3388,7 @@
           "name": "LITTLE, Dylan",
           "party": "VS",
           "party_name": "Victorian Socialists",
-          "votes": 575,
+          "votes": 574,
           "pct": 1.72
         },
         {
@@ -3372,16 +3406,16 @@
           "name": "MCLEISH, Cindy",
           "party": "LIB",
           "party_name": "Liberal",
-          "votes": 21317,
-          "pct": 63.81
+          "votes": 21324,
+          "pct": 63.84
         },
         {
           "id": "c3",
           "name": "BARBER, Tim",
           "party": "ONP",
           "party_name": "One Nation Victoria",
-          "votes": 12088,
-          "pct": 36.19
+          "votes": 12078,
+          "pct": 36.16
         }
       ],
       "tcp_basis": "2cp",
@@ -3391,8 +3425,8 @@
         "party": "LIB",
         "basis": "2cp"
       },
-      "margin_votes": 9229,
-      "uncounted_estimate": 11042,
+      "margin_votes": 9246,
+      "uncounted_estimate": 11041,
       "status": "leading",
       "called_by": null,
       "holder": "LIB",
@@ -3412,8 +3446,8 @@
       "dop_url": null,
       "assessment": "leading",
       "doubt_reason": null,
-      "trail_needs_pct": 91.8,
-      "tcp_counted": 33405,
+      "trail_needs_pct": 91.9,
+      "tcp_counted": 33402,
       "tcp_pending": 0,
       "tcp_types": {
         "Ordinary": [
@@ -3430,23 +3464,23 @@
         ]
       },
       "to_count": {
-        "total": 11042,
+        "total": 11041,
         "postal": 285,
         "early": 7637,
-        "other": 3120,
+        "other": 3119,
         "postal_not_returned": 5822
       },
-      "changed_at": "2026-11-30T01:13:55Z",
+      "changed_at": "2026-11-30T02:42:21Z",
       "booths_read_at": "2026-11-30T01:13:55Z"
     },
     "eltham": {
       "name": "Eltham",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Eltham-District-results",
-      "vec_updated": "Monday, 30 November 2026 12:00:04",
-      "fetched": "2026-11-30T01:13:56Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:04",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 50567,
-      "formal": 37962,
-      "informal": 1292,
+      "formal": 37961,
+      "informal": 1293,
       "total": 39254,
       "counted_pct": 77.6,
       "centres_counted": 18,
@@ -3459,8 +3493,8 @@
           "name": "BYRNES, Paul",
           "party": "LIB",
           "party_name": "Liberal",
-          "votes": 14921,
-          "pct": 39.31
+          "votes": 14920,
+          "pct": 39.3
         },
         {
           "id": "c5",
@@ -3500,7 +3534,7 @@
           "party": "AJP",
           "party_name": "Animal Justice Party",
           "votes": 689,
-          "pct": 1.81
+          "pct": 1.82
         },
         {
           "id": "c4",
@@ -3511,15 +3545,32 @@
           "pct": 0.59
         }
       ],
-      "tcp": null,
-      "tcp_basis": null,
+      "tcp": [
+        {
+          "id": "c2",
+          "name": "BYRNES, Paul",
+          "party": "LIB",
+          "party_name": "Liberal",
+          "votes": 1661,
+          "pct": 69.61
+        },
+        {
+          "id": "c7",
+          "name": "BUSBRIDGE, Rachel",
+          "party": "GRN",
+          "party_name": "The Greens",
+          "votes": 725,
+          "pct": 30.39
+        }
+      ],
+      "tcp_basis": "2cp",
       "leader": {
         "id": "c2",
         "name": "BYRNES, Paul",
         "party": "LIB",
-        "basis": "first preferences"
+        "basis": "2cp"
       },
-      "margin_votes": null,
+      "margin_votes": 936,
       "uncounted_estimate": 7572,
       "status": "leading",
       "called_by": null,
@@ -3539,10 +3590,10 @@
       "recount": false,
       "dop_url": null,
       "assessment": "in_doubt",
-      "doubt_reason": "first_preferences",
-      "trail_needs_pct": null,
-      "tcp_counted": null,
-      "tcp_pending": null,
+      "doubt_reason": "final_two",
+      "trail_needs_pct": 51.1,
+      "tcp_counted": 2386,
+      "tcp_pending": 35575,
       "tcp_types": null,
       "to_count": {
         "total": 7572,
@@ -3551,17 +3602,17 @@
         "other": 2517,
         "postal_not_returned": 4659
       },
-      "changed_at": "2026-11-30T01:13:56Z",
+      "changed_at": "2026-11-30T02:42:21Z",
       "booths_read_at": "2026-11-30T01:13:56Z"
     },
     "essendon": {
       "name": "Essendon",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Essendon-District-results",
-      "vec_updated": "Sunday, 29 November 2026 20:25:04",
-      "fetched": "2026-11-29T09:26:49Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:04",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 53729,
-      "formal": 36077,
-      "informal": 1822,
+      "formal": 36070,
+      "informal": 1829,
       "total": 37899,
       "counted_pct": 70.5,
       "centres_counted": 15,
@@ -3574,7 +3625,7 @@
           "name": "LE DEUX, Tommy",
           "party": "LIB",
           "party_name": "Liberal",
-          "votes": 10900,
+          "votes": 10898,
           "pct": 30.21
         },
         {
@@ -3582,7 +3633,7 @@
           "name": "THEODOSIS, Kat",
           "party": "ALP",
           "party_name": "Australian Labor Party",
-          "votes": 6748,
+          "votes": 6746,
           "pct": 18.7
         },
         {
@@ -3598,15 +3649,15 @@
           "name": "BARNES, John",
           "party": "ONP",
           "party_name": "One Nation Victoria",
-          "votes": 4234,
-          "pct": 11.74
+          "votes": 4232,
+          "pct": 11.73
         },
         {
           "id": "c7",
           "name": "YILDIZ, Oscar",
           "party": "IND",
           "party_name": null,
-          "votes": 3530,
+          "votes": 3529,
           "pct": 9.78
         },
         {
@@ -3682,7 +3733,7 @@
       "doubt_reason": null,
       "trail_needs_pct": 59.8,
       "tcp_counted": 36061,
-      "tcp_pending": 16,
+      "tcp_pending": 9,
       "tcp_types": {
         "Ordinary": [
           6227,
@@ -3704,19 +3755,19 @@
         "other": 2321,
         "postal_not_returned": 5259
       },
-      "changed_at": "2026-11-29T09:26:49Z",
+      "changed_at": "2026-11-30T02:42:21Z",
       "booths_read_at": "2026-11-29T09:26:49Z"
     },
     "eureka": {
       "name": "Eureka",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Eureka-District-results",
-      "vec_updated": "Sunday, 29 November 2026 20:25:04",
-      "fetched": "2026-11-29T09:26:49Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:04",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 58117,
-      "formal": 38719,
-      "informal": 2520,
-      "total": 41239,
-      "counted_pct": 71.0,
+      "formal": 41248,
+      "informal": 2723,
+      "total": 43971,
+      "counted_pct": 75.7,
       "centres_counted": 28,
       "centres_total": 28,
       "declared": false,
@@ -3727,72 +3778,72 @@
           "name": "BALLINGER, Paul",
           "party": "ONP",
           "party_name": "One Nation Victoria",
-          "votes": 11728,
-          "pct": 30.29
+          "votes": 12340,
+          "pct": 29.92
         },
         {
           "id": "c8",
           "name": "MUIR, Emma",
           "party": "LIB",
           "party_name": "Liberal",
-          "votes": 10829,
-          "pct": 27.97
+          "votes": 11604,
+          "pct": 28.13
         },
         {
           "id": "c3",
           "name": "SETTLE, Michaela",
           "party": "ALP",
           "party_name": "Australian Labor Party",
-          "votes": 6521,
-          "pct": 16.84
+          "votes": 6996,
+          "pct": 16.96
         },
         {
           "id": "c2",
           "name": "McCOLL, Sam",
           "party": "GRN",
           "party_name": "The Greens",
-          "votes": 5588,
-          "pct": 14.43
+          "votes": 6003,
+          "pct": 14.55
         },
         {
           "id": "c1",
           "name": "ZIVKOVIC, Belinda",
           "party": "IND",
           "party_name": null,
-          "votes": 928,
-          "pct": 2.4
+          "votes": 982,
+          "pct": 2.38
         },
         {
           "id": "c4",
           "name": "RAVEN, Andy",
           "party": "VS",
           "party_name": "Victorian Socialists",
-          "votes": 882,
-          "pct": 2.28
+          "votes": 946,
+          "pct": 2.29
         },
         {
           "id": "c9",
           "name": "VENDITTI-TAYLOR, Steven",
           "party": "OTH",
           "party_name": "TAYLOR, Steven",
-          "votes": 870,
-          "pct": 2.25
+          "votes": 885,
+          "pct": 2.15
         },
         {
           "id": "c5",
           "name": "HARKNESS, Ian Maxwell",
           "party": "FF",
           "party_name": "Family First",
-          "votes": 745,
-          "pct": 1.92
+          "votes": 817,
+          "pct": 1.98
         },
         {
           "id": "c6",
           "name": "MORRISON, Wendy",
           "party": "AJP",
           "party_name": "Animal Justice Party",
-          "votes": 628,
-          "pct": 1.62
+          "votes": 675,
+          "pct": 1.64
         }
       ],
       "tcp": [
@@ -3821,7 +3872,7 @@
         "basis": "2cp"
       },
       "margin_votes": 9441,
-      "uncounted_estimate": 10511,
+      "uncounted_estimate": 8174,
       "status": "leading",
       "called_by": null,
       "holder": "ALP",
@@ -3841,9 +3892,9 @@
       "dop_url": null,
       "assessment": "in_doubt",
       "doubt_reason": "final_two",
-      "trail_needs_pct": 93.8,
+      "trail_needs_pct": 93.1,
       "tcp_counted": 38457,
-      "tcp_pending": 262,
+      "tcp_pending": 2791,
       "tcp_types": {
         "Ordinary": [
           9975,
@@ -3859,23 +3910,23 @@
         ]
       },
       "to_count": {
-        "total": 10511,
+        "total": 8174,
         "postal": 712,
         "early": 7462,
-        "other": 2337,
+        "other": 0,
         "postal_not_returned": 4935
       },
-      "changed_at": "2026-11-29T09:26:49Z",
+      "changed_at": "2026-11-30T02:42:21Z",
       "booths_read_at": "2026-11-29T09:26:49Z"
     },
     "euroa": {
       "name": "Euroa",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Euroa-District-results",
-      "vec_updated": "Monday, 30 November 2026 12:00:04",
-      "fetched": "2026-11-30T01:13:56Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:04",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 53147,
-      "formal": 35716,
-      "informal": 1609,
+      "formal": 35708,
+      "informal": 1617,
       "total": 37325,
       "counted_pct": 70.2,
       "centres_counted": 33,
@@ -3888,15 +3939,15 @@
           "name": "CLEELAND, Annabelle",
           "party": "NAT",
           "party_name": "The Nationals",
-          "votes": 15799,
-          "pct": 44.24
+          "votes": 15793,
+          "pct": 44.23
         },
         {
           "id": "c6",
           "name": "CAMPBELL, Steve",
           "party": "ONP",
           "party_name": "One Nation Victoria",
-          "votes": 11954,
+          "votes": 11953,
           "pct": 33.47
         },
         {
@@ -3904,24 +3955,24 @@
           "name": "KELLY, Julian",
           "party": "ALP",
           "party_name": "Australian Labor Party",
-          "votes": 3481,
-          "pct": 9.75
+          "votes": 3479,
+          "pct": 9.74
         },
         {
           "id": "c3",
           "name": "REGAN, Alysia",
           "party": "GRN",
           "party_name": "The Greens",
-          "votes": 2513,
-          "pct": 7.04
+          "votes": 2512,
+          "pct": 7.03
         },
         {
           "id": "c4",
           "name": "KELLY, Karina",
           "party": "AJP",
           "party_name": "Animal Justice Party",
-          "votes": 733,
-          "pct": 2.05
+          "votes": 735,
+          "pct": 2.06
         },
         {
           "id": "c7",
@@ -3988,7 +4039,7 @@
       "doubt_reason": null,
       "trail_needs_pct": 61.9,
       "tcp_counted": 22511,
-      "tcp_pending": 13205,
+      "tcp_pending": 13197,
       "tcp_types": {
         "Ordinary": [
           8542,
@@ -4010,7 +4061,7 @@
         "other": 4080,
         "postal_not_returned": 4737
       },
-      "changed_at": "2026-11-30T01:13:56Z",
+      "changed_at": "2026-11-30T02:42:21Z",
       "booths_read_at": "2026-11-30T01:13:56Z"
     },
     "evelyn": {
@@ -4131,8 +4182,8 @@
     "footscray": {
       "name": "Footscray",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Footscray-District-results",
-      "vec_updated": "Monday, 30 November 2026 12:00:04",
-      "fetched": "2026-11-30T01:13:56Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:04",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 51960,
       "formal": 32952,
       "informal": 3220,
@@ -4340,11 +4391,11 @@
     "frankston": {
       "name": "Frankston",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Frankston-District-results",
-      "vec_updated": "Monday, 30 November 2026 12:00:05",
-      "fetched": "2026-11-30T01:13:56Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:04",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 51237,
-      "formal": 25948,
-      "informal": 1738,
+      "formal": 25946,
+      "informal": 1740,
       "total": 27686,
       "counted_pct": 54.0,
       "centres_counted": 17,
@@ -4365,16 +4416,16 @@
           "name": "STAFFORD, Paul",
           "party": "ONP",
           "party_name": "One Nation Victoria",
-          "votes": 5613,
-          "pct": 21.63
+          "votes": 5610,
+          "pct": 21.62
         },
         {
           "id": "c5",
           "name": "EDBROOKE, Paul",
           "party": "ALP",
           "party_name": "Australian Labor Party",
-          "votes": 5066,
-          "pct": 19.52
+          "votes": 5067,
+          "pct": 19.53
         },
         {
           "id": "c10",
@@ -4406,7 +4457,7 @@
           "party": "IND",
           "party_name": null,
           "votes": 541,
-          "pct": 2.08
+          "pct": 2.09
         },
         {
           "id": "c9",
@@ -4447,16 +4498,16 @@
           "name": "AMBRY, Bree",
           "party": "LIB",
           "party_name": "Liberal",
-          "votes": 14785,
-          "pct": 57.04
+          "votes": 14782,
+          "pct": 57.03
         },
         {
           "id": "c5",
           "name": "EDBROOKE, Paul",
           "party": "ALP",
           "party_name": "Australian Labor Party",
-          "votes": 11134,
-          "pct": 42.96
+          "votes": 11138,
+          "pct": 42.97
         }
       ],
       "tcp_basis": "2cp",
@@ -4466,7 +4517,7 @@
         "party": "LIB",
         "basis": "2cp"
       },
-      "margin_votes": 3651,
+      "margin_votes": 3644,
       "uncounted_estimate": 16351,
       "status": "leading",
       "called_by": null,
@@ -4488,8 +4539,8 @@
       "assessment": "in_doubt",
       "doubt_reason": "final_two",
       "trail_needs_pct": 61.1,
-      "tcp_counted": 25919,
-      "tcp_pending": 29,
+      "tcp_counted": 25920,
+      "tcp_pending": 26,
       "tcp_types": {
         "Ordinary": [
           7437,
@@ -4511,17 +4562,17 @@
         "other": 1640,
         "postal_not_returned": 4005
       },
-      "changed_at": "2026-11-30T01:13:56Z",
+      "changed_at": "2026-11-30T02:42:21Z",
       "booths_read_at": "2026-11-30T01:13:56Z"
     },
     "geelong": {
       "name": "Geelong",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Geelong-District-results",
-      "vec_updated": "Monday, 30 November 2026 12:00:05",
-      "fetched": "2026-11-30T01:13:56Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:04",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 53903,
-      "formal": 38873,
-      "informal": 1824,
+      "formal": 38867,
+      "informal": 1830,
       "total": 40697,
       "counted_pct": 75.5,
       "centres_counted": 24,
@@ -4534,16 +4585,16 @@
           "name": "POBJOY, Andy",
           "party": "LIB",
           "party_name": "Liberal",
-          "votes": 13147,
-          "pct": 33.82
+          "votes": 13137,
+          "pct": 33.8
         },
         {
           "id": "c1",
           "name": "FLYNN, Emilie",
           "party": "GRN",
           "party_name": "The Greens",
-          "votes": 8061,
-          "pct": 20.74
+          "votes": 8071,
+          "pct": 20.77
         },
         {
           "id": "c7",
@@ -4551,30 +4602,30 @@
           "party": "ALP",
           "party_name": "Australian Labor Party",
           "votes": 7955,
-          "pct": 20.46
+          "pct": 20.47
         },
         {
           "id": "c5",
           "name": "DE LORENZO, John",
           "party": "ONP",
           "party_name": "One Nation Victoria",
-          "votes": 7203,
-          "pct": 18.53
+          "votes": 7199,
+          "pct": 18.52
         },
         {
           "id": "c8",
           "name": "VANDERPOL, Bree",
           "party": "VS",
           "party_name": "Victorian Socialists",
-          "votes": 853,
-          "pct": 2.19
+          "votes": 854,
+          "pct": 2.2
         },
         {
           "id": "c3",
           "name": "BENGTSSON, Maria",
           "party": "FF",
           "party_name": "Family First",
-          "votes": 643,
+          "votes": 642,
           "pct": 1.65
         },
         {
@@ -4590,7 +4641,7 @@
           "name": "GRULL, Brenden",
           "party": "SAL",
           "party_name": "Socialist Alliance",
-          "votes": 401,
+          "votes": 399,
           "pct": 1.03
         }
       ],
@@ -4600,8 +4651,8 @@
           "name": "POBJOY, Andy",
           "party": "LIB",
           "party_name": "Liberal",
-          "votes": 16944,
-          "pct": 56.66
+          "votes": 16933,
+          "pct": 56.65
         },
         {
           "id": "c7",
@@ -4609,7 +4660,7 @@
           "party": "ALP",
           "party_name": "Australian Labor Party",
           "votes": 12959,
-          "pct": 43.34
+          "pct": 43.35
         }
       ],
       "tcp_basis": "2cp",
@@ -4619,7 +4670,7 @@
         "party": "LIB",
         "basis": "2cp"
       },
-      "margin_votes": 3985,
+      "margin_votes": 3974,
       "uncounted_estimate": 7316,
       "status": "leading",
       "called_by": null,
@@ -4641,8 +4692,8 @@
       "assessment": "in_doubt",
       "doubt_reason": "final_two",
       "trail_needs_pct": 62.2,
-      "tcp_counted": 29903,
-      "tcp_pending": 8970,
+      "tcp_counted": 29892,
+      "tcp_pending": 8975,
       "tcp_types": {
         "Ordinary": [
           6799,
@@ -4664,17 +4715,17 @@
         "other": 2464,
         "postal_not_returned": 4976
       },
-      "changed_at": "2026-11-30T01:13:56Z",
+      "changed_at": "2026-11-30T02:42:21Z",
       "booths_read_at": "2026-11-30T01:13:56Z"
     },
     "gippsland-east": {
       "name": "Gippsland East",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Gippsland-East-District-results",
-      "vec_updated": "Monday, 30 November 2026 12:00:06",
-      "fetched": "2026-11-30T01:13:56Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:06",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 51687,
-      "formal": 39411,
-      "informal": 1920,
+      "formal": 39410,
+      "informal": 1921,
       "total": 41331,
       "counted_pct": 80.0,
       "centres_counted": 35,
@@ -4687,8 +4738,8 @@
           "name": "RENDELL, Gemma",
           "party": "NAT",
           "party_name": "The Nationals",
-          "votes": 15605,
-          "pct": 39.6
+          "votes": 15604,
+          "pct": 39.59
         },
         {
           "id": "c6",
@@ -4696,7 +4747,7 @@
           "party": "ONP",
           "party_name": "One Nation Victoria",
           "votes": 14580,
-          "pct": 36.99
+          "pct": 37.0
         },
         {
           "id": "c3",
@@ -4745,16 +4796,16 @@
           "name": "RENDELL, Gemma",
           "party": "NAT",
           "party_name": "The Nationals",
-          "votes": 23239,
-          "pct": 58.99
+          "votes": 23150,
+          "pct": 58.76
         },
         {
           "id": "c6",
           "name": "GOODMAN, Steve",
           "party": "ONP",
           "party_name": "One Nation Victoria",
-          "votes": 16158,
-          "pct": 41.01
+          "votes": 16245,
+          "pct": 41.24
         }
       ],
       "tcp_basis": "2cp",
@@ -4764,7 +4815,7 @@
         "party": "NAT",
         "basis": "2cp"
       },
-      "margin_votes": 7081,
+      "margin_votes": 6905,
       "uncounted_estimate": 4631,
       "status": "called",
       "called_by": "site",
@@ -4786,8 +4837,8 @@
       "assessment": "won",
       "doubt_reason": null,
       "trail_needs_pct": null,
-      "tcp_counted": 39397,
-      "tcp_pending": 14,
+      "tcp_counted": 39395,
+      "tcp_pending": 15,
       "tcp_types": {
         "Ordinary": [
           8268,
@@ -4809,18 +4860,18 @@
         "other": 801,
         "postal_not_returned": 3536
       },
-      "changed_at": "2026-11-30T01:13:56Z",
+      "changed_at": "2026-11-30T02:42:21Z",
       "booths_read_at": "2026-11-30T01:13:56Z"
     },
     "gippsland-south": {
       "name": "Gippsland South",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Gippsland-South-District-results",
-      "vec_updated": "Sunday, 29 November 2026 20:25:06",
-      "fetched": "2026-11-29T09:26:49Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:06",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 50953,
-      "formal": 37034,
-      "informal": 2014,
-      "total": 39048,
+      "formal": 37005,
+      "informal": 2046,
+      "total": 39051,
       "counted_pct": 76.6,
       "centres_counted": 41,
       "centres_total": 41,
@@ -4832,7 +4883,7 @@
           "name": "O'BRIEN, Danny",
           "party": "NAT",
           "party_name": "The Nationals",
-          "votes": 15032,
+          "votes": 15022,
           "pct": 40.59
         },
         {
@@ -4840,24 +4891,24 @@
           "name": "WILKIE, Bianca",
           "party": "ONP",
           "party_name": "One Nation Victoria",
-          "votes": 12749,
-          "pct": 34.43
+          "votes": 12731,
+          "pct": 34.4
         },
         {
           "id": "c1",
           "name": "BARRY-MACAULAY, Amy",
           "party": "OTH",
           "party_name": "MACAULAY, Amy",
-          "votes": 3886,
-          "pct": 10.49
+          "votes": 3885,
+          "pct": 10.5
         },
         {
           "id": "c5",
           "name": "EVANS, Zave",
           "party": "GRN",
           "party_name": "The Greens",
-          "votes": 3690,
-          "pct": 9.96
+          "votes": 3688,
+          "pct": 9.97
         },
         {
           "id": "c2",
@@ -4865,15 +4916,15 @@
           "party": "AJP",
           "party_name": "Animal Justice Party",
           "votes": 735,
-          "pct": 1.98
+          "pct": 1.99
         },
         {
           "id": "c6",
           "name": "McGENNISKEN, Lachie",
           "party": "VS",
           "party_name": "Victorian Socialists",
-          "votes": 568,
-          "pct": 1.53
+          "votes": 570,
+          "pct": 1.54
         },
         {
           "id": "c4",
@@ -4890,16 +4941,16 @@
           "name": "O'BRIEN, Danny",
           "party": "NAT",
           "party_name": "The Nationals",
-          "votes": 23195,
-          "pct": 62.63
+          "votes": 23192,
+          "pct": 62.67
         },
         {
           "id": "c7",
           "name": "WILKIE, Bianca",
           "party": "ONP",
           "party_name": "One Nation Victoria",
-          "votes": 13838,
-          "pct": 37.37
+          "votes": 13812,
+          "pct": 37.33
         }
       ],
       "tcp_basis": "2cp",
@@ -4909,8 +4960,8 @@
         "party": "NAT",
         "basis": "2cp"
       },
-      "margin_votes": 9357,
-      "uncounted_estimate": 6771,
+      "margin_votes": 9380,
+      "uncounted_estimate": 6768,
       "status": "called",
       "called_by": "site",
       "holder": "NAT",
@@ -4931,7 +4982,7 @@
       "assessment": "won",
       "doubt_reason": null,
       "trail_needs_pct": null,
-      "tcp_counted": 37033,
+      "tcp_counted": 37004,
       "tcp_pending": 1,
       "tcp_types": {
         "Ordinary": [
@@ -4948,24 +4999,24 @@
         ]
       },
       "to_count": {
-        "total": 6771,
+        "total": 6768,
         "postal": 312,
         "early": 5507,
-        "other": 952,
+        "other": 949,
         "postal_not_returned": 2649
       },
-      "changed_at": "2026-11-29T09:26:49Z",
+      "changed_at": "2026-11-30T02:42:21Z",
       "booths_read_at": "2026-11-29T09:26:49Z"
     },
     "glen-waverley": {
       "name": "Glen Waverley",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Glen-Waverley-District-results",
-      "vec_updated": "Sunday, 29 November 2026 20:25:06",
-      "fetched": "2026-11-29T09:26:49Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:06",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 50821,
-      "formal": 36918,
+      "formal": 36911,
       "informal": 1402,
-      "total": 38320,
+      "total": 38313,
       "counted_pct": 75.4,
       "centres_counted": 21,
       "centres_total": 21,
@@ -4977,16 +5028,16 @@
           "name": "SUN, Jacky",
           "party": "LIB",
           "party_name": "Liberal",
-          "votes": 18318,
-          "pct": 49.62
+          "votes": 18319,
+          "pct": 49.63
         },
         {
           "id": "c7",
           "name": "MULLAHY, John",
           "party": "ALP",
           "party_name": "Australian Labor Party",
-          "votes": 8567,
-          "pct": 23.21
+          "votes": 8559,
+          "pct": 23.19
         },
         {
           "id": "c2",
@@ -5035,16 +5086,16 @@
           "name": "SUN, Jacky",
           "party": "LIB",
           "party_name": "Liberal",
-          "votes": 23549,
-          "pct": 63.8
+          "votes": 23596,
+          "pct": 63.94
         },
         {
           "id": "c7",
           "name": "MULLAHY, John",
           "party": "ALP",
           "party_name": "Australian Labor Party",
-          "votes": 13362,
-          "pct": 36.2
+          "votes": 13308,
+          "pct": 36.06
         }
       ],
       "tcp_basis": "2cp",
@@ -5054,13 +5105,13 @@
         "party": "LIB",
         "basis": "2cp"
       },
-      "margin_votes": 10187,
-      "uncounted_estimate": 7855,
+      "margin_votes": 10288,
+      "uncounted_estimate": 7862,
       "status": "called",
       "called_by": "site",
       "holder": "ALP",
       "changes_hands": true,
-      "swing_2cp": 17.1,
+      "swing_2cp": 17.2,
       "declaration_votes": {
         "early_cast": 23900,
         "postal_returned": 6254,
@@ -5076,7 +5127,7 @@
       "assessment": "won",
       "doubt_reason": null,
       "trail_needs_pct": null,
-      "tcp_counted": 36911,
+      "tcp_counted": 36904,
       "tcp_pending": 7,
       "tcp_types": {
         "Ordinary": [
@@ -5093,20 +5144,20 @@
         ]
       },
       "to_count": {
-        "total": 7855,
+        "total": 7862,
         "postal": 1940,
         "early": 3678,
-        "other": 2237,
+        "other": 2244,
         "postal_not_returned": 4360
       },
-      "changed_at": "2026-11-29T09:26:49Z",
+      "changed_at": "2026-11-30T02:42:21Z",
       "booths_read_at": "2026-11-29T09:26:49Z"
     },
     "greenvale": {
       "name": "Greenvale",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Greenvale-District-results",
-      "vec_updated": "Monday, 30 November 2026 12:00:06",
-      "fetched": "2026-11-30T01:13:56Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:06",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 55541,
       "formal": 31945,
       "informal": 3349,
@@ -5274,11 +5325,11 @@
     "hastings": {
       "name": "Hastings",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Hastings-District-results",
-      "vec_updated": "Monday, 30 November 2026 12:00:06",
-      "fetched": "2026-11-30T01:13:56Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:06",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 50849,
-      "formal": 37472,
-      "informal": 1804,
+      "formal": 37475,
+      "informal": 1801,
       "total": 39276,
       "counted_pct": 77.2,
       "centres_counted": 16,
@@ -5291,7 +5342,7 @@
           "name": "SCHIEFLER, Frank",
           "party": "LIB",
           "party_name": "Liberal",
-          "votes": 13148,
+          "votes": 13149,
           "pct": 35.09
         },
         {
@@ -5299,16 +5350,16 @@
           "name": "ANGELICO, Peter",
           "party": "ONP",
           "party_name": "One Nation Victoria",
-          "votes": 11041,
-          "pct": 29.46
+          "votes": 11043,
+          "pct": 29.47
         },
         {
           "id": "c4",
           "name": "MERCURIO, Paul",
           "party": "ALP",
           "party_name": "Australian Labor Party",
-          "votes": 6781,
-          "pct": 18.1
+          "votes": 6780,
+          "pct": 18.09
         },
         {
           "id": "c3",
@@ -5331,7 +5382,7 @@
           "name": "DENMAN, Michael",
           "party": "VS",
           "party_name": "Victorian Socialists",
-          "votes": 753,
+          "votes": 754,
           "pct": 2.01
         },
         {
@@ -5349,16 +5400,16 @@
           "name": "SCHIEFLER, Frank",
           "party": "LIB",
           "party_name": "Liberal",
-          "votes": 2062,
-          "pct": 63.23
+          "votes": 2808,
+          "pct": 63.5
         },
         {
           "id": "c4",
           "name": "MERCURIO, Paul",
           "party": "ALP",
           "party_name": "Australian Labor Party",
-          "votes": 1199,
-          "pct": 36.77
+          "votes": 1614,
+          "pct": 36.5
         }
       ],
       "tcp_basis": "2cp",
@@ -5368,13 +5419,13 @@
         "party": "LIB",
         "basis": "2cp"
       },
-      "margin_votes": 863,
+      "margin_votes": 1194,
       "uncounted_estimate": 6282,
       "status": "leading",
       "called_by": null,
       "holder": "ALP",
       "changes_hands": true,
-      "swing_2cp": 14.6,
+      "swing_2cp": 14.9,
       "declaration_votes": {
         "early_cast": 25720,
         "postal_returned": 4408,
@@ -5389,9 +5440,9 @@
       "dop_url": null,
       "assessment": "in_doubt",
       "doubt_reason": "final_two",
-      "trail_needs_pct": 51.1,
-      "tcp_counted": 3261,
-      "tcp_pending": 34211,
+      "trail_needs_pct": 51.5,
+      "tcp_counted": 4422,
+      "tcp_pending": 33053,
       "tcp_types": {
         "Ordinary": [
           408,
@@ -5409,17 +5460,17 @@
         "other": 1013,
         "postal_not_returned": 3649
       },
-      "changed_at": "2026-11-30T01:13:56Z",
+      "changed_at": "2026-11-30T02:42:21Z",
       "booths_read_at": "2026-11-30T01:13:56Z"
     },
     "hawthorn": {
       "name": "Hawthorn",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Hawthorn-District-results",
-      "vec_updated": "Monday, 30 November 2026 12:00:06",
-      "fetched": "2026-11-30T01:13:56Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:06",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 51920,
-      "formal": 36228,
-      "informal": 875,
+      "formal": 36210,
+      "informal": 893,
       "total": 37103,
       "counted_pct": 71.5,
       "centres_counted": 20,
@@ -5432,23 +5483,23 @@
           "name": "PESUTTO, John",
           "party": "LIB",
           "party_name": "Liberal",
-          "votes": 17686,
-          "pct": 48.82
+          "votes": 17669,
+          "pct": 48.8
         },
         {
           "id": "c3",
           "name": "IBUKI, Shima",
           "party": "IND",
           "party_name": null,
-          "votes": 9193,
-          "pct": 25.38
+          "votes": 9200,
+          "pct": 25.41
         },
         {
           "id": "c2",
           "name": "ROCHA, Kylie",
           "party": "GRN",
           "party_name": "The Greens",
-          "votes": 3525,
+          "votes": 3524,
           "pct": 9.73
         },
         {
@@ -5456,23 +5507,23 @@
           "name": "CROSBY, Clive",
           "party": "ALP",
           "party_name": "Australian Labor Party",
-          "votes": 2557,
-          "pct": 7.06
+          "votes": 2554,
+          "pct": 7.05
         },
         {
           "id": "c4",
           "name": "PRIBILOVICS, Paul",
           "party": "ONP",
           "party_name": "One Nation Victoria",
-          "votes": 1912,
-          "pct": 5.28
+          "votes": 1909,
+          "pct": 5.27
         },
         {
           "id": "c6",
           "name": "McENEARNEY, Tess",
           "party": "VS",
           "party_name": "Victorian Socialists",
-          "votes": 1095,
+          "votes": 1094,
           "pct": 3.02
         },
         {
@@ -5490,16 +5541,16 @@
           "name": "PESUTTO, John",
           "party": "LIB",
           "party_name": "Liberal",
-          "votes": 19615,
-          "pct": 56.34
+          "votes": 19593,
+          "pct": 56.3
         },
         {
           "id": "c3",
           "name": "IBUKI, Shima",
           "party": "IND",
           "party_name": null,
-          "votes": 15202,
-          "pct": 43.66
+          "votes": 15211,
+          "pct": 43.7
         }
       ],
       "tcp_basis": "2cp",
@@ -5509,7 +5560,7 @@
         "party": "LIB",
         "basis": "2cp"
       },
-      "margin_votes": 4413,
+      "margin_votes": 4382,
       "uncounted_estimate": 10095,
       "status": "leading",
       "called_by": null,
@@ -5530,9 +5581,9 @@
       "dop_url": null,
       "assessment": "leading",
       "doubt_reason": null,
-      "trail_needs_pct": 69.2,
-      "tcp_counted": 34817,
-      "tcp_pending": 1411,
+      "trail_needs_pct": 69.1,
+      "tcp_counted": 34804,
+      "tcp_pending": 1406,
       "tcp_types": {
         "Ordinary": [
           7713,
@@ -5554,14 +5605,14 @@
         "other": 3634,
         "postal_not_returned": 5461
       },
-      "changed_at": "2026-11-30T01:13:56Z",
+      "changed_at": "2026-11-30T02:42:21Z",
       "booths_read_at": "2026-11-30T01:13:56Z"
     },
     "ivanhoe": {
       "name": "Ivanhoe",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ivanhoe-District-results",
-      "vec_updated": "Monday, 30 November 2026 12:00:06",
-      "fetched": "2026-11-30T01:13:56Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:06",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 50245,
       "formal": 34960,
       "informal": 1937,
@@ -5683,8 +5734,8 @@
     "kalkallo": {
       "name": "Kalkallo",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Kalkallo-District-results",
-      "vec_updated": "Monday, 30 November 2026 12:00:06",
-      "fetched": "2026-11-30T01:13:56Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:06",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 70361,
       "formal": 43888,
       "informal": 3616,
@@ -5828,8 +5879,8 @@
     "kew": {
       "name": "Kew",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Kew-District-results",
-      "vec_updated": "Monday, 30 November 2026 12:00:06",
-      "fetched": "2026-11-30T01:13:56Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:06",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 51115,
       "formal": 35208,
       "informal": 1499,
@@ -5927,16 +5978,16 @@
           "name": "WILSON, Jess",
           "party": "LIB",
           "party_name": "Liberal",
-          "votes": 21007,
-          "pct": 63.04
+          "votes": 20998,
+          "pct": 63.02
         },
         {
           "id": "c2",
           "name": "TORNEY, Sophie",
           "party": "IND",
           "party_name": null,
-          "votes": 12315,
-          "pct": 36.96
+          "votes": 12319,
+          "pct": 36.98
         }
       ],
       "tcp_basis": "2cp",
@@ -5946,7 +5997,7 @@
         "party": "LIB",
         "basis": "2cp"
       },
-      "margin_votes": 8692,
+      "margin_votes": 8679,
       "uncounted_estimate": 9324,
       "status": "leading",
       "called_by": null,
@@ -5967,9 +6018,9 @@
       "dop_url": null,
       "assessment": "leading",
       "doubt_reason": null,
-      "trail_needs_pct": 88.8,
-      "tcp_counted": 33322,
-      "tcp_pending": 1886,
+      "trail_needs_pct": 88.7,
+      "tcp_counted": 33317,
+      "tcp_pending": 1891,
       "tcp_types": {
         "Ordinary": [
           8858,
@@ -5991,14 +6042,14 @@
         "other": 4210,
         "postal_not_returned": 6209
       },
-      "changed_at": "2026-11-30T01:13:56Z",
+      "changed_at": "2026-11-30T02:42:21Z",
       "booths_read_at": "2026-11-30T01:13:56Z"
     },
     "kororoit": {
       "name": "Kororoit",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Kororoit-District-results",
-      "vec_updated": "Monday, 30 November 2026 12:00:06",
-      "fetched": "2026-11-30T01:13:56Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:06",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 61816,
       "formal": 30587,
       "informal": 2650,
@@ -6158,11 +6209,11 @@
     "lara": {
       "name": "Lara",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Lara-District-results",
-      "vec_updated": "Monday, 30 November 2026 12:00:06",
-      "fetched": "2026-11-30T01:13:56Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:06",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 51659,
-      "formal": 35236,
-      "informal": 2507,
+      "formal": 35233,
+      "informal": 2510,
       "total": 37743,
       "counted_pct": 73.1,
       "centres_counted": 20,
@@ -6175,7 +6226,7 @@
           "name": "SPYROS, Steven",
           "party": "ONP",
           "party_name": "One Nation Victoria",
-          "votes": 11208,
+          "votes": 11206,
           "pct": 31.81
         },
         {
@@ -6183,7 +6234,7 @@
           "name": "GEORGE, Ella",
           "party": "ALP",
           "party_name": "Australian Labor Party",
-          "votes": 9627,
+          "votes": 9626,
           "pct": 27.32
         },
         {
@@ -6241,8 +6292,8 @@
           "name": "SPYROS, Steven",
           "party": "ONP",
           "party_name": "One Nation Victoria",
-          "votes": 13815,
-          "pct": 51.58
+          "votes": 13812,
+          "pct": 51.57
         },
         {
           "id": "c7",
@@ -6250,7 +6301,7 @@
           "party": "ALP",
           "party_name": "Australian Labor Party",
           "votes": 12970,
-          "pct": 48.42
+          "pct": 48.43
         }
       ],
       "tcp_basis": "2cp",
@@ -6260,7 +6311,7 @@
         "party": "ONP",
         "basis": "2cp"
       },
-      "margin_votes": 845,
+      "margin_votes": 842,
       "uncounted_estimate": 6771,
       "status": "leading",
       "called_by": null,
@@ -6282,7 +6333,7 @@
       "assessment": "in_doubt",
       "doubt_reason": "close",
       "trail_needs_pct": 52.8,
-      "tcp_counted": 26785,
+      "tcp_counted": 26782,
       "tcp_pending": 8451,
       "tcp_types": {
         "Ordinary": [
@@ -6305,18 +6356,18 @@
         "other": 370,
         "postal_not_returned": 3727
       },
-      "changed_at": "2026-11-30T01:13:56Z",
+      "changed_at": "2026-11-30T02:42:21Z",
       "booths_read_at": "2026-11-30T01:13:56Z"
     },
     "laverton": {
       "name": "Laverton",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Laverton-District-results",
-      "vec_updated": "Monday, 30 November 2026 12:00:06",
-      "fetched": "2026-11-30T01:13:56Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:06",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 56046,
-      "formal": 35378,
-      "informal": 2915,
-      "total": 38293,
+      "formal": 35380,
+      "informal": 2914,
+      "total": 38294,
       "counted_pct": 68.3,
       "centres_counted": 16,
       "centres_total": 16,
@@ -6328,7 +6379,7 @@
           "name": "CONNOLLY, Sarah",
           "party": "ALP",
           "party_name": "Australian Labor Party",
-          "votes": 10023,
+          "votes": 10024,
           "pct": 28.33
         },
         {
@@ -6336,7 +6387,7 @@
           "name": "NOUNE, Ghada",
           "party": "LIB",
           "party_name": "Liberal",
-          "votes": 9381,
+          "votes": 9382,
           "pct": 26.52
         },
         {
@@ -6360,7 +6411,7 @@
           "name": "RUDD, Van Thanh",
           "party": "VS",
           "party_name": "Victorian Socialists",
-          "votes": 2369,
+          "votes": 2370,
           "pct": 6.7
         },
         {
@@ -6368,8 +6419,8 @@
           "name": "GARCIA, Jo",
           "party": "FF",
           "party_name": "Family First",
-          "votes": 770,
-          "pct": 2.18
+          "votes": 769,
+          "pct": 2.17
         },
         {
           "id": "c2",
@@ -6402,7 +6453,7 @@
           "name": "CONNOLLY, Sarah",
           "party": "ALP",
           "party_name": "Australian Labor Party",
-          "votes": 18902,
+          "votes": 18905,
           "pct": 53.45
         },
         {
@@ -6410,7 +6461,7 @@
           "name": "NOUNE, Ghada",
           "party": "LIB",
           "party_name": "Liberal",
-          "votes": 16464,
+          "votes": 16463,
           "pct": 46.55
         }
       ],
@@ -6421,7 +6472,7 @@
         "party": "ALP",
         "basis": "2cp"
       },
-      "margin_votes": 2438,
+      "margin_votes": 2442,
       "uncounted_estimate": 9301,
       "status": "leading",
       "called_by": null,
@@ -6443,7 +6494,7 @@
       "assessment": "leading",
       "doubt_reason": null,
       "trail_needs_pct": 63.1,
-      "tcp_counted": 35366,
+      "tcp_counted": 35368,
       "tcp_pending": 12,
       "tcp_types": {
         "Ordinary": [
@@ -6466,18 +6517,18 @@
         "other": 0,
         "postal_not_returned": 3416
       },
-      "changed_at": "2026-11-30T01:13:56Z",
+      "changed_at": "2026-11-30T02:42:21Z",
       "booths_read_at": "2026-11-30T01:13:56Z"
     },
     "lowan": {
       "name": "Lowan",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Lowan-District-results",
-      "vec_updated": "Monday, 30 November 2026 12:00:07",
-      "fetched": "2026-11-30T01:13:56Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:06",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 51035,
-      "formal": 39062,
-      "informal": 2575,
-      "total": 41637,
+      "formal": 39060,
+      "informal": 2576,
+      "total": 41636,
       "counted_pct": 81.6,
       "centres_counted": 51,
       "centres_total": 51,
@@ -6497,8 +6548,8 @@
           "name": "PARTRIDGE, Andrew",
           "party": "ONP",
           "party_name": "One Nation Victoria",
-          "votes": 13244,
-          "pct": 33.91
+          "votes": 13243,
+          "pct": 33.9
         },
         {
           "id": "c4",
@@ -6513,7 +6564,7 @@
           "name": "MORAN, Jeff",
           "party": "GRN",
           "party_name": "The Greens",
-          "votes": 3074,
+          "votes": 3073,
           "pct": 7.87
         },
         {
@@ -6555,7 +6606,7 @@
           "name": "KEALY, Emma",
           "party": "NAT",
           "party_name": "The Nationals",
-          "votes": 23926,
+          "votes": 23928,
           "pct": 61.28
         },
         {
@@ -6563,7 +6614,7 @@
           "name": "PARTRIDGE, Andrew",
           "party": "ONP",
           "party_name": "One Nation Victoria",
-          "votes": 15119,
+          "votes": 15117,
           "pct": 38.72
         }
       ],
@@ -6574,8 +6625,8 @@
         "party": "NAT",
         "basis": "2cp"
       },
-      "margin_votes": 8807,
-      "uncounted_estimate": 4082,
+      "margin_votes": 8811,
+      "uncounted_estimate": 4083,
       "status": "called",
       "called_by": "site",
       "holder": "NAT",
@@ -6597,7 +6648,7 @@
       "doubt_reason": null,
       "trail_needs_pct": null,
       "tcp_counted": 39045,
-      "tcp_pending": 17,
+      "tcp_pending": 15,
       "tcp_types": {
         "Ordinary": [
           10834,
@@ -6613,24 +6664,24 @@
         ]
       },
       "to_count": {
-        "total": 4082,
+        "total": 4083,
         "postal": 1387,
         "early": 2516,
-        "other": 179,
+        "other": 180,
         "postal_not_returned": 3006
       },
-      "changed_at": "2026-11-30T01:13:56Z",
+      "changed_at": "2026-11-30T02:42:21Z",
       "booths_read_at": "2026-11-30T01:13:56Z"
     },
     "macedon": {
       "name": "Macedon",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Macedon-District-results",
-      "vec_updated": "Monday, 30 November 2026 12:00:07",
-      "fetched": "2026-11-30T01:13:56Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:06",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 51446,
-      "formal": 36042,
-      "informal": 1633,
-      "total": 37675,
+      "formal": 36037,
+      "informal": 1637,
+      "total": 37674,
       "counted_pct": 73.2,
       "centres_counted": 25,
       "centres_total": 25,
@@ -6642,7 +6693,7 @@
           "name": "KENDALL, Kate",
           "party": "LIB",
           "party_name": "Liberal",
-          "votes": 12109,
+          "votes": 12110,
           "pct": 33.6
         },
         {
@@ -6650,7 +6701,7 @@
           "name": "PAROLIN, Damien",
           "party": "ONP",
           "party_name": "One Nation Victoria",
-          "votes": 7584,
+          "votes": 7581,
           "pct": 21.04
         },
         {
@@ -6666,8 +6717,8 @@
           "name": "MCRAE MCLEOD, Marley",
           "party": "GRN",
           "party_name": "The Greens",
-          "votes": 5248,
-          "pct": 14.56
+          "votes": 5245,
+          "pct": 14.55
         },
         {
           "id": "c7",
@@ -6690,7 +6741,7 @@
           "name": "SETON, Michael",
           "party": "IND",
           "party_name": null,
-          "votes": 1029,
+          "votes": 1030,
           "pct": 2.86
         },
         {
@@ -6698,7 +6749,7 @@
           "name": "BONANNO, Dom",
           "party": "IND",
           "party_name": null,
-          "votes": 928,
+          "votes": 927,
           "pct": 2.57
         },
         {
@@ -6716,16 +6767,16 @@
           "name": "KENDALL, Kate",
           "party": "LIB",
           "party_name": "Liberal",
-          "votes": 21798,
-          "pct": 60.52
+          "votes": 21797,
+          "pct": 60.53
         },
         {
           "id": "c2",
           "name": "DEATH, Annette",
           "party": "ALP",
           "party_name": "Australian Labor Party",
-          "votes": 14219,
-          "pct": 39.48
+          "votes": 14216,
+          "pct": 39.47
         }
       ],
       "tcp_basis": "2cp",
@@ -6735,8 +6786,8 @@
         "party": "LIB",
         "basis": "2cp"
       },
-      "margin_votes": 7579,
-      "uncounted_estimate": 8983,
+      "margin_votes": 7581,
+      "uncounted_estimate": 8984,
       "status": "leading",
       "called_by": null,
       "holder": "ALP",
@@ -6757,8 +6808,8 @@
       "assessment": "in_doubt",
       "doubt_reason": "final_two",
       "trail_needs_pct": 92.1,
-      "tcp_counted": 36017,
-      "tcp_pending": 25,
+      "tcp_counted": 36013,
+      "tcp_pending": 24,
       "tcp_types": {
         "Ordinary": [
           9080,
@@ -6774,20 +6825,20 @@
         ]
       },
       "to_count": {
-        "total": 8983,
+        "total": 8984,
         "postal": 2652,
         "early": 5217,
-        "other": 1114,
+        "other": 1115,
         "postal_not_returned": 3647
       },
-      "changed_at": "2026-11-30T01:13:56Z",
+      "changed_at": "2026-11-30T02:42:21Z",
       "booths_read_at": "2026-11-30T01:13:56Z"
     },
     "malvern": {
       "name": "Malvern",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Malvern-District-results",
-      "vec_updated": "Monday, 30 November 2026 12:00:07",
-      "fetched": "2026-11-30T01:13:56Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:06",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 49058,
       "formal": 33795,
       "informal": 950,
@@ -6901,12 +6952,12 @@
     "melbourne": {
       "name": "Melbourne",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Melbourne-District-results",
-      "vec_updated": "Monday, 30 November 2026 12:00:08",
-      "fetched": "2026-11-30T01:13:56Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:08",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 57336,
       "formal": 36746,
-      "informal": 1490,
-      "total": 38236,
+      "informal": 1491,
+      "total": 38237,
       "counted_pct": 66.7,
       "centres_counted": 15,
       "centres_total": 15,
@@ -6926,7 +6977,7 @@
           "name": "CAMILLO, Rafael",
           "party": "LIB",
           "party_name": "Liberal",
-          "votes": 8016,
+          "votes": 8014,
           "pct": 21.81
         },
         {
@@ -6934,8 +6985,8 @@
           "name": "GRIFFITHS, Davydd",
           "party": "ALP",
           "party_name": "Australian Labor Party",
-          "votes": 6188,
-          "pct": 16.84
+          "votes": 6190,
+          "pct": 16.85
         },
         {
           "id": "c8",
@@ -6995,7 +7046,7 @@
         "basis": "first preferences"
       },
       "margin_votes": null,
-      "uncounted_estimate": 8027,
+      "uncounted_estimate": 8026,
       "status": "leading",
       "called_by": null,
       "holder": "GRN",
@@ -7020,24 +7071,24 @@
       "tcp_pending": null,
       "tcp_types": null,
       "to_count": {
-        "total": 8027,
+        "total": 8026,
         "postal": 357,
         "early": 6069,
-        "other": 1601,
+        "other": 1600,
         "postal_not_returned": 4624
       },
-      "changed_at": "2026-11-30T01:13:56Z",
+      "changed_at": "2026-11-30T02:42:21Z",
       "booths_read_at": "2026-11-30T01:13:56Z"
     },
     "melton": {
       "name": "Melton",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Melton-District-results",
-      "vec_updated": "Monday, 30 November 2026 12:00:08",
-      "fetched": "2026-11-30T01:13:56Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:08",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 60210,
-      "formal": 37700,
-      "informal": 3743,
-      "total": 41443,
+      "formal": 37703,
+      "informal": 3738,
+      "total": 41441,
       "counted_pct": 68.8,
       "centres_counted": 14,
       "centres_total": 14,
@@ -7049,32 +7100,32 @@
           "name": "KATSELIS, Matthew",
           "party": "ONP",
           "party_name": "One Nation Victoria",
-          "votes": 11146,
-          "pct": 29.56
+          "votes": 11148,
+          "pct": 29.57
         },
         {
           "id": "c6",
           "name": "BINGHAM, Jarrod",
           "party": "LIB",
           "party_name": "Liberal",
-          "votes": 10273,
-          "pct": 27.25
+          "votes": 10276,
+          "pct": 27.26
         },
         {
           "id": "c8",
           "name": "BORG, Broden",
           "party": "ALP",
           "party_name": "Australian Labor Party",
-          "votes": 7877,
-          "pct": 20.89
+          "votes": 7881,
+          "pct": 20.9
         },
         {
           "id": "c4",
           "name": "LEVCHENKOVA, Veronika",
           "party": "GRN",
           "party_name": "The Greens",
-          "votes": 4148,
-          "pct": 11.0
+          "votes": 4143,
+          "pct": 10.99
         },
         {
           "id": "c1",
@@ -7121,8 +7172,8 @@
           "name": "ADIN-JAMES, Fiona",
           "party": "OTH",
           "party_name": "JAMES, Fiona",
-          "votes": 451,
-          "pct": 1.2
+          "votes": 450,
+          "pct": 1.19
         },
         {
           "id": "c9",
@@ -7139,16 +7190,16 @@
           "name": "KATSELIS, Matthew",
           "party": "ONP",
           "party_name": "One Nation Victoria",
-          "votes": 748,
-          "pct": 55.33
+          "votes": 936,
+          "pct": 55.55
         },
         {
           "id": "c8",
           "name": "BORG, Broden",
           "party": "ALP",
           "party_name": "Australian Labor Party",
-          "votes": 604,
-          "pct": 44.67
+          "votes": 749,
+          "pct": 44.45
         }
       ],
       "tcp_basis": "2cp",
@@ -7158,8 +7209,8 @@
         "party": "ONP",
         "basis": "2cp"
       },
-      "margin_votes": 144,
-      "uncounted_estimate": 9389,
+      "margin_votes": 187,
+      "uncounted_estimate": 9391,
       "status": "leading",
       "called_by": null,
       "holder": "ALP",
@@ -7180,8 +7231,8 @@
       "assessment": "in_doubt",
       "doubt_reason": "close",
       "trail_needs_pct": 50.2,
-      "tcp_counted": 1352,
-      "tcp_pending": 36348,
+      "tcp_counted": 1685,
+      "tcp_pending": 36018,
       "tcp_types": {
         "Ordinary": [
           748,
@@ -7189,24 +7240,24 @@
         ]
       },
       "to_count": {
-        "total": 9389,
+        "total": 9391,
         "postal": 1276,
         "early": 6399,
-        "other": 1714,
+        "other": 1716,
         "postal_not_returned": 6355
       },
-      "changed_at": "2026-11-30T01:13:56Z",
+      "changed_at": "2026-11-30T02:42:21Z",
       "booths_read_at": "2026-11-30T01:13:56Z"
     },
     "mildura": {
       "name": "Mildura",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Mildura-District-results",
-      "vec_updated": "Monday, 30 November 2026 12:00:08",
-      "fetched": "2026-11-30T01:13:56Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:08",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 48557,
-      "formal": 34985,
-      "informal": 2019,
-      "total": 37004,
+      "formal": 34983,
+      "informal": 2022,
+      "total": 37005,
       "counted_pct": 76.2,
       "centres_counted": 34,
       "centres_total": 34,
@@ -7218,23 +7269,23 @@
           "name": "BENHAM, Jade",
           "party": "NAT",
           "party_name": "The Nationals",
-          "votes": 14991,
-          "pct": 42.85
+          "votes": 14992,
+          "pct": 42.86
         },
         {
           "id": "c2",
           "name": "COOPER, Guy",
           "party": "ONP",
           "party_name": "One Nation Victoria",
-          "votes": 13856,
-          "pct": 39.61
+          "votes": 13852,
+          "pct": 39.6
         },
         {
           "id": "c7",
           "name": "CLEMENTS, Katie",
           "party": "GRN",
           "party_name": "The Greens",
-          "votes": 2612,
+          "votes": 2614,
           "pct": 7.47
         },
         {
@@ -7242,7 +7293,7 @@
           "name": "ZIGOURAS, Stella",
           "party": "ALP",
           "party_name": "Australian Labor Party",
-          "votes": 2060,
+          "votes": 2062,
           "pct": 5.89
         },
         {
@@ -7250,16 +7301,16 @@
           "name": "NTAHOMVUKIYE, Joselyne",
           "party": "FF",
           "party_name": "Family First",
-          "votes": 706,
-          "pct": 2.02
+          "votes": 704,
+          "pct": 2.01
         },
         {
           "id": "c5",
           "name": "FRIES, Vanessa",
           "party": "AJP",
           "party_name": "Animal Justice Party",
-          "votes": 429,
-          "pct": 1.23
+          "votes": 428,
+          "pct": 1.22
         },
         {
           "id": "c3",
@@ -7276,16 +7327,16 @@
           "name": "BENHAM, Jade",
           "party": "NAT",
           "party_name": "The Nationals",
-          "votes": 13124,
-          "pct": 57.91
+          "votes": 13127,
+          "pct": 57.93
         },
         {
           "id": "c2",
           "name": "COOPER, Guy",
           "party": "ONP",
           "party_name": "One Nation Victoria",
-          "votes": 9537,
-          "pct": 42.09
+          "votes": 9533,
+          "pct": 42.07
         }
       ],
       "tcp_basis": "2cp",
@@ -7295,8 +7346,8 @@
         "party": "NAT",
         "basis": "2cp"
       },
-      "margin_votes": 3587,
-      "uncounted_estimate": 4752,
+      "margin_votes": 3594,
+      "uncounted_estimate": 4751,
       "status": "leading",
       "called_by": null,
       "holder": "NAT",
@@ -7317,8 +7368,8 @@
       "assessment": "leading",
       "doubt_reason": null,
       "trail_needs_pct": 60.5,
-      "tcp_counted": 22661,
-      "tcp_pending": 12324,
+      "tcp_counted": 22660,
+      "tcp_pending": 12323,
       "tcp_types": {
         "Ordinary": [
           7500,
@@ -7334,24 +7385,24 @@
         ]
       },
       "to_count": {
-        "total": 4752,
+        "total": 4751,
         "postal": 1483,
         "early": 2339,
-        "other": 930,
+        "other": 929,
         "postal_not_returned": 3601
       },
-      "changed_at": "2026-11-29T09:26:50Z",
+      "changed_at": "2026-11-30T02:42:21Z",
       "booths_read_at": "2026-11-30T01:13:56Z"
     },
     "mill-park": {
       "name": "Mill Park",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Mill-Park-District-results",
-      "vec_updated": "Monday, 30 November 2026 12:00:08",
-      "fetched": "2026-11-30T01:13:56Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:08",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 48297,
-      "formal": 32577,
-      "informal": 2858,
-      "total": 35435,
+      "formal": 32569,
+      "informal": 2874,
+      "total": 35443,
       "counted_pct": 73.4,
       "centres_counted": 14,
       "centres_total": 14,
@@ -7364,14 +7415,14 @@
           "party": "LIB",
           "party_name": "Liberal",
           "votes": 9829,
-          "pct": 30.17
+          "pct": 30.18
         },
         {
           "id": "c7",
           "name": "TSOUTSOULIS, Arthur",
           "party": "ONP",
           "party_name": "One Nation Victoria",
-          "votes": 8753,
+          "votes": 8751,
           "pct": 26.87
         },
         {
@@ -7380,14 +7431,14 @@
           "party": "ALP",
           "party_name": "Australian Labor Party",
           "votes": 7754,
-          "pct": 23.8
+          "pct": 23.81
         },
         {
           "id": "c4",
           "name": "ZACHARIAS, Binoy",
           "party": "GRN",
           "party_name": "The Greens",
-          "votes": 3482,
+          "votes": 3483,
           "pct": 10.69
         },
         {
@@ -7395,23 +7446,23 @@
           "name": "LAMBOURN, Jesse",
           "party": "VS",
           "party_name": "Victorian Socialists",
-          "votes": 1208,
-          "pct": 3.71
+          "votes": 1206,
+          "pct": 3.7
         },
         {
           "id": "c3",
           "name": "VAN DER END, Kath",
           "party": "FF",
           "party_name": "Family First",
-          "votes": 783,
-          "pct": 2.4
+          "votes": 780,
+          "pct": 2.39
         },
         {
           "id": "c8",
           "name": "LEVENS, Eve",
           "party": "AJP",
           "party_name": "Animal Justice Party",
-          "votes": 549,
+          "votes": 550,
           "pct": 1.69
         },
         {
@@ -7419,25 +7470,42 @@
           "name": "McLINDON, Aidan",
           "party": "IND",
           "party_name": null,
-          "votes": 219,
-          "pct": 0.67
+          "votes": 216,
+          "pct": 0.66
         }
       ],
-      "tcp": null,
-      "tcp_basis": null,
+      "tcp": [
+        {
+          "id": "c2",
+          "name": "DRYSDALE, Joel",
+          "party": "LIB",
+          "party_name": "Liberal",
+          "votes": 2110,
+          "pct": 66.12
+        },
+        {
+          "id": "c1",
+          "name": "NEALY, Elizabeth",
+          "party": "ALP",
+          "party_name": "Australian Labor Party",
+          "votes": 1081,
+          "pct": 33.88
+        }
+      ],
+      "tcp_basis": "2cp",
       "leader": {
         "id": "c2",
         "name": "DRYSDALE, Joel",
         "party": "LIB",
-        "basis": "first preferences"
+        "basis": "2cp"
       },
-      "margin_votes": null,
-      "uncounted_estimate": 6932,
+      "margin_votes": 1029,
+      "uncounted_estimate": 6924,
       "status": "leading",
       "called_by": null,
       "holder": "ALP",
       "changes_hands": true,
-      "swing_2cp": null,
+      "swing_2cp": 27.6,
       "declaration_votes": {
         "early_cast": 23347,
         "postal_returned": 5206,
@@ -7451,19 +7519,19 @@
       "recount": false,
       "dop_url": null,
       "assessment": "in_doubt",
-      "doubt_reason": "first_preferences",
-      "trail_needs_pct": null,
-      "tcp_counted": null,
-      "tcp_pending": null,
+      "doubt_reason": "final_two",
+      "trail_needs_pct": 51.4,
+      "tcp_counted": 3191,
+      "tcp_pending": 29378,
       "tcp_types": null,
       "to_count": {
-        "total": 6932,
+        "total": 6924,
         "postal": 1313,
         "early": 4919,
-        "other": 700,
+        "other": 692,
         "postal_not_returned": 4118
       },
-      "changed_at": "2026-11-30T01:13:56Z",
+      "changed_at": "2026-11-30T02:42:21Z",
       "booths_read_at": "2026-11-30T01:13:56Z"
     },
     "monbulk": {
@@ -7614,11 +7682,11 @@
     "mordialloc": {
       "name": "Mordialloc",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Mordialloc-District-results",
-      "vec_updated": "Monday, 30 November 2026 12:00:08",
-      "fetched": "2026-11-30T01:13:56Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:08",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 54102,
-      "formal": 40931,
-      "informal": 1559,
+      "formal": 40920,
+      "informal": 1570,
       "total": 42490,
       "counted_pct": 78.5,
       "centres_counted": 17,
@@ -7631,15 +7699,15 @@
           "name": "O'HALLORAN, Paul",
           "party": "LIB",
           "party_name": "Liberal",
-          "votes": 17908,
-          "pct": 43.75
+          "votes": 17905,
+          "pct": 43.76
         },
         {
           "id": "c7",
           "name": "RICHARDSON, Tim",
           "party": "ALP",
           "party_name": "Australian Labor Party",
-          "votes": 8747,
+          "votes": 8743,
           "pct": 21.37
         },
         {
@@ -7647,7 +7715,7 @@
           "name": "BRESKIN, Alex",
           "party": "GRN",
           "party_name": "The Greens",
-          "votes": 5755,
+          "votes": 5754,
           "pct": 14.06
         },
         {
@@ -7655,8 +7723,8 @@
           "name": "TICEHURST, Nadia",
           "party": "ONP",
           "party_name": "One Nation Victoria",
-          "votes": 5581,
-          "pct": 13.64
+          "votes": 5578,
+          "pct": 13.63
         },
         {
           "id": "c2",
@@ -7671,7 +7739,7 @@
           "name": "THOMPSON, Renee",
           "party": "LCV",
           "party_name": "Legalise Cannabis Victoria",
-          "votes": 820,
+          "votes": 819,
           "pct": 2.0
         },
         {
@@ -7679,7 +7747,7 @@
           "name": "POTUCEK, Lily",
           "party": "FF",
           "party_name": "Family First",
-          "votes": 540,
+          "votes": 541,
           "pct": 1.32
         },
         {
@@ -7697,7 +7765,7 @@
           "name": "O'HALLORAN, Paul",
           "party": "LIB",
           "party_name": "Liberal",
-          "votes": 24271,
+          "votes": 24264,
           "pct": 62.07
         },
         {
@@ -7705,7 +7773,7 @@
           "name": "RICHARDSON, Tim",
           "party": "ALP",
           "party_name": "Australian Labor Party",
-          "votes": 14832,
+          "votes": 14830,
           "pct": 37.93
         }
       ],
@@ -7716,7 +7784,7 @@
         "party": "LIB",
         "basis": "2cp"
       },
-      "margin_votes": 9439,
+      "margin_votes": 9434,
       "uncounted_estimate": 6751,
       "status": "called",
       "called_by": "site",
@@ -7738,8 +7806,8 @@
       "assessment": "won",
       "doubt_reason": null,
       "trail_needs_pct": null,
-      "tcp_counted": 39103,
-      "tcp_pending": 1828,
+      "tcp_counted": 39094,
+      "tcp_pending": 1826,
       "tcp_types": {
         "Ordinary": [
           7675,
@@ -7761,18 +7829,18 @@
         "other": 1833,
         "postal_not_returned": 4306
       },
-      "changed_at": "2026-11-30T01:13:56Z",
+      "changed_at": "2026-11-30T02:42:21Z",
       "booths_read_at": "2026-11-30T01:13:56Z"
     },
     "mornington": {
       "name": "Mornington",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Mornington-District-results",
-      "vec_updated": "Monday, 30 November 2026 12:00:08",
-      "fetched": "2026-11-30T01:13:56Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:08",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 50151,
-      "formal": 37587,
-      "informal": 1993,
-      "total": 39580,
+      "formal": 37580,
+      "informal": 2001,
+      "total": 39581,
       "counted_pct": 78.9,
       "centres_counted": 13,
       "centres_total": 13,
@@ -7784,7 +7852,7 @@
           "name": "CREWTHER, Chris",
           "party": "LIB",
           "party_name": "Liberal",
-          "votes": 19795,
+          "votes": 19788,
           "pct": 52.66
         },
         {
@@ -7792,15 +7860,15 @@
           "name": "BEARDS, Ashli",
           "party": "ONP",
           "party_name": "One Nation Victoria",
-          "votes": 5959,
-          "pct": 15.85
+          "votes": 5960,
+          "pct": 15.86
         },
         {
           "id": "c2",
           "name": "MACDONALD, Kerry",
           "party": "ALP",
           "party_name": "Australian Labor Party",
-          "votes": 3931,
+          "votes": 3932,
           "pct": 10.46
         },
         {
@@ -7808,23 +7876,23 @@
           "name": "TITCHER, Kai",
           "party": "GRN",
           "party_name": "The Greens",
-          "votes": 3547,
-          "pct": 9.44
+          "votes": 3545,
+          "pct": 9.43
         },
         {
           "id": "c6",
           "name": "GOFFIN, Melissa",
           "party": "IND",
           "party_name": null,
-          "votes": 2842,
-          "pct": 7.56
+          "votes": 2843,
+          "pct": 7.57
         },
         {
           "id": "c7",
           "name": "MAHER, Adrian",
           "party": "IND",
           "party_name": null,
-          "votes": 920,
+          "votes": 919,
           "pct": 2.45
         },
         {
@@ -7842,16 +7910,16 @@
           "name": "CREWTHER, Chris",
           "party": "LIB",
           "party_name": "Liberal",
-          "votes": 26923,
-          "pct": 71.88
+          "votes": 26897,
+          "pct": 71.84
         },
         {
           "id": "c6",
           "name": "GOFFIN, Melissa",
           "party": "IND",
           "party_name": null,
-          "votes": 10535,
-          "pct": 28.12
+          "votes": 10544,
+          "pct": 28.16
         }
       ],
       "tcp_basis": "2cp",
@@ -7861,13 +7929,13 @@
         "party": "LIB",
         "basis": "2cp"
       },
-      "margin_votes": 16388,
-      "uncounted_estimate": 6185,
+      "margin_votes": 16353,
+      "uncounted_estimate": 6184,
       "status": "called",
       "called_by": "site",
       "holder": "LIB",
       "changes_hands": false,
-      "swing_2cp": 21.2,
+      "swing_2cp": 21.1,
       "declaration_votes": {
         "early_cast": 24617,
         "postal_returned": 5369,
@@ -7883,8 +7951,8 @@
       "assessment": "won",
       "doubt_reason": null,
       "trail_needs_pct": null,
-      "tcp_counted": 37458,
-      "tcp_pending": 129,
+      "tcp_counted": 37441,
+      "tcp_pending": 139,
       "tcp_types": {
         "Ordinary": [
           7875,
@@ -7900,24 +7968,24 @@
         ]
       },
       "to_count": {
-        "total": 6185,
+        "total": 6184,
         "postal": 431,
         "early": 3810,
-        "other": 1944,
+        "other": 1943,
         "postal_not_returned": 5347
       },
-      "changed_at": "2026-11-30T01:13:56Z",
+      "changed_at": "2026-11-30T02:42:21Z",
       "booths_read_at": "2026-11-30T01:13:56Z"
     },
     "morwell": {
       "name": "Morwell",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Morwell-District-results",
-      "vec_updated": "Monday, 30 November 2026 12:00:08",
-      "fetched": "2026-11-30T01:13:56Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:08",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 55328,
-      "formal": 42759,
-      "informal": 2334,
-      "total": 45093,
+      "formal": 42744,
+      "informal": 2348,
+      "total": 45092,
       "counted_pct": 81.5,
       "centres_counted": 20,
       "centres_total": 20,
@@ -7929,15 +7997,15 @@
           "name": "MURPHY, Casey",
           "party": "ONP",
           "party_name": "One Nation Victoria",
-          "votes": 17384,
-          "pct": 40.66
+          "votes": 17376,
+          "pct": 40.65
         },
         {
           "id": "c5",
           "name": "CAMERON, Martin",
           "party": "NAT",
           "party_name": "The Nationals",
-          "votes": 12769,
+          "votes": 12764,
           "pct": 29.86
         },
         {
@@ -7969,7 +8037,7 @@
           "name": "ACREMAN, Natalie",
           "party": "VS",
           "party_name": "Victorian Socialists",
-          "votes": 894,
+          "votes": 893,
           "pct": 2.09
         },
         {
@@ -7977,7 +8045,7 @@
           "name": "McPHEE, Ross",
           "party": "DLP",
           "party_name": "Labour DLP",
-          "votes": 334,
+          "votes": 333,
           "pct": 0.78
         }
       ],
@@ -7987,7 +8055,7 @@
           "name": "CAMERON, Martin",
           "party": "NAT",
           "party_name": "The Nationals",
-          "votes": 23274,
+          "votes": 23267,
           "pct": 54.83
         },
         {
@@ -7995,7 +8063,7 @@
           "name": "MURPHY, Casey",
           "party": "ONP",
           "party_name": "One Nation Victoria",
-          "votes": 19177,
+          "votes": 19170,
           "pct": 45.17
         }
       ],
@@ -8028,8 +8096,8 @@
       "assessment": "leading",
       "doubt_reason": null,
       "trail_needs_pct": 105.0,
-      "tcp_counted": 42451,
-      "tcp_pending": 308,
+      "tcp_counted": 42437,
+      "tcp_pending": 307,
       "tcp_types": {
         "Ordinary": [
           5634,
@@ -8051,7 +8119,7 @@
         "other": 0,
         "postal_not_returned": 2978
       },
-      "changed_at": "2026-11-30T01:13:56Z",
+      "changed_at": "2026-11-30T02:42:21Z",
       "booths_read_at": "2026-11-30T01:13:56Z"
     },
     "mulgrave": {
@@ -8325,11 +8393,11 @@
     "narracan": {
       "name": "Narracan",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Narracan-District-results",
-      "vec_updated": "Monday, 30 November 2026 12:00:08",
-      "fetched": "2026-11-30T01:13:56Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:08",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 55254,
-      "formal": 42319,
-      "informal": 973,
+      "formal": 42317,
+      "informal": 975,
       "total": 43292,
       "counted_pct": 78.4,
       "centres_counted": 32,
@@ -8350,7 +8418,7 @@
           "name": "FARNHAM, Wayne",
           "party": "LIB",
           "party_name": "Liberal",
-          "votes": 15261,
+          "votes": 15259,
           "pct": 36.06
         },
         {
@@ -8392,16 +8460,16 @@
           "name": "FARNHAM, Wayne",
           "party": "LIB",
           "party_name": "Liberal",
-          "votes": 10909,
-          "pct": 53.95
+          "votes": 10912,
+          "pct": 53.97
         },
         {
           "id": "c5",
           "name": "LUCAS, Ben",
           "party": "ONP",
           "party_name": "One Nation Victoria",
-          "votes": 9312,
-          "pct": 46.05
+          "votes": 9308,
+          "pct": 46.03
         }
       ],
       "tcp_basis": "2cp",
@@ -8411,7 +8479,7 @@
         "party": "LIB",
         "basis": "2cp"
       },
-      "margin_votes": 1597,
+      "margin_votes": 1604,
       "uncounted_estimate": 5254,
       "status": "leading",
       "called_by": null,
@@ -8433,8 +8501,8 @@
       "assessment": "in_doubt",
       "doubt_reason": "close",
       "trail_needs_pct": 52.9,
-      "tcp_counted": 20221,
-      "tcp_pending": 22098,
+      "tcp_counted": 20220,
+      "tcp_pending": 22097,
       "tcp_types": {
         "Ordinary": [
           8015,
@@ -8456,17 +8524,17 @@
         "other": 0,
         "postal_not_returned": 4247
       },
-      "changed_at": "2026-11-30T01:13:56Z",
+      "changed_at": "2026-11-30T02:42:21Z",
       "booths_read_at": "2026-11-30T01:13:56Z"
     },
     "narre-warren-north": {
       "name": "Narre Warren North",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Narre-Warren-North-District-results",
-      "vec_updated": "Monday, 30 November 2026 12:00:09",
-      "fetched": "2026-11-30T01:13:56Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:08",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 53493,
-      "formal": 35658,
-      "informal": 2420,
+      "formal": 35656,
+      "informal": 2422,
       "total": 38078,
       "counted_pct": 71.2,
       "centres_counted": 16,
@@ -8503,7 +8571,7 @@
           "name": "PERRY, Hayley",
           "party": "GRN",
           "party_name": "The Greens",
-          "votes": 4516,
+          "votes": 4515,
           "pct": 12.66
         },
         {
@@ -8527,7 +8595,7 @@
           "name": "McCRACKEN, Lachlan",
           "party": "VS",
           "party_name": "Victorian Socialists",
-          "votes": 689,
+          "votes": 688,
           "pct": 1.93
         },
         {
@@ -8545,16 +8613,16 @@
           "name": "NATHANIELSZ, Shemane",
           "party": "LIB",
           "party_name": "Liberal",
-          "votes": 186,
-          "pct": 57.76
+          "votes": 987,
+          "pct": 55.57
         },
         {
           "id": "c6",
           "name": "WILSON, Belinda",
           "party": "ALP",
           "party_name": "Australian Labor Party",
-          "votes": 136,
-          "pct": 42.24
+          "votes": 789,
+          "pct": 44.43
         }
       ],
       "tcp_basis": "2cp",
@@ -8564,13 +8632,13 @@
         "party": "LIB",
         "basis": "2cp"
       },
-      "margin_votes": 50,
+      "margin_votes": 198,
       "uncounted_estimate": 8243,
       "status": "leading",
       "called_by": null,
       "holder": "ALP",
       "changes_hands": true,
-      "swing_2cp": 16.9,
+      "swing_2cp": 14.7,
       "declaration_votes": {
         "early_cast": 21622,
         "postal_returned": 4345,
@@ -8585,9 +8653,9 @@
       "dop_url": null,
       "assessment": "in_doubt",
       "doubt_reason": "close",
-      "trail_needs_pct": 50.1,
-      "tcp_counted": 322,
-      "tcp_pending": 35336,
+      "trail_needs_pct": 50.2,
+      "tcp_counted": 1776,
+      "tcp_pending": 33880,
       "tcp_types": {
         "Ordinary": [
           186,
@@ -8601,14 +8669,14 @@
         "other": 2513,
         "postal_not_returned": 5285
       },
-      "changed_at": "2026-11-30T01:13:56Z",
+      "changed_at": "2026-11-30T02:42:21Z",
       "booths_read_at": "2026-11-30T01:13:56Z"
     },
     "narre-warren-south": {
       "name": "Narre Warren South",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Narre-Warren-South-District-results",
-      "vec_updated": "Monday, 30 November 2026 12:00:09",
-      "fetched": "2026-11-30T01:13:56Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:08",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 57195,
       "formal": 35558,
       "informal": 2591,
@@ -8684,21 +8752,38 @@
           "pct": 1.08
         }
       ],
-      "tcp": null,
-      "tcp_basis": null,
+      "tcp": [
+        {
+          "id": "c8",
+          "name": "PETERSON, Norliah",
+          "party": "LIB",
+          "party_name": "Liberal",
+          "votes": 835,
+          "pct": 62.36
+        },
+        {
+          "id": "c7",
+          "name": "KOOMEN, Stefan",
+          "party": "ALP",
+          "party_name": "Australian Labor Party",
+          "votes": 504,
+          "pct": 37.64
+        }
+      ],
+      "tcp_basis": "2cp",
       "leader": {
-        "id": "c7",
-        "name": "KOOMEN, Stefan",
-        "party": "ALP",
-        "basis": "first preferences"
+        "id": "c8",
+        "name": "PETERSON, Norliah",
+        "party": "LIB",
+        "basis": "2cp"
       },
-      "margin_votes": null,
+      "margin_votes": 331,
       "uncounted_estimate": 11286,
       "status": "leading",
       "called_by": null,
       "holder": "ALP",
-      "changes_hands": false,
-      "swing_2cp": null,
+      "changes_hands": true,
+      "swing_2cp": 20.9,
       "declaration_votes": {
         "early_cast": 27766,
         "postal_returned": 4212,
@@ -8711,11 +8796,11 @@
       "vec_stage": "Provisional",
       "recount": false,
       "dop_url": null,
-      "assessment": "in_doubt",
-      "doubt_reason": "first_preferences",
-      "trail_needs_pct": null,
-      "tcp_counted": null,
-      "tcp_pending": null,
+      "assessment": "leading",
+      "doubt_reason": null,
+      "trail_needs_pct": 50.4,
+      "tcp_counted": 1339,
+      "tcp_pending": 34219,
       "tcp_types": null,
       "to_count": {
         "total": 11286,
@@ -8724,14 +8809,14 @@
         "other": 2136,
         "postal_not_returned": 5274
       },
-      "changed_at": "2026-11-30T01:13:56Z",
+      "changed_at": "2026-11-30T02:42:21Z",
       "booths_read_at": "2026-11-30T01:13:56Z"
     },
     "nepean": {
       "name": "Nepean",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Nepean-District-results",
-      "vec_updated": "Monday, 30 November 2026 12:00:09",
-      "fetched": "2026-11-30T01:13:56Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:08",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 51871,
       "formal": 38292,
       "informal": 2218,
@@ -8861,11 +8946,11 @@
     "niddrie": {
       "name": "Niddrie",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Niddrie-District-results",
-      "vec_updated": "Monday, 30 November 2026 12:00:10",
-      "fetched": "2026-11-30T01:13:56Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:09",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 52610,
-      "formal": 34280,
-      "informal": 2749,
+      "formal": 34269,
+      "informal": 2760,
       "total": 37029,
       "counted_pct": 70.4,
       "centres_counted": 18,
@@ -8878,7 +8963,7 @@
           "name": "BYRNE, Samantha",
           "party": "LIB",
           "party_name": "Liberal",
-          "votes": 13296,
+          "votes": 13292,
           "pct": 38.79
         },
         {
@@ -8886,23 +8971,23 @@
           "name": "CARROLL, Ben",
           "party": "ALP",
           "party_name": "Australian Labor Party",
-          "votes": 7775,
-          "pct": 22.68
+          "votes": 7776,
+          "pct": 22.69
         },
         {
           "id": "c8",
           "name": "TAVERNA, Jason",
           "party": "ONP",
           "party_name": "One Nation Victoria",
-          "votes": 7357,
-          "pct": 21.46
+          "votes": 7352,
+          "pct": 21.45
         },
         {
           "id": "c9",
           "name": "NGUYEN, Lana",
           "party": "GRN",
           "party_name": "The Greens",
-          "votes": 3073,
+          "votes": 3070,
           "pct": 8.96
         },
         {
@@ -8910,7 +8995,7 @@
           "name": "LAWS, Brendan",
           "party": "VS",
           "party_name": "Victorian Socialists",
-          "votes": 1182,
+          "votes": 1183,
           "pct": 3.45
         },
         {
@@ -8934,7 +9019,7 @@
           "name": "SFAMENI, Sam",
           "party": "IND",
           "party_name": null,
-          "votes": 341,
+          "votes": 340,
           "pct": 0.99
         },
         {
@@ -8968,16 +9053,16 @@
           "name": "BYRNE, Samantha",
           "party": "LIB",
           "party_name": "Liberal",
-          "votes": 21800,
-          "pct": 63.66
+          "votes": 21788,
+          "pct": 63.67
         },
         {
           "id": "c2",
           "name": "CARROLL, Ben",
           "party": "ALP",
           "party_name": "Australian Labor Party",
-          "votes": 12443,
-          "pct": 36.34
+          "votes": 12433,
+          "pct": 36.33
         }
       ],
       "tcp_basis": "2cp",
@@ -8987,7 +9072,7 @@
         "party": "LIB",
         "basis": "2cp"
       },
-      "margin_votes": 9357,
+      "margin_votes": 9355,
       "uncounted_estimate": 10286,
       "status": "leading",
       "called_by": null,
@@ -9009,8 +9094,8 @@
       "assessment": "in_doubt",
       "doubt_reason": "final_two",
       "trail_needs_pct": 95.3,
-      "tcp_counted": 34243,
-      "tcp_pending": 37,
+      "tcp_counted": 34221,
+      "tcp_pending": 48,
       "tcp_types": {
         "Ordinary": [
           7091,
@@ -9032,17 +9117,17 @@
         "other": 1908,
         "postal_not_returned": 5521
       },
-      "changed_at": "2026-11-30T01:13:56Z",
+      "changed_at": "2026-11-30T02:42:21Z",
       "booths_read_at": "2026-11-30T01:13:56Z"
     },
     "northcote": {
       "name": "Northcote",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Northcote-District-results",
-      "vec_updated": "Monday, 30 November 2026 12:00:10",
-      "fetched": "2026-11-30T01:13:56Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:10",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 53893,
-      "formal": 39373,
-      "informal": 1790,
+      "formal": 39370,
+      "informal": 1793,
       "total": 41163,
       "counted_pct": 76.4,
       "centres_counted": 18,
@@ -9063,7 +9148,7 @@
           "name": "THEOPHANOUS, Kat",
           "party": "ALP",
           "party_name": "Australian Labor Party",
-          "votes": 9452,
+          "votes": 9451,
           "pct": 24.01
         },
         {
@@ -9079,7 +9164,7 @@
           "name": "LARKIN, Kath",
           "party": "VS",
           "party_name": "Victorian Socialists",
-          "votes": 5695,
+          "votes": 5694,
           "pct": 14.46
         },
         {
@@ -9095,7 +9180,7 @@
           "name": "CIMBARO, Richard",
           "party": "FF",
           "party_name": "Family First",
-          "votes": 342,
+          "votes": 341,
           "pct": 0.87
         },
         {
@@ -9179,7 +9264,7 @@
       "doubt_reason": null,
       "trail_needs_pct": null,
       "tcp_counted": 39332,
-      "tcp_pending": 41,
+      "tcp_pending": 38,
       "tcp_types": {
         "Ordinary": [
           8736,
@@ -9201,14 +9286,14 @@
         "other": 2016,
         "postal_not_returned": 3615
       },
-      "changed_at": "2026-11-30T01:13:56Z",
+      "changed_at": "2026-11-30T02:42:21Z",
       "booths_read_at": "2026-11-30T01:13:56Z"
     },
     "oakleigh": {
       "name": "Oakleigh",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Oakleigh-District-results",
-      "vec_updated": "Monday, 30 November 2026 12:00:10",
-      "fetched": "2026-11-30T01:13:56Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:10",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 54228,
       "formal": 37282,
       "informal": 948,
@@ -9274,7 +9359,7 @@
           "name": "JUNG, Martin",
           "party": "LIB",
           "party_name": "Liberal",
-          "votes": 19351,
+          "votes": 19350,
           "pct": 51.94
         },
         {
@@ -9293,7 +9378,7 @@
         "party": "LIB",
         "basis": "2cp"
       },
-      "margin_votes": 1445,
+      "margin_votes": 1444,
       "uncounted_estimate": 9765,
       "status": "leading",
       "called_by": null,
@@ -9315,8 +9400,8 @@
       "assessment": "in_doubt",
       "doubt_reason": "close",
       "trail_needs_pct": 57.4,
-      "tcp_counted": 37257,
-      "tcp_pending": 25,
+      "tcp_counted": 37256,
+      "tcp_pending": 26,
       "tcp_types": {
         "Ordinary": [
           6272,
@@ -9338,17 +9423,17 @@
         "other": 3613,
         "postal_not_returned": 5986
       },
-      "changed_at": "2026-11-30T01:13:56Z",
+      "changed_at": "2026-11-30T02:42:21Z",
       "booths_read_at": "2026-11-30T01:13:56Z"
     },
     "ovens-valley": {
       "name": "Ovens Valley",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ovens-Valley-District-results",
-      "vec_updated": "Monday, 30 November 2026 12:00:10",
-      "fetched": "2026-11-30T01:13:56Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:10",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 49586,
-      "formal": 35078,
-      "informal": 2062,
+      "formal": 35069,
+      "informal": 2071,
       "total": 37140,
       "counted_pct": 74.9,
       "centres_counted": 0,
@@ -9361,8 +9446,8 @@
           "name": "McCURDY, Tim",
           "party": "NAT",
           "party_name": "The Nationals",
-          "votes": 12279,
-          "pct": 35.0
+          "votes": 12272,
+          "pct": 34.99
         },
         {
           "id": "c4",
@@ -9370,7 +9455,7 @@
           "party": "ONP",
           "party_name": "One Nation Victoria",
           "votes": 10113,
-          "pct": 28.83
+          "pct": 28.84
         },
         {
           "id": "c5",
@@ -9385,7 +9470,7 @@
           "name": "SMITH, Jennifer",
           "party": "ALP",
           "party_name": "Australian Labor Party",
-          "votes": 1814,
+          "votes": 1813,
           "pct": 5.17
         },
         {
@@ -9401,7 +9486,7 @@
           "name": "FIDGE, Julian",
           "party": "LBT",
           "party_name": "Libertarian (formerly Liberal Democrats)",
-          "votes": 708,
+          "votes": 707,
           "pct": 2.02
         },
         {
@@ -9435,16 +9520,16 @@
           "name": "McCURDY, Tim",
           "party": "NAT",
           "party_name": "The Nationals",
-          "votes": 20213,
-          "pct": 63.48
+          "votes": 20200,
+          "pct": 63.47
         },
         {
           "id": "c4",
           "name": "ROUEL, James",
           "party": "ONP",
           "party_name": "One Nation Victoria",
-          "votes": 11629,
-          "pct": 36.52
+          "votes": 11628,
+          "pct": 36.53
         }
       ],
       "tcp_basis": "2cp",
@@ -9454,7 +9539,7 @@
         "party": "NAT",
         "basis": "2cp"
       },
-      "margin_votes": 8584,
+      "margin_votes": 8572,
       "uncounted_estimate": 21734,
       "status": "leading",
       "called_by": null,
@@ -9476,8 +9561,8 @@
       "assessment": "leading",
       "doubt_reason": null,
       "trail_needs_pct": 67.2,
-      "tcp_counted": 31842,
-      "tcp_pending": 3236,
+      "tcp_counted": 31828,
+      "tcp_pending": 3241,
       "tcp_types": null,
       "to_count": {
         "total": 21734,
@@ -9486,14 +9571,14 @@
         "other": 0,
         "postal_not_returned": 3582
       },
-      "changed_at": "2026-11-30T01:13:56Z",
+      "changed_at": "2026-11-30T02:42:21Z",
       "booths_read_at": "2026-11-29T09:26:50Z"
     },
     "pakenham": {
       "name": "Pakenham",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Pakenham-District-results",
-      "vec_updated": "Monday, 30 November 2026 12:00:10",
-      "fetched": "2026-11-30T01:13:56Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:10",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 55910,
       "formal": 40325,
       "informal": 2807,
@@ -9648,8 +9733,8 @@
     "pascoe-vale": {
       "name": "Pascoe Vale",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Pascoe-Vale-District-results",
-      "vec_updated": "Monday, 30 November 2026 12:00:10",
-      "fetched": "2026-11-30T01:13:56Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:10",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 52169,
       "formal": 32459,
       "informal": 1782,
@@ -9804,8 +9889,8 @@
     "point-cook": {
       "name": "Point Cook",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Point-Cook-District-results",
-      "vec_updated": "Monday, 30 November 2026 12:00:10",
-      "fetched": "2026-11-30T01:13:56Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:10",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 55756,
       "formal": 40725,
       "informal": 2416,
@@ -9895,16 +9980,16 @@
           "name": "REDDY, Raja",
           "party": "LIB",
           "party_name": "Liberal",
-          "votes": 22600,
-          "pct": 56.46
+          "votes": 22610,
+          "pct": 56.5
         },
         {
           "id": "c4",
           "name": "HILAKARI, Mathew",
           "party": "ALP",
           "party_name": "Australian Labor Party",
-          "votes": 17427,
-          "pct": 43.54
+          "votes": 17410,
+          "pct": 43.5
         }
       ],
       "tcp_basis": "2cp",
@@ -9914,7 +9999,7 @@
         "party": "LIB",
         "basis": "2cp"
       },
-      "margin_votes": 5173,
+      "margin_votes": 5200,
       "uncounted_estimate": 34407,
       "status": "leading",
       "called_by": null,
@@ -9936,8 +10021,8 @@
       "assessment": "leading",
       "doubt_reason": null,
       "trail_needs_pct": 57.4,
-      "tcp_counted": 40027,
-      "tcp_pending": 698,
+      "tcp_counted": 40020,
+      "tcp_pending": 705,
       "tcp_types": null,
       "to_count": {
         "total": 34407,
@@ -9946,14 +10031,14 @@
         "other": 0,
         "postal_not_returned": 3896
       },
-      "changed_at": "2026-11-30T01:13:56Z",
+      "changed_at": "2026-11-30T02:42:21Z",
       "booths_read_at": "2026-11-29T09:26:51Z"
     },
     "polwarth": {
       "name": "Polwarth",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Polwarth-District-results",
-      "vec_updated": "Monday, 30 November 2026 12:00:10",
-      "fetched": "2026-11-30T01:13:56Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:10",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 55081,
       "formal": 39008,
       "informal": 1765,
@@ -10067,12 +10152,12 @@
     "prahran": {
       "name": "Prahran",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Prahran-District-results",
-      "vec_updated": "Sunday, 29 November 2026 20:25:10",
-      "fetched": "2026-11-29T09:26:51Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:10",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 49678,
-      "formal": 28150,
-      "informal": 1739,
-      "total": 29889,
+      "formal": 28177,
+      "informal": 1738,
+      "total": 29915,
       "counted_pct": 60.2,
       "centres_counted": 20,
       "centres_total": 20,
@@ -10084,7 +10169,7 @@
           "name": "WESTAWAY, Rachel",
           "party": "LIB",
           "party_name": "Liberal",
-          "votes": 11175,
+          "votes": 11186,
           "pct": 39.7
         },
         {
@@ -10092,32 +10177,32 @@
           "name": "DI CAMILLO, Angelica",
           "party": "GRN",
           "party_name": "The Greens",
-          "votes": 8871,
-          "pct": 31.51
+          "votes": 8881,
+          "pct": 31.52
         },
         {
           "id": "c12",
           "name": "HOPPER, Meghan",
           "party": "ALP",
           "party_name": "Australian Labor Party",
-          "votes": 3538,
-          "pct": 12.57
+          "votes": 3539,
+          "pct": 12.56
         },
         {
           "id": "c11",
           "name": "VIRSU, Shaun",
           "party": "ONP",
           "party_name": "One Nation Victoria",
-          "votes": 1803,
-          "pct": 6.4
+          "votes": 1807,
+          "pct": 6.41
         },
         {
           "id": "c9",
           "name": "DOUEIHI, Clayton",
           "party": "VS",
           "party_name": "Victorian Socialists",
-          "votes": 1354,
-          "pct": 4.81
+          "votes": 1353,
+          "pct": 4.8
         },
         {
           "id": "c2",
@@ -10132,7 +10217,7 @@
           "name": "LEETON WATTS, George",
           "party": "IND",
           "party_name": null,
-          "votes": 228,
+          "votes": 229,
           "pct": 0.81
         },
         {
@@ -10149,14 +10234,14 @@
           "party": "OTH",
           "party_name": "Safety Victoria – Violent Crime Prevention",
           "votes": 176,
-          "pct": 0.63
+          "pct": 0.62
         },
         {
           "id": "c1",
           "name": "FINNIGAN, Tosh-Jake",
           "party": "OTH",
           "party_name": "Jake",
-          "votes": 146,
+          "votes": 147,
           "pct": 0.52
         },
         {
@@ -10190,16 +10275,16 @@
           "name": "DI CAMILLO, Angelica",
           "party": "GRN",
           "party_name": "The Greens",
-          "votes": 14118,
-          "pct": 50.16
+          "votes": 14129,
+          "pct": 50.15
         },
         {
           "id": "c4",
           "name": "WESTAWAY, Rachel",
           "party": "LIB",
           "party_name": "Liberal",
-          "votes": 14029,
-          "pct": 49.84
+          "votes": 14045,
+          "pct": 49.85
         }
       ],
       "tcp_basis": "2cp",
@@ -10209,13 +10294,13 @@
         "party": "GRN",
         "basis": "2cp"
       },
-      "margin_votes": 89,
-      "uncounted_estimate": 11202,
+      "margin_votes": 84,
+      "uncounted_estimate": 11176,
       "status": "leading",
       "called_by": null,
       "holder": "LIB",
       "changes_hands": true,
-      "swing_2cp": -11.8,
+      "swing_2cp": -11.9,
       "declaration_votes": {
         "early_cast": 23240,
         "postal_returned": 3767,
@@ -10231,7 +10316,7 @@
       "assessment": "in_doubt",
       "doubt_reason": "close",
       "trail_needs_pct": 50.4,
-      "tcp_counted": 28147,
+      "tcp_counted": 28174,
       "tcp_pending": 3,
       "tcp_types": {
         "Ordinary": [
@@ -10248,20 +10333,20 @@
         ]
       },
       "to_count": {
-        "total": 11202,
+        "total": 11176,
         "postal": 1370,
         "early": 7144,
-        "other": 2688,
+        "other": 2662,
         "postal_not_returned": 6497
       },
-      "changed_at": "2026-11-29T09:26:51Z",
+      "changed_at": "2026-11-30T02:42:21Z",
       "booths_read_at": "2026-11-29T09:26:51Z"
     },
     "preston": {
       "name": "Preston",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Preston-District-results",
-      "vec_updated": "Monday, 30 November 2026 12:00:10",
-      "fetched": "2026-11-30T01:13:56Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:10",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 53545,
       "formal": 31723,
       "informal": 2791,
@@ -10424,8 +10509,8 @@
     "richmond": {
       "name": "Richmond",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Richmond-District-results",
-      "vec_updated": "Monday, 30 November 2026 12:00:11",
-      "fetched": "2026-11-30T01:13:56Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:10",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 49900,
       "formal": 31574,
       "informal": 1506,
@@ -10572,12 +10657,12 @@
     "ringwood": {
       "name": "Ringwood",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ringwood-District-results",
-      "vec_updated": "Monday, 30 November 2026 12:00:11",
-      "fetched": "2026-11-30T01:13:56Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:10",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 54911,
-      "formal": 40642,
-      "informal": 1768,
-      "total": 42410,
+      "formal": 40636,
+      "informal": 1776,
+      "total": 42412,
       "counted_pct": 77.2,
       "centres_counted": 0,
       "centres_total": 0,
@@ -10589,7 +10674,7 @@
           "name": "McGOWAN, Nick",
           "party": "LIB",
           "party_name": "Liberal",
-          "votes": 16870,
+          "votes": 16868,
           "pct": 41.51
         },
         {
@@ -10597,15 +10682,15 @@
           "name": "HALSE, Rachel",
           "party": "ALP",
           "party_name": "Australian Labor Party",
-          "votes": 7432,
-          "pct": 18.29
+          "votes": 7430,
+          "pct": 18.28
         },
         {
           "id": "c6",
           "name": "MILLS, Amy",
           "party": "GRN",
           "party_name": "The Greens",
-          "votes": 6488,
+          "votes": 6486,
           "pct": 15.96
         },
         {
@@ -10614,14 +10699,14 @@
           "party": "ONP",
           "party_name": "One Nation Victoria",
           "votes": 4318,
-          "pct": 10.62
+          "pct": 10.63
         },
         {
           "id": "c5",
           "name": "CUTTS, Prue",
           "party": "IND",
           "party_name": null,
-          "votes": 2682,
+          "votes": 2683,
           "pct": 6.6
         },
         {
@@ -10629,7 +10714,7 @@
           "name": "GARDNER, Jack",
           "party": "VS",
           "party_name": "Victorian Socialists",
-          "votes": 1403,
+          "votes": 1402,
           "pct": 3.45
         },
         {
@@ -10663,7 +10748,7 @@
           "name": "McGOWAN, Nick",
           "party": "LIB",
           "party_name": "Liberal",
-          "votes": 21743,
+          "votes": 21742,
           "pct": 60.1
         },
         {
@@ -10671,7 +10756,7 @@
           "name": "HALSE, Rachel",
           "party": "ALP",
           "party_name": "Australian Labor Party",
-          "votes": 14437,
+          "votes": 14436,
           "pct": 39.9
         }
       ],
@@ -10704,8 +10789,8 @@
       "assessment": "leading",
       "doubt_reason": null,
       "trail_needs_pct": 60.6,
-      "tcp_counted": 36180,
-      "tcp_pending": 4462,
+      "tcp_counted": 36178,
+      "tcp_pending": 4458,
       "tcp_types": null,
       "to_count": {
         "total": 29877,
@@ -10714,17 +10799,17 @@
         "other": 0,
         "postal_not_returned": 5548
       },
-      "changed_at": "2026-11-30T01:13:56Z",
+      "changed_at": "2026-11-30T02:42:21Z",
       "booths_read_at": "2026-11-29T09:26:51Z"
     },
     "ripon": {
       "name": "Ripon",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ripon-District-results",
-      "vec_updated": "Monday, 30 November 2026 12:00:11",
-      "fetched": "2026-11-30T01:13:56Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:10",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 54525,
-      "formal": 36425,
-      "informal": 3177,
+      "formal": 36419,
+      "informal": 3183,
       "total": 39602,
       "counted_pct": 72.6,
       "centres_counted": 0,
@@ -10737,7 +10822,7 @@
           "name": "BUXTON, Donna",
           "party": "ONP",
           "party_name": "One Nation Victoria",
-          "votes": 11739,
+          "votes": 11737,
           "pct": 32.23
         },
         {
@@ -10745,7 +10830,7 @@
           "name": "READ, Megan",
           "party": "LIB",
           "party_name": "Liberal",
-          "votes": 8954,
+          "votes": 8952,
           "pct": 24.58
         },
         {
@@ -10753,7 +10838,7 @@
           "name": "HAYLETT, Martha",
           "party": "ALP",
           "party_name": "Australian Labor Party",
-          "votes": 6578,
+          "votes": 6576,
           "pct": 18.06
         },
         {
@@ -10835,16 +10920,16 @@
           "name": "BUXTON, Donna",
           "party": "ONP",
           "party_name": "One Nation Victoria",
-          "votes": 19207,
-          "pct": 62.32
+          "votes": 22181,
+          "pct": 62.5
         },
         {
           "id": "c8",
           "name": "HAYLETT, Martha",
           "party": "ALP",
           "party_name": "Australian Labor Party",
-          "votes": 11613,
-          "pct": 37.68
+          "votes": 13309,
+          "pct": 37.5
         }
       ],
       "tcp_basis": "2cp",
@@ -10854,7 +10939,7 @@
         "party": "ONP",
         "basis": "2cp"
       },
-      "margin_votes": 7594,
+      "margin_votes": 8872,
       "uncounted_estimate": 25914,
       "status": "leading",
       "called_by": null,
@@ -10875,9 +10960,9 @@
       "dop_url": null,
       "assessment": "in_doubt",
       "doubt_reason": "final_two",
-      "trail_needs_pct": 62.0,
-      "tcp_counted": 30820,
-      "tcp_pending": 5605,
+      "trail_needs_pct": 66.5,
+      "tcp_counted": 35490,
+      "tcp_pending": 929,
       "tcp_types": null,
       "to_count": {
         "total": 25914,
@@ -10886,18 +10971,18 @@
         "other": 0,
         "postal_not_returned": 5890
       },
-      "changed_at": "2026-11-30T01:13:56Z",
+      "changed_at": "2026-11-30T02:42:21Z",
       "booths_read_at": "2026-11-29T09:26:51Z"
     },
     "rowville": {
       "name": "Rowville",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Rowville-District-results",
-      "vec_updated": "Monday, 30 November 2026 12:00:12",
-      "fetched": "2026-11-30T01:13:56Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:11",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 50564,
-      "formal": 38964,
+      "formal": 38963,
       "informal": 1700,
-      "total": 40664,
+      "total": 40663,
       "counted_pct": 80.4,
       "centres_counted": 0,
       "centres_total": 0,
@@ -10917,7 +11002,7 @@
           "name": "WATT, Bradley",
           "party": "ONP",
           "party_name": "One Nation Victoria",
-          "votes": 6960,
+          "votes": 6959,
           "pct": 17.86
         },
         {
@@ -10968,15 +11053,15 @@
           "party": "LIB",
           "party_name": "Liberal",
           "votes": 28391,
-          "pct": 72.88
+          "pct": 72.87
         },
         {
           "id": "c4",
           "name": "SHAHBAZ, Muhammad",
           "party": "ALP",
           "party_name": "Australian Labor Party",
-          "votes": 10566,
-          "pct": 27.12
+          "votes": 10568,
+          "pct": 27.13
         }
       ],
       "tcp_basis": "2cp",
@@ -10986,7 +11071,7 @@
         "party": "LIB",
         "basis": "2cp"
       },
-      "margin_votes": 17825,
+      "margin_votes": 17823,
       "uncounted_estimate": 30386,
       "status": "leading",
       "called_by": null,
@@ -11008,8 +11093,8 @@
       "assessment": "in_doubt",
       "doubt_reason": "final_two",
       "trail_needs_pct": 79.3,
-      "tcp_counted": 38957,
-      "tcp_pending": 7,
+      "tcp_counted": 38959,
+      "tcp_pending": 4,
       "tcp_types": null,
       "to_count": {
         "total": 30386,
@@ -11018,18 +11103,18 @@
         "other": 0,
         "postal_not_returned": 4641
       },
-      "changed_at": "2026-11-30T01:13:56Z",
+      "changed_at": "2026-11-30T02:42:21Z",
       "booths_read_at": "2026-11-29T09:26:51Z"
     },
     "sandringham": {
       "name": "Sandringham",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Sandringham-District-results",
-      "vec_updated": "Monday, 30 November 2026 12:00:12",
-      "fetched": "2026-11-30T01:13:56Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:12",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 49842,
-      "formal": 37681,
-      "informal": 598,
-      "total": 38279,
+      "formal": 37672,
+      "informal": 606,
+      "total": 38278,
       "counted_pct": 76.8,
       "centres_counted": 0,
       "centres_total": 0,
@@ -11041,7 +11126,7 @@
           "name": "ROWSWELL, Brad",
           "party": "LIB",
           "party_name": "Liberal",
-          "votes": 21005,
+          "votes": 20999,
           "pct": 55.74
         },
         {
@@ -11050,14 +11135,14 @@
           "party": "GRN",
           "party_name": "The Greens",
           "votes": 6365,
-          "pct": 16.89
+          "pct": 16.9
         },
         {
           "id": "c4",
           "name": "SAGRIS-DESMOND, Anastasia",
           "party": "ALP",
           "party_name": "Australian Labor Party",
-          "votes": 5290,
+          "votes": 5289,
           "pct": 14.04
         },
         {
@@ -11065,15 +11150,15 @@
           "name": "BLIGHT, Anthony",
           "party": "ONP",
           "party_name": "One Nation Victoria",
-          "votes": 3734,
-          "pct": 9.91
+          "votes": 3730,
+          "pct": 9.9
         },
         {
           "id": "c1",
           "name": "STEVENSON, Lauren",
           "party": "VS",
           "party_name": "Victorian Socialists",
-          "votes": 1287,
+          "votes": 1289,
           "pct": 3.42
         }
       ],
@@ -11083,16 +11168,16 @@
           "name": "ROWSWELL, Brad",
           "party": "LIB",
           "party_name": "Liberal",
-          "votes": 26194,
-          "pct": 69.54
+          "votes": 26211,
+          "pct": 69.59
         },
         {
           "id": "c4",
           "name": "SAGRIS-DESMOND, Anastasia",
           "party": "ALP",
           "party_name": "Australian Labor Party",
-          "votes": 11474,
-          "pct": 30.46
+          "votes": 11452,
+          "pct": 30.41
         }
       ],
       "tcp_basis": "2cp",
@@ -11102,7 +11187,7 @@
         "party": "LIB",
         "basis": "2cp"
       },
-      "margin_votes": 14720,
+      "margin_votes": 14759,
       "uncounted_estimate": 29037,
       "status": "leading",
       "called_by": null,
@@ -11123,9 +11208,9 @@
       "dop_url": null,
       "assessment": "in_doubt",
       "doubt_reason": "final_two",
-      "trail_needs_pct": 75.3,
-      "tcp_counted": 37668,
-      "tcp_pending": 13,
+      "trail_needs_pct": 75.4,
+      "tcp_counted": 37663,
+      "tcp_pending": 9,
       "tcp_types": null,
       "to_count": {
         "total": 29037,
@@ -11134,7 +11219,7 @@
         "other": 0,
         "postal_not_returned": 5173
       },
-      "changed_at": "2026-11-30T01:13:56Z",
+      "changed_at": "2026-11-30T02:42:21Z",
       "booths_read_at": "2026-11-29T09:26:51Z"
     },
     "shepparton": {
@@ -11301,8 +11386,8 @@
     "south-barwon": {
       "name": "South Barwon",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/South-Barwon-District-results",
-      "vec_updated": "Monday, 30 November 2026 12:00:12",
-      "fetched": "2026-11-30T01:13:56Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:12",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 61036,
       "formal": 44724,
       "informal": 2070,
@@ -11441,11 +11526,11 @@
     "south-west-coast": {
       "name": "South-West Coast",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/South-West-Coast-District-results",
-      "vec_updated": "Monday, 30 November 2026 12:00:12",
-      "fetched": "2026-11-30T01:13:56Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:12",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 54428,
-      "formal": 44376,
-      "informal": 1428,
+      "formal": 44375,
+      "informal": 1429,
       "total": 45804,
       "counted_pct": 84.2,
       "centres_counted": 0,
@@ -11458,7 +11543,7 @@
           "name": "BRITNELL, Roma",
           "party": "LIB",
           "party_name": "Liberal",
-          "votes": 19586,
+          "votes": 19585,
           "pct": 44.14
         },
         {
@@ -11474,7 +11559,7 @@
           "name": "GOVANSTONE, Andrew",
           "party": "ALP",
           "party_name": "Australian Labor Party",
-          "votes": 5281,
+          "votes": 5282,
           "pct": 11.9
         },
         {
@@ -11482,7 +11567,7 @@
           "name": "WATTS, Silver Rose",
           "party": "GRN",
           "party_name": "The Greens",
-          "votes": 4979,
+          "votes": 4978,
           "pct": 11.22
         },
         {
@@ -11508,16 +11593,16 @@
           "name": "BRITNELL, Roma",
           "party": "LIB",
           "party_name": "Liberal",
-          "votes": 29449,
-          "pct": 66.39
+          "votes": 29442,
+          "pct": 66.37
         },
         {
           "id": "c2",
           "name": "HUGHES, Richard",
           "party": "ONP",
           "party_name": "One Nation Victoria",
-          "votes": 14910,
-          "pct": 33.61
+          "votes": 14916,
+          "pct": 33.63
         }
       ],
       "tcp_basis": "2cp",
@@ -11527,7 +11612,7 @@
         "party": "LIB",
         "basis": "2cp"
       },
-      "margin_votes": 14539,
+      "margin_votes": 14526,
       "uncounted_estimate": 30146,
       "status": "leading",
       "called_by": null,
@@ -11549,7 +11634,7 @@
       "assessment": "leading",
       "doubt_reason": null,
       "trail_needs_pct": 74.1,
-      "tcp_counted": 44359,
+      "tcp_counted": 44358,
       "tcp_pending": 17,
       "tcp_types": null,
       "to_count": {
@@ -11559,14 +11644,14 @@
         "other": 0,
         "postal_not_returned": 3857
       },
-      "changed_at": "2026-11-30T01:13:56Z",
+      "changed_at": "2026-11-30T02:42:21Z",
       "booths_read_at": "2026-11-29T09:26:51Z"
     },
     "st-albans": {
       "name": "St Albans",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/St-Albans-District-results",
-      "vec_updated": "Monday, 30 November 2026 12:00:12",
-      "fetched": "2026-11-30T01:13:56Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:12",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 47825,
       "formal": 26260,
       "informal": 2772,
@@ -11713,13 +11798,13 @@
     "sunbury": {
       "name": "Sunbury",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Sunbury-District-results",
-      "vec_updated": "Monday, 30 November 2026 12:00:12",
-      "fetched": "2026-11-30T01:13:56Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:12",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 51664,
-      "formal": 27292,
-      "informal": 1938,
-      "total": 29230,
-      "counted_pct": 56.6,
+      "formal": 30972,
+      "informal": 2139,
+      "total": 33111,
+      "counted_pct": 64.1,
       "centres_counted": 0,
       "centres_total": 0,
       "declared": false,
@@ -11730,7 +11815,7 @@
           "name": "DABROWSKI, Elita",
           "party": "ONP",
           "party_name": "One Nation Victoria",
-          "votes": 8376,
+          "votes": 9504,
           "pct": 30.69
         },
         {
@@ -11738,79 +11823,79 @@
           "name": "COTTOM, Simmone",
           "party": "LIB",
           "party_name": "Liberal",
-          "votes": 8026,
-          "pct": 29.41
+          "votes": 9287,
+          "pct": 29.99
         },
         {
           "id": "c5",
           "name": "BULL, Josh",
           "party": "ALP",
           "party_name": "Australian Labor Party",
-          "votes": 4830,
-          "pct": 17.7
+          "votes": 5401,
+          "pct": 17.44
         },
         {
           "id": "c10",
           "name": "GRANGER-BROWN, Lauren",
           "party": "GRN",
           "party_name": "The Greens",
-          "votes": 2591,
-          "pct": 9.49
+          "votes": 2866,
+          "pct": 9.25
         },
         {
           "id": "c1",
           "name": "BREMNER, Adam",
           "party": "VS",
           "party_name": "Victorian Socialists",
-          "votes": 1770,
-          "pct": 6.49
+          "votes": 2006,
+          "pct": 6.48
         },
         {
           "id": "c11",
           "name": "BATRES, Elmer",
           "party": "FF",
           "party_name": "Family First",
-          "votes": 518,
-          "pct": 1.9
+          "votes": 568,
+          "pct": 1.83
         },
         {
           "id": "c6",
           "name": "MOHR, Rohanna",
           "party": "AJP",
           "party_name": "Animal Justice Party",
-          "votes": 451,
-          "pct": 1.65
+          "votes": 508,
+          "pct": 1.64
         },
         {
           "id": "c9",
           "name": "MEDCRAFT, Steve Jack",
           "party": "IND",
           "party_name": null,
-          "votes": 316,
-          "pct": 1.16
+          "votes": 356,
+          "pct": 1.15
         },
         {
           "id": "c8",
           "name": "STAFFORD, John",
           "party": "DLP",
           "party_name": "Labour DLP",
-          "votes": 221,
-          "pct": 0.81
+          "votes": 255,
+          "pct": 0.82
         },
         {
           "id": "c3",
           "name": "VINE, Geoff",
           "party": "WEST",
           "party_name": "The West Party",
-          "votes": 160,
-          "pct": 0.59
+          "votes": 185,
+          "pct": 0.6
         },
         {
           "id": "c7",
           "name": "BETHI, Bhasker Reddy",
           "party": "OTH",
           "party_name": "The Republican",
-          "votes": 33,
+          "votes": 36,
           "pct": 0.12
         }
       ],
@@ -11860,9 +11945,9 @@
       "dop_url": null,
       "assessment": "in_doubt",
       "doubt_reason": "final_two",
-      "trail_needs_pct": 59.2,
+      "trail_needs_pct": 58.2,
       "tcp_counted": 27276,
-      "tcp_pending": 16,
+      "tcp_pending": 3696,
       "tcp_types": null,
       "to_count": {
         "total": 30664,
@@ -11871,7 +11956,7 @@
         "other": 0,
         "postal_not_returned": 4799
       },
-      "changed_at": "2026-11-29T09:26:51Z",
+      "changed_at": "2026-11-30T02:42:21Z",
       "booths_read_at": "2026-11-29T09:26:51Z"
     },
     "sydenham": {
@@ -12062,8 +12147,8 @@
     "tarneit": {
       "name": "Tarneit",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Tarneit-District-results",
-      "vec_updated": "Monday, 30 November 2026 12:00:13",
-      "fetched": "2026-11-30T01:13:56Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:12",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 60755,
       "formal": 39825,
       "informal": 3706,
@@ -12177,16 +12262,16 @@
           "name": "UPPARLAPALLE, Venkat Ram",
           "party": "LIB",
           "party_name": "Liberal",
-          "votes": 21139,
-          "pct": 54.48
+          "votes": 21135,
+          "pct": 54.47
         },
         {
           "id": "c2",
           "name": "WIGHT, Dylan",
           "party": "ALP",
           "party_name": "Australian Labor Party",
-          "votes": 17665,
-          "pct": 45.52
+          "votes": 17667,
+          "pct": 45.53
         }
       ],
       "tcp_basis": "2cp",
@@ -12196,13 +12281,13 @@
         "party": "LIB",
         "basis": "2cp"
       },
-      "margin_votes": 3474,
+      "margin_votes": 3468,
       "uncounted_estimate": 35375,
       "status": "leading",
       "called_by": null,
       "holder": "ALP",
       "changes_hands": true,
-      "swing_2cp": 17.1,
+      "swing_2cp": 17.0,
       "declaration_votes": {
         "early_cast": 30873,
         "postal_returned": 4502,
@@ -12218,8 +12303,8 @@
       "assessment": "in_doubt",
       "doubt_reason": "close",
       "trail_needs_pct": 54.8,
-      "tcp_counted": 38804,
-      "tcp_pending": 1021,
+      "tcp_counted": 38802,
+      "tcp_pending": 1023,
       "tcp_types": null,
       "to_count": {
         "total": 35375,
@@ -12228,17 +12313,17 @@
         "other": 0,
         "postal_not_returned": 4359
       },
-      "changed_at": "2026-11-30T01:13:56Z",
+      "changed_at": "2026-11-30T02:42:21Z",
       "booths_read_at": "2026-11-29T09:26:51Z"
     },
     "thomastown": {
       "name": "Thomastown",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Thomastown-District-results",
-      "vec_updated": "Monday, 30 November 2026 12:00:13",
-      "fetched": "2026-11-30T01:13:56Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:12",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 56190,
-      "formal": 34180,
-      "informal": 1811,
+      "formal": 34178,
+      "informal": 1813,
       "total": 35991,
       "counted_pct": 64.1,
       "centres_counted": 0,
@@ -12251,15 +12336,15 @@
           "name": "STOJCEVSKI, Belinda",
           "party": "LIB",
           "party_name": "Liberal",
-          "votes": 9437,
-          "pct": 27.61
+          "votes": 9434,
+          "pct": 27.6
         },
         {
           "id": "c5",
           "name": "HALFPENNY, Bronwyn",
           "party": "ALP",
           "party_name": "Australian Labor Party",
-          "votes": 9302,
+          "votes": 9301,
           "pct": 27.21
         },
         {
@@ -12283,7 +12368,7 @@
           "name": "TREWELLA, Gavin",
           "party": "GRN",
           "party_name": "The Greens",
-          "votes": 3438,
+          "votes": 3440,
           "pct": 10.06
         },
         {
@@ -12295,21 +12380,38 @@
           "pct": 4.03
         }
       ],
-      "tcp": null,
-      "tcp_basis": null,
+      "tcp": [
+        {
+          "id": "c2",
+          "name": "STOJCEVSKI, Belinda",
+          "party": "LIB",
+          "party_name": "Liberal",
+          "votes": 1375,
+          "pct": 56.87
+        },
+        {
+          "id": "c5",
+          "name": "HALFPENNY, Bronwyn",
+          "party": "ALP",
+          "party_name": "Australian Labor Party",
+          "votes": 1043,
+          "pct": 43.13
+        }
+      ],
+      "tcp_basis": "2cp",
       "leader": {
         "id": "c2",
         "name": "STOJCEVSKI, Belinda",
         "party": "LIB",
-        "basis": "first preferences"
+        "basis": "2cp"
       },
-      "margin_votes": null,
+      "margin_votes": 332,
       "uncounted_estimate": 29254,
       "status": "leading",
       "called_by": null,
       "holder": "ALP",
       "changes_hands": true,
-      "swing_2cp": null,
+      "swing_2cp": 22.9,
       "declaration_votes": {
         "early_cast": 23904,
         "postal_returned": 5350,
@@ -12323,10 +12425,10 @@
       "recount": false,
       "dop_url": null,
       "assessment": "in_doubt",
-      "doubt_reason": "first_preferences",
-      "trail_needs_pct": null,
-      "tcp_counted": null,
-      "tcp_pending": null,
+      "doubt_reason": "close",
+      "trail_needs_pct": 50.3,
+      "tcp_counted": 2418,
+      "tcp_pending": 31760,
       "tcp_types": null,
       "to_count": {
         "total": 29254,
@@ -12335,18 +12437,18 @@
         "other": 0,
         "postal_not_returned": 6083
       },
-      "changed_at": "2026-11-30T01:13:56Z",
+      "changed_at": "2026-11-30T02:42:21Z",
       "booths_read_at": "2026-11-29T18:37:37Z"
     },
     "warrandyte": {
       "name": "Warrandyte",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Warrandyte-District-results",
-      "vec_updated": "Sunday, 29 November 2026 20:25:12",
-      "fetched": "2026-11-29T09:26:51Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:13",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 52068,
-      "formal": 37864,
-      "informal": 889,
-      "total": 38753,
+      "formal": 37865,
+      "informal": 890,
+      "total": 38755,
       "counted_pct": 74.4,
       "centres_counted": 23,
       "centres_total": 23,
@@ -12358,7 +12460,7 @@
           "name": "WERNER, Nicole",
           "party": "LIB",
           "party_name": "Liberal",
-          "votes": 21436,
+          "votes": 21437,
           "pct": 56.61
         },
         {
@@ -12375,7 +12477,7 @@
           "party": "GRN",
           "party_name": "The Greens",
           "votes": 5072,
-          "pct": 13.4
+          "pct": 13.39
         },
         {
           "id": "c6",
@@ -12428,7 +12530,7 @@
         "basis": "2cp"
       },
       "margin_votes": 18224,
-      "uncounted_estimate": 8911,
+      "uncounted_estimate": 8909,
       "status": "called",
       "called_by": "site",
       "holder": "LIB",
@@ -12450,7 +12552,7 @@
       "doubt_reason": null,
       "trail_needs_pct": null,
       "tcp_counted": 37864,
-      "tcp_pending": 0,
+      "tcp_pending": 1,
       "tcp_types": {
         "Ordinary": [
           8477,
@@ -12466,24 +12568,24 @@
         ]
       },
       "to_count": {
-        "total": 8911,
+        "total": 8909,
         "postal": 1145,
         "early": 4623,
-        "other": 3143,
+        "other": 3141,
         "postal_not_returned": 5073
       },
-      "changed_at": "2026-11-29T09:26:51Z",
+      "changed_at": "2026-11-30T02:42:21Z",
       "booths_read_at": "2026-11-29T09:26:51Z"
     },
     "wendouree": {
       "name": "Wendouree",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Wendouree-District-results",
-      "vec_updated": "Monday, 30 November 2026 12:00:14",
-      "fetched": "2026-11-30T01:13:56Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:13",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 53581,
-      "formal": 40439,
-      "informal": 1938,
-      "total": 42377,
+      "formal": 40440,
+      "informal": 1939,
+      "total": 42379,
       "counted_pct": 79.1,
       "centres_counted": 0,
       "centres_total": 0,
@@ -12495,7 +12597,7 @@
           "name": "RONAN, Gav",
           "party": "LIB",
           "party_name": "Liberal",
-          "votes": 11549,
+          "votes": 11551,
           "pct": 28.56
         },
         {
@@ -12503,7 +12605,7 @@
           "name": "ADDISON, Juliana",
           "party": "ALP",
           "party_name": "Australian Labor Party",
-          "votes": 9770,
+          "votes": 9771,
           "pct": 24.16
         },
         {
@@ -12519,7 +12621,7 @@
           "name": "BURNS, Ellen",
           "party": "GRN",
           "party_name": "The Greens",
-          "votes": 6443,
+          "votes": 6442,
           "pct": 15.93
         },
         {
@@ -12535,8 +12637,8 @@
           "name": "BYRNE, Ruth",
           "party": "FF",
           "party_name": "Family First",
-          "votes": 1167,
-          "pct": 2.89
+          "votes": 1166,
+          "pct": 2.88
         },
         {
           "id": "c6",
@@ -12553,16 +12655,16 @@
           "name": "RONAN, Gav",
           "party": "LIB",
           "party_name": "Liberal",
-          "votes": 17575,
-          "pct": 55.35
+          "votes": 17577,
+          "pct": 55.36
         },
         {
           "id": "c1",
           "name": "ADDISON, Juliana",
           "party": "ALP",
           "party_name": "Australian Labor Party",
-          "votes": 14176,
-          "pct": 44.65
+          "votes": 14175,
+          "pct": 44.64
         }
       ],
       "tcp_basis": "2cp",
@@ -12572,7 +12674,7 @@
         "party": "LIB",
         "basis": "2cp"
       },
-      "margin_votes": 3399,
+      "margin_votes": 3402,
       "uncounted_estimate": 31146,
       "status": "leading",
       "called_by": null,
@@ -12594,7 +12696,7 @@
       "assessment": "in_doubt",
       "doubt_reason": "close",
       "trail_needs_pct": 54.3,
-      "tcp_counted": 31751,
+      "tcp_counted": 31752,
       "tcp_pending": 8688,
       "tcp_types": null,
       "to_count": {
@@ -12604,18 +12706,18 @@
         "other": 0,
         "postal_not_returned": 4124
       },
-      "changed_at": "2026-11-30T01:13:56Z",
+      "changed_at": "2026-11-30T02:42:21Z",
       "booths_read_at": "2026-11-29T09:26:51Z"
     },
     "werribee": {
       "name": "Werribee",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Werribee-District-results",
-      "vec_updated": "Sunday, 29 November 2026 20:25:13",
-      "fetched": "2026-11-29T09:26:51Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:14",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 62801,
-      "formal": 45276,
-      "informal": 3089,
-      "total": 48365,
+      "formal": 45271,
+      "informal": 3096,
+      "total": 48367,
       "counted_pct": 77.0,
       "centres_counted": 17,
       "centres_total": 17,
@@ -12627,16 +12729,16 @@
           "name": "CLARK, Reece",
           "party": "LIB",
           "party_name": "Liberal",
-          "votes": 11894,
-          "pct": 26.27
+          "votes": 11896,
+          "pct": 26.28
         },
         {
           "id": "c3",
           "name": "PATERAS, Paul",
           "party": "ONP",
           "party_name": "One Nation Victoria",
-          "votes": 10443,
-          "pct": 23.07
+          "votes": 10438,
+          "pct": 23.06
         },
         {
           "id": "c6",
@@ -12651,7 +12753,7 @@
           "name": "KUMAR, Tushar",
           "party": "GRN",
           "party_name": "The Greens",
-          "votes": 4482,
+          "votes": 4480,
           "pct": 9.9
         },
         {
@@ -12709,16 +12811,16 @@
           "name": "CLARK, Reece",
           "party": "LIB",
           "party_name": "Liberal",
-          "votes": 17826,
-          "pct": 55.79
+          "votes": 17820,
+          "pct": 55.78
         },
         {
           "id": "c6",
           "name": "LISTER, John",
           "party": "ALP",
           "party_name": "Australian Labor Party",
-          "votes": 14125,
-          "pct": 44.21
+          "votes": 14126,
+          "pct": 44.22
         }
       ],
       "tcp_basis": "2cp",
@@ -12728,8 +12830,8 @@
         "party": "LIB",
         "basis": "2cp"
       },
-      "margin_votes": 3701,
-      "uncounted_estimate": 5713,
+      "margin_votes": 3694,
+      "uncounted_estimate": 5711,
       "status": "leading",
       "called_by": null,
       "holder": "ALP",
@@ -12750,7 +12852,7 @@
       "assessment": "in_doubt",
       "doubt_reason": "final_two",
       "trail_needs_pct": 59.7,
-      "tcp_counted": 31951,
+      "tcp_counted": 31946,
       "tcp_pending": 13325,
       "tcp_types": {
         "Ordinary": [
@@ -12767,20 +12869,20 @@
         ]
       },
       "to_count": {
-        "total": 5713,
+        "total": 5711,
         "postal": 364,
         "early": 4546,
-        "other": 803,
+        "other": 801,
         "postal_not_returned": 5023
       },
-      "changed_at": "2026-11-29T09:26:51Z",
+      "changed_at": "2026-11-30T02:42:21Z",
       "booths_read_at": "2026-11-29T09:26:51Z"
     },
     "williamstown": {
       "name": "Williamstown",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Williamstown-District-results",
-      "vec_updated": "Monday, 30 November 2026 12:00:14",
-      "fetched": "2026-11-30T01:13:56Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:14",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 50405,
       "formal": 36936,
       "informal": 2305,
@@ -12910,13 +13012,13 @@
     "yan-yean": {
       "name": "Yan Yean",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Yan-Yean-District-results",
-      "vec_updated": "Monday, 30 November 2026 12:00:14",
-      "fetched": "2026-11-30T01:13:56Z",
+      "vec_updated": "Monday, 30 November 2026 13:30:14",
+      "fetched": "2026-11-30T02:42:21Z",
       "enrolment": 57294,
-      "formal": 35875,
-      "informal": 1764,
-      "total": 37639,
-      "counted_pct": 65.7,
+      "formal": 37532,
+      "informal": 1832,
+      "total": 39364,
+      "counted_pct": 68.7,
       "centres_counted": 17,
       "centres_total": 17,
       "declared": false,
@@ -12927,81 +13029,98 @@
           "name": "DOW, Amanda",
           "party": "LIB",
           "party_name": "Liberal",
-          "votes": 13042,
-          "pct": 36.35
+          "votes": 13476,
+          "pct": 35.91
         },
         {
           "id": "c2",
           "name": "JOHNSON, Jeremy",
           "party": "ONP",
           "party_name": "One Nation Victoria",
-          "votes": 10141,
-          "pct": 28.27
+          "votes": 10900,
+          "pct": 29.04
         },
         {
           "id": "c1",
           "name": "KATHAGE, Lauren",
           "party": "ALP",
           "party_name": "Australian Labor Party",
-          "votes": 6872,
-          "pct": 19.16
+          "votes": 7149,
+          "pct": 19.05
         },
         {
           "id": "c7",
           "name": "MOHAMMED, Gufran",
           "party": "GRN",
           "party_name": "The Greens",
-          "votes": 3447,
-          "pct": 9.61
+          "votes": 3546,
+          "pct": 9.45
         },
         {
           "id": "c4",
           "name": "HALL, James",
           "party": "FF",
           "party_name": "Family First",
-          "votes": 751,
-          "pct": 2.09
+          "votes": 779,
+          "pct": 2.08
         },
         {
           "id": "c5",
           "name": "OKATAN, Sinan",
           "party": "AJP",
           "party_name": "Animal Justice Party",
-          "votes": 733,
-          "pct": 2.04
+          "votes": 758,
+          "pct": 2.02
         },
         {
           "id": "c3",
           "name": "BELL, Andrew",
           "party": "VS",
           "party_name": "Victorian Socialists",
-          "votes": 726,
-          "pct": 2.02
+          "votes": 749,
+          "pct": 2.0
         },
         {
           "id": "c8",
           "name": "CHEERS, Troy",
           "party": "LBT",
           "party_name": "Libertarian (formerly Liberal Democrats)",
-          "votes": 163,
-          "pct": 0.45
+          "votes": 175,
+          "pct": 0.47
         }
       ],
-      "tcp": null,
-      "tcp_basis": null,
+      "tcp": [
+        {
+          "id": "c6",
+          "name": "DOW, Amanda",
+          "party": "LIB",
+          "party_name": "Liberal",
+          "votes": 137,
+          "pct": 59.83
+        },
+        {
+          "id": "c1",
+          "name": "KATHAGE, Lauren",
+          "party": "ALP",
+          "party_name": "Australian Labor Party",
+          "votes": 92,
+          "pct": 40.17
+        }
+      ],
+      "tcp_basis": "2cp",
       "leader": {
         "id": "c6",
         "name": "DOW, Amanda",
         "party": "LIB",
-        "basis": "first preferences"
+        "basis": "2cp"
       },
-      "margin_votes": null,
-      "uncounted_estimate": 13033,
+      "margin_votes": 45,
+      "uncounted_estimate": 11308,
       "status": "leading",
       "called_by": null,
       "holder": "ALP",
       "changes_hands": true,
-      "swing_2cp": null,
+      "swing_2cp": 14.3,
       "declaration_votes": {
         "early_cast": 28378,
         "postal_returned": 5206,
@@ -13015,19 +13134,19 @@
       "recount": false,
       "dop_url": null,
       "assessment": "in_doubt",
-      "doubt_reason": "first_preferences",
-      "trail_needs_pct": null,
-      "tcp_counted": null,
-      "tcp_pending": null,
+      "doubt_reason": "close",
+      "trail_needs_pct": 50.0,
+      "tcp_counted": 229,
+      "tcp_pending": 37303,
       "tcp_types": null,
       "to_count": {
-        "total": 13033,
+        "total": 11308,
         "postal": 1425,
         "early": 8389,
-        "other": 3219,
+        "other": 1494,
         "postal_not_returned": 6445
       },
-      "changed_at": "2026-11-30T01:13:56Z",
+      "changed_at": "2026-11-30T02:42:21Z",
       "booths_read_at": "2026-11-30T01:13:56Z"
     }
   },
