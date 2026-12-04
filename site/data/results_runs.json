@@ -9,16 +9,17 @@
       "counting_hours": "{from, to (hours, Melbourne time), max_gap_minutes}: when the Results page expects a run at least every max_gap_minutes"
     }
   },
-  "updated": "2026-12-04T15:53:31Z",
+  "updated": "2026-12-04T18:52:20Z",
   "last": {
     "trigger": "schedule",
-    "pass": "fast",
-    "started": "2026-12-04T15:52:39Z",
-    "finished": "2026-12-04T15:53:31Z",
-    "pages": 99,
+    "pass": "slow",
+    "started": "2026-12-04T18:50:52Z",
+    "finished": "2026-12-04T18:52:20Z",
+    "pages": 144,
     "changed": [
       "results.json",
       "results_history.json",
+      "results_lc.json",
       "results_2026/index.json"
     ]
   },
@@ -38,17 +39,31 @@
     "slow": {
       "trigger": "schedule",
       "pass": "slow",
-      "started": "2026-12-04T09:33:59Z",
-      "finished": "2026-12-04T09:36:02Z",
-      "pages": 270,
+      "started": "2026-12-04T18:50:52Z",
+      "finished": "2026-12-04T18:52:20Z",
+      "pages": 144,
       "changed": [
         "results.json",
         "results_history.json",
+        "results_lc.json",
         "results_2026/index.json"
       ]
     }
   },
   "recent": [
+    {
+      "trigger": "schedule",
+      "pass": "slow",
+      "started": "2026-12-04T18:50:52Z",
+      "finished": "2026-12-04T18:52:20Z",
+      "pages": 144,
+      "changed": [
+        "results.json",
+        "results_history.json",
+        "results_lc.json",
+        "results_2026/index.json"
+      ]
+    },
     {
       "trigger": "schedule",
       "pass": "fast",
