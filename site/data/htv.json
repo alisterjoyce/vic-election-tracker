@@ -17,15 +17,15 @@
   "registration_opens": "2026-11-10",
   "registration_closes": "2026-11-20",
   "source_url": "https://www.vec.vic.gov.au/voting/2026-state-election/how-to-vote-cards",
-  "last_checked": "2026-12-06T00:44:06Z",
-  "pending": 2797,
+  "last_checked": "2026-12-06T14:08:26Z",
+  "pending": 2667,
   "coverage": {
     "cards": 1425,
     "listings": 4817,
-    "orders_read": 1781,
+    "orders_read": 1895,
     "orders_image": 46,
     "orders_same_as": 55,
-    "orders_unreadable": 184,
+    "orders_unreadable": 200,
     "districts_with_cards": 88,
     "regions_with_cards": 8,
     "by_party": {
@@ -1620,13 +1620,61 @@
       ],
       "party": "ALP",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-07",
       "orders": {
         "berwick": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "KHAN, Rana",
+            "DE SILVA, Roshan",
+            "JOHN, David",
+            "AMARASIRI GUNAWARDANA, Nalinda",
+            "KING, Ethelyn",
+            "BATTIN, Brad",
+            "DE PAOLIS, Vincenzo",
+            "DOWLING, Scott",
+            "PIASTRINO, Michael"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 2,
+            "LNP": 6,
+            "ONP": 9
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 2,
+              "of_n": 6
+            }
+          ]
         },
         "south-eastern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "D",
+            "F",
+            "H",
+            "E",
+            "I",
+            "K"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 3,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 3,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -2081,13 +2129,58 @@
       ],
       "party": "ALP",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-07",
       "orders": {
         "bentleigh": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "STAIKOS, Nick",
+            "PROCTOR, Claire",
+            "KRUGER, Liam",
+            "PUTT, Tynan",
+            "VAINORAS, Tony",
+            "LONSING, Herbert"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 2,
+            "LNP": 4,
+            "ONP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 2,
+              "of_n": 4
+            }
+          ]
         },
         "southern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "A",
+            "C",
+            "K",
+            "B",
+            "G",
+            "F"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 3,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 3,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -4165,19 +4258,74 @@
       ],
       "party": "ALP",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-07",
       "orders": {
         "berwick": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "KHAN, Rana",
+            "DE SILVA, Roshan",
+            "JOHN, David",
+            "AMARASIRI GUNAWARDANA, Nalinda",
+            "KING, Ethelyn",
+            "BATTIN, Brad",
+            "DE PAOLIS, Vincenzo",
+            "DOWLING, Scott",
+            "PIASTRINO, Michael"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 2,
+            "LNP": 6,
+            "ONP": 9
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 2,
+              "of_n": 6
+            }
+          ]
         },
         "pakenham": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "SOLIVEN, Alessandra",
+            "YAWARI, Nasser",
+            "GRIGG, Stephanie",
+            "HAMALAINEN, Jesse",
+            "HANDS, Kate",
+            "OGDEN, Lucas",
+            "FRENCH, Raymond",
+            "DAVIES, Stephanie",
+            "DYSON, Radmila",
+            "PICKERING, Warren"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 2,
+            "LNP": 9,
+            "ONP": 10
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 2,
+              "of_n": 9
+            }
+          ]
         },
         "eastern-victoria": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         },
         "south-eastern-metropolitan": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -4198,22 +4346,72 @@
       ],
       "party": "ALP",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-07",
       "orders": {
         "bentleigh": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "STAIKOS, Nick",
+            "PROCTOR, Claire",
+            "KRUGER, Liam",
+            "PUTT, Tynan",
+            "VAINORAS, Tony",
+            "LONSING, Herbert"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 2,
+            "LNP": 4,
+            "ONP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 2,
+              "of_n": 4
+            }
+          ]
         },
         "clarinda": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "TAK, Meng Heang",
+            "BOYD-EEDLE, Conor",
+            "MESSAGE, Kit",
+            "ROCHE, Liam",
+            "PAGANIS, John",
+            "WHITE, Caroline",
+            "BAIN, Gavin"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 2,
+            "LNP": 5,
+            "ONP": 7
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 2,
+              "of_n": 5
+            }
+          ]
         },
         "sandringham": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         },
         "south-eastern-metropolitan": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         },
         "southern-metropolitan": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -4296,10 +4494,36 @@
       ],
       "party": "ALP",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-07",
       "orders": {
         "berwick": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "KHAN, Rana",
+            "DE SILVA, Roshan",
+            "JOHN, David",
+            "AMARASIRI GUNAWARDANA, Nalinda",
+            "KING, Ethelyn",
+            "BATTIN, Brad",
+            "DE PAOLIS, Vincenzo",
+            "DOWLING, Scott",
+            "PIASTRINO, Michael"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 2,
+            "LNP": 6,
+            "ONP": 9
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 2,
+              "of_n": 6
+            }
+          ]
         },
         "narre-warren-north": {
           "status": "read",
@@ -4330,7 +4554,29 @@
           ]
         },
         "south-eastern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "D",
+            "F",
+            "H",
+            "E",
+            "I",
+            "K"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 3,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 3,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -4429,16 +4675,84 @@
       ],
       "party": "ALP",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-07",
       "orders": {
         "bentleigh": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "STAIKOS, Nick",
+            "PROCTOR, Claire",
+            "KRUGER, Liam",
+            "PUTT, Tynan",
+            "VAINORAS, Tony",
+            "LONSING, Herbert"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 2,
+            "LNP": 4,
+            "ONP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 2,
+              "of_n": 4
+            }
+          ]
         },
         "oakleigh": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "DIMOPOULOS, Steve",
+            "HSIEH, Hsiang-Han",
+            "BUGTER, Rowdy",
+            "JUNG, Martin",
+            "GRINTER, Matthew",
+            "CARTER, Brooke"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 2,
+            "LNP": 4,
+            "ONP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 2,
+              "of_n": 4
+            }
+          ]
         },
         "southern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "A",
+            "C",
+            "K",
+            "B",
+            "G",
+            "F"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 3,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 3,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -4518,19 +4832,68 @@
       ],
       "party": "ALP",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-07",
       "orders": {
         "bentleigh": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "STAIKOS, Nick",
+            "PROCTOR, Claire",
+            "KRUGER, Liam",
+            "PUTT, Tynan",
+            "VAINORAS, Tony",
+            "LONSING, Herbert"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 2,
+            "LNP": 4,
+            "ONP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 2,
+              "of_n": 4
+            }
+          ]
         },
         "clarinda": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "TAK, Meng Heang",
+            "BOYD-EEDLE, Conor",
+            "MESSAGE, Kit",
+            "ROCHE, Liam",
+            "PAGANIS, John",
+            "WHITE, Caroline",
+            "BAIN, Gavin"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 2,
+            "LNP": 5,
+            "ONP": 7
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 2,
+              "of_n": 5
+            }
+          ]
         },
         "south-eastern-metropolitan": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         },
         "southern-metropolitan": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -5378,10 +5741,36 @@
       ],
       "party": "ALP",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-07",
       "orders": {
         "berwick": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "KHAN, Rana",
+            "DE SILVA, Roshan",
+            "JOHN, David",
+            "AMARASIRI GUNAWARDANA, Nalinda",
+            "KING, Ethelyn",
+            "BATTIN, Brad",
+            "DE PAOLIS, Vincenzo",
+            "DOWLING, Scott",
+            "PIASTRINO, Michael"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 2,
+            "LNP": 6,
+            "ONP": 9
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 2,
+              "of_n": 6
+            }
+          ]
         },
         "narre-warren-north": {
           "status": "read",
@@ -5412,7 +5801,8 @@
           ]
         },
         "eastern-victoria": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -6983,13 +7373,40 @@
       ],
       "party": "VS",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-07",
       "orders": {
         "bentleigh": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "KRUGER, Liam",
+            "PROCTOR, Claire",
+            "STAIKOS, Nick",
+            "VAINORAS, Tony",
+            "PUTT, Tynan",
+            "LONSING, Herbert"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 2,
+            "ALP": 3,
+            "LNP": 5,
+            "ONP": 6
+          }
         },
         "southern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "G",
+            "K",
+            "C",
+            "B",
+            "A"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 2,
+            "ALP": 5
+          }
         }
       }
     },
@@ -7008,10 +7425,36 @@
       ],
       "party": "ALP",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-07",
       "orders": {
         "berwick": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "KHAN, Rana",
+            "DE SILVA, Roshan",
+            "JOHN, David",
+            "AMARASIRI GUNAWARDANA, Nalinda",
+            "KING, Ethelyn",
+            "BATTIN, Brad",
+            "DE PAOLIS, Vincenzo",
+            "DOWLING, Scott",
+            "PIASTRINO, Michael"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 2,
+            "LNP": 6,
+            "ONP": 9
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 2,
+              "of_n": 6
+            }
+          ]
         },
         "narre-warren-south": {
           "status": "read",
@@ -7042,7 +7485,29 @@
           ]
         },
         "south-eastern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "D",
+            "F",
+            "H",
+            "E",
+            "I",
+            "K"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 3,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 3,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -7061,16 +7526,89 @@
       ],
       "party": "ALP",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-07",
       "orders": {
         "berwick": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "KHAN, Rana",
+            "DE SILVA, Roshan",
+            "JOHN, David",
+            "AMARASIRI GUNAWARDANA, Nalinda",
+            "KING, Ethelyn",
+            "BATTIN, Brad",
+            "DE PAOLIS, Vincenzo",
+            "DOWLING, Scott",
+            "PIASTRINO, Michael"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 2,
+            "LNP": 6,
+            "ONP": 9
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 2,
+              "of_n": 6
+            }
+          ]
         },
         "cranbourne": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "RICHARDS, Pauline",
+            "URQUIOLA, Liam",
+            "MERCER, Annalise",
+            "YUNIS, Reem",
+            "BAIRD, Craig",
+            "TRIPODI, Gino",
+            "FOREMAN, Shane",
+            "HIRST, Andrew"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 3,
+            "LNP": 6,
+            "ONP": 8
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 3,
+              "of_n": 6
+            }
+          ]
         },
         "south-eastern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "D",
+            "F",
+            "H",
+            "E",
+            "I",
+            "K"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 3,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 3,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -7205,16 +7743,83 @@
       ],
       "party": "ALP",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-07",
       "orders": {
         "bentleigh": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "STAIKOS, Nick",
+            "PROCTOR, Claire",
+            "KRUGER, Liam",
+            "PUTT, Tynan",
+            "VAINORAS, Tony",
+            "LONSING, Herbert"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 2,
+            "LNP": 4,
+            "ONP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 2,
+              "of_n": 4
+            }
+          ]
         },
         "sandringham": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "SAGRIS-DESMOND, Anastasia",
+            "FOTAKIS, Timon",
+            "STEVENSON, Lauren",
+            "ROWSWELL, Brad",
+            "BLIGHT, Anthony"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 2,
+            "LNP": 4,
+            "ONP": 5
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 2,
+              "of_n": 4
+            }
+          ]
         },
         "southern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "A",
+            "C",
+            "K",
+            "B",
+            "G",
+            "F"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 3,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 3,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -7284,16 +7889,86 @@
       ],
       "party": "ALP",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-07",
       "orders": {
         "bentleigh": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "STAIKOS, Nick",
+            "PROCTOR, Claire",
+            "KRUGER, Liam",
+            "PUTT, Tynan",
+            "VAINORAS, Tony",
+            "LONSING, Herbert"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 2,
+            "LNP": 4,
+            "ONP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 2,
+              "of_n": 4
+            }
+          ]
         },
         "brighton": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "MULLAHY, Bridget",
+            "BAIN, Ebony",
+            "SMITH, Jessica",
+            "HAIN, Anthony",
+            "NEWBURY, James",
+            "VINCENT, Barry",
+            "CASLEY, John",
+            "FAGAN, Alexander"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 2,
+            "LNP": 5,
+            "ONP": 8
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 2,
+              "of_n": 5
+            }
+          ]
         },
         "southern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "A",
+            "C",
+            "K",
+            "B",
+            "G",
+            "F"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 3,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 3,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -8132,13 +8807,43 @@
       ],
       "party": "VS",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-07",
       "orders": {
         "berwick": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "AMARASIRI GUNAWARDANA, Nalinda",
+            "DE SILVA, Roshan",
+            "KHAN, Rana",
+            "JOHN, David",
+            "BATTIN, Brad",
+            "KING, Ethelyn",
+            "DOWLING, Scott",
+            "DE PAOLIS, Vincenzo",
+            "PIASTRINO, Michael"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 2,
+            "ALP": 3,
+            "LNP": 5,
+            "ONP": 9
+          }
         },
         "south-eastern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "E",
+            "H",
+            "F",
+            "J",
+            "D"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 2,
+            "ALP": 5
+          }
         }
       }
     },
@@ -12942,9 +13647,28 @@
       ],
       "party": "FF",
       "candidate": null,
+      "read_on": "2026-12-07",
       "orders": {
         "berwick": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "DE PAOLIS, Vincenzo",
+            "KING, Ethelyn",
+            "PIASTRINO, Michael",
+            "BATTIN, Brad",
+            "JOHN, David",
+            "DOWLING, Scott",
+            "KHAN, Rana",
+            "DE SILVA, Roshan",
+            "AMARASIRI GUNAWARDANA, Nalinda"
+          ],
+          "via": "text",
+          "ranks": {
+            "ONP": 3,
+            "LNP": 4,
+            "ALP": 7,
+            "GRN": 8
+          }
         }
       }
     },
@@ -13782,13 +14506,51 @@
       ],
       "party": "LIB",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-07",
       "orders": {
         "berwick": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "BATTIN, Brad",
+            "DE PAOLIS, Vincenzo",
+            "JOHN, David",
+            "PIASTRINO, Michael",
+            "KING, Ethelyn",
+            "KHAN, Rana",
+            "DE SILVA, Roshan",
+            "DOWLING, Scott",
+            "AMARASIRI GUNAWARDANA, Nalinda"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 4,
+            "ALP": 6,
+            "GRN": 7
+          },
+          "flags": [
+            {
+              "ahead": "ONP",
+              "of": "ALP",
+              "ahead_n": 4,
+              "of_n": 6
+            }
+          ]
         },
         "south-eastern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "K",
+            "I",
+            "L",
+            "A",
+            "J"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 4
+          }
         }
       }
     },
@@ -14884,13 +15646,48 @@
       ],
       "party": "LIB",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-07",
       "orders": {
         "bentleigh": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "PUTT, Tynan",
+            "LONSING, Herbert",
+            "STAIKOS, Nick",
+            "PROCTOR, Claire",
+            "VAINORAS, Tony",
+            "KRUGER, Liam"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 2,
+            "ALP": 3,
+            "GRN": 4
+          },
+          "flags": [
+            {
+              "ahead": "ONP",
+              "of": "ALP",
+              "ahead_n": 2,
+              "of_n": 3
+            }
+          ]
         },
         "southern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "F",
+            "E",
+            "I",
+            "D",
+            "B"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 4
+          }
         }
       }
     },
@@ -15137,13 +15934,48 @@
       ],
       "party": "LIB",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-07",
       "orders": {
         "bentleigh": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "PUTT, Tynan",
+            "LONSING, Herbert",
+            "STAIKOS, Nick",
+            "PROCTOR, Claire",
+            "VAINORAS, Tony",
+            "KRUGER, Liam"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 2,
+            "ALP": 3,
+            "GRN": 4
+          },
+          "flags": [
+            {
+              "ahead": "ONP",
+              "of": "ALP",
+              "ahead_n": 2,
+              "of_n": 3
+            }
+          ]
         },
         "southern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "F",
+            "E",
+            "I",
+            "D",
+            "B"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 4
+          }
         }
       }
     },
@@ -16068,13 +16900,51 @@
       ],
       "party": "LIB",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-07",
       "orders": {
         "berwick": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "BATTIN, Brad",
+            "DE PAOLIS, Vincenzo",
+            "JOHN, David",
+            "PIASTRINO, Michael",
+            "KING, Ethelyn",
+            "KHAN, Rana",
+            "DE SILVA, Roshan",
+            "DOWLING, Scott",
+            "AMARASIRI GUNAWARDANA, Nalinda"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 4,
+            "ALP": 6,
+            "GRN": 7
+          },
+          "flags": [
+            {
+              "ahead": "ONP",
+              "of": "ALP",
+              "ahead_n": 4,
+              "of_n": 6
+            }
+          ]
         },
         "south-eastern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "K",
+            "I",
+            "L",
+            "A",
+            "J"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 4
+          }
         }
       }
     },
@@ -19535,7 +20405,11 @@
           ],
           "same_as": [
             "74",
+            "83",
+            "256",
             "292",
+            "330",
+            "334",
             "408",
             "1686"
           ],
@@ -19717,7 +20591,11 @@
           ],
           "same_as": [
             "74",
+            "83",
+            "256",
             "292",
+            "330",
+            "334",
             "408",
             "1686"
           ],
@@ -22865,13 +23743,26 @@
       ],
       "party": "ONP",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-07",
       "orders": {
         "bentleigh": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         },
         "southern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "D",
+            "E",
+            "H",
+            "F",
+            "B"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ONP": 1,
+            "LNP": 4
+          }
         }
       }
     },
@@ -26409,13 +27300,26 @@
       ],
       "party": "ONP",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-07",
       "orders": {
         "berwick": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         },
         "south-eastern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "A",
+            "I",
+            "C",
+            "G",
+            "K"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ONP": 1,
+            "LNP": 5
+          }
         }
       }
     },
@@ -26461,13 +27365,31 @@
       ],
       "party": "GRN",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-07",
       "orders": {
         "berwick": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         },
         "dandenong": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "D'ARCY, Catherine",
+            "McMAHON, Jack",
+            "WILLIAMS, Gabrielle",
+            "BILLINGS, William",
+            "KHAN, Arshad Ali",
+            "FORTE, Jordan",
+            "HARVEY, Jacqueline",
+            "WRIGHT, Glenda"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 4,
+            "ONP": 8
+          }
         },
         "monbulk": {
           "status": "read",
@@ -26529,7 +27451,19 @@
           }
         },
         "south-eastern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "H",
+            "E",
+            "J",
+            "F",
+            "D"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -26579,16 +27513,64 @@
       ],
       "party": "GRN",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-07",
       "orders": {
         "bentleigh": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "PROCTOR, Claire",
+            "KRUGER, Liam",
+            "STAIKOS, Nick",
+            "PUTT, Tynan",
+            "VAINORAS, Tony",
+            "LONSING, Herbert"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 4,
+            "ONP": 6
+          }
         },
         "clarinda": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "BOYD-EEDLE, Conor",
+            "MESSAGE, Kit",
+            "TAK, Meng Heang",
+            "PAGANIS, John",
+            "ROCHE, Liam",
+            "WHITE, Caroline",
+            "BAIN, Gavin"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 4,
+            "ONP": 7
+          }
         },
         "dandenong": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "D'ARCY, Catherine",
+            "McMAHON, Jack",
+            "WILLIAMS, Gabrielle",
+            "BILLINGS, William",
+            "KHAN, Arshad Ali",
+            "FORTE, Jordan",
+            "HARVEY, Jacqueline",
+            "WRIGHT, Glenda"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 4,
+            "ONP": 8
+          }
         },
         "mordialloc": {
           "status": "read",
@@ -26631,13 +27613,54 @@
           }
         },
         "oakleigh": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "HSIEH, Hsiang-Han",
+            "BUGTER, Rowdy",
+            "DIMOPOULOS, Steve",
+            "JUNG, Martin",
+            "GRINTER, Matthew",
+            "CARTER, Brooke"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 4,
+            "ONP": 6
+          }
         },
         "sandringham": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "FOTAKIS, Timon",
+            "STEVENSON, Lauren",
+            "SAGRIS-DESMOND, Anastasia",
+            "ROWSWELL, Brad",
+            "BLIGHT, Anthony"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 4,
+            "ONP": 5
+          }
         },
         "south-eastern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "H",
+            "E",
+            "J",
+            "F",
+            "D"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -26811,13 +27834,31 @@
       ],
       "party": "GRN",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-07",
       "orders": {
         "berwick": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         },
         "cranbourne": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "MERCER, Annalise",
+            "YUNIS, Reem",
+            "URQUIOLA, Liam",
+            "RICHARDS, Pauline",
+            "TRIPODI, Gino",
+            "BAIRD, Craig",
+            "FOREMAN, Shane",
+            "HIRST, Andrew"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 8
+          }
         },
         "monbulk": {
           "status": "read",
@@ -26879,10 +27920,41 @@
           }
         },
         "pakenham": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "YAWARI, Nasser",
+            "GRIGG, Stephanie",
+            "SOLIVEN, Alessandra",
+            "DYSON, Radmila",
+            "OGDEN, Lucas",
+            "DAVIES, Stephanie",
+            "HANDS, Kate",
+            "HAMALAINEN, Jesse",
+            "FRENCH, Raymond",
+            "PICKERING, Warren"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 4,
+            "ONP": 10
+          }
         },
         "south-eastern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "H",
+            "E",
+            "J",
+            "F",
+            "D"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -32919,19 +33991,71 @@
       ],
       "party": "GRN",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-07",
       "orders": {
         "berwick": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         },
         "carrum": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "PEGRUM, Zoe",
+            "ABABNEH, Reema",
+            "MOORE, Carolyn",
+            "MACKENZIE, Harley",
+            "KILKENNY, Sonya",
+            "SHELLEY, Jeff",
+            "SMITH, Trevor",
+            "MATHEWS, Joshua"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 6,
+            "ONP": 8
+          }
         },
         "cranbourne": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "MERCER, Annalise",
+            "YUNIS, Reem",
+            "URQUIOLA, Liam",
+            "RICHARDS, Pauline",
+            "TRIPODI, Gino",
+            "BAIRD, Craig",
+            "FOREMAN, Shane",
+            "HIRST, Andrew"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 8
+          }
         },
         "dandenong": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "D'ARCY, Catherine",
+            "McMAHON, Jack",
+            "WILLIAMS, Gabrielle",
+            "BILLINGS, William",
+            "KHAN, Arshad Ali",
+            "FORTE, Jordan",
+            "HARVEY, Jacqueline",
+            "WRIGHT, Glenda"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 4,
+            "ONP": 8
+          }
         },
         "narre-warren-north": {
           "status": "read",
@@ -32974,7 +34098,19 @@
           }
         },
         "south-eastern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "H",
+            "E",
+            "J",
+            "F",
+            "D"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -35657,25 +36793,130 @@
       ],
       "party": "VS",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-07",
       "orders": {
         "berwick": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "AMARASIRI GUNAWARDANA, Nalinda",
+            "DE SILVA, Roshan",
+            "KHAN, Rana",
+            "JOHN, David",
+            "BATTIN, Brad",
+            "KING, Ethelyn",
+            "DOWLING, Scott",
+            "DE PAOLIS, Vincenzo",
+            "PIASTRINO, Michael"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 2,
+            "ALP": 3,
+            "LNP": 5,
+            "ONP": 9
+          }
         },
         "carrum": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "ABABNEH, Reema",
+            "PEGRUM, Zoe",
+            "MOORE, Carolyn",
+            "MACKENZIE, Harley",
+            "KILKENNY, Sonya",
+            "SHELLEY, Jeff",
+            "SMITH, Trevor",
+            "MATHEWS, Joshua"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 2,
+            "ALP": 5,
+            "LNP": 6,
+            "ONP": 8
+          }
         },
         "clarinda": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "MESSAGE, Kit",
+            "BOYD-EEDLE, Conor",
+            "TAK, Meng Heang",
+            "WHITE, Caroline",
+            "PAGANIS, John",
+            "ROCHE, Liam",
+            "BAIN, Gavin"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 2,
+            "ALP": 3,
+            "LNP": 5,
+            "ONP": 7
+          }
         },
         "cranbourne": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "YUNIS, Reem",
+            "MERCER, Annalise",
+            "URQUIOLA, Liam",
+            "RICHARDS, Pauline",
+            "TRIPODI, Gino",
+            "BAIRD, Craig",
+            "FOREMAN, Shane",
+            "HIRST, Andrew"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 2,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 8
+          }
         },
         "dandenong": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "McMAHON, Jack",
+            "D'ARCY, Catherine",
+            "WILLIAMS, Gabrielle",
+            "KHAN, Arshad Ali",
+            "BILLINGS, William",
+            "FORTE, Jordan",
+            "HARVEY, Jacqueline",
+            "WRIGHT, Glenda"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 2,
+            "ALP": 3,
+            "LNP": 5,
+            "ONP": 8
+          }
         },
         "frankston": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "CHEESEMAN, Andrew",
+            "GOULAS, Katie",
+            "HARMAN, Julie",
+            "KNIPE, Jeff",
+            "EDBROOKE, Paul",
+            "KELSALL, Henry",
+            "AMBRY, Bree",
+            "ABRAHAM, Chrysten",
+            "BARRY, Nicola",
+            "NICHOLES, Peter",
+            "STAFFORD, Paul"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 2,
+            "ALP": 5,
+            "LNP": 7,
+            "ONP": 11
+          }
         },
         "mordialloc": {
           "status": "read",
@@ -35758,10 +36999,38 @@
           }
         },
         "rowville": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "HIEMSTRA, Lars",
+            "MASSEY, David",
+            "SHAHBAZ, Muhammad",
+            "WILLIAMS, Max",
+            "ROBSON, Scott",
+            "DOBRZYNSKI, Fiona",
+            "WATT, Bradley"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 2,
+            "ALP": 3,
+            "LNP": 4,
+            "ONP": 7
+          }
         },
         "south-eastern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "E",
+            "H",
+            "F",
+            "J",
+            "D"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 2,
+            "ALP": 5
+          }
         }
       }
     },
@@ -36740,13 +38009,43 @@
       ],
       "party": "LBT",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-07",
       "orders": {
         "berwick": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "KING, Ethelyn",
+            "DE PAOLIS, Vincenzo",
+            "BATTIN, Brad",
+            "PIASTRINO, Michael",
+            "JOHN, David",
+            "DOWLING, Scott",
+            "KHAN, Rana",
+            "DE SILVA, Roshan",
+            "AMARASIRI GUNAWARDANA, Nalinda"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 3,
+            "ONP": 4,
+            "ALP": 7,
+            "GRN": 8
+          }
         },
         "south-eastern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "I",
+            "A",
+            "K",
+            "G",
+            "F"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ONP": 2,
+            "LNP": 3
+          }
         }
       }
     },
@@ -38125,16 +39424,64 @@
       ],
       "party": "GRN",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-07",
       "orders": {
         "bentleigh": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "PROCTOR, Claire",
+            "KRUGER, Liam",
+            "STAIKOS, Nick",
+            "PUTT, Tynan",
+            "VAINORAS, Tony",
+            "LONSING, Herbert"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 4,
+            "ONP": 6
+          }
         },
         "brighton": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "BAIN, Ebony",
+            "SMITH, Jessica",
+            "MULLAHY, Bridget",
+            "NEWBURY, James",
+            "HAIN, Anthony",
+            "CASLEY, John",
+            "VINCENT, Barry",
+            "FAGAN, Alexander"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 4,
+            "ONP": 8
+          }
         },
         "clarinda": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "BOYD-EEDLE, Conor",
+            "MESSAGE, Kit",
+            "TAK, Meng Heang",
+            "PAGANIS, John",
+            "ROCHE, Liam",
+            "WHITE, Caroline",
+            "BAIN, Gavin"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 4,
+            "ONP": 7
+          }
         },
         "mordialloc": {
           "status": "read",
@@ -38157,10 +39504,36 @@
           }
         },
         "sandringham": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "FOTAKIS, Timon",
+            "STEVENSON, Lauren",
+            "SAGRIS-DESMOND, Anastasia",
+            "ROWSWELL, Brad",
+            "BLIGHT, Anthony"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 4,
+            "ONP": 5
+          }
         },
         "southern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "K",
+            "G",
+            "B",
+            "C",
+            "A"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -38186,19 +39559,84 @@
       ],
       "party": "GRN",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-07",
       "orders": {
         "bentleigh": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "PROCTOR, Claire",
+            "KRUGER, Liam",
+            "STAIKOS, Nick",
+            "PUTT, Tynan",
+            "VAINORAS, Tony",
+            "LONSING, Herbert"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 4,
+            "ONP": 6
+          }
         },
         "carrum": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "PEGRUM, Zoe",
+            "ABABNEH, Reema",
+            "MOORE, Carolyn",
+            "MACKENZIE, Harley",
+            "KILKENNY, Sonya",
+            "SHELLEY, Jeff",
+            "SMITH, Trevor",
+            "MATHEWS, Joshua"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 6,
+            "ONP": 8
+          }
         },
         "clarinda": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "BOYD-EEDLE, Conor",
+            "MESSAGE, Kit",
+            "TAK, Meng Heang",
+            "PAGANIS, John",
+            "ROCHE, Liam",
+            "WHITE, Caroline",
+            "BAIN, Gavin"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 4,
+            "ONP": 7
+          }
         },
         "dandenong": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "D'ARCY, Catherine",
+            "McMAHON, Jack",
+            "WILLIAMS, Gabrielle",
+            "BILLINGS, William",
+            "KHAN, Arshad Ali",
+            "FORTE, Jordan",
+            "HARVEY, Jacqueline",
+            "WRIGHT, Glenda"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 4,
+            "ONP": 8
+          }
         },
         "mordialloc": {
           "status": "read",
@@ -38261,13 +39699,54 @@
           }
         },
         "oakleigh": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "HSIEH, Hsiang-Han",
+            "BUGTER, Rowdy",
+            "DIMOPOULOS, Steve",
+            "JUNG, Martin",
+            "GRINTER, Matthew",
+            "CARTER, Brooke"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 4,
+            "ONP": 6
+          }
         },
         "sandringham": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "FOTAKIS, Timon",
+            "STEVENSON, Lauren",
+            "SAGRIS-DESMOND, Anastasia",
+            "ROWSWELL, Brad",
+            "BLIGHT, Anthony"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 4,
+            "ONP": 5
+          }
         },
         "south-eastern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "H",
+            "E",
+            "J",
+            "F",
+            "D"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -38290,28 +39769,133 @@
       ],
       "party": "GRN",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-07",
       "orders": {
         "bentleigh": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "PROCTOR, Claire",
+            "KRUGER, Liam",
+            "STAIKOS, Nick",
+            "PUTT, Tynan",
+            "VAINORAS, Tony",
+            "LONSING, Herbert"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 4,
+            "ONP": 6
+          }
         },
         "brighton": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "BAIN, Ebony",
+            "SMITH, Jessica",
+            "MULLAHY, Bridget",
+            "NEWBURY, James",
+            "HAIN, Anthony",
+            "CASLEY, John",
+            "VINCENT, Barry",
+            "FAGAN, Alexander"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 4,
+            "ONP": 8
+          }
         },
         "caulfield": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "DOLEJŠÍ, Angel",
+            "ABABNEH, Malak",
+            "STAFRACE, Mikaela",
+            "SHROOT, Yaakov Ziv",
+            "SOUTHWICK, David",
+            "GILBERT, Geneviève",
+            "ABELMAN, Michael"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 5,
+            "ONP": 7
+          }
         },
         "clarinda": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "BOYD-EEDLE, Conor",
+            "MESSAGE, Kit",
+            "TAK, Meng Heang",
+            "PAGANIS, John",
+            "ROCHE, Liam",
+            "WHITE, Caroline",
+            "BAIN, Gavin"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 4,
+            "ONP": 7
+          }
         },
         "oakleigh": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "HSIEH, Hsiang-Han",
+            "BUGTER, Rowdy",
+            "DIMOPOULOS, Steve",
+            "JUNG, Martin",
+            "GRINTER, Matthew",
+            "CARTER, Brooke"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 4,
+            "ONP": 6
+          }
         },
         "sandringham": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "FOTAKIS, Timon",
+            "STEVENSON, Lauren",
+            "SAGRIS-DESMOND, Anastasia",
+            "ROWSWELL, Brad",
+            "BLIGHT, Anthony"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 4,
+            "ONP": 5
+          }
         },
         "southern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "K",
+            "G",
+            "B",
+            "C",
+            "A"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -42378,25 +43962,113 @@
       ],
       "party": "GRN",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-07",
       "orders": {
         "berwick": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         },
         "carrum": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "PEGRUM, Zoe",
+            "ABABNEH, Reema",
+            "MOORE, Carolyn",
+            "MACKENZIE, Harley",
+            "KILKENNY, Sonya",
+            "SHELLEY, Jeff",
+            "SMITH, Trevor",
+            "MATHEWS, Joshua"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 6,
+            "ONP": 8
+          }
         },
         "cranbourne": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "MERCER, Annalise",
+            "YUNIS, Reem",
+            "URQUIOLA, Liam",
+            "RICHARDS, Pauline",
+            "TRIPODI, Gino",
+            "BAIRD, Craig",
+            "FOREMAN, Shane",
+            "HIRST, Andrew"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 8
+          }
         },
         "dandenong": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "D'ARCY, Catherine",
+            "McMAHON, Jack",
+            "WILLIAMS, Gabrielle",
+            "BILLINGS, William",
+            "KHAN, Arshad Ali",
+            "FORTE, Jordan",
+            "HARVEY, Jacqueline",
+            "WRIGHT, Glenda"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 4,
+            "ONP": 8
+          }
         },
         "frankston": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "GOULAS, Katie",
+            "KELSALL, Henry",
+            "CHEESEMAN, Andrew",
+            "HARMAN, Julie",
+            "KNIPE, Jeff",
+            "EDBROOKE, Paul",
+            "ABRAHAM, Chrysten",
+            "AMBRY, Bree",
+            "BARRY, Nicola",
+            "NICHOLES, Peter",
+            "STAFFORD, Paul"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 6,
+            "LNP": 8,
+            "ONP": 11
+          }
         },
         "hastings": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "WILLOUGHBY, Isaac",
+            "DENMAN, Michael",
+            "COULSON, Chloe",
+            "MERCURIO, Paul",
+            "SCHIEFLER, Frank",
+            "SMART, Jason",
+            "ANGELICO, Peter"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 7
+          }
         },
         "mordialloc": {
           "status": "read",
@@ -42459,7 +44131,19 @@
           }
         },
         "south-eastern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "H",
+            "E",
+            "J",
+            "F",
+            "D"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -49336,13 +51020,31 @@
       ],
       "party": "GRN",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-07",
       "orders": {
         "berwick": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         },
         "cranbourne": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "MERCER, Annalise",
+            "YUNIS, Reem",
+            "URQUIOLA, Liam",
+            "RICHARDS, Pauline",
+            "TRIPODI, Gino",
+            "BAIRD, Craig",
+            "FOREMAN, Shane",
+            "HIRST, Andrew"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 8
+          }
         },
         "narre-warren-south": {
           "status": "read",
@@ -49365,7 +51067,19 @@
           }
         },
         "south-eastern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "H",
+            "E",
+            "J",
+            "F",
+            "D"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -51549,22 +53263,115 @@
       ],
       "party": "LIB",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-07",
       "orders": {
         "bentleigh": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "PUTT, Tynan",
+            "LONSING, Herbert",
+            "STAIKOS, Nick",
+            "PROCTOR, Claire",
+            "VAINORAS, Tony",
+            "KRUGER, Liam"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 2,
+            "ALP": 3,
+            "GRN": 4
+          },
+          "flags": [
+            {
+              "ahead": "ONP",
+              "of": "ALP",
+              "ahead_n": 2,
+              "of_n": 3
+            }
+          ]
         },
         "clarinda": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "PAGANIS, John",
+            "WHITE, Caroline",
+            "ROCHE, Liam",
+            "BAIN, Gavin",
+            "TAK, Meng Heang",
+            "BOYD-EEDLE, Conor",
+            "MESSAGE, Kit"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 4,
+            "ALP": 5,
+            "GRN": 6
+          },
+          "flags": [
+            {
+              "ahead": "ONP",
+              "of": "ALP",
+              "ahead_n": 4,
+              "of_n": 5
+            }
+          ]
         },
         "sandringham": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "ROWSWELL, Brad",
+            "BLIGHT, Anthony",
+            "SAGRIS-DESMOND, Anastasia",
+            "FOTAKIS, Timon",
+            "STEVENSON, Lauren"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 2,
+            "ALP": 3,
+            "GRN": 4
+          },
+          "flags": [
+            {
+              "ahead": "ONP",
+              "of": "ALP",
+              "ahead_n": 2,
+              "of_n": 3
+            }
+          ]
         },
         "south-eastern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "K",
+            "I",
+            "L",
+            "A",
+            "J"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 4
+          }
         },
         "southern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "F",
+            "E",
+            "I",
+            "D",
+            "B"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 4
+          }
         }
       }
     },
@@ -52649,16 +54456,74 @@
       ],
       "party": "LIB",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-07",
       "orders": {
         "bentleigh": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "PUTT, Tynan",
+            "LONSING, Herbert",
+            "STAIKOS, Nick",
+            "PROCTOR, Claire",
+            "VAINORAS, Tony",
+            "KRUGER, Liam"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 2,
+            "ALP": 3,
+            "GRN": 4
+          },
+          "flags": [
+            {
+              "ahead": "ONP",
+              "of": "ALP",
+              "ahead_n": 2,
+              "of_n": 3
+            }
+          ]
         },
         "oakleigh": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "JUNG, Martin",
+            "GRINTER, Matthew",
+            "CARTER, Brooke",
+            "DIMOPOULOS, Steve",
+            "HSIEH, Hsiang-Han",
+            "BUGTER, Rowdy"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 3,
+            "ALP": 4,
+            "GRN": 5
+          },
+          "flags": [
+            {
+              "ahead": "ONP",
+              "of": "ALP",
+              "ahead_n": 3,
+              "of_n": 4
+            }
+          ]
         },
         "southern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "F",
+            "E",
+            "I",
+            "D",
+            "B"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 4
+          }
         }
       }
     },
@@ -53460,16 +55325,76 @@
       ],
       "party": "LIB",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-07",
       "orders": {
         "bentleigh": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "PUTT, Tynan",
+            "LONSING, Herbert",
+            "STAIKOS, Nick",
+            "PROCTOR, Claire",
+            "VAINORAS, Tony",
+            "KRUGER, Liam"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 2,
+            "ALP": 3,
+            "GRN": 4
+          },
+          "flags": [
+            {
+              "ahead": "ONP",
+              "of": "ALP",
+              "ahead_n": 2,
+              "of_n": 3
+            }
+          ]
         },
         "brighton": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "NEWBURY, James",
+            "VINCENT, Barry",
+            "FAGAN, Alexander",
+            "HAIN, Anthony",
+            "MULLAHY, Bridget",
+            "BAIN, Ebony",
+            "SMITH, Jessica",
+            "CASLEY, John"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 3,
+            "ALP": 5,
+            "GRN": 6
+          },
+          "flags": [
+            {
+              "ahead": "ONP",
+              "of": "ALP",
+              "ahead_n": 3,
+              "of_n": 5
+            }
+          ]
         },
         "southern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "F",
+            "E",
+            "I",
+            "D",
+            "B"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 4
+          }
         }
       }
     },
@@ -56403,19 +58328,96 @@
       ],
       "party": "LIB",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-07",
       "orders": {
         "berwick": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "BATTIN, Brad",
+            "DE PAOLIS, Vincenzo",
+            "JOHN, David",
+            "PIASTRINO, Michael",
+            "KING, Ethelyn",
+            "KHAN, Rana",
+            "DE SILVA, Roshan",
+            "DOWLING, Scott",
+            "AMARASIRI GUNAWARDANA, Nalinda"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 4,
+            "ALP": 6,
+            "GRN": 7
+          },
+          "flags": [
+            {
+              "ahead": "ONP",
+              "of": "ALP",
+              "ahead_n": 4,
+              "of_n": 6
+            }
+          ]
         },
         "pakenham": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "DYSON, Radmila",
+            "HANDS, Kate",
+            "HAMALAINEN, Jesse",
+            "DAVIES, Stephanie",
+            "FRENCH, Raymond",
+            "OGDEN, Lucas",
+            "PICKERING, Warren",
+            "SOLIVEN, Alessandra",
+            "YAWARI, Nasser",
+            "GRIGG, Stephanie"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 7,
+            "ALP": 8,
+            "GRN": 9
+          },
+          "flags": [
+            {
+              "ahead": "ONP",
+              "of": "ALP",
+              "ahead_n": 7,
+              "of_n": 8
+            }
+          ]
         },
         "eastern-victoria": {
-          "status": "pending"
+          "atl": [
+            "C",
+            "E",
+            "I",
+            "B",
+            "H"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 4
+          }
         },
         "south-eastern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "K",
+            "I",
+            "L",
+            "A",
+            "J"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 4
+          }
         }
       }
     },
@@ -56434,10 +58436,36 @@
       ],
       "party": "LIB",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-07",
       "orders": {
         "berwick": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "BATTIN, Brad",
+            "DE PAOLIS, Vincenzo",
+            "JOHN, David",
+            "PIASTRINO, Michael",
+            "KING, Ethelyn",
+            "KHAN, Rana",
+            "DE SILVA, Roshan",
+            "DOWLING, Scott",
+            "AMARASIRI GUNAWARDANA, Nalinda"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 4,
+            "ALP": 6,
+            "GRN": 7
+          },
+          "flags": [
+            {
+              "ahead": "ONP",
+              "of": "ALP",
+              "ahead_n": 4,
+              "of_n": 6
+            }
+          ]
         },
         "narre-warren-south": {
           "status": "read",
@@ -56468,7 +58496,19 @@
           ]
         },
         "south-eastern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "K",
+            "I",
+            "L",
+            "A",
+            "J"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 4
+          }
         }
       }
     },
@@ -56487,10 +58527,36 @@
       ],
       "party": "LIB",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-07",
       "orders": {
         "berwick": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "BATTIN, Brad",
+            "DE PAOLIS, Vincenzo",
+            "JOHN, David",
+            "PIASTRINO, Michael",
+            "KING, Ethelyn",
+            "KHAN, Rana",
+            "DE SILVA, Roshan",
+            "DOWLING, Scott",
+            "AMARASIRI GUNAWARDANA, Nalinda"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 4,
+            "ALP": 6,
+            "GRN": 7
+          },
+          "flags": [
+            {
+              "ahead": "ONP",
+              "of": "ALP",
+              "ahead_n": 4,
+              "of_n": 6
+            }
+          ]
         },
         "narre-warren-north": {
           "status": "read",
@@ -56521,7 +58587,19 @@
           ]
         },
         "south-eastern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "K",
+            "I",
+            "L",
+            "A",
+            "J"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 4
+          }
         }
       }
     },
@@ -57841,9 +59919,11 @@
       ],
       "party": "OTH",
       "candidate": null,
+      "read_on": "2026-12-07",
       "orders": {
         "bentleigh": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -72489,6 +74569,10 @@
             "LONSING, Herbert"
           ],
           "same_as": [
+            "911",
+            "1113",
+            "1114",
+            "1115",
             "1136",
             "1164",
             "1178",
@@ -72514,6 +74598,8 @@
           "same_as": [
             "952",
             "1108",
+            "1113",
+            "1115",
             "1134",
             "1163",
             "1164",
@@ -72540,6 +74626,7 @@
           "same_as": [
             "952",
             "1108",
+            "1115",
             "1134",
             "1136",
             "1163",
@@ -72649,8 +74736,11 @@
             "CARTER, Brooke"
           ],
           "same_as": [
+            "911",
             "953",
             "1001",
+            "1114",
+            "1115",
             "1117",
             "1123",
             "1136",
@@ -72710,6 +74800,10 @@
             "BLIGHT, Anthony"
           ],
           "same_as": [
+            "911",
+            "1113",
+            "1114",
+            "1115",
             "1178",
             "1187",
             "1190",
@@ -78060,9 +80154,34 @@
       ],
       "party": "ALP",
       "candidate": null,
+      "read_on": "2026-12-07",
       "orders": {
         "bendigo-west": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "SHAW, Liza",
+            "BALDWIN, Brenton",
+            "TRANTER, Debra",
+            "SHALEVSKI, Tayne",
+            "HUTCHINGS, David",
+            "HARISOPOULOS, Christos",
+            "MORGAN, Ellen"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 2,
+            "LNP": 5,
+            "ONP": 7
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 1,
+              "of_n": 5
+            }
+          ]
         }
       }
     },
