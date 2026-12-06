@@ -10,14 +10,14 @@
   "status": "closed",
   "source_url": "https://www.vec.vic.gov.au/voting/2026-state-election/how-to-vote-cards",
   "registration_closes": "2026-11-20",
-  "last_checked": "2026-12-05T13:58:45Z",
+  "last_checked": "2026-12-06T00:44:06Z",
   "coverage": {
     "cards": 1425,
     "listings": 4817,
-    "orders_read": 1717,
+    "orders_read": 1781,
     "orders_image": 46,
     "orders_same_as": 55,
-    "orders_unreadable": 168,
+    "orders_unreadable": 184,
     "districts_with_cards": 88,
     "regions_with_cards": 8,
     "by_party": {
@@ -254,9 +254,9 @@
     "bendigo-west": {
       "house": "lower",
       "cards": 26,
-      "read": 14,
+      "read": 19,
       "same_as": 0,
-      "unreadable": 5,
+      "unreadable": 6,
       "parties": {
         "ALP": 6,
         "VS": 2,
@@ -1254,9 +1254,9 @@
     "ovens-valley": {
       "house": "lower",
       "cards": 24,
-      "read": 4,
+      "read": 12,
       "same_as": 0,
-      "unreadable": 0,
+      "unreadable": 1,
       "parties": {
         "ALP": 3,
         "VS": 2,
@@ -1327,7 +1327,7 @@
     "polwarth": {
       "house": "lower",
       "cards": 38,
-      "read": 21,
+      "read": 22,
       "same_as": 1,
       "unreadable": 1,
       "parties": {
@@ -1418,9 +1418,9 @@
     "ripon": {
       "house": "lower",
       "cards": 41,
-      "read": 10,
+      "read": 19,
       "same_as": 1,
-      "unreadable": 0,
+      "unreadable": 1,
       "parties": {
         "SFF": 1,
         "ALP": 5,
@@ -1470,9 +1470,9 @@
     "shepparton": {
       "house": "lower",
       "cards": 20,
-      "read": 3,
+      "read": 9,
       "same_as": 0,
-      "unreadable": 0,
+      "unreadable": 1,
       "parties": {
         "ALP": 3,
         "VS": 2,
@@ -1542,7 +1542,7 @@
     "sunbury": {
       "house": "lower",
       "cards": 40,
-      "read": 7,
+      "read": 8,
       "same_as": 0,
       "unreadable": 1,
       "parties": {
@@ -1635,7 +1635,7 @@
     "wendouree": {
       "house": "lower",
       "cards": 30,
-      "read": 10,
+      "read": 11,
       "same_as": 0,
       "unreadable": 0,
       "parties": {
@@ -1692,7 +1692,7 @@
     "yan-yean": {
       "house": "lower",
       "cards": 36,
-      "read": 8,
+      "read": 11,
       "same_as": 0,
       "unreadable": 0,
       "parties": {
@@ -1710,9 +1710,9 @@
     "eastern-victoria": {
       "house": "upper",
       "cards": 123,
-      "read": 13,
+      "read": 15,
       "same_as": 0,
-      "unreadable": 15,
+      "unreadable": 16,
       "parties": {
         "SFF": 2,
         "ALP": 30,
@@ -1777,9 +1777,9 @@
     "northern-victoria": {
       "house": "upper",
       "cards": 131,
-      "read": 2,
+      "read": 29,
       "same_as": 0,
-      "unreadable": 8,
+      "unreadable": 17,
       "parties": {
         "SFF": 1,
         "NONCAND": 5,
@@ -1864,9 +1864,9 @@
     "western-victoria": {
       "house": "upper",
       "cards": 135,
-      "read": 23,
+      "read": 24,
       "same_as": 1,
-      "unreadable": 10,
+      "unreadable": 12,
       "parties": {
         "SFF": 2,
         "SAL": 8,
@@ -2364,18 +2364,19 @@
       "area": "bendigo-west",
       "party": "ALP",
       "cards": 6,
-      "read": 4,
-      "ranks": {
-        "ALP": 1,
-        "GRN": 3,
-        "LNP": 5,
-        "ONP": 7
-      },
-      "flags": [
+      "read": 5,
+      "differ": true,
+      "flags_some": [
         {
           "ahead": "GRN",
+          "ahead_n": 1,
           "of": "LNP",
+          "of_n": 5
+        },
+        {
+          "ahead": "GRN",
           "ahead_n": 3,
+          "of": "LNP",
           "of_n": 5
         }
       ],
@@ -6138,21 +6139,35 @@
       "area": "ovens-valley",
       "party": "GRN",
       "cards": 10,
-      "read": 2,
+      "read": 8,
       "ranks": {
         "GRN": 1,
         "ALP": 5,
         "LNP": 6,
         "ONP": 9
       },
-      "card_url": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=60fcfa7f-d729-4071-a57b-3aa3ab329226%2Fthe%20greens%20multiple%201.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+      "card_url": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=c6bf4ba2-12cd-4760-bd0a-44907af31b00%2Fthe%20greens%20combined%20eastern%20victoria%20gippsland%20east%201.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
     },
     {
       "area": "ovens-valley",
       "party": "NAT",
       "cards": 3,
-      "read": 0,
-      "card_url": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=d595f20b-4ffd-4556-ac63-5472d5971ef9%2Fnationals_combined_htvc_a4.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+      "read": 1,
+      "ranks": {
+        "LNP": 1,
+        "ONP": 2,
+        "ALP": 6,
+        "GRN": 7
+      },
+      "flags": [
+        {
+          "ahead": "ONP",
+          "of": "ALP",
+          "ahead_n": 2,
+          "of_n": 6
+        }
+      ],
+      "card_url": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=479dbc4c-1e73-4414-9656-1400fe0b5aa0%2Fstatewide_htv_a3_rogueprint%20%281%29.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
     },
     {
       "area": "ovens-valley",
@@ -6391,7 +6406,7 @@
       "area": "polwarth",
       "party": "GRN",
       "cards": 21,
-      "read": 12,
+      "read": 13,
       "ranks": {
         "GRN": 1,
         "ALP": 3,
@@ -6712,14 +6727,14 @@
       "area": "ripon",
       "party": "GRN",
       "cards": 16,
-      "read": 2,
+      "read": 10,
       "ranks": {
         "GRN": 1,
         "ALP": 3,
         "LNP": 5,
         "ONP": 12
       },
-      "card_url": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=60fcfa7f-d729-4071-a57b-3aa3ab329226%2Fthe%20greens%20multiple%201.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+      "card_url": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=19845e76-c6ec-4c94-baa1-e406b3470830%2Fthe%20greens%20combined%20northern%20victoria%20bendigo%20west%202.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
     },
     {
       "area": "ripon",
@@ -6746,8 +6761,22 @@
       "area": "ripon",
       "party": "NAT",
       "cards": 3,
-      "read": 0,
-      "card_url": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=d595f20b-4ffd-4556-ac63-5472d5971ef9%2Fnationals_combined_htvc_a4.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+      "read": 1,
+      "ranks": {
+        "LNP": 1,
+        "ONP": 6,
+        "ALP": 9,
+        "GRN": 10
+      },
+      "flags": [
+        {
+          "ahead": "ONP",
+          "of": "ALP",
+          "ahead_n": 6,
+          "of_n": 9
+        }
+      ],
+      "card_url": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=479dbc4c-1e73-4414-9656-1400fe0b5aa0%2Fstatewide_htv_a3_rogueprint%20%281%29.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
     },
     {
       "area": "ripon",
@@ -6923,21 +6952,35 @@
       "area": "shepparton",
       "party": "GRN",
       "cards": 6,
-      "read": 1,
+      "read": 5,
       "ranks": {
         "GRN": 1,
         "ALP": 5,
         "LNP": 7,
         "ONP": 9
       },
-      "card_url": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=60fcfa7f-d729-4071-a57b-3aa3ab329226%2Fthe%20greens%20multiple%201.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+      "card_url": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=f74d6a92-ec67-4f60-b6fa-e8c5b16687d6%2Fthe%20greens%20combined%20northern%20victoria%20euroa%201.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
     },
     {
       "area": "shepparton",
       "party": "NAT",
       "cards": 3,
-      "read": 0,
-      "card_url": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=d595f20b-4ffd-4556-ac63-5472d5971ef9%2Fnationals_combined_htvc_a4.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+      "read": 1,
+      "ranks": {
+        "LNP": 1,
+        "ONP": 3,
+        "ALP": 6,
+        "GRN": 7
+      },
+      "flags": [
+        {
+          "ahead": "ONP",
+          "of": "ALP",
+          "ahead_n": 3,
+          "of_n": 6
+        }
+      ],
+      "card_url": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=479dbc4c-1e73-4414-9656-1400fe0b5aa0%2Fstatewide_htv_a3_rogueprint%20%281%29.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
     },
     {
       "area": "shepparton",
@@ -7181,8 +7224,14 @@
       "area": "sunbury",
       "party": "GRN",
       "cards": 15,
-      "read": 0,
-      "card_url": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=665b4d2b-6374-4f46-b485-ac6c905666f8%2Fthe%20greens%20combined%20northern%20metro%20kalkallo%201.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+      "read": 1,
+      "ranks": {
+        "GRN": 1,
+        "ALP": 5,
+        "LNP": 6,
+        "ONP": 11
+      },
+      "card_url": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=137d1eb3-1c6f-4e3f-924e-bc8694e82692%2Fthe%20greens%20combined%20northern%20victoria%20macedon%201.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
     },
     {
       "area": "sunbury",
@@ -7509,14 +7558,14 @@
       "area": "wendouree",
       "party": "GRN",
       "cards": 7,
-      "read": 2,
+      "read": 3,
       "ranks": {
         "GRN": 1,
         "ALP": 4,
         "LNP": 5,
         "ONP": 7
       },
-      "card_url": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=60fcfa7f-d729-4071-a57b-3aa3ab329226%2Fthe%20greens%20multiple%201.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+      "card_url": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=5a93bcb3-2919-482e-ba0a-2eca4f6e378e%2Fthe%20greens%20combined%20western%20victoria%20ripon%201.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
     },
     {
       "area": "wendouree",
@@ -7699,14 +7748,14 @@
       "area": "yan-yean",
       "party": "GRN",
       "cards": 11,
-      "read": 1,
+      "read": 3,
       "ranks": {
         "GRN": 1,
         "ALP": 4,
         "LNP": 5,
         "ONP": 8
       },
-      "card_url": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=60fcfa7f-d729-4071-a57b-3aa3ab329226%2Fthe%20greens%20multiple%201.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+      "card_url": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=f74d6a92-ec67-4f60-b6fa-e8c5b16687d6%2Fthe%20greens%20combined%20northern%20victoria%20euroa%201.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
     },
     {
       "area": "yan-yean",

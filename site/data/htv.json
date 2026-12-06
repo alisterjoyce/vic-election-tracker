@@ -17,15 +17,15 @@
   "registration_opens": "2026-11-10",
   "registration_closes": "2026-11-20",
   "source_url": "https://www.vec.vic.gov.au/voting/2026-state-election/how-to-vote-cards",
-  "last_checked": "2026-12-05T13:58:45Z",
-  "pending": 2877,
+  "last_checked": "2026-12-06T00:44:06Z",
+  "pending": 2797,
   "coverage": {
     "cards": 1425,
     "listings": 4817,
-    "orders_read": 1717,
+    "orders_read": 1781,
     "orders_image": 46,
     "orders_same_as": 55,
-    "orders_unreadable": 168,
+    "orders_unreadable": 184,
     "districts_with_cards": 88,
     "regions_with_cards": 8,
     "by_party": {
@@ -2460,7 +2460,7 @@
       ],
       "party": "ALP",
       "candidate": null,
-      "read_on": "2026-12-02",
+      "read_on": "2026-12-06",
       "orders": {
         "bendigo-east": {
           "status": "read",
@@ -2492,7 +2492,29 @@
           ]
         },
         "northern-victoria": {
-          "status": "pending"
+          "atl": [
+            "C",
+            "I",
+            "L",
+            "K",
+            "E",
+            "J"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 4,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 4,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -2579,7 +2601,7 @@
       ],
       "party": "ALP",
       "candidate": null,
-      "read_on": "2026-12-02",
+      "read_on": "2026-12-06",
       "orders": {
         "bendigo-west": {
           "status": "read",
@@ -2609,7 +2631,29 @@
           ]
         },
         "northern-victoria": {
-          "status": "pending"
+          "atl": [
+            "C",
+            "I",
+            "L",
+            "K",
+            "E",
+            "J"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 4,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 4,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -6211,13 +6255,41 @@
       ],
       "party": "VS",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-06",
       "orders": {
         "bendigo-west": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "SHALEVSKI, Tayne",
+            "SHAW, Liza",
+            "TRANTER, Debra",
+            "BALDWIN, Brenton",
+            "HUTCHINGS, David",
+            "HARISOPOULOS, Christos",
+            "MORGAN, Ellen"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 2,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 7
+          }
         },
         "northern-victoria": {
-          "status": "pending"
+          "atl": [
+            "M",
+            "K",
+            "I",
+            "L",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 2,
+            "ALP": 5
+          }
         }
       }
     },
@@ -6579,7 +6651,7 @@
       ],
       "party": "VS",
       "candidate": null,
-      "read_on": "2026-12-02",
+      "read_on": "2026-12-06",
       "orders": {
         "bendigo-east": {
           "status": "read",
@@ -6603,7 +6675,19 @@
           }
         },
         "northern-victoria": {
-          "status": "pending"
+          "atl": [
+            "M",
+            "K",
+            "I",
+            "L",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 2,
+            "ALP": 5
+          }
         }
       }
     },
@@ -7314,7 +7398,7 @@
       ],
       "party": "ALP",
       "candidate": null,
-      "read_on": "2026-12-02",
+      "read_on": "2026-12-06",
       "orders": {
         "bendigo-east": {
           "status": "read",
@@ -7373,7 +7457,29 @@
           ]
         },
         "northern-victoria": {
-          "status": "pending"
+          "atl": [
+            "C",
+            "I",
+            "L",
+            "K",
+            "E",
+            "J"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 4,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 4,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -11327,7 +11433,7 @@
       ],
       "party": "NAT",
       "candidate": null,
-      "read_on": "2026-12-02",
+      "read_on": "2026-12-06",
       "orders": {
         "bendigo-east": {
           "status": "unreadable",
@@ -11435,19 +11541,35 @@
           ]
         },
         "ovens-valley": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         },
         "ripon": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         },
         "shepparton": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         },
         "northern-victoria": {
-          "status": "pending"
+          "atl": [
+            "J",
+            "F",
+            "D",
+            "H",
+            "E"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 4
+          }
         },
         "western-victoria": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -11465,14 +11587,15 @@
       ],
       "party": "NAT",
       "candidate": null,
-      "read_on": "2026-12-02",
+      "read_on": "2026-12-06",
       "orders": {
         "bendigo-east": {
           "status": "unreadable",
           "note": "unreadable, see card"
         },
         "northern-victoria": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -12047,14 +12170,15 @@
       ],
       "party": "NAT",
       "candidate": null,
-      "read_on": "2026-12-02",
+      "read_on": "2026-12-06",
       "orders": {
         "bendigo-west": {
           "status": "unreadable",
           "note": "unreadable, see card"
         },
         "northern-victoria": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -13343,13 +13467,30 @@
       ],
       "party": "FF",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-06",
       "orders": {
         "bendigo-west": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "HARISOPOULOS, Christos",
+            "MORGAN, Ellen",
+            "HUTCHINGS, David",
+            "BALDWIN, Brenton",
+            "TRANTER, Debra",
+            "SHAW, Liza",
+            "SHALEVSKI, Tayne"
+          ],
+          "via": "text",
+          "ranks": {
+            "ONP": 2,
+            "LNP": 3,
+            "ALP": 4,
+            "GRN": 6
+          }
         },
         "northern-victoria": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -14563,7 +14704,7 @@
       ],
       "party": "LIB",
       "candidate": null,
-      "read_on": "2026-12-02",
+      "read_on": "2026-12-06",
       "orders": {
         "benambra": {
           "status": "read",
@@ -14595,7 +14736,19 @@
           ]
         },
         "northern-victoria": {
-          "status": "pending"
+          "atl": [
+            "J",
+            "D",
+            "F",
+            "H",
+            "E"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 4
+          }
         }
       }
     },
@@ -15104,7 +15257,7 @@
       ],
       "party": "LIB",
       "candidate": null,
-      "read_on": "2026-12-02",
+      "read_on": "2026-12-06",
       "orders": {
         "benambra": {
           "status": "read",
@@ -15136,7 +15289,19 @@
           ]
         },
         "northern-victoria": {
-          "status": "pending"
+          "atl": [
+            "J",
+            "D",
+            "F",
+            "H",
+            "E"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 4
+          }
         }
       }
     },
@@ -18417,7 +18582,7 @@
       ],
       "party": "FF",
       "candidate": null,
-      "read_on": "2026-12-02",
+      "read_on": "2026-12-06",
       "orders": {
         "benambra": {
           "status": "read",
@@ -18441,7 +18606,8 @@
           }
         },
         "northern-victoria": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -18579,13 +18745,30 @@
       ],
       "party": "FF",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-06",
       "orders": {
         "bendigo-west": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "HARISOPOULOS, Christos",
+            "MORGAN, Ellen",
+            "HUTCHINGS, David",
+            "BALDWIN, Brenton",
+            "TRANTER, Debra",
+            "SHAW, Liza",
+            "SHALEVSKI, Tayne"
+          ],
+          "via": "text",
+          "ranks": {
+            "ONP": 2,
+            "LNP": 3,
+            "ALP": 4,
+            "GRN": 6
+          }
         },
         "northern-victoria": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -18603,7 +18786,7 @@
       ],
       "party": "FF",
       "candidate": null,
-      "read_on": "2026-12-02",
+      "read_on": "2026-12-06",
       "orders": {
         "bendigo-east": {
           "status": "read",
@@ -18627,7 +18810,8 @@
           }
         },
         "northern-victoria": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -22306,13 +22490,25 @@
       ],
       "party": "ONP",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-06",
       "orders": {
         "bendigo-west": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         },
         "northern-victoria": {
-          "status": "pending"
+          "atl": [
+            "H",
+            "E",
+            "D",
+            "A",
+            "G"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ONP": 1
+          }
         }
       }
     },
@@ -22471,14 +22667,25 @@
       ],
       "party": "ONP",
       "candidate": null,
-      "read_on": "2026-12-02",
+      "read_on": "2026-12-06",
       "orders": {
         "bendigo-east": {
           "status": "unreadable",
           "note": "unreadable, see card"
         },
         "northern-victoria": {
-          "status": "pending"
+          "atl": [
+            "H",
+            "E",
+            "D",
+            "A",
+            "G"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ONP": 1
+          }
         }
       }
     },
@@ -26103,7 +26310,7 @@
       ],
       "party": "ALP",
       "candidate": null,
-      "read_on": "2026-12-02",
+      "read_on": "2026-12-06",
       "orders": {
         "bendigo-east": {
           "status": "read",
@@ -26162,7 +26369,29 @@
           ]
         },
         "northern-victoria": {
-          "status": "pending"
+          "atl": [
+            "C",
+            "I",
+            "L",
+            "K",
+            "E",
+            "J"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 4,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 4,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -29012,14 +29241,25 @@
       ],
       "party": "ONP",
       "candidate": null,
-      "read_on": "2026-12-02",
+      "read_on": "2026-12-06",
       "orders": {
         "benambra": {
           "status": "unreadable",
           "note": "unreadable, see card"
         },
         "northern-victoria": {
-          "status": "pending"
+          "atl": [
+            "H",
+            "E",
+            "D",
+            "A",
+            "G"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ONP": 1
+          }
         }
       }
     },
@@ -33848,7 +34088,7 @@
       ],
       "party": "GRN",
       "candidate": null,
-      "read_on": "2026-12-02",
+      "read_on": "2026-12-06",
       "orders": {
         "benambra": {
           "status": "read",
@@ -33948,10 +34188,40 @@
           }
         },
         "ovens-valley": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "GILBERT, Benjamin",
+            "MANNING, Steve",
+            "LITCHFIELD, Sue",
+            "MURPHY, Bronwyn",
+            "SMITH, Jennifer",
+            "McCURDY, Tim",
+            "FIDGE, Julian",
+            "NORTON-SMITH, Carol",
+            "ROUEL, James"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 6,
+            "ONP": 9
+          }
         },
         "eastern-victoria": {
-          "status": "pending"
+          "atl": [
+            "K",
+            "A",
+            "F",
+            "D",
+            "G"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -34219,13 +34489,33 @@
       ],
       "party": "AJP",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-06",
       "orders": {
         "bendigo-west": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "TRANTER, Debra",
+            "SHAW, Liza",
+            "SHALEVSKI, Tayne",
+            "BALDWIN, Brenton",
+            "HUTCHINGS, David",
+            "HARISOPOULOS, Christos",
+            "MORGAN, Ellen"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 2,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 7
+          }
         },
         "northern-victoria": {
-          "status": "pending"
+          "atl": [
+            "I"
+          ],
+          "via": "text",
+          "status": "read"
         }
       }
     },
@@ -34313,14 +34603,18 @@
       ],
       "party": "AJP",
       "candidate": null,
-      "read_on": "2026-12-02",
+      "read_on": "2026-12-06",
       "orders": {
         "bendigo-east": {
           "status": "unreadable",
           "note": "unreadable, see card"
         },
         "northern-victoria": {
-          "status": "pending"
+          "atl": [
+            "I"
+          ],
+          "via": "text",
+          "status": "read"
         }
       }
     },
@@ -34338,14 +34632,18 @@
       ],
       "party": "AJP",
       "candidate": null,
-      "read_on": "2026-12-02",
+      "read_on": "2026-12-06",
       "orders": {
         "benambra": {
           "status": "unreadable",
           "note": "unreadable, see card"
         },
         "northern-victoria": {
-          "status": "pending"
+          "atl": [
+            "I"
+          ],
+          "via": "text",
+          "status": "read"
         }
       }
     },
@@ -34753,7 +35051,7 @@
       ],
       "party": "VS",
       "candidate": null,
-      "read_on": "2026-12-02",
+      "read_on": "2026-12-06",
       "orders": {
         "benambra": {
           "status": "read",
@@ -34915,16 +35213,81 @@
           }
         },
         "ovens-valley": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "MURPHY, Bronwyn",
+            "GILBERT, Benjamin",
+            "LITCHFIELD, Sue",
+            "MANNING, Steve",
+            "SMITH, Jennifer",
+            "McCURDY, Tim",
+            "FIDGE, Julian",
+            "NORTON-SMITH, Carol",
+            "ROUEL, James"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 2,
+            "ALP": 5,
+            "LNP": 6,
+            "ONP": 9
+          }
         },
         "shepparton": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "HOCKING, Karen",
+            "VERNEY, Grace",
+            "COSTA, Lou",
+            "MURPHY-GINGER, Faith",
+            "FIN, Cayla",
+            "VARKEY, Johnson",
+            "SALI, Shane",
+            "WHITE, Alison",
+            "BRYANT, Phillip"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 2,
+            "ALP": 5,
+            "LNP": 7,
+            "ONP": 9
+          }
         },
         "yan-yean": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "BELL, Andrew",
+            "MOHAMMED, Gufran",
+            "OKATAN, Sinan",
+            "KATHAGE, Lauren",
+            "DOW, Amanda",
+            "CHEERS, Troy",
+            "HALL, James",
+            "JOHNSON, Jeremy"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 2,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 8
+          }
         },
         "northern-victoria": {
-          "status": "pending"
+          "atl": [
+            "M",
+            "K",
+            "I",
+            "L",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 2,
+            "ALP": 5
+          }
         }
       }
     },
@@ -39920,7 +40283,7 @@
       ],
       "party": "GRN",
       "candidate": null,
-      "read_on": "2026-12-02",
+      "read_on": "2026-12-06",
       "orders": {
         "bendigo-east": {
           "status": "read",
@@ -40023,16 +40386,81 @@
           }
         },
         "ovens-valley": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "GILBERT, Benjamin",
+            "MANNING, Steve",
+            "LITCHFIELD, Sue",
+            "MURPHY, Bronwyn",
+            "SMITH, Jennifer",
+            "McCURDY, Tim",
+            "FIDGE, Julian",
+            "NORTON-SMITH, Carol",
+            "ROUEL, James"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 6,
+            "ONP": 9
+          }
         },
         "shepparton": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "VERNEY, Grace",
+            "COSTA, Lou",
+            "HOCKING, Karen",
+            "MURPHY-GINGER, Faith",
+            "FIN, Cayla",
+            "VARKEY, Johnson",
+            "SALI, Shane",
+            "WHITE, Alison",
+            "BRYANT, Phillip"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 7,
+            "ONP": 9
+          }
         },
         "yan-yean": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "MOHAMMED, Gufran",
+            "BELL, Andrew",
+            "OKATAN, Sinan",
+            "KATHAGE, Lauren",
+            "DOW, Amanda",
+            "CHEERS, Troy",
+            "HALL, James",
+            "JOHNSON, Jeremy"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 8
+          }
         },
         "northern-victoria": {
-          "status": "pending"
+          "atl": [
+            "K",
+            "I",
+            "M",
+            "L",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -40500,7 +40928,7 @@
       ],
       "party": "GRN",
       "candidate": null,
-      "read_on": "2026-12-02",
+      "read_on": "2026-12-06",
       "orders": {
         "benambra": {
           "status": "read",
@@ -40582,13 +41010,61 @@
           }
         },
         "ovens-valley": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "GILBERT, Benjamin",
+            "MANNING, Steve",
+            "LITCHFIELD, Sue",
+            "MURPHY, Bronwyn",
+            "SMITH, Jennifer",
+            "McCURDY, Tim",
+            "FIDGE, Julian",
+            "NORTON-SMITH, Carol",
+            "ROUEL, James"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 6,
+            "ONP": 9
+          }
         },
         "shepparton": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "VERNEY, Grace",
+            "COSTA, Lou",
+            "HOCKING, Karen",
+            "MURPHY-GINGER, Faith",
+            "FIN, Cayla",
+            "VARKEY, Johnson",
+            "SALI, Shane",
+            "WHITE, Alison",
+            "BRYANT, Phillip"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 7,
+            "ONP": 9
+          }
         },
         "northern-victoria": {
-          "status": "pending"
+          "atl": [
+            "K",
+            "I",
+            "M",
+            "L",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -40831,7 +41307,7 @@
       ],
       "party": "GRN",
       "candidate": null,
-      "read_on": "2026-12-02",
+      "read_on": "2026-12-06",
       "orders": {
         "bendigo-east": {
           "status": "read",
@@ -40895,10 +41371,43 @@
           }
         },
         "ripon": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "DRYLIE, Tim",
+            "BRENNAN-JONES, Taylah",
+            "HAYLETT, Martha",
+            "QUINCE, Bernard",
+            "READ, Megan",
+            "ARMSTRONG, Jo",
+            "WOJTKOWSKI, Krzysztof",
+            "MCGRATH, Mark",
+            "SKRUZNY, Ronald",
+            "BARRY, Jeff",
+            "ANDREI, Trevor Scott",
+            "BUXTON, Donna"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 5,
+            "ONP": 12
+          }
         },
         "northern-victoria": {
-          "status": "pending"
+          "atl": [
+            "K",
+            "I",
+            "M",
+            "L",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -41225,7 +41734,7 @@
       ],
       "party": "GRN",
       "candidate": null,
-      "read_on": "2026-12-02",
+      "read_on": "2026-12-06",
       "orders": {
         "bendigo-east": {
           "status": "unreadable",
@@ -41295,10 +41804,43 @@
           }
         },
         "ripon": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "DRYLIE, Tim",
+            "BRENNAN-JONES, Taylah",
+            "HAYLETT, Martha",
+            "QUINCE, Bernard",
+            "READ, Megan",
+            "ARMSTRONG, Jo",
+            "WOJTKOWSKI, Krzysztof",
+            "MCGRATH, Mark",
+            "SKRUZNY, Ronald",
+            "BARRY, Jeff",
+            "ANDREI, Trevor Scott",
+            "BUXTON, Donna"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 5,
+            "ONP": 12
+          }
         },
         "northern-victoria": {
-          "status": "pending"
+          "atl": [
+            "K",
+            "I",
+            "M",
+            "L",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -41633,7 +42175,7 @@
       ],
       "party": "GRN",
       "candidate": null,
-      "read_on": "2026-12-02",
+      "read_on": "2026-12-06",
       "orders": {
         "bendigo-east": {
           "status": "read",
@@ -41736,16 +42278,81 @@
           }
         },
         "ovens-valley": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "GILBERT, Benjamin",
+            "MANNING, Steve",
+            "LITCHFIELD, Sue",
+            "MURPHY, Bronwyn",
+            "SMITH, Jennifer",
+            "McCURDY, Tim",
+            "FIDGE, Julian",
+            "NORTON-SMITH, Carol",
+            "ROUEL, James"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 6,
+            "ONP": 9
+          }
         },
         "shepparton": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "VERNEY, Grace",
+            "COSTA, Lou",
+            "HOCKING, Karen",
+            "MURPHY-GINGER, Faith",
+            "FIN, Cayla",
+            "VARKEY, Johnson",
+            "SALI, Shane",
+            "WHITE, Alison",
+            "BRYANT, Phillip"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 7,
+            "ONP": 9
+          }
         },
         "yan-yean": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "MOHAMMED, Gufran",
+            "BELL, Andrew",
+            "OKATAN, Sinan",
+            "KATHAGE, Lauren",
+            "DOW, Amanda",
+            "CHEERS, Troy",
+            "HALL, James",
+            "JOHNSON, Jeremy"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 8
+          }
         },
         "northern-victoria": {
-          "status": "pending"
+          "atl": [
+            "K",
+            "I",
+            "M",
+            "L",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -42014,7 +42621,7 @@
       ],
       "party": "GRN",
       "candidate": null,
-      "read_on": "2026-12-02",
+      "read_on": "2026-12-06",
       "orders": {
         "benambra": {
           "status": "read",
@@ -42057,10 +42664,40 @@
           }
         },
         "ovens-valley": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "GILBERT, Benjamin",
+            "MANNING, Steve",
+            "LITCHFIELD, Sue",
+            "MURPHY, Bronwyn",
+            "SMITH, Jennifer",
+            "McCURDY, Tim",
+            "FIDGE, Julian",
+            "NORTON-SMITH, Carol",
+            "ROUEL, James"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 6,
+            "ONP": 9
+          }
         },
         "northern-victoria": {
-          "status": "pending"
+          "atl": [
+            "K",
+            "I",
+            "M",
+            "L",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -42712,7 +43349,7 @@
       ],
       "party": "GRN",
       "candidate": null,
-      "read_on": "2026-12-02",
+      "read_on": "2026-12-06",
       "orders": {
         "bendigo-east": {
           "status": "read",
@@ -42793,13 +43430,64 @@
           }
         },
         "ripon": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "DRYLIE, Tim",
+            "BRENNAN-JONES, Taylah",
+            "HAYLETT, Martha",
+            "QUINCE, Bernard",
+            "READ, Megan",
+            "ARMSTRONG, Jo",
+            "WOJTKOWSKI, Krzysztof",
+            "MCGRATH, Mark",
+            "SKRUZNY, Ronald",
+            "BARRY, Jeff",
+            "ANDREI, Trevor Scott",
+            "BUXTON, Donna"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 5,
+            "ONP": 12
+          }
         },
         "shepparton": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "VERNEY, Grace",
+            "COSTA, Lou",
+            "HOCKING, Karen",
+            "MURPHY-GINGER, Faith",
+            "FIN, Cayla",
+            "VARKEY, Johnson",
+            "SALI, Shane",
+            "WHITE, Alison",
+            "BRYANT, Phillip"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 7,
+            "ONP": 9
+          }
         },
         "northern-victoria": {
-          "status": "pending"
+          "atl": [
+            "K",
+            "I",
+            "M",
+            "L",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -42943,7 +43631,7 @@
       ],
       "party": "GRN",
       "candidate": null,
-      "read_on": "2026-12-02",
+      "read_on": "2026-12-06",
       "orders": {
         "bendigo-east": {
           "status": "read",
@@ -43007,10 +43695,43 @@
           }
         },
         "ripon": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "DRYLIE, Tim",
+            "BRENNAN-JONES, Taylah",
+            "HAYLETT, Martha",
+            "QUINCE, Bernard",
+            "READ, Megan",
+            "ARMSTRONG, Jo",
+            "WOJTKOWSKI, Krzysztof",
+            "MCGRATH, Mark",
+            "SKRUZNY, Ronald",
+            "BARRY, Jeff",
+            "ANDREI, Trevor Scott",
+            "BUXTON, Donna"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 5,
+            "ONP": 12
+          }
         },
         "northern-victoria": {
-          "status": "pending"
+          "atl": [
+            "K",
+            "I",
+            "M",
+            "L",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -43033,7 +43754,7 @@
       ],
       "party": "GRN",
       "candidate": null,
-      "read_on": "2026-12-02",
+      "read_on": "2026-12-06",
       "orders": {
         "benambra": {
           "status": "read",
@@ -43133,10 +43854,40 @@
           }
         },
         "ovens-valley": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "GILBERT, Benjamin",
+            "MANNING, Steve",
+            "LITCHFIELD, Sue",
+            "MURPHY, Bronwyn",
+            "SMITH, Jennifer",
+            "McCURDY, Tim",
+            "FIDGE, Julian",
+            "NORTON-SMITH, Carol",
+            "ROUEL, James"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 6,
+            "ONP": 9
+          }
         },
         "eastern-victoria": {
-          "status": "pending"
+          "atl": [
+            "K",
+            "A",
+            "F",
+            "D",
+            "G"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -43381,7 +44132,7 @@
       ],
       "party": "GRN",
       "candidate": null,
-      "read_on": "2026-12-02",
+      "read_on": "2026-12-06",
       "orders": {
         "bendigo-east": {
           "status": "read",
@@ -43483,10 +44234,43 @@
           }
         },
         "ripon": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "DRYLIE, Tim",
+            "BRENNAN-JONES, Taylah",
+            "HAYLETT, Martha",
+            "QUINCE, Bernard",
+            "READ, Megan",
+            "ARMSTRONG, Jo",
+            "WOJTKOWSKI, Krzysztof",
+            "MCGRATH, Mark",
+            "SKRUZNY, Ronald",
+            "BARRY, Jeff",
+            "ANDREI, Trevor Scott",
+            "BUXTON, Donna"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 5,
+            "ONP": 12
+          }
         },
         "northern-victoria": {
-          "status": "pending"
+          "atl": [
+            "K",
+            "I",
+            "M",
+            "L",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -43511,7 +44295,7 @@
       ],
       "party": "GRN",
       "candidate": null,
-      "read_on": "2026-12-02",
+      "read_on": "2026-12-06",
       "orders": {
         "bendigo-east": {
           "status": "read",
@@ -43635,13 +44419,66 @@
           }
         },
         "ripon": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "DRYLIE, Tim",
+            "BRENNAN-JONES, Taylah",
+            "HAYLETT, Martha",
+            "QUINCE, Bernard",
+            "READ, Megan",
+            "ARMSTRONG, Jo",
+            "WOJTKOWSKI, Krzysztof",
+            "MCGRATH, Mark",
+            "SKRUZNY, Ronald",
+            "BARRY, Jeff",
+            "ANDREI, Trevor Scott",
+            "BUXTON, Donna"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 5,
+            "ONP": 12
+          }
         },
         "sunbury": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "GRANGER-BROWN, Lauren",
+            "BREMNER, Adam",
+            "MOHR, Rohanna",
+            "VINE, Geoff",
+            "BULL, Josh",
+            "COTTOM, Simmone",
+            "BETHI, Bhasker Reddy",
+            "STAFFORD, John",
+            "MEDCRAFT, Steve Jack",
+            "BATRES, Elmer",
+            "DABROWSKI, Elita"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 6,
+            "ONP": 11
+          }
         },
         "northern-victoria": {
-          "status": "pending"
+          "atl": [
+            "K",
+            "I",
+            "M",
+            "L",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -43738,7 +44575,7 @@
       ],
       "party": "GRN",
       "candidate": null,
-      "read_on": "2026-12-02",
+      "read_on": "2026-12-06",
       "orders": {
         "bendigo-east": {
           "status": "read",
@@ -43841,16 +44678,81 @@
           }
         },
         "polwarth": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "HOLDEN, Jesse",
+            "TOLLEY, Lula",
+            "HUSSEIN, Hutch",
+            "RIORDAN, Richard",
+            "COLLA, Vince",
+            "CARBINS, Brenton",
+            "MALCOLM, Anna"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 4,
+            "ONP": 7
+          }
         },
         "ripon": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "DRYLIE, Tim",
+            "BRENNAN-JONES, Taylah",
+            "HAYLETT, Martha",
+            "QUINCE, Bernard",
+            "READ, Megan",
+            "ARMSTRONG, Jo",
+            "WOJTKOWSKI, Krzysztof",
+            "MCGRATH, Mark",
+            "SKRUZNY, Ronald",
+            "BARRY, Jeff",
+            "ANDREI, Trevor Scott",
+            "BUXTON, Donna"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 5,
+            "ONP": 12
+          }
         },
         "wendouree": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "BURNS, Ellen",
+            "COLLINS, Melissa",
+            "MEAGHER, Chris",
+            "ADDISON, Juliana",
+            "RONAN, Gav",
+            "BYRNE, Ruth",
+            "ROBINSON, Stuart"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 7
+          }
         },
         "western-victoria": {
-          "status": "pending"
+          "atl": [
+            "A",
+            "J",
+            "G",
+            "H",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -44029,7 +44931,7 @@
       ],
       "party": "GRN",
       "candidate": null,
-      "read_on": "2026-12-02",
+      "read_on": "2026-12-06",
       "orders": {
         "bendigo-east": {
           "status": "read",
@@ -44131,10 +45033,43 @@
           }
         },
         "ripon": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "DRYLIE, Tim",
+            "BRENNAN-JONES, Taylah",
+            "HAYLETT, Martha",
+            "QUINCE, Bernard",
+            "READ, Megan",
+            "ARMSTRONG, Jo",
+            "WOJTKOWSKI, Krzysztof",
+            "MCGRATH, Mark",
+            "SKRUZNY, Ronald",
+            "BARRY, Jeff",
+            "ANDREI, Trevor Scott",
+            "BUXTON, Donna"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 5,
+            "ONP": 12
+          }
         },
         "northern-victoria": {
-          "status": "pending"
+          "atl": [
+            "K",
+            "I",
+            "M",
+            "L",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -72506,6 +73441,7 @@
             "1145",
             "1165",
             "1172",
+            "1177",
             "1190",
             "1208",
             "1410",
@@ -72531,6 +73467,14 @@
             "BUXTON, Donna"
           ],
           "same_as": [
+            "1144",
+            "1147",
+            "1166",
+            "1170",
+            "1174",
+            "1175",
+            "1177",
+            "1179",
             "1190"
           ],
           "note": "same order as the English card"
@@ -72595,6 +73539,7 @@
             "1145",
             "1165",
             "1172",
+            "1177",
             "1198",
             "1208",
             "1410",
@@ -73570,7 +74515,7 @@
       ],
       "party": "NAT",
       "candidate": null,
-      "read_on": "2026-12-02",
+      "read_on": "2026-12-06",
       "orders": {
         "bendigo-east": {
           "status": "read",
@@ -73819,22 +74764,106 @@
           ]
         },
         "ovens-valley": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "McCURDY, Tim",
+            "ROUEL, James",
+            "MANNING, Steve",
+            "NORTON-SMITH, Carol",
+            "FIDGE, Julian",
+            "SMITH, Jennifer",
+            "GILBERT, Benjamin",
+            "LITCHFIELD, Sue",
+            "MURPHY, Bronwyn"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 2,
+            "ALP": 6,
+            "GRN": 7
+          },
+          "flags": [
+            {
+              "ahead": "ONP",
+              "of": "ALP",
+              "ahead_n": 2,
+              "of_n": 6
+            }
+          ]
         },
         "ripon": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "ARMSTRONG, Jo",
+            "READ, Megan",
+            "BARRY, Jeff",
+            "SKRUZNY, Ronald",
+            "MCGRATH, Mark",
+            "BUXTON, Donna",
+            "WOJTKOWSKI, Krzysztof",
+            "QUINCE, Bernard",
+            "HAYLETT, Martha",
+            "DRYLIE, Tim",
+            "ANDREI, Trevor Scott",
+            "BRENNAN-JONES, Taylah"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 6,
+            "ALP": 9,
+            "GRN": 10
+          },
+          "flags": [
+            {
+              "ahead": "ONP",
+              "of": "ALP",
+              "ahead_n": 6,
+              "of_n": 9
+            }
+          ]
         },
         "shepparton": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "SALI, Shane",
+            "WHITE, Alison",
+            "BRYANT, Phillip",
+            "VARKEY, Johnson",
+            "COSTA, Lou",
+            "FIN, Cayla",
+            "VERNEY, Grace",
+            "HOCKING, Karen",
+            "MURPHY-GINGER, Faith"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 3,
+            "ALP": 6,
+            "GRN": 7
+          },
+          "flags": [
+            {
+              "ahead": "ONP",
+              "of": "ALP",
+              "ahead_n": 3,
+              "of_n": 6
+            }
+          ]
         },
         "eastern-victoria": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         },
         "northern-victoria": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         },
         "western-victoria": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -73853,7 +74882,7 @@
       ],
       "party": "NAT",
       "candidate": null,
-      "read_on": "2026-12-02",
+      "read_on": "2026-12-06",
       "orders": {
         "bendigo-east": {
           "status": "unreadable",
@@ -73864,7 +74893,8 @@
           "note": "unreadable, see card"
         },
         "northern-victoria": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -74956,7 +75986,7 @@
       ],
       "party": "NAT",
       "candidate": null,
-      "read_on": "2026-12-02",
+      "read_on": "2026-12-06",
       "orders": {
         "bendigo-east": {
           "status": "unreadable",
@@ -74967,7 +75997,8 @@
           "note": "unreadable, see card"
         },
         "northern-victoria": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -77244,9 +78275,34 @@
       ],
       "party": "ALP",
       "candidate": null,
+      "read_on": "2026-12-06",
       "orders": {
         "bendigo-west": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "SHAW, Liza",
+            "BALDWIN, Brenton",
+            "TRANTER, Debra",
+            "SHALEVSKI, Tayne",
+            "HUTCHINGS, David",
+            "HARISOPOULOS, Christos",
+            "MORGAN, Ellen"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 2,
+            "LNP": 5,
+            "ONP": 7
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 1,
+              "of_n": 5
+            }
+          ]
         }
       }
     },
