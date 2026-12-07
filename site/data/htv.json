@@ -17,15 +17,15 @@
   "registration_opens": "2026-11-10",
   "registration_closes": "2026-11-20",
   "source_url": "https://www.vec.vic.gov.au/voting/2026-state-election/how-to-vote-cards",
-  "last_checked": "2026-12-07T00:50:51Z",
-  "pending": 2510,
+  "last_checked": "2026-12-07T16:34:42Z",
+  "pending": 2314,
   "coverage": {
     "cards": 1425,
     "listings": 4817,
-    "orders_read": 2012,
+    "orders_read": 2199,
     "orders_image": 46,
-    "orders_same_as": 69,
-    "orders_unreadable": 226,
+    "orders_same_as": 72,
+    "orders_unreadable": 232,
     "districts_with_cards": 88,
     "regions_with_cards": 8,
     "by_party": {
@@ -2011,13 +2011,60 @@
       ],
       "party": "ALP",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-08",
       "orders": {
         "brighton": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "MULLAHY, Bridget",
+            "BAIN, Ebony",
+            "SMITH, Jessica",
+            "HAIN, Anthony",
+            "NEWBURY, James",
+            "VINCENT, Barry",
+            "CASLEY, John",
+            "FAGAN, Alexander"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 2,
+            "LNP": 5,
+            "ONP": 8
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 2,
+              "of_n": 5
+            }
+          ]
         },
         "southern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "A",
+            "C",
+            "K",
+            "B",
+            "G",
+            "F"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 3,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 3,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -3622,13 +3669,62 @@
       ],
       "party": "ALP",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-08",
       "orders": {
         "broadmeadows": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "MATTHEWS-WARD, Kathleen",
+            "UNICOMB, Rachel",
+            "EL YOUSSEF, Mohamad",
+            "NASIM, Maryam",
+            "ELMUSTAPHA, Mohamad",
+            "YOLBULAN, Mutullah Can",
+            "BOLTON, Sue",
+            "DUZOVA, Baris",
+            "WILSON, Russell",
+            "KEIRS, Ethan"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 4,
+            "LNP": 8,
+            "ONP": 10
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 4,
+              "of_n": 8
+            }
+          ]
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "K",
+            "L",
+            "A",
+            "D",
+            "I",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 4,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 4,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -4850,16 +4946,92 @@
       ],
       "party": "ALP",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-08",
       "orders": {
         "broadmeadows": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "MATTHEWS-WARD, Kathleen",
+            "UNICOMB, Rachel",
+            "EL YOUSSEF, Mohamad",
+            "NASIM, Maryam",
+            "ELMUSTAPHA, Mohamad",
+            "YOLBULAN, Mutullah Can",
+            "BOLTON, Sue",
+            "DUZOVA, Baris",
+            "WILSON, Russell",
+            "KEIRS, Ethan"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 4,
+            "LNP": 8,
+            "ONP": 10
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 4,
+              "of_n": 8
+            }
+          ]
         },
         "pascoe-vale": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "CIANFLONE, Anthony",
+            "PANOPOULOS, Angelica",
+            "SHAMSILI, Yasemin",
+            "ANDREWARTHA, Jacob",
+            "TAGGAR, Rohit",
+            "HAUPT, Kerry",
+            "LAWRENCE, Stuart",
+            "HICKEY, Amanda",
+            "ASHTON, Kathrine",
+            "GANCI, Rosemarie Pauline"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 2,
+            "LNP": 5,
+            "ONP": 10
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 2,
+              "of_n": 5
+            }
+          ]
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "K",
+            "L",
+            "A",
+            "D",
+            "I",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 4,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 4,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -5521,16 +5693,85 @@
       ],
       "party": "ALP",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-08",
       "orders": {
         "brighton": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "MULLAHY, Bridget",
+            "BAIN, Ebony",
+            "SMITH, Jessica",
+            "HAIN, Anthony",
+            "NEWBURY, James",
+            "VINCENT, Barry",
+            "CASLEY, John",
+            "FAGAN, Alexander"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 2,
+            "LNP": 5,
+            "ONP": 8
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 2,
+              "of_n": 5
+            }
+          ]
         },
         "sandringham": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "SAGRIS-DESMOND, Anastasia",
+            "FOTAKIS, Timon",
+            "STEVENSON, Lauren",
+            "ROWSWELL, Brad",
+            "BLIGHT, Anthony"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 2,
+            "LNP": 4,
+            "ONP": 5
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 2,
+              "of_n": 4
+            }
+          ]
         },
         "southern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "A",
+            "C",
+            "K",
+            "B",
+            "G",
+            "F"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 3,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 3,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -5760,16 +6001,70 @@
       ],
       "party": "ALP",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-08",
       "orders": {
         "brighton": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "MULLAHY, Bridget",
+            "BAIN, Ebony",
+            "SMITH, Jessica",
+            "HAIN, Anthony",
+            "NEWBURY, James",
+            "VINCENT, Barry",
+            "CASLEY, John",
+            "FAGAN, Alexander"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 2,
+            "LNP": 5,
+            "ONP": 8
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 2,
+              "of_n": 5
+            }
+          ]
         },
         "caulfield": {
-          "status": "pending"
+          "status": "partial",
+          "order": [
+            "STAFRACE, Mikaela"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1
+          }
         },
         "southern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "A",
+            "C",
+            "K",
+            "B",
+            "G",
+            "F"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 3,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 3,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -7378,13 +7673,42 @@
       ],
       "party": "VS",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-08",
       "orders": {
         "brighton": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "SMITH, Jessica",
+            "BAIN, Ebony",
+            "MULLAHY, Bridget",
+            "CASLEY, John",
+            "NEWBURY, James",
+            "HAIN, Anthony",
+            "VINCENT, Barry",
+            "FAGAN, Alexander"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 2,
+            "ALP": 3,
+            "LNP": 5,
+            "ONP": 8
+          }
         },
         "southern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "G",
+            "K",
+            "C",
+            "B",
+            "A"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 2,
+            "ALP": 5
+          }
         }
       }
     },
@@ -12120,13 +12444,33 @@
       ],
       "party": "SAL",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-08",
       "orders": {
         "broadmeadows": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "BOLTON, Sue",
+            "YOLBULAN, Mutullah Can",
+            "NASIM, Maryam",
+            "UNICOMB, Rachel",
+            "ELMUSTAPHA, Mohamad",
+            "MATTHEWS-WARD, Kathleen",
+            "EL YOUSSEF, Mohamad",
+            "DUZOVA, Baris",
+            "WILSON, Russell",
+            "KEIRS, Ethan"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 3,
+            "ALP": 6,
+            "LNP": 8,
+            "ONP": 10
+          }
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -12210,13 +12554,44 @@
       ],
       "party": "VS",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-08",
       "orders": {
         "broadmeadows": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "YOLBULAN, Mutullah Can",
+            "BOLTON, Sue",
+            "NASIM, Maryam",
+            "UNICOMB, Rachel",
+            "MATTHEWS-WARD, Kathleen",
+            "ELMUSTAPHA, Mohamad",
+            "EL YOUSSEF, Mohamad",
+            "DUZOVA, Baris",
+            "WILSON, Russell",
+            "KEIRS, Ethan"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 3,
+            "ALP": 5,
+            "LNP": 8,
+            "ONP": 10
+          }
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "L",
+            "G",
+            "D",
+            "A",
+            "K"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 3,
+            "ALP": 5
+          }
         }
       }
     },
@@ -13760,13 +14135,43 @@
       ],
       "party": "FF",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-08",
       "orders": {
         "brighton": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "VINCENT, Barry",
+            "HAIN, Anthony",
+            "FAGAN, Alexander",
+            "MULLAHY, Bridget",
+            "BAIN, Ebony",
+            "SMITH, Jessica",
+            "CASLEY, John",
+            "NEWBURY, James"
+          ],
+          "via": "text",
+          "ranks": {
+            "ONP": 3,
+            "ALP": 4,
+            "GRN": 5,
+            "LNP": 8
+          }
         },
         "southern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "E",
+            "D",
+            "I",
+            "F",
+            "A"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ONP": 2,
+            "LNP": 4,
+            "ALP": 5
+          }
         }
       }
     },
@@ -14292,13 +14697,45 @@
       ],
       "party": "FF",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-08",
       "orders": {
         "broadmeadows": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "WILSON, Russell",
+            "MATTHEWS-WARD, Kathleen",
+            "KEIRS, Ethan",
+            "DUZOVA, Baris",
+            "EL YOUSSEF, Mohamad",
+            "ELMUSTAPHA, Mohamad",
+            "UNICOMB, Rachel",
+            "NASIM, Maryam",
+            "YOLBULAN, Mutullah Can",
+            "BOLTON, Sue"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 2,
+            "ONP": 3,
+            "LNP": 4,
+            "GRN": 8
+          }
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "M",
+            "E",
+            "H",
+            "C",
+            "K"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ONP": 2,
+            "LNP": 4,
+            "ALP": 5
+          }
         }
       }
     },
@@ -16169,13 +16606,50 @@
       ],
       "party": "LIB",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-08",
       "orders": {
         "brighton": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "NEWBURY, James",
+            "VINCENT, Barry",
+            "FAGAN, Alexander",
+            "HAIN, Anthony",
+            "MULLAHY, Bridget",
+            "BAIN, Ebony",
+            "SMITH, Jessica",
+            "CASLEY, John"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 3,
+            "ALP": 5,
+            "GRN": 6
+          },
+          "flags": [
+            {
+              "ahead": "ONP",
+              "of": "ALP",
+              "ahead_n": 3,
+              "of_n": 5
+            }
+          ]
         },
         "southern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "F",
+            "E",
+            "I",
+            "D",
+            "B"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 4
+          }
         }
       }
     },
@@ -16959,13 +17433,52 @@
       ],
       "party": "LIB",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-08",
       "orders": {
         "broadmeadows": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "DUZOVA, Baris",
+            "WILSON, Russell",
+            "KEIRS, Ethan",
+            "UNICOMB, Rachel",
+            "ELMUSTAPHA, Mohamad",
+            "EL YOUSSEF, Mohamad",
+            "MATTHEWS-WARD, Kathleen",
+            "NASIM, Maryam",
+            "YOLBULAN, Mutullah Can",
+            "BOLTON, Sue"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 3,
+            "ALP": 7,
+            "GRN": 8
+          },
+          "flags": [
+            {
+              "ahead": "ONP",
+              "of": "ALP",
+              "ahead_n": 3,
+              "of_n": 7
+            }
+          ]
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "C",
+            "H",
+            "E",
+            "M",
+            "I"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 3
+          }
         }
       }
     },
@@ -17052,13 +17565,50 @@
       ],
       "party": "LIB",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-08",
       "orders": {
         "brighton": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "NEWBURY, James",
+            "VINCENT, Barry",
+            "FAGAN, Alexander",
+            "HAIN, Anthony",
+            "MULLAHY, Bridget",
+            "BAIN, Ebony",
+            "SMITH, Jessica",
+            "CASLEY, John"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 3,
+            "ALP": 5,
+            "GRN": 6
+          },
+          "flags": [
+            {
+              "ahead": "ONP",
+              "of": "ALP",
+              "ahead_n": 3,
+              "of_n": 5
+            }
+          ]
         },
         "southern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "F",
+            "E",
+            "I",
+            "D",
+            "B"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 4
+          }
         }
       }
     },
@@ -17305,13 +17855,52 @@
       ],
       "party": "LIB",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-08",
       "orders": {
         "broadmeadows": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "DUZOVA, Baris",
+            "WILSON, Russell",
+            "KEIRS, Ethan",
+            "UNICOMB, Rachel",
+            "ELMUSTAPHA, Mohamad",
+            "EL YOUSSEF, Mohamad",
+            "MATTHEWS-WARD, Kathleen",
+            "NASIM, Maryam",
+            "YOLBULAN, Mutullah Can",
+            "BOLTON, Sue"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 3,
+            "ALP": 7,
+            "GRN": 8
+          },
+          "flags": [
+            {
+              "ahead": "ONP",
+              "of": "ALP",
+              "ahead_n": 3,
+              "of_n": 7
+            }
+          ]
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "C",
+            "H",
+            "E",
+            "M",
+            "I"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 3
+          }
         }
       }
     },
@@ -20789,8 +21378,11 @@
           ],
           "same_as": [
             "74",
+            "78",
             "83",
             "256",
+            "268",
+            "275",
             "292",
             "330",
             "334",
@@ -20977,8 +21569,11 @@
           ],
           "same_as": [
             "74",
+            "78",
             "83",
             "256",
+            "268",
+            "275",
             "292",
             "330",
             "334",
@@ -21197,8 +21792,11 @@
           ],
           "same_as": [
             "74",
+            "78",
             "83",
             "256",
+            "268",
+            "275",
             "292",
             "330",
             "334",
@@ -21224,16 +21822,83 @@
       ],
       "party": "ALP",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-08",
       "orders": {
         "broadmeadows": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "MATTHEWS-WARD, Kathleen",
+            "UNICOMB, Rachel",
+            "EL YOUSSEF, Mohamad",
+            "NASIM, Maryam",
+            "ELMUSTAPHA, Mohamad",
+            "YOLBULAN, Mutullah Can",
+            "BOLTON, Sue",
+            "DUZOVA, Baris",
+            "WILSON, Russell",
+            "KEIRS, Ethan"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 4,
+            "LNP": 8,
+            "ONP": 10
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 4,
+              "of_n": 8
+            }
+          ]
         },
         "greenvale": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "WALTERS, Iwan",
+            "FURINA, Rosanna",
+            "MCGINNESS, Declan",
+            "SMELOV, Kirill",
+            "SAID, Hassan",
+            "ZOUGHAIB, Yehya",
+            "YOHANNA, Mazen",
+            "TITHERIDGE, Michael",
+            "OVEREND, Jim",
+            "MOORE, Chris"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 3,
+            "LNP": 9,
+            "ONP": 10
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 3,
+              "of_n": 9
+            }
+          ]
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "status": "same_as",
+          "atl": [
+            "K",
+            "L",
+            "A",
+            "D",
+            "I",
+            "C"
+          ],
+          "same_as": [
+            "128",
+            "258"
+          ],
+          "note": "same order as the English card"
         }
       }
     },
@@ -22669,22 +23334,107 @@
       ],
       "party": "ALP",
       "candidate": null,
-      "read_on": "2026-11-21",
+      "read_on": "2026-12-08",
       "orders": {
         "broadmeadows": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "MATTHEWS-WARD, Kathleen",
+            "UNICOMB, Rachel",
+            "EL YOUSSEF, Mohamad",
+            "NASIM, Maryam",
+            "ELMUSTAPHA, Mohamad",
+            "YOLBULAN, Mutullah Can",
+            "BOLTON, Sue",
+            "DUZOVA, Baris",
+            "WILSON, Russell",
+            "KEIRS, Ethan"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 4,
+            "LNP": 8,
+            "ONP": 10
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 4,
+              "of_n": 8
+            }
+          ]
         },
         "greenvale": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "WALTERS, Iwan",
+            "FURINA, Rosanna",
+            "MCGINNESS, Declan",
+            "SMELOV, Kirill",
+            "SAID, Hassan",
+            "ZOUGHAIB, Yehya",
+            "YOHANNA, Mazen",
+            "TITHERIDGE, Michael",
+            "OVEREND, Jim",
+            "MOORE, Chris"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 3,
+            "LNP": 9,
+            "ONP": 10
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 3,
+              "of_n": 9
+            }
+          ]
         },
         "sunbury": {
-          "status": "pending"
+          "status": "same_as",
+          "order": [
+            "BULL, Josh",
+            "MOHR, Rohanna",
+            "BETHI, Bhasker Reddy",
+            "BREMNER, Adam",
+            "VINE, Geoff",
+            "GRANGER-BROWN, Lauren",
+            "BATRES, Elmer",
+            "MEDCRAFT, Steve Jack",
+            "STAFFORD, John",
+            "COTTOM, Simmone",
+            "DABROWSKI, Elita"
+          ],
+          "same_as": [
+            "893"
+          ],
+          "note": "same order as the English card"
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "status": "same_as",
+          "atl": [
+            "K",
+            "L",
+            "A",
+            "D",
+            "I",
+            "C"
+          ],
+          "same_as": [
+            "128",
+            "258"
+          ],
+          "note": "same order as the English card"
         },
         "western-metropolitan": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -22872,19 +23622,120 @@
       ],
       "party": "ALP",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-08",
       "orders": {
         "broadmeadows": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "MATTHEWS-WARD, Kathleen",
+            "UNICOMB, Rachel",
+            "EL YOUSSEF, Mohamad",
+            "NASIM, Maryam",
+            "ELMUSTAPHA, Mohamad",
+            "YOLBULAN, Mutullah Can",
+            "BOLTON, Sue",
+            "DUZOVA, Baris",
+            "WILSON, Russell",
+            "KEIRS, Ethan"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 4,
+            "LNP": 8,
+            "ONP": 10
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 4,
+              "of_n": 8
+            }
+          ]
         },
         "greenvale": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "WALTERS, Iwan",
+            "FURINA, Rosanna",
+            "MCGINNESS, Declan",
+            "SMELOV, Kirill",
+            "SAID, Hassan",
+            "ZOUGHAIB, Yehya",
+            "YOHANNA, Mazen",
+            "TITHERIDGE, Michael",
+            "OVEREND, Jim",
+            "MOORE, Chris"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 3,
+            "LNP": 9,
+            "ONP": 10
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 3,
+              "of_n": 9
+            }
+          ]
         },
         "kalkallo": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "SPENCE, Ros",
+            "LYNCH, Matthew",
+            "TIWARI, Payal",
+            "ISLAM, Rebeca",
+            "MILLETT, Courtney",
+            "DADISHO, Eddie",
+            "DOBSON, Jeanette",
+            "STEANS, Troy"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 3,
+            "LNP": 6,
+            "ONP": 8
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 3,
+              "of_n": 6
+            }
+          ]
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "K",
+            "L",
+            "A",
+            "D",
+            "I",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 4,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 4,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -23071,13 +23922,41 @@
       ],
       "party": "ALP",
       "candidate": null,
-      "read_on": "2026-11-21",
+      "read_on": "2026-12-08",
       "orders": {
         "broadmeadows": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "MATTHEWS-WARD, Kathleen",
+            "UNICOMB, Rachel",
+            "EL YOUSSEF, Mohamad",
+            "NASIM, Maryam",
+            "ELMUSTAPHA, Mohamad",
+            "YOLBULAN, Mutullah Can",
+            "BOLTON, Sue",
+            "DUZOVA, Baris",
+            "WILSON, Russell",
+            "KEIRS, Ethan"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 4,
+            "LNP": 8,
+            "ONP": 10
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 4,
+              "of_n": 8
+            }
+          ]
         },
         "western-metropolitan": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -28405,13 +29284,26 @@
       ],
       "party": "ONP",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-08",
       "orders": {
         "brighton": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         },
         "southern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "D",
+            "E",
+            "H",
+            "F",
+            "B"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ONP": 1,
+            "LNP": 4
+          }
         }
       }
     },
@@ -28429,13 +29321,44 @@
       ],
       "party": "ONP",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-08",
       "orders": {
         "broadmeadows": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "KEIRS, Ethan",
+            "WILSON, Russell",
+            "DUZOVA, Baris",
+            "MATTHEWS-WARD, Kathleen",
+            "ELMUSTAPHA, Mohamad",
+            "EL YOUSSEF, Mohamad",
+            "NASIM, Maryam",
+            "UNICOMB, Rachel",
+            "BOLTON, Sue",
+            "YOLBULAN, Mutullah Can"
+          ],
+          "via": "text",
+          "ranks": {
+            "ONP": 1,
+            "LNP": 3,
+            "ALP": 4,
+            "GRN": 7
+          }
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "E",
+            "M",
+            "F",
+            "C",
+            "I"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ONP": 1,
+            "LNP": 4
+          }
         }
       }
     },
@@ -33953,16 +34876,71 @@
       ],
       "party": "GRN",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-08",
       "orders": {
         "broadmeadows": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "NASIM, Maryam",
+            "BOLTON, Sue",
+            "YOLBULAN, Mutullah Can",
+            "UNICOMB, Rachel",
+            "ELMUSTAPHA, Mohamad",
+            "MATTHEWS-WARD, Kathleen",
+            "EL YOUSSEF, Mohamad",
+            "DUZOVA, Baris",
+            "WILSON, Russell",
+            "KEIRS, Ethan"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 6,
+            "LNP": 8,
+            "ONP": 10
+          }
         },
         "essendon": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "WILLIAMS, James",
+            "KEDEM, Michal",
+            "MOHAMUD, Anab",
+            "ADAMS, Ava",
+            "THEODOSIS, Kat",
+            "YILDIZ, Oscar",
+            "LE DEUX, Tommy",
+            "BARNES, John"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 7,
+            "ONP": 8
+          }
         },
         "greenvale": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "MCGINNESS, Declan",
+            "SMELOV, Kirill",
+            "FURINA, Rosanna",
+            "SAID, Hassan",
+            "WALTERS, Iwan",
+            "ZOUGHAIB, Yehya",
+            "OVEREND, Jim",
+            "YOHANNA, Mazen",
+            "TITHERIDGE, Michael",
+            "MOORE, Chris"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 7,
+            "ONP": 10
+          }
         },
         "niddrie": {
           "status": "read",
@@ -33988,19 +34966,105 @@
           }
         },
         "pascoe-vale": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "PANOPOULOS, Angelica",
+            "ANDREWARTHA, Jacob",
+            "SHAMSILI, Yasemin",
+            "CIANFLONE, Anthony",
+            "TAGGAR, Rohit",
+            "ASHTON, Kathrine",
+            "HAUPT, Kerry",
+            "LAWRENCE, Stuart",
+            "HICKEY, Amanda",
+            "GANCI, Rosemarie Pauline"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 10
+          }
         },
         "preston": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "SANGARYA, Loki",
+            "CHIN, Zheng",
+            "ASHMORE, Serena",
+            "LAMBERT, Nathan",
+            "AL KATRANJI, Hamza",
+            "DOWER, Simon",
+            "BRYANT, Mark",
+            "DATE, Tim",
+            "FOWLES, William",
+            "VALENCIA, Julio",
+            "GUARDIANI, Franco"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 11
+          }
         },
         "sunbury": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "GRANGER-BROWN, Lauren",
+            "BREMNER, Adam",
+            "MOHR, Rohanna",
+            "VINE, Geoff",
+            "BULL, Josh",
+            "COTTOM, Simmone",
+            "BETHI, Bhasker Reddy",
+            "STAFFORD, John",
+            "MEDCRAFT, Steve Jack",
+            "BATRES, Elmer",
+            "DABROWSKI, Elita"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 6,
+            "ONP": 11
+          }
         },
         "thomastown": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "TREWELLA, Gavin",
+            "REDDY, Priya",
+            "HALFPENNY, Bronwyn",
+            "STOJCEVSKI, Belinda",
+            "RANCIE, Rob",
+            "ANTHONY, Nadia"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 4,
+            "ONP": 6
+          }
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "D",
+            "G",
+            "L",
+            "J",
+            "K"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -34048,19 +35112,91 @@
       ],
       "party": "GRN",
       "candidate": null,
-      "read_on": "2026-11-23",
+      "read_on": "2026-12-08",
       "orders": {
         "broadmeadows": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "NASIM, Maryam",
+            "BOLTON, Sue",
+            "YOLBULAN, Mutullah Can",
+            "UNICOMB, Rachel",
+            "ELMUSTAPHA, Mohamad",
+            "MATTHEWS-WARD, Kathleen",
+            "EL YOUSSEF, Mohamad",
+            "DUZOVA, Baris",
+            "WILSON, Russell",
+            "KEIRS, Ethan"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 6,
+            "LNP": 8,
+            "ONP": 10
+          }
         },
         "bundoora": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "LAITALA, Nina",
+            "SANYAL, Sagar",
+            "NICOLOSI, Chloe",
+            "BROOKS, Colin",
+            "PARR, Chris",
+            "MURPHY-WEBSTER, Melissa",
+            "RANCIE, Rae",
+            "WHALLEY, Bruce"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 8
+          }
         },
         "greenvale": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "MCGINNESS, Declan",
+            "SMELOV, Kirill",
+            "FURINA, Rosanna",
+            "SAID, Hassan",
+            "WALTERS, Iwan",
+            "ZOUGHAIB, Yehya",
+            "OVEREND, Jim",
+            "YOHANNA, Mazen",
+            "TITHERIDGE, Michael",
+            "MOORE, Chris"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 7,
+            "ONP": 10
+          }
         },
         "kalkallo": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "TIWARI, Payal",
+            "MILLETT, Courtney",
+            "LYNCH, Matthew",
+            "ISLAM, Rebeca",
+            "SPENCE, Ros",
+            "DADISHO, Eddie",
+            "DOBSON, Jeanette",
+            "STEANS, Troy"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 6,
+            "ONP": 8
+          }
         },
         "mill-park": {
           "status": "read",
@@ -34083,16 +35219,80 @@
           }
         },
         "preston": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "SANGARYA, Loki",
+            "CHIN, Zheng",
+            "ASHMORE, Serena",
+            "LAMBERT, Nathan",
+            "AL KATRANJI, Hamza",
+            "DOWER, Simon",
+            "BRYANT, Mark",
+            "DATE, Tim",
+            "FOWLES, William",
+            "VALENCIA, Julio",
+            "GUARDIANI, Franco"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 11
+          }
         },
         "thomastown": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "TREWELLA, Gavin",
+            "REDDY, Priya",
+            "HALFPENNY, Bronwyn",
+            "STOJCEVSKI, Belinda",
+            "RANCIE, Rob",
+            "ANTHONY, Nadia"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 4,
+            "ONP": 6
+          }
         },
         "yan-yean": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "MOHAMMED, Gufran",
+            "BELL, Andrew",
+            "OKATAN, Sinan",
+            "KATHAGE, Lauren",
+            "DOW, Amanda",
+            "CHEERS, Troy",
+            "HALL, James",
+            "JOHNSON, Jeremy"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 8
+          }
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "D",
+            "G",
+            "L",
+            "J",
+            "K"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -34186,28 +35386,151 @@
       ],
       "party": "GRN",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-08",
       "orders": {
         "broadmeadows": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "NASIM, Maryam",
+            "BOLTON, Sue",
+            "YOLBULAN, Mutullah Can",
+            "UNICOMB, Rachel",
+            "ELMUSTAPHA, Mohamad",
+            "MATTHEWS-WARD, Kathleen",
+            "EL YOUSSEF, Mohamad",
+            "DUZOVA, Baris",
+            "WILSON, Russell",
+            "KEIRS, Ethan"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 6,
+            "LNP": 8,
+            "ONP": 10
+          }
         },
         "brunswick": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "PULFORD, Adam",
+            "FARMER, Naomi",
+            "YUAN, Melissa",
+            "ROSE, India",
+            "STEGER, Gabe",
+            "AMANATIDIS, Jack",
+            "MARGELIS, John",
+            "HELMAN, Adam"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 7,
+            "ONP": 8
+          }
         },
         "essendon": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "WILLIAMS, James",
+            "KEDEM, Michal",
+            "MOHAMUD, Anab",
+            "ADAMS, Ava",
+            "THEODOSIS, Kat",
+            "YILDIZ, Oscar",
+            "LE DEUX, Tommy",
+            "BARNES, John"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 7,
+            "ONP": 8
+          }
         },
         "northcote": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "GOME, Campbell",
+            "LARKIN, Kath",
+            "THEOPHANOUS, Kat",
+            "HILLMAN, Ian",
+            "AWAD, Lynda",
+            "CIMBARO, Richard",
+            "PENMAN, Jim",
+            "PILLEY, Clive",
+            "KAFEL, Hannah",
+            "BRADBURY, Christopher"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 5,
+            "ONP": 10
+          }
         },
         "pascoe-vale": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "PANOPOULOS, Angelica",
+            "ANDREWARTHA, Jacob",
+            "SHAMSILI, Yasemin",
+            "CIANFLONE, Anthony",
+            "TAGGAR, Rohit",
+            "ASHTON, Kathrine",
+            "HAUPT, Kerry",
+            "LAWRENCE, Stuart",
+            "HICKEY, Amanda",
+            "GANCI, Rosemarie Pauline"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 10
+          }
         },
         "preston": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "SANGARYA, Loki",
+            "CHIN, Zheng",
+            "ASHMORE, Serena",
+            "LAMBERT, Nathan",
+            "AL KATRANJI, Hamza",
+            "DOWER, Simon",
+            "BRYANT, Mark",
+            "DATE, Tim",
+            "FOWLES, William",
+            "VALENCIA, Julio",
+            "GUARDIANI, Franco"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 11
+          }
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "D",
+            "G",
+            "L",
+            "J",
+            "K"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -34675,31 +35998,169 @@
       ],
       "party": "GRN",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-08",
       "orders": {
         "broadmeadows": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "NASIM, Maryam",
+            "BOLTON, Sue",
+            "YOLBULAN, Mutullah Can",
+            "UNICOMB, Rachel",
+            "ELMUSTAPHA, Mohamad",
+            "MATTHEWS-WARD, Kathleen",
+            "EL YOUSSEF, Mohamad",
+            "DUZOVA, Baris",
+            "WILSON, Russell",
+            "KEIRS, Ethan"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 6,
+            "LNP": 8,
+            "ONP": 10
+          }
         },
         "bundoora": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "LAITALA, Nina",
+            "SANYAL, Sagar",
+            "NICOLOSI, Chloe",
+            "BROOKS, Colin",
+            "PARR, Chris",
+            "MURPHY-WEBSTER, Melissa",
+            "RANCIE, Rae",
+            "WHALLEY, Bruce"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 8
+          }
         },
         "ivanhoe": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "CRAWLEY, Nina",
+            "MILNE, Ben",
+            "KENNEDY, Michelle",
+            "CARBINES, Anthony",
+            "BERGMAN, Dora",
+            "LOPEZ RIOS, Oscar",
+            "CASONATO, Ren",
+            "HUTCHINSON, Wayne"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 6,
+            "ONP": 8
+          }
         },
         "northcote": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "GOME, Campbell",
+            "LARKIN, Kath",
+            "THEOPHANOUS, Kat",
+            "HILLMAN, Ian",
+            "AWAD, Lynda",
+            "CIMBARO, Richard",
+            "PENMAN, Jim",
+            "PILLEY, Clive",
+            "KAFEL, Hannah",
+            "BRADBURY, Christopher"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 5,
+            "ONP": 10
+          }
         },
         "pascoe-vale": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "PANOPOULOS, Angelica",
+            "ANDREWARTHA, Jacob",
+            "SHAMSILI, Yasemin",
+            "CIANFLONE, Anthony",
+            "TAGGAR, Rohit",
+            "ASHTON, Kathrine",
+            "HAUPT, Kerry",
+            "LAWRENCE, Stuart",
+            "HICKEY, Amanda",
+            "GANCI, Rosemarie Pauline"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 10
+          }
         },
         "preston": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "SANGARYA, Loki",
+            "CHIN, Zheng",
+            "ASHMORE, Serena",
+            "LAMBERT, Nathan",
+            "AL KATRANJI, Hamza",
+            "DOWER, Simon",
+            "BRYANT, Mark",
+            "DATE, Tim",
+            "FOWLES, William",
+            "VALENCIA, Julio",
+            "GUARDIANI, Franco"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 11
+          }
         },
         "thomastown": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "TREWELLA, Gavin",
+            "REDDY, Priya",
+            "HALFPENNY, Bronwyn",
+            "STOJCEVSKI, Belinda",
+            "RANCIE, Rob",
+            "ANTHONY, Nadia"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 4,
+            "ONP": 6
+          }
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "D",
+            "L",
+            "G",
+            "J",
+            "K"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -34721,25 +36182,127 @@
       ],
       "party": "GRN",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-08",
       "orders": {
         "broadmeadows": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "NASIM, Maryam",
+            "BOLTON, Sue",
+            "YOLBULAN, Mutullah Can",
+            "UNICOMB, Rachel",
+            "ELMUSTAPHA, Mohamad",
+            "MATTHEWS-WARD, Kathleen",
+            "EL YOUSSEF, Mohamad",
+            "DUZOVA, Baris",
+            "WILSON, Russell",
+            "KEIRS, Ethan"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 6,
+            "LNP": 8,
+            "ONP": 10
+          }
         },
         "greenvale": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "MCGINNESS, Declan",
+            "SMELOV, Kirill",
+            "FURINA, Rosanna",
+            "SAID, Hassan",
+            "WALTERS, Iwan",
+            "ZOUGHAIB, Yehya",
+            "OVEREND, Jim",
+            "YOHANNA, Mazen",
+            "TITHERIDGE, Michael",
+            "MOORE, Chris"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 7,
+            "ONP": 10
+          }
         },
         "kalkallo": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "TIWARI, Payal",
+            "MILLETT, Courtney",
+            "LYNCH, Matthew",
+            "ISLAM, Rebeca",
+            "SPENCE, Ros",
+            "DADISHO, Eddie",
+            "DOBSON, Jeanette",
+            "STEANS, Troy"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 6,
+            "ONP": 8
+          }
         },
         "sunbury": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "GRANGER-BROWN, Lauren",
+            "BREMNER, Adam",
+            "MOHR, Rohanna",
+            "VINE, Geoff",
+            "BULL, Josh",
+            "COTTOM, Simmone",
+            "BETHI, Bhasker Reddy",
+            "STAFFORD, John",
+            "MEDCRAFT, Steve Jack",
+            "BATRES, Elmer",
+            "DABROWSKI, Elita"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 6,
+            "ONP": 11
+          }
         },
         "thomastown": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "TREWELLA, Gavin",
+            "REDDY, Priya",
+            "HALFPENNY, Bronwyn",
+            "STOJCEVSKI, Belinda",
+            "RANCIE, Rob",
+            "ANTHONY, Nadia"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 4,
+            "ONP": 6
+          }
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "D",
+            "G",
+            "L",
+            "J",
+            "K"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -37412,22 +38975,111 @@
       ],
       "party": "VS",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-08",
       "orders": {
         "broadmeadows": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "YOLBULAN, Mutullah Can",
+            "BOLTON, Sue",
+            "NASIM, Maryam",
+            "UNICOMB, Rachel",
+            "MATTHEWS-WARD, Kathleen",
+            "ELMUSTAPHA, Mohamad",
+            "EL YOUSSEF, Mohamad",
+            "DUZOVA, Baris",
+            "WILSON, Russell",
+            "KEIRS, Ethan"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 3,
+            "ALP": 5,
+            "LNP": 8,
+            "ONP": 10
+          }
         },
         "brunswick": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "FARMER, Naomi",
+            "PULFORD, Adam",
+            "ROSE, India",
+            "YUAN, Melissa",
+            "STEGER, Gabe",
+            "AMANATIDIS, Jack",
+            "MARGELIS, John",
+            "HELMAN, Adam"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 2,
+            "ALP": 5,
+            "LNP": 7,
+            "ONP": 8
+          }
         },
         "essendon": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "KEDEM, Michal",
+            "WILLIAMS, James",
+            "MOHAMUD, Anab",
+            "THEODOSIS, Kat",
+            "ADAMS, Ava",
+            "YILDIZ, Oscar",
+            "LE DEUX, Tommy",
+            "BARNES, John"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 2,
+            "ALP": 4,
+            "LNP": 7,
+            "ONP": 8
+          }
         },
         "greenvale": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "SMELOV, Kirill",
+            "MCGINNESS, Declan",
+            "FURINA, Rosanna",
+            "WALTERS, Iwan",
+            "SAID, Hassan",
+            "ZOUGHAIB, Yehya",
+            "OVEREND, Jim",
+            "YOHANNA, Mazen",
+            "TITHERIDGE, Michael",
+            "MOORE, Chris"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 2,
+            "ALP": 4,
+            "LNP": 7,
+            "ONP": 10
+          }
         },
         "kalkallo": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "MILLETT, Courtney",
+            "TIWARI, Payal",
+            "LYNCH, Matthew",
+            "SPENCE, Ros",
+            "ISLAM, Rebeca",
+            "DADISHO, Eddie",
+            "DOBSON, Jeanette",
+            "STEANS, Troy"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 2,
+            "ALP": 4,
+            "LNP": 6,
+            "ONP": 8
+          }
         },
         "melbourne": {
           "status": "read",
@@ -37451,22 +39103,125 @@
           }
         },
         "northcote": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "LARKIN, Kath",
+            "GOME, Campbell",
+            "THEOPHANOUS, Kat",
+            "HILLMAN, Ian",
+            "AWAD, Lynda",
+            "PENMAN, Jim",
+            "CIMBARO, Richard",
+            "PILLEY, Clive",
+            "KAFEL, Hannah",
+            "BRADBURY, Christopher"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 2,
+            "ALP": 3,
+            "LNP": 5,
+            "ONP": 10
+          }
         },
         "pascoe-vale": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "SHAMSILI, Yasemin",
+            "ANDREWARTHA, Jacob",
+            "PANOPOULOS, Angelica",
+            "CIANFLONE, Anthony",
+            "TAGGAR, Rohit",
+            "ASHTON, Kathrine",
+            "HAUPT, Kerry",
+            "LAWRENCE, Stuart",
+            "HICKEY, Amanda",
+            "GANCI, Rosemarie Pauline"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 3,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 10
+          }
         },
         "preston": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "ASHMORE, Serena",
+            "CHIN, Zheng",
+            "SANGARYA, Loki",
+            "LAMBERT, Nathan",
+            "FOWLES, William",
+            "AL KATRANJI, Hamza",
+            "VALENCIA, Julio",
+            "DATE, Tim",
+            "DOWER, Simon",
+            "BRYANT, Mark",
+            "GUARDIANI, Franco"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 3,
+            "ALP": 4,
+            "LNP": 6,
+            "ONP": 11
+          }
         },
         "richmond": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "DITE, Chris",
+            "de VIETRI, Gabrielle",
+            "PEAD-PHILIPSON, Jack",
+            "MCKENZIE, Sarah",
+            "APONSO, Charles",
+            "GRAY, Bernadette",
+            "MEYER, David",
+            "MAYNARD, Christine",
+            "RINDFLEISH, Harrison"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 2,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 9
+          }
         },
         "thomastown": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "REDDY, Priya",
+            "TREWELLA, Gavin",
+            "HALFPENNY, Bronwyn",
+            "STOJCEVSKI, Belinda",
+            "RANCIE, Rob",
+            "ANTHONY, Nadia"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 2,
+            "ALP": 3,
+            "LNP": 4,
+            "ONP": 6
+          }
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "L",
+            "G",
+            "D",
+            "A",
+            "K"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 3,
+            "ALP": 5
+          }
         }
       }
     },
@@ -42135,19 +43890,97 @@
       ],
       "party": "GRN",
       "candidate": null,
-      "read_on": "2026-11-27",
+      "read_on": "2026-12-08",
       "orders": {
         "broadmeadows": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "NASIM, Maryam",
+            "BOLTON, Sue",
+            "YOLBULAN, Mutullah Can",
+            "UNICOMB, Rachel",
+            "ELMUSTAPHA, Mohamad",
+            "MATTHEWS-WARD, Kathleen",
+            "EL YOUSSEF, Mohamad",
+            "DUZOVA, Baris",
+            "WILSON, Russell",
+            "KEIRS, Ethan"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 6,
+            "LNP": 8,
+            "ONP": 10
+          }
         },
         "essendon": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "WILLIAMS, James",
+            "KEDEM, Michal",
+            "MOHAMUD, Anab",
+            "ADAMS, Ava",
+            "THEODOSIS, Kat",
+            "YILDIZ, Oscar",
+            "LE DEUX, Tommy",
+            "BARNES, John"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 7,
+            "ONP": 8
+          }
         },
         "footscray": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "PEREYRA, Elena",
+            "DUFF, Jasmine",
+            "MARSH, Jess",
+            "NGUYEN, Minh Quan",
+            "HALL, Katie",
+            "IBRAHIM, Marcus",
+            "CHANG, Tim",
+            "FELATE, Andualem",
+            "DINH, Hai",
+            "CUMMING, Catherine",
+            "HESS, Kristina",
+            "CALDER, Daryle",
+            "LEWIS, Daniel",
+            "FLORES, Ana",
+            "LOPEZ, Alexander"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 7,
+            "ONP": 15
+          }
         },
         "laverton": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "NGUYEN, Lucy",
+            "RUDD, Van Thanh",
+            "MANSOURI JAJAEE, Shohre",
+            "MENDELSOHN, Emma",
+            "CONNOLLY, Sarah",
+            "NOUNE, Ghada",
+            "CHITTEDI, Suchithra",
+            "GARCIA, Jo",
+            "PAREDES, Rufo"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 6,
+            "ONP": 9
+          }
         },
         "niddrie": {
           "status": "read",
@@ -42173,16 +44006,87 @@
           }
         },
         "st-albans": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "HUYNH, Thuc Bao",
+            "NGUYEN, Leanna",
+            "WALKER, Luân",
+            "SULEYMAN, Natalie",
+            "DUNSTAN, Rob",
+            "DAVINDER KAUR",
+            "JANTEN, Kerry",
+            "HAKIZIMANA, Alex",
+            "COWELL, John"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 9
+          }
         },
         "sunbury": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "GRANGER-BROWN, Lauren",
+            "BREMNER, Adam",
+            "MOHR, Rohanna",
+            "VINE, Geoff",
+            "BULL, Josh",
+            "COTTOM, Simmone",
+            "BETHI, Bhasker Reddy",
+            "STAFFORD, John",
+            "MEDCRAFT, Steve Jack",
+            "BATRES, Elmer",
+            "DABROWSKI, Elita"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 6,
+            "ONP": 11
+          }
         },
         "sydenham": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "JANE, Maggie",
+            "KHAN, Shania",
+            "POON, Bruce",
+            "LANCASHIRE, Bruce",
+            "RASIC, Uros",
+            "MOUSSI, Nathalie",
+            "KERR, Maria",
+            "SINCLAIR, Brandon",
+            "LANKALA KENDERLA, Laxmi",
+            "CROES, Nancy G",
+            "VANDENBERG, Ashleigh",
+            "BAUCH, Joh"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 6,
+            "ONP": 12
+          }
         },
         "western-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "I",
+            "D",
+            "F",
+            "L",
+            "E"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -43220,19 +45124,96 @@
       ],
       "party": "GRN",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-08",
       "orders": {
         "broadmeadows": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "NASIM, Maryam",
+            "BOLTON, Sue",
+            "YOLBULAN, Mutullah Can",
+            "UNICOMB, Rachel",
+            "ELMUSTAPHA, Mohamad",
+            "MATTHEWS-WARD, Kathleen",
+            "EL YOUSSEF, Mohamad",
+            "DUZOVA, Baris",
+            "WILSON, Russell",
+            "KEIRS, Ethan"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 6,
+            "LNP": 8,
+            "ONP": 10
+          }
         },
         "brunswick": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "PULFORD, Adam",
+            "FARMER, Naomi",
+            "YUAN, Melissa",
+            "ROSE, India",
+            "STEGER, Gabe",
+            "AMANATIDIS, Jack",
+            "MARGELIS, John",
+            "HELMAN, Adam"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 7,
+            "ONP": 8
+          }
         },
         "essendon": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "WILLIAMS, James",
+            "KEDEM, Michal",
+            "MOHAMUD, Anab",
+            "ADAMS, Ava",
+            "THEODOSIS, Kat",
+            "YILDIZ, Oscar",
+            "LE DEUX, Tommy",
+            "BARNES, John"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 7,
+            "ONP": 8
+          }
         },
         "footscray": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "PEREYRA, Elena",
+            "DUFF, Jasmine",
+            "MARSH, Jess",
+            "NGUYEN, Minh Quan",
+            "HALL, Katie",
+            "IBRAHIM, Marcus",
+            "CHANG, Tim",
+            "FELATE, Andualem",
+            "DINH, Hai",
+            "CUMMING, Catherine",
+            "HESS, Kristina",
+            "CALDER, Daryle",
+            "LEWIS, Daniel",
+            "FLORES, Ana",
+            "LOPEZ, Alexander"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 7,
+            "ONP": 15
+          }
         },
         "melbourne": {
           "status": "read",
@@ -43279,10 +45260,41 @@
           }
         },
         "pascoe-vale": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "PANOPOULOS, Angelica",
+            "ANDREWARTHA, Jacob",
+            "SHAMSILI, Yasemin",
+            "CIANFLONE, Anthony",
+            "TAGGAR, Rohit",
+            "ASHTON, Kathrine",
+            "HAUPT, Kerry",
+            "LAWRENCE, Stuart",
+            "HICKEY, Amanda",
+            "GANCI, Rosemarie Pauline"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 10
+          }
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "D",
+            "G",
+            "L",
+            "J",
+            "K"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -44798,19 +46810,97 @@
       ],
       "party": "GRN",
       "candidate": null,
-      "read_on": "2026-11-27",
+      "read_on": "2026-12-08",
       "orders": {
         "broadmeadows": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "NASIM, Maryam",
+            "BOLTON, Sue",
+            "YOLBULAN, Mutullah Can",
+            "UNICOMB, Rachel",
+            "ELMUSTAPHA, Mohamad",
+            "MATTHEWS-WARD, Kathleen",
+            "EL YOUSSEF, Mohamad",
+            "DUZOVA, Baris",
+            "WILSON, Russell",
+            "KEIRS, Ethan"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 6,
+            "LNP": 8,
+            "ONP": 10
+          }
         },
         "essendon": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "WILLIAMS, James",
+            "KEDEM, Michal",
+            "MOHAMUD, Anab",
+            "ADAMS, Ava",
+            "THEODOSIS, Kat",
+            "YILDIZ, Oscar",
+            "LE DEUX, Tommy",
+            "BARNES, John"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 7,
+            "ONP": 8
+          }
         },
         "footscray": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "PEREYRA, Elena",
+            "DUFF, Jasmine",
+            "MARSH, Jess",
+            "NGUYEN, Minh Quan",
+            "HALL, Katie",
+            "IBRAHIM, Marcus",
+            "CHANG, Tim",
+            "FELATE, Andualem",
+            "DINH, Hai",
+            "CUMMING, Catherine",
+            "HESS, Kristina",
+            "CALDER, Daryle",
+            "LEWIS, Daniel",
+            "FLORES, Ana",
+            "LOPEZ, Alexander"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 7,
+            "ONP": 15
+          }
         },
         "laverton": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "NGUYEN, Lucy",
+            "RUDD, Van Thanh",
+            "MANSOURI JAJAEE, Shohre",
+            "MENDELSOHN, Emma",
+            "CONNOLLY, Sarah",
+            "NOUNE, Ghada",
+            "CHITTEDI, Suchithra",
+            "GARCIA, Jo",
+            "PAREDES, Rufo"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 6,
+            "ONP": 9
+          }
         },
         "melbourne": {
           "status": "read",
@@ -44857,13 +46947,61 @@
           }
         },
         "st-albans": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "HUYNH, Thuc Bao",
+            "NGUYEN, Leanna",
+            "WALKER, Luân",
+            "SULEYMAN, Natalie",
+            "DUNSTAN, Rob",
+            "DAVINDER KAUR",
+            "JANTEN, Kerry",
+            "HAKIZIMANA, Alex",
+            "COWELL, John"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 9
+          }
         },
         "williamstown": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "HOCKING, Ben",
+            "MARTIN, Oskar",
+            "BRIFFA, Tony",
+            "GANNON, Gill",
+            "HORNE, Melissa",
+            "YARRA, Sagar Reddy",
+            "O'REGAN, Bruce",
+            "LINDEMANN, Paul",
+            "LOUGHNAN, Catherine"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 8,
+            "ONP": 9
+          }
         },
         "western-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "I",
+            "D",
+            "F",
+            "L",
+            "E"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -44927,16 +47065,69 @@
       ],
       "party": "GRN",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-08",
       "orders": {
         "broadmeadows": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "NASIM, Maryam",
+            "BOLTON, Sue",
+            "YOLBULAN, Mutullah Can",
+            "UNICOMB, Rachel",
+            "ELMUSTAPHA, Mohamad",
+            "MATTHEWS-WARD, Kathleen",
+            "EL YOUSSEF, Mohamad",
+            "DUZOVA, Baris",
+            "WILSON, Russell",
+            "KEIRS, Ethan"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 6,
+            "LNP": 8,
+            "ONP": 10
+          }
         },
         "brunswick": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "PULFORD, Adam",
+            "FARMER, Naomi",
+            "YUAN, Melissa",
+            "ROSE, India",
+            "STEGER, Gabe",
+            "AMANATIDIS, Jack",
+            "MARGELIS, John",
+            "HELMAN, Adam"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 7,
+            "ONP": 8
+          }
         },
         "essendon": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "WILLIAMS, James",
+            "KEDEM, Michal",
+            "MOHAMUD, Anab",
+            "ADAMS, Ava",
+            "THEODOSIS, Kat",
+            "YILDIZ, Oscar",
+            "LE DEUX, Tommy",
+            "BARNES, John"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 7,
+            "ONP": 8
+          }
         },
         "melbourne": {
           "status": "read",
@@ -44960,22 +47151,125 @@
           }
         },
         "northcote": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "GOME, Campbell",
+            "LARKIN, Kath",
+            "THEOPHANOUS, Kat",
+            "HILLMAN, Ian",
+            "AWAD, Lynda",
+            "CIMBARO, Richard",
+            "PENMAN, Jim",
+            "PILLEY, Clive",
+            "KAFEL, Hannah",
+            "BRADBURY, Christopher"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 5,
+            "ONP": 10
+          }
         },
         "pascoe-vale": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "PANOPOULOS, Angelica",
+            "ANDREWARTHA, Jacob",
+            "SHAMSILI, Yasemin",
+            "CIANFLONE, Anthony",
+            "TAGGAR, Rohit",
+            "ASHTON, Kathrine",
+            "HAUPT, Kerry",
+            "LAWRENCE, Stuart",
+            "HICKEY, Amanda",
+            "GANCI, Rosemarie Pauline"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 10
+          }
         },
         "preston": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "SANGARYA, Loki",
+            "CHIN, Zheng",
+            "ASHMORE, Serena",
+            "LAMBERT, Nathan",
+            "AL KATRANJI, Hamza",
+            "DOWER, Simon",
+            "BRYANT, Mark",
+            "DATE, Tim",
+            "FOWLES, William",
+            "VALENCIA, Julio",
+            "GUARDIANI, Franco"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 11
+          }
         },
         "richmond": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "de VIETRI, Gabrielle",
+            "DITE, Chris",
+            "MCKENZIE, Sarah",
+            "PEAD-PHILIPSON, Jack",
+            "MEYER, David",
+            "APONSO, Charles",
+            "GRAY, Bernadette",
+            "MAYNARD, Christine",
+            "RINDFLEISH, Harrison"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 6,
+            "ONP": 9
+          }
         },
         "thomastown": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "TREWELLA, Gavin",
+            "REDDY, Priya",
+            "HALFPENNY, Bronwyn",
+            "STOJCEVSKI, Belinda",
+            "RANCIE, Rob",
+            "ANTHONY, Nadia"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 4,
+            "ONP": 6
+          }
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "D",
+            "G",
+            "L",
+            "J",
+            "K"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -45479,19 +47773,91 @@
       ],
       "party": "GRN",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-08",
       "orders": {
         "broadmeadows": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "NASIM, Maryam",
+            "BOLTON, Sue",
+            "YOLBULAN, Mutullah Can",
+            "UNICOMB, Rachel",
+            "ELMUSTAPHA, Mohamad",
+            "MATTHEWS-WARD, Kathleen",
+            "EL YOUSSEF, Mohamad",
+            "DUZOVA, Baris",
+            "WILSON, Russell",
+            "KEIRS, Ethan"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 6,
+            "LNP": 8,
+            "ONP": 10
+          }
         },
         "brunswick": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "PULFORD, Adam",
+            "FARMER, Naomi",
+            "YUAN, Melissa",
+            "ROSE, India",
+            "STEGER, Gabe",
+            "AMANATIDIS, Jack",
+            "MARGELIS, John",
+            "HELMAN, Adam"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 7,
+            "ONP": 8
+          }
         },
         "essendon": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "WILLIAMS, James",
+            "KEDEM, Michal",
+            "MOHAMUD, Anab",
+            "ADAMS, Ava",
+            "THEODOSIS, Kat",
+            "YILDIZ, Oscar",
+            "LE DEUX, Tommy",
+            "BARNES, John"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 7,
+            "ONP": 8
+          }
         },
         "greenvale": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "MCGINNESS, Declan",
+            "SMELOV, Kirill",
+            "FURINA, Rosanna",
+            "SAID, Hassan",
+            "WALTERS, Iwan",
+            "ZOUGHAIB, Yehya",
+            "OVEREND, Jim",
+            "YOHANNA, Mazen",
+            "TITHERIDGE, Michael",
+            "MOORE, Chris"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 7,
+            "ONP": 10
+          }
         },
         "niddrie": {
           "status": "read",
@@ -45517,16 +47883,86 @@
           }
         },
         "northcote": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "GOME, Campbell",
+            "LARKIN, Kath",
+            "THEOPHANOUS, Kat",
+            "HILLMAN, Ian",
+            "AWAD, Lynda",
+            "CIMBARO, Richard",
+            "PENMAN, Jim",
+            "PILLEY, Clive",
+            "KAFEL, Hannah",
+            "BRADBURY, Christopher"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 5,
+            "ONP": 10
+          }
         },
         "pascoe-vale": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "PANOPOULOS, Angelica",
+            "ANDREWARTHA, Jacob",
+            "SHAMSILI, Yasemin",
+            "CIANFLONE, Anthony",
+            "TAGGAR, Rohit",
+            "ASHTON, Kathrine",
+            "HAUPT, Kerry",
+            "LAWRENCE, Stuart",
+            "HICKEY, Amanda",
+            "GANCI, Rosemarie Pauline"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 10
+          }
         },
         "preston": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "SANGARYA, Loki",
+            "CHIN, Zheng",
+            "ASHMORE, Serena",
+            "LAMBERT, Nathan",
+            "AL KATRANJI, Hamza",
+            "DOWER, Simon",
+            "BRYANT, Mark",
+            "DATE, Tim",
+            "FOWLES, William",
+            "VALENCIA, Julio",
+            "GUARDIANI, Franco"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 11
+          }
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "D",
+            "G",
+            "L",
+            "J",
+            "K"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -46468,19 +48904,92 @@
       ],
       "party": "GRN",
       "candidate": null,
-      "read_on": "2026-11-21",
+      "read_on": "2026-12-08",
       "orders": {
         "broadmeadows": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "NASIM, Maryam",
+            "BOLTON, Sue",
+            "YOLBULAN, Mutullah Can",
+            "UNICOMB, Rachel",
+            "ELMUSTAPHA, Mohamad",
+            "MATTHEWS-WARD, Kathleen",
+            "EL YOUSSEF, Mohamad",
+            "DUZOVA, Baris",
+            "WILSON, Russell",
+            "KEIRS, Ethan"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 6,
+            "LNP": 8,
+            "ONP": 10
+          }
         },
         "greenvale": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "MCGINNESS, Declan",
+            "SMELOV, Kirill",
+            "FURINA, Rosanna",
+            "SAID, Hassan",
+            "WALTERS, Iwan",
+            "ZOUGHAIB, Yehya",
+            "OVEREND, Jim",
+            "YOHANNA, Mazen",
+            "TITHERIDGE, Michael",
+            "MOORE, Chris"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 7,
+            "ONP": 10
+          }
         },
         "kalkallo": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "TIWARI, Payal",
+            "MILLETT, Courtney",
+            "LYNCH, Matthew",
+            "ISLAM, Rebeca",
+            "SPENCE, Ros",
+            "DADISHO, Eddie",
+            "DOBSON, Jeanette",
+            "STEANS, Troy"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 6,
+            "ONP": 8
+          }
         },
         "macedon": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "MCRAE MCLEOD, Marley",
+            "KORINFSKY, Natalie",
+            "WILSON, Catherine",
+            "DEATH, Annette",
+            "SETON, Michael",
+            "BONANNO, Dom",
+            "KENDALL, Kate",
+            "MAYNE, Bernadette",
+            "PAROLIN, Damien"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 7,
+            "ONP": 9
+          }
         },
         "melton": {
           "status": "read",
@@ -46529,13 +49038,66 @@
           }
         },
         "sunbury": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "GRANGER-BROWN, Lauren",
+            "BREMNER, Adam",
+            "MOHR, Rohanna",
+            "VINE, Geoff",
+            "BULL, Josh",
+            "COTTOM, Simmone",
+            "BETHI, Bhasker Reddy",
+            "STAFFORD, John",
+            "MEDCRAFT, Steve Jack",
+            "BATRES, Elmer",
+            "DABROWSKI, Elita"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 6,
+            "ONP": 11
+          }
         },
         "sydenham": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "JANE, Maggie",
+            "KHAN, Shania",
+            "POON, Bruce",
+            "LANCASHIRE, Bruce",
+            "RASIC, Uros",
+            "MOUSSI, Nathalie",
+            "KERR, Maria",
+            "SINCLAIR, Brandon",
+            "LANKALA KENDERLA, Laxmi",
+            "CROES, Nancy G",
+            "VANDENBERG, Ashleigh",
+            "BAUCH, Joh"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 6,
+            "ONP": 12
+          }
         },
         "western-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "I",
+            "D",
+            "F",
+            "L",
+            "E"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -51123,16 +53685,69 @@
       ],
       "party": "GRN",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-08",
       "orders": {
         "broadmeadows": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "NASIM, Maryam",
+            "BOLTON, Sue",
+            "YOLBULAN, Mutullah Can",
+            "UNICOMB, Rachel",
+            "ELMUSTAPHA, Mohamad",
+            "MATTHEWS-WARD, Kathleen",
+            "EL YOUSSEF, Mohamad",
+            "DUZOVA, Baris",
+            "WILSON, Russell",
+            "KEIRS, Ethan"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 6,
+            "LNP": 8,
+            "ONP": 10
+          }
         },
         "brunswick": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "PULFORD, Adam",
+            "FARMER, Naomi",
+            "YUAN, Melissa",
+            "ROSE, India",
+            "STEGER, Gabe",
+            "AMANATIDIS, Jack",
+            "MARGELIS, John",
+            "HELMAN, Adam"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 7,
+            "ONP": 8
+          }
         },
         "essendon": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "WILLIAMS, James",
+            "KEDEM, Michal",
+            "MOHAMUD, Anab",
+            "ADAMS, Ava",
+            "THEODOSIS, Kat",
+            "YILDIZ, Oscar",
+            "LE DEUX, Tommy",
+            "BARNES, John"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 7,
+            "ONP": 8
+          }
         },
         "melbourne": {
           "status": "read",
@@ -51156,19 +53771,107 @@
           }
         },
         "northcote": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "GOME, Campbell",
+            "LARKIN, Kath",
+            "THEOPHANOUS, Kat",
+            "HILLMAN, Ian",
+            "AWAD, Lynda",
+            "CIMBARO, Richard",
+            "PENMAN, Jim",
+            "PILLEY, Clive",
+            "KAFEL, Hannah",
+            "BRADBURY, Christopher"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 5,
+            "ONP": 10
+          }
         },
         "pascoe-vale": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "PANOPOULOS, Angelica",
+            "ANDREWARTHA, Jacob",
+            "SHAMSILI, Yasemin",
+            "CIANFLONE, Anthony",
+            "TAGGAR, Rohit",
+            "ASHTON, Kathrine",
+            "HAUPT, Kerry",
+            "LAWRENCE, Stuart",
+            "HICKEY, Amanda",
+            "GANCI, Rosemarie Pauline"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 10
+          }
         },
         "preston": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "SANGARYA, Loki",
+            "CHIN, Zheng",
+            "ASHMORE, Serena",
+            "LAMBERT, Nathan",
+            "AL KATRANJI, Hamza",
+            "DOWER, Simon",
+            "BRYANT, Mark",
+            "DATE, Tim",
+            "FOWLES, William",
+            "VALENCIA, Julio",
+            "GUARDIANI, Franco"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 11
+          }
         },
         "richmond": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "de VIETRI, Gabrielle",
+            "DITE, Chris",
+            "MCKENZIE, Sarah",
+            "PEAD-PHILIPSON, Jack",
+            "MEYER, David",
+            "APONSO, Charles",
+            "GRAY, Bernadette",
+            "MAYNARD, Christine",
+            "RINDFLEISH, Harrison"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 6,
+            "ONP": 9
+          }
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "D",
+            "G",
+            "L",
+            "J",
+            "K"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -51835,19 +54538,80 @@
       ],
       "party": "GRN",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-08",
       "orders": {
         "broadmeadows": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "NASIM, Maryam",
+            "BOLTON, Sue",
+            "YOLBULAN, Mutullah Can",
+            "UNICOMB, Rachel",
+            "ELMUSTAPHA, Mohamad",
+            "MATTHEWS-WARD, Kathleen",
+            "EL YOUSSEF, Mohamad",
+            "DUZOVA, Baris",
+            "WILSON, Russell",
+            "KEIRS, Ethan"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 6,
+            "LNP": 8,
+            "ONP": 10
+          }
         },
         "brunswick": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "PULFORD, Adam",
+            "FARMER, Naomi",
+            "YUAN, Melissa",
+            "ROSE, India",
+            "STEGER, Gabe",
+            "AMANATIDIS, Jack",
+            "MARGELIS, John",
+            "HELMAN, Adam"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 7,
+            "ONP": 8
+          }
         },
         "essendon": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         },
         "footscray": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "PEREYRA, Elena",
+            "DUFF, Jasmine",
+            "MARSH, Jess",
+            "NGUYEN, Minh Quan",
+            "HALL, Katie",
+            "IBRAHIM, Marcus",
+            "CHANG, Tim",
+            "FELATE, Andualem",
+            "DINH, Hai",
+            "CUMMING, Catherine",
+            "HESS, Kristina",
+            "CALDER, Daryle",
+            "LEWIS, Daniel",
+            "FLORES, Ana",
+            "LOPEZ, Alexander"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 7,
+            "ONP": 15
+          }
         },
         "melbourne": {
           "status": "read",
@@ -51894,19 +54658,109 @@
           }
         },
         "northcote": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "GOME, Campbell",
+            "LARKIN, Kath",
+            "THEOPHANOUS, Kat",
+            "HILLMAN, Ian",
+            "AWAD, Lynda",
+            "CIMBARO, Richard",
+            "PENMAN, Jim",
+            "PILLEY, Clive",
+            "KAFEL, Hannah",
+            "BRADBURY, Christopher"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 5,
+            "ONP": 10
+          }
         },
         "pascoe-vale": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "PANOPOULOS, Angelica",
+            "ANDREWARTHA, Jacob",
+            "SHAMSILI, Yasemin",
+            "CIANFLONE, Anthony",
+            "TAGGAR, Rohit",
+            "ASHTON, Kathrine",
+            "HAUPT, Kerry",
+            "LAWRENCE, Stuart",
+            "HICKEY, Amanda",
+            "GANCI, Rosemarie Pauline"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 10
+          }
         },
         "prahran": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "DI CAMILLO, Angelica",
+            "DOUEIHI, Clayton",
+            "O'NEILL, G. Daniel",
+            "LEETON WATTS, George",
+            "DICKS, Max",
+            "MENADUE, Alan",
+            "HOPPER, Meghan",
+            "FINNIGAN, Tosh-Jake",
+            "WESTAWAY, Rachel",
+            "WONG, Nicholas",
+            "JONES, Daniel",
+            "JONAS, Morgan",
+            "VIRSU, Shaun"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 7,
+            "LNP": 9,
+            "ONP": 13
+          }
         },
         "richmond": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "de VIETRI, Gabrielle",
+            "DITE, Chris",
+            "MCKENZIE, Sarah",
+            "PEAD-PHILIPSON, Jack",
+            "MEYER, David",
+            "APONSO, Charles",
+            "GRAY, Bernadette",
+            "MAYNARD, Christine",
+            "RINDFLEISH, Harrison"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 6,
+            "ONP": 9
+          }
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "D",
+            "G",
+            "L",
+            "J",
+            "K"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -52805,19 +55659,96 @@
       ],
       "party": "GRN",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-08",
       "orders": {
         "broadmeadows": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "NASIM, Maryam",
+            "BOLTON, Sue",
+            "YOLBULAN, Mutullah Can",
+            "UNICOMB, Rachel",
+            "ELMUSTAPHA, Mohamad",
+            "MATTHEWS-WARD, Kathleen",
+            "EL YOUSSEF, Mohamad",
+            "DUZOVA, Baris",
+            "WILSON, Russell",
+            "KEIRS, Ethan"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 6,
+            "LNP": 8,
+            "ONP": 10
+          }
         },
         "brunswick": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "PULFORD, Adam",
+            "FARMER, Naomi",
+            "YUAN, Melissa",
+            "ROSE, India",
+            "STEGER, Gabe",
+            "AMANATIDIS, Jack",
+            "MARGELIS, John",
+            "HELMAN, Adam"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 7,
+            "ONP": 8
+          }
         },
         "essendon": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "WILLIAMS, James",
+            "KEDEM, Michal",
+            "MOHAMUD, Anab",
+            "ADAMS, Ava",
+            "THEODOSIS, Kat",
+            "YILDIZ, Oscar",
+            "LE DEUX, Tommy",
+            "BARNES, John"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 7,
+            "ONP": 8
+          }
         },
         "footscray": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "PEREYRA, Elena",
+            "DUFF, Jasmine",
+            "MARSH, Jess",
+            "NGUYEN, Minh Quan",
+            "HALL, Katie",
+            "IBRAHIM, Marcus",
+            "CHANG, Tim",
+            "FELATE, Andualem",
+            "DINH, Hai",
+            "CUMMING, Catherine",
+            "HESS, Kristina",
+            "CALDER, Daryle",
+            "LEWIS, Daniel",
+            "FLORES, Ana",
+            "LOPEZ, Alexander"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 7,
+            "ONP": 15
+          }
         },
         "melbourne": {
           "status": "read",
@@ -52864,10 +55795,41 @@
           }
         },
         "pascoe-vale": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "PANOPOULOS, Angelica",
+            "ANDREWARTHA, Jacob",
+            "SHAMSILI, Yasemin",
+            "CIANFLONE, Anthony",
+            "TAGGAR, Rohit",
+            "ASHTON, Kathrine",
+            "HAUPT, Kerry",
+            "LAWRENCE, Stuart",
+            "HICKEY, Amanda",
+            "GANCI, Rosemarie Pauline"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 10
+          }
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "D",
+            "G",
+            "L",
+            "J",
+            "K"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -53689,16 +56651,75 @@
       ],
       "party": "LIB",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-08",
       "orders": {
         "brighton": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "NEWBURY, James",
+            "VINCENT, Barry",
+            "FAGAN, Alexander",
+            "HAIN, Anthony",
+            "MULLAHY, Bridget",
+            "BAIN, Ebony",
+            "SMITH, Jessica",
+            "CASLEY, John"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 3,
+            "ALP": 5,
+            "GRN": 6
+          },
+          "flags": [
+            {
+              "ahead": "ONP",
+              "of": "ALP",
+              "ahead_n": 3,
+              "of_n": 5
+            }
+          ]
         },
         "sandringham": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "ROWSWELL, Brad",
+            "BLIGHT, Anthony",
+            "SAGRIS-DESMOND, Anastasia",
+            "FOTAKIS, Timon",
+            "STEVENSON, Lauren"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 2,
+            "ALP": 3,
+            "GRN": 4
+          },
+          "flags": [
+            {
+              "ahead": "ONP",
+              "of": "ALP",
+              "ahead_n": 2,
+              "of_n": 3
+            }
+          ]
         },
         "southern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "F",
+            "E",
+            "I",
+            "D",
+            "B"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 4
+          }
         }
       }
     },
@@ -57484,16 +60505,21 @@
       ],
       "party": "LIB",
       "candidate": null,
-      "read_on": "2026-11-20",
       "orders": {
         "brighton": {
-          "status": "pending"
+          "status": "pending",
+          "tried": "2026-12-08",
+          "note": "the VEC's link to this card didn't open"
         },
         "caulfield": {
-          "status": "pending"
+          "status": "pending",
+          "tried": "2026-12-08",
+          "note": "the VEC's link to this card didn't open"
         },
         "southern-metropolitan": {
-          "status": "pending"
+          "status": "pending",
+          "tried": "2026-12-08",
+          "note": "the VEC's link to this card didn't open"
         }
       }
     },
@@ -61212,16 +64238,69 @@
       ],
       "party": "GRN",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-08",
       "orders": {
         "broadmeadows": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "NASIM, Maryam",
+            "BOLTON, Sue",
+            "YOLBULAN, Mutullah Can",
+            "UNICOMB, Rachel",
+            "ELMUSTAPHA, Mohamad",
+            "MATTHEWS-WARD, Kathleen",
+            "EL YOUSSEF, Mohamad",
+            "DUZOVA, Baris",
+            "WILSON, Russell",
+            "KEIRS, Ethan"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 6,
+            "LNP": 8,
+            "ONP": 10
+          }
         },
         "brunswick": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "PULFORD, Adam",
+            "FARMER, Naomi",
+            "YUAN, Melissa",
+            "ROSE, India",
+            "STEGER, Gabe",
+            "AMANATIDIS, Jack",
+            "MARGELIS, John",
+            "HELMAN, Adam"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 7,
+            "ONP": 8
+          }
         },
         "essendon": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "WILLIAMS, James",
+            "KEDEM, Michal",
+            "MOHAMUD, Anab",
+            "ADAMS, Ava",
+            "THEODOSIS, Kat",
+            "YILDIZ, Oscar",
+            "LE DEUX, Tommy",
+            "BARNES, John"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 7,
+            "ONP": 8
+          }
         },
         "melbourne": {
           "status": "read",
@@ -61245,22 +64324,125 @@
           }
         },
         "northcote": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "GOME, Campbell",
+            "LARKIN, Kath",
+            "THEOPHANOUS, Kat",
+            "HILLMAN, Ian",
+            "AWAD, Lynda",
+            "CIMBARO, Richard",
+            "PENMAN, Jim",
+            "PILLEY, Clive",
+            "KAFEL, Hannah",
+            "BRADBURY, Christopher"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 5,
+            "ONP": 10
+          }
         },
         "pascoe-vale": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "PANOPOULOS, Angelica",
+            "ANDREWARTHA, Jacob",
+            "SHAMSILI, Yasemin",
+            "CIANFLONE, Anthony",
+            "TAGGAR, Rohit",
+            "ASHTON, Kathrine",
+            "HAUPT, Kerry",
+            "LAWRENCE, Stuart",
+            "HICKEY, Amanda",
+            "GANCI, Rosemarie Pauline"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 10
+          }
         },
         "preston": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "SANGARYA, Loki",
+            "CHIN, Zheng",
+            "ASHMORE, Serena",
+            "LAMBERT, Nathan",
+            "AL KATRANJI, Hamza",
+            "DOWER, Simon",
+            "BRYANT, Mark",
+            "DATE, Tim",
+            "FOWLES, William",
+            "VALENCIA, Julio",
+            "GUARDIANI, Franco"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 11
+          }
         },
         "richmond": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "de VIETRI, Gabrielle",
+            "DITE, Chris",
+            "MCKENZIE, Sarah",
+            "PEAD-PHILIPSON, Jack",
+            "MEYER, David",
+            "APONSO, Charles",
+            "GRAY, Bernadette",
+            "MAYNARD, Christine",
+            "RINDFLEISH, Harrison"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 6,
+            "ONP": 9
+          }
         },
         "thomastown": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "TREWELLA, Gavin",
+            "REDDY, Priya",
+            "HALFPENNY, Bronwyn",
+            "STOJCEVSKI, Belinda",
+            "RANCIE, Rob",
+            "ANTHONY, Nadia"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 4,
+            "ONP": 6
+          }
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "D",
+            "L",
+            "G",
+            "J",
+            "K"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -61360,37 +64542,212 @@
       ],
       "party": "GRN",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-08",
       "orders": {
         "broadmeadows": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "NASIM, Maryam",
+            "BOLTON, Sue",
+            "YOLBULAN, Mutullah Can",
+            "UNICOMB, Rachel",
+            "ELMUSTAPHA, Mohamad",
+            "MATTHEWS-WARD, Kathleen",
+            "EL YOUSSEF, Mohamad",
+            "DUZOVA, Baris",
+            "WILSON, Russell",
+            "KEIRS, Ethan"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 6,
+            "LNP": 8,
+            "ONP": 10
+          }
         },
         "brunswick": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "PULFORD, Adam",
+            "FARMER, Naomi",
+            "YUAN, Melissa",
+            "ROSE, India",
+            "STEGER, Gabe",
+            "AMANATIDIS, Jack",
+            "MARGELIS, John",
+            "HELMAN, Adam"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 7,
+            "ONP": 8
+          }
         },
         "bundoora": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "LAITALA, Nina",
+            "SANYAL, Sagar",
+            "NICOLOSI, Chloe",
+            "BROOKS, Colin",
+            "PARR, Chris",
+            "MURPHY-WEBSTER, Melissa",
+            "RANCIE, Rae",
+            "WHALLEY, Bruce"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 8
+          }
         },
         "essendon": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "WILLIAMS, James",
+            "KEDEM, Michal",
+            "MOHAMUD, Anab",
+            "ADAMS, Ava",
+            "THEODOSIS, Kat",
+            "YILDIZ, Oscar",
+            "LE DEUX, Tommy",
+            "BARNES, John"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 7,
+            "ONP": 8
+          }
         },
         "ivanhoe": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "CRAWLEY, Nina",
+            "MILNE, Ben",
+            "KENNEDY, Michelle",
+            "CARBINES, Anthony",
+            "BERGMAN, Dora",
+            "LOPEZ RIOS, Oscar",
+            "CASONATO, Ren",
+            "HUTCHINSON, Wayne"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 6,
+            "ONP": 8
+          }
         },
         "northcote": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "GOME, Campbell",
+            "LARKIN, Kath",
+            "THEOPHANOUS, Kat",
+            "HILLMAN, Ian",
+            "AWAD, Lynda",
+            "CIMBARO, Richard",
+            "PENMAN, Jim",
+            "PILLEY, Clive",
+            "KAFEL, Hannah",
+            "BRADBURY, Christopher"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 5,
+            "ONP": 10
+          }
         },
         "pascoe-vale": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "PANOPOULOS, Angelica",
+            "ANDREWARTHA, Jacob",
+            "SHAMSILI, Yasemin",
+            "CIANFLONE, Anthony",
+            "TAGGAR, Rohit",
+            "ASHTON, Kathrine",
+            "HAUPT, Kerry",
+            "LAWRENCE, Stuart",
+            "HICKEY, Amanda",
+            "GANCI, Rosemarie Pauline"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 10
+          }
         },
         "preston": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "SANGARYA, Loki",
+            "CHIN, Zheng",
+            "ASHMORE, Serena",
+            "LAMBERT, Nathan",
+            "AL KATRANJI, Hamza",
+            "DOWER, Simon",
+            "BRYANT, Mark",
+            "DATE, Tim",
+            "FOWLES, William",
+            "VALENCIA, Julio",
+            "GUARDIANI, Franco"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 11
+          }
         },
         "richmond": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "de VIETRI, Gabrielle",
+            "DITE, Chris",
+            "MCKENZIE, Sarah",
+            "PEAD-PHILIPSON, Jack",
+            "MEYER, David",
+            "APONSO, Charles",
+            "GRAY, Bernadette",
+            "MAYNARD, Christine",
+            "RINDFLEISH, Harrison"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 6,
+            "ONP": 9
+          }
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "D",
+            "L",
+            "G",
+            "J",
+            "K"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -62368,9 +65725,27 @@
       ],
       "party": "LBT",
       "candidate": null,
+      "read_on": "2026-12-08",
       "orders": {
         "brighton": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "HAIN, Anthony",
+            "VINCENT, Barry",
+            "FAGAN, Alexander",
+            "NEWBURY, James",
+            "MULLAHY, Bridget",
+            "BAIN, Ebony",
+            "CASLEY, John",
+            "SMITH, Jessica"
+          ],
+          "via": "text",
+          "ranks": {
+            "ONP": 3,
+            "LNP": 4,
+            "ALP": 5,
+            "GRN": 6
+          }
         }
       }
     },
@@ -70592,36 +73967,113 @@
       ],
       "party": "GRN",
       "candidate": null,
+      "read_on": "2026-12-08",
       "orders": {
         "berwick": {
-          "status": "pending",
-          "tried": "2026-12-07",
-          "note": "the VEC's link to this card didn't open"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         },
         "carrum": {
-          "status": "pending",
-          "tried": "2026-12-07",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "PEGRUM, Zoe",
+            "ABABNEH, Reema",
+            "MOORE, Carolyn",
+            "MACKENZIE, Harley",
+            "KILKENNY, Sonya",
+            "SHELLEY, Jeff",
+            "SMITH, Trevor",
+            "MATHEWS, Joshua"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 6,
+            "ONP": 8
+          }
         },
         "clarinda": {
-          "status": "pending",
-          "tried": "2026-12-07",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "BOYD-EEDLE, Conor",
+            "MESSAGE, Kit",
+            "TAK, Meng Heang",
+            "PAGANIS, John",
+            "ROCHE, Liam",
+            "WHITE, Caroline",
+            "BAIN, Gavin"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 4,
+            "ONP": 7
+          }
         },
         "cranbourne": {
-          "status": "pending",
-          "tried": "2026-12-07",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "MERCER, Annalise",
+            "YUNIS, Reem",
+            "URQUIOLA, Liam",
+            "RICHARDS, Pauline",
+            "TRIPODI, Gino",
+            "BAIRD, Craig",
+            "FOREMAN, Shane",
+            "HIRST, Andrew"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 8
+          }
         },
         "dandenong": {
-          "status": "pending",
-          "tried": "2026-12-07",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "D'ARCY, Catherine",
+            "McMAHON, Jack",
+            "WILLIAMS, Gabrielle",
+            "BILLINGS, William",
+            "KHAN, Arshad Ali",
+            "FORTE, Jordan",
+            "HARVEY, Jacqueline",
+            "WRIGHT, Glenda"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 4,
+            "ONP": 8
+          }
         },
         "frankston": {
-          "status": "pending",
-          "tried": "2026-12-07",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "GOULAS, Katie",
+            "KELSALL, Henry",
+            "CHEESEMAN, Andrew",
+            "HARMAN, Julie",
+            "KNIPE, Jeff",
+            "EDBROOKE, Paul",
+            "ABRAHAM, Chrysten",
+            "AMBRY, Bree",
+            "BARRY, Nicola",
+            "NICHOLES, Peter",
+            "STAFFORD, Paul"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 6,
+            "LNP": 8,
+            "ONP": 11
+          }
         },
         "mordialloc": {
           "status": "read",
@@ -70704,14 +74156,38 @@
           }
         },
         "rowville": {
-          "status": "pending",
-          "tried": "2026-12-07",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "MASSEY, David",
+            "HIEMSTRA, Lars",
+            "SHAHBAZ, Muhammad",
+            "WILLIAMS, Max",
+            "ROBSON, Scott",
+            "DOBRZYNSKI, Fiona",
+            "WATT, Bradley"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 4,
+            "ONP": 7
+          }
         },
         "south-eastern-metropolitan": {
-          "status": "pending",
-          "tried": "2026-12-07",
-          "note": "the VEC's link to this card didn't open"
+          "atl": [
+            "H",
+            "E",
+            "J",
+            "F",
+            "D"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -76727,6 +80203,7 @@
             "1187",
             "1188",
             "1192",
+            "1199",
             "1202",
             "1207",
             "1390"
@@ -78540,7 +82017,10 @@
             "WHALLEY, Bruce"
           ],
           "same_as": [
-            "1190"
+            "974",
+            "987",
+            "1190",
+            "1367"
           ],
           "note": "same order as the English card"
         },
@@ -78633,9 +82113,11 @@
           ],
           "same_as": [
             "942",
+            "987",
             "1138",
             "1139",
-            "1190"
+            "1190",
+            "1367"
           ],
           "note": "same order as the English card"
         },
