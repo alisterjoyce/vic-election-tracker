@@ -17,15 +17,15 @@
   "registration_opens": "2026-11-10",
   "registration_closes": "2026-11-20",
   "source_url": "https://www.vec.vic.gov.au/voting/2026-state-election/how-to-vote-cards",
-  "last_checked": "2026-12-10T20:30:10Z",
-  "pending": 1652,
+  "last_checked": "2026-12-11T11:58:45Z",
+  "pending": 1569,
   "coverage": {
     "cards": 1425,
     "listings": 4817,
-    "orders_read": 2725,
+    "orders_read": 2797,
     "orders_image": 46,
     "orders_same_as": 147,
-    "orders_unreadable": 293,
+    "orders_unreadable": 304,
     "districts_with_cards": 88,
     "regions_with_cards": 8,
     "by_party": {
@@ -235,9 +235,14 @@
       ],
       "party": "IND",
       "candidate": "hawthorn/shima-ibuki",
+      "read_on": "2026-12-11",
       "orders": {
         "hawthorn": {
-          "status": "pending"
+          "status": "partial",
+          "order": [
+            "IBUKI, Shima"
+          ],
+          "via": "text"
         }
       }
     },
@@ -576,13 +581,59 @@
       ],
       "party": "ALP",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-11",
       "orders": {
         "hastings": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "MERCURIO, Paul",
+            "WILLOUGHBY, Isaac",
+            "DENMAN, Michael",
+            "COULSON, Chloe",
+            "SCHIEFLER, Frank",
+            "ANGELICO, Peter",
+            "SMART, Jason"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 2,
+            "LNP": 5,
+            "ONP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 2,
+              "of_n": 5
+            }
+          ]
         },
         "eastern-victoria": {
-          "status": "pending"
+          "atl": [
+            "G",
+            "F",
+            "D",
+            "K",
+            "I",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 4,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 4,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -1350,13 +1401,62 @@
       ],
       "party": "ALP",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-11",
       "orders": {
         "greenvale": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "WALTERS, Iwan",
+            "FURINA, Rosanna",
+            "MCGINNESS, Declan",
+            "SMELOV, Kirill",
+            "SAID, Hassan",
+            "ZOUGHAIB, Yehya",
+            "YOHANNA, Mazen",
+            "TITHERIDGE, Michael",
+            "OVEREND, Jim",
+            "MOORE, Chris"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 3,
+            "LNP": 9,
+            "ONP": 10
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 3,
+              "of_n": 9
+            }
+          ]
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "K",
+            "L",
+            "A",
+            "D",
+            "I",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 4,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 4,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -2941,13 +3041,59 @@
       ],
       "party": "ALP",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-11",
       "orders": {
         "hawthorn": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "CROSBY, Clive",
+            "ROCHA, Kylie",
+            "IBUKI, Shima",
+            "McENEARNEY, Tess",
+            "PESUTTO, John",
+            "NICOLL, Adam",
+            "PRIBILOVICS, Paul"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 2,
+            "LNP": 5,
+            "ONP": 7
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 2,
+              "of_n": 5
+            }
+          ]
         },
         "southern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "A",
+            "C",
+            "K",
+            "B",
+            "G",
+            "F"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 3,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 3,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -5353,16 +5499,89 @@
       ],
       "party": "ALP",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-11",
       "orders": {
         "hawthorn": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "CROSBY, Clive",
+            "ROCHA, Kylie",
+            "IBUKI, Shima",
+            "McENEARNEY, Tess",
+            "PESUTTO, John",
+            "NICOLL, Adam",
+            "PRIBILOVICS, Paul"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 2,
+            "LNP": 5,
+            "ONP": 7
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 2,
+              "of_n": 5
+            }
+          ]
         },
         "kew": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "SUN, David",
+            "TORNEY, Sophie",
+            "LIANG, Man",
+            "HALES, Juliet",
+            "CARTER, Jackie",
+            "LINCOLNE, Samantha",
+            "DAVIS, Finlay",
+            "WILSON, Jess",
+            "SEELEY, Ann",
+            "LAIRD, David"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 5,
+            "LNP": 8,
+            "ONP": 10
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 5,
+              "of_n": 8
+            }
+          ]
         },
         "southern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "A",
+            "C",
+            "K",
+            "B",
+            "G",
+            "F"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 3,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 3,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -5568,9 +5787,29 @@
       ],
       "party": "IND",
       "candidate": "greenvale/yehya-zoughaib",
+      "read_on": "2026-12-11",
       "orders": {
         "greenvale": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "ZOUGHAIB, Yehya",
+            "OVEREND, Jim",
+            "TITHERIDGE, Michael",
+            "MCGINNESS, Declan",
+            "SAID, Hassan",
+            "FURINA, Rosanna",
+            "SMELOV, Kirill",
+            "YOHANNA, Mazen",
+            "WALTERS, Iwan",
+            "MOORE, Chris"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 2,
+            "GRN": 4,
+            "ALP": 9,
+            "ONP": 10
+          }
         }
       }
     },
@@ -6177,22 +6416,101 @@
       ],
       "party": "ALP",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-11",
       "orders": {
         "hawthorn": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "CROSBY, Clive",
+            "ROCHA, Kylie",
+            "IBUKI, Shima",
+            "McENEARNEY, Tess",
+            "PESUTTO, John",
+            "NICOLL, Adam",
+            "PRIBILOVICS, Paul"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 2,
+            "LNP": 5,
+            "ONP": 7
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 2,
+              "of_n": 5
+            }
+          ]
         },
         "kew": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "SUN, David",
+            "TORNEY, Sophie",
+            "LIANG, Man",
+            "HALES, Juliet",
+            "CARTER, Jackie",
+            "LINCOLNE, Samantha",
+            "DAVIS, Finlay",
+            "WILSON, Jess",
+            "SEELEY, Ann",
+            "LAIRD, David"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 5,
+            "LNP": 8,
+            "ONP": 10
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 5,
+              "of_n": 8
+            }
+          ]
         },
         "richmond": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "MCKENZIE, Sarah",
+            "DITE, Chris",
+            "de VIETRI, Gabrielle",
+            "PEAD-PHILIPSON, Jack",
+            "MEYER, David",
+            "GRAY, Bernadette",
+            "APONSO, Charles",
+            "MAYNARD, Christine",
+            "RINDFLEISH, Harrison"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 3,
+            "LNP": 7,
+            "ONP": 9
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 3,
+              "of_n": 7
+            }
+          ]
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         },
         "southern-metropolitan": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -9107,19 +9425,76 @@
       ],
       "party": "ALP",
       "candidate": null,
-      "read_on": "2026-11-21",
+      "read_on": "2026-12-11",
       "orders": {
         "greenvale": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "WALTERS, Iwan",
+            "FURINA, Rosanna",
+            "MCGINNESS, Declan",
+            "SMELOV, Kirill",
+            "SAID, Hassan",
+            "ZOUGHAIB, Yehya",
+            "YOHANNA, Mazen",
+            "TITHERIDGE, Michael",
+            "OVEREND, Jim",
+            "MOORE, Chris"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 3,
+            "LNP": 9,
+            "ONP": 10
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 3,
+              "of_n": 9
+            }
+          ]
         },
         "sunbury": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "BULL, Josh",
+            "MOHR, Rohanna",
+            "BETHI, Bhasker Reddy",
+            "BREMNER, Adam",
+            "VINE, Geoff",
+            "GRANGER-BROWN, Lauren",
+            "BATRES, Elmer",
+            "MEDCRAFT, Steve Jack",
+            "STAFFORD, John",
+            "COTTOM, Simmone",
+            "DABROWSKI, Elita"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 6,
+            "LNP": 10,
+            "ONP": 11
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 6,
+              "of_n": 10
+            }
+          ]
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         },
         "western-metropolitan": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -12111,13 +12486,41 @@
       ],
       "party": "VS",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-11",
       "orders": {
         "hastings": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "DENMAN, Michael",
+            "WILLOUGHBY, Isaac",
+            "COULSON, Chloe",
+            "MERCURIO, Paul",
+            "SMART, Jason",
+            "SCHIEFLER, Frank",
+            "ANGELICO, Peter"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 2,
+            "ALP": 4,
+            "LNP": 6,
+            "ONP": 7
+          }
         },
         "eastern-victoria": {
-          "status": "pending"
+          "atl": [
+            "A",
+            "J",
+            "K",
+            "F",
+            "G"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 3,
+            "ALP": 5
+          }
         }
       }
     },
@@ -14751,13 +15154,44 @@
       ],
       "party": "VS",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-11",
       "orders": {
         "greenvale": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "SMELOV, Kirill",
+            "MCGINNESS, Declan",
+            "FURINA, Rosanna",
+            "WALTERS, Iwan",
+            "SAID, Hassan",
+            "ZOUGHAIB, Yehya",
+            "OVEREND, Jim",
+            "YOHANNA, Mazen",
+            "TITHERIDGE, Michael",
+            "MOORE, Chris"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 2,
+            "ALP": 4,
+            "LNP": 7,
+            "ONP": 10
+          }
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "L",
+            "G",
+            "D",
+            "A",
+            "K"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 3,
+            "ALP": 5
+          }
         }
       }
     },
@@ -17152,13 +17586,49 @@
       ],
       "party": "LIB",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-11",
       "orders": {
         "hastings": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "SCHIEFLER, Frank",
+            "ANGELICO, Peter",
+            "COULSON, Chloe",
+            "MERCURIO, Paul",
+            "WILLOUGHBY, Isaac",
+            "DENMAN, Michael",
+            "SMART, Jason"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 2,
+            "ALP": 4,
+            "GRN": 5
+          },
+          "flags": [
+            {
+              "ahead": "ONP",
+              "of": "ALP",
+              "ahead_n": 2,
+              "of_n": 4
+            }
+          ]
         },
         "eastern-victoria": {
-          "status": "pending"
+          "atl": [
+            "C",
+            "E",
+            "I",
+            "B",
+            "H"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 4
+          }
         }
       }
     },
@@ -17231,13 +17701,45 @@
       ],
       "party": "FF",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-11",
       "orders": {
         "greenvale": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "TITHERIDGE, Michael",
+            "WALTERS, Iwan",
+            "MOORE, Chris",
+            "OVEREND, Jim",
+            "YOHANNA, Mazen",
+            "FURINA, Rosanna",
+            "SAID, Hassan",
+            "ZOUGHAIB, Yehya",
+            "MCGINNESS, Declan",
+            "SMELOV, Kirill"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 2,
+            "ONP": 3,
+            "LNP": 4,
+            "GRN": 9
+          }
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "M",
+            "E",
+            "H",
+            "C",
+            "K"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ONP": 2,
+            "LNP": 4,
+            "ALP": 5
+          }
         }
       }
     },
@@ -22907,13 +23409,49 @@
       ],
       "party": "LIB",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-11",
       "orders": {
         "hastings": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "SCHIEFLER, Frank",
+            "ANGELICO, Peter",
+            "COULSON, Chloe",
+            "MERCURIO, Paul",
+            "WILLOUGHBY, Isaac",
+            "DENMAN, Michael",
+            "SMART, Jason"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 2,
+            "ALP": 4,
+            "GRN": 5
+          },
+          "flags": [
+            {
+              "ahead": "ONP",
+              "of": "ALP",
+              "ahead_n": 2,
+              "of_n": 4
+            }
+          ]
         },
         "eastern-victoria": {
-          "status": "pending"
+          "atl": [
+            "C",
+            "E",
+            "I",
+            "B",
+            "H"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 4
+          }
         }
       }
     },
@@ -24800,8 +25338,10 @@
             "78",
             "83",
             "87",
+            "90",
             "242",
             "243",
+            "252",
             "256",
             "268",
             "275",
@@ -25009,8 +25549,10 @@
             "78",
             "83",
             "87",
+            "90",
             "242",
             "243",
+            "252",
             "256",
             "268",
             "275",
@@ -25247,8 +25789,10 @@
             "78",
             "83",
             "87",
+            "90",
             "242",
             "243",
+            "252",
             "256",
             "268",
             "275",
@@ -25353,6 +25897,7 @@
             "C"
           ],
           "same_as": [
+            "48",
             "51",
             "128",
             "245",
@@ -25360,7 +25905,8 @@
             "297",
             "340",
             "387",
-            "390"
+            "390",
+            "819"
           ],
           "note": "same order as the English card"
         }
@@ -26141,8 +26687,10 @@
             "78",
             "83",
             "87",
+            "90",
             "242",
             "243",
+            "252",
             "256",
             "268",
             "275",
@@ -26273,16 +26821,90 @@
       ],
       "party": "ALP",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-11",
       "orders": {
         "greenvale": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "WALTERS, Iwan",
+            "FURINA, Rosanna",
+            "MCGINNESS, Declan",
+            "SMELOV, Kirill",
+            "SAID, Hassan",
+            "ZOUGHAIB, Yehya",
+            "YOHANNA, Mazen",
+            "TITHERIDGE, Michael",
+            "OVEREND, Jim",
+            "MOORE, Chris"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 3,
+            "LNP": 9,
+            "ONP": 10
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 3,
+              "of_n": 9
+            }
+          ]
         },
         "kalkallo": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "SPENCE, Ros",
+            "LYNCH, Matthew",
+            "TIWARI, Payal",
+            "ISLAM, Rebeca",
+            "MILLETT, Courtney",
+            "DADISHO, Eddie",
+            "DOBSON, Jeanette",
+            "STEANS, Troy"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 3,
+            "LNP": 6,
+            "ONP": 8
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 3,
+              "of_n": 6
+            }
+          ]
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "K",
+            "L",
+            "A",
+            "D",
+            "I",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 4,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 4,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -27517,6 +28139,7 @@
             "DABROWSKI, Elita"
           ],
           "same_as": [
+            "321",
             "893"
           ],
           "note": "same order as the English card"
@@ -27532,6 +28155,7 @@
             "C"
           ],
           "same_as": [
+            "48",
             "51",
             "128",
             "245",
@@ -27539,7 +28163,8 @@
             "297",
             "340",
             "387",
-            "390"
+            "390",
+            "819"
           ],
           "note": "same order as the English card"
         },
@@ -28058,13 +28683,62 @@
       ],
       "party": "ALP",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-11",
       "orders": {
         "greenvale": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "WALTERS, Iwan",
+            "FURINA, Rosanna",
+            "MCGINNESS, Declan",
+            "SMELOV, Kirill",
+            "SAID, Hassan",
+            "ZOUGHAIB, Yehya",
+            "YOHANNA, Mazen",
+            "TITHERIDGE, Michael",
+            "OVEREND, Jim",
+            "MOORE, Chris"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 3,
+            "LNP": 9,
+            "ONP": 10
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 3,
+              "of_n": 9
+            }
+          ]
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "K",
+            "L",
+            "A",
+            "D",
+            "I",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 4,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 4,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -28134,13 +28808,62 @@
       ],
       "party": "ALP",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-11",
       "orders": {
         "greenvale": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "WALTERS, Iwan",
+            "FURINA, Rosanna",
+            "MCGINNESS, Declan",
+            "SMELOV, Kirill",
+            "SAID, Hassan",
+            "ZOUGHAIB, Yehya",
+            "YOHANNA, Mazen",
+            "TITHERIDGE, Michael",
+            "OVEREND, Jim",
+            "MOORE, Chris"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 3,
+            "LNP": 9,
+            "ONP": 10
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 3,
+              "of_n": 9
+            }
+          ]
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "K",
+            "L",
+            "A",
+            "D",
+            "I",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 4,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 4,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -28208,13 +28931,62 @@
       ],
       "party": "ALP",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-11",
       "orders": {
         "greenvale": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "WALTERS, Iwan",
+            "FURINA, Rosanna",
+            "MCGINNESS, Declan",
+            "SMELOV, Kirill",
+            "SAID, Hassan",
+            "ZOUGHAIB, Yehya",
+            "YOHANNA, Mazen",
+            "TITHERIDGE, Michael",
+            "OVEREND, Jim",
+            "MOORE, Chris"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 3,
+            "LNP": 9,
+            "ONP": 10
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 3,
+              "of_n": 9
+            }
+          ]
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "K",
+            "L",
+            "A",
+            "D",
+            "I",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 4,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 4,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -28555,13 +29327,44 @@
       ],
       "party": "LIB",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-11",
       "orders": {
         "greenvale": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "OVEREND, Jim",
+            "ZOUGHAIB, Yehya",
+            "TITHERIDGE, Michael",
+            "FURINA, Rosanna",
+            "WALTERS, Iwan",
+            "SAID, Hassan",
+            "YOHANNA, Mazen",
+            "MCGINNESS, Declan",
+            "SMELOV, Kirill",
+            "MOORE, Chris"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ALP": 5,
+            "GRN": 8,
+            "ONP": 10
+          }
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "C",
+            "H",
+            "E",
+            "M",
+            "I"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 3
+          }
         }
       }
     },
@@ -28579,13 +29382,44 @@
       ],
       "party": "LIB",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-11",
       "orders": {
         "greenvale": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "OVEREND, Jim",
+            "ZOUGHAIB, Yehya",
+            "TITHERIDGE, Michael",
+            "FURINA, Rosanna",
+            "WALTERS, Iwan",
+            "SAID, Hassan",
+            "YOHANNA, Mazen",
+            "MCGINNESS, Declan",
+            "SMELOV, Kirill",
+            "MOORE, Chris"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ALP": 5,
+            "GRN": 8,
+            "ONP": 10
+          }
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "C",
+            "H",
+            "E",
+            "M",
+            "I"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 3
+          }
         }
       }
     },
@@ -30001,13 +30835,41 @@
       ],
       "party": "ONP",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-11",
       "orders": {
         "hastings": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "ANGELICO, Peter",
+            "SCHIEFLER, Frank",
+            "SMART, Jason",
+            "MERCURIO, Paul",
+            "WILLOUGHBY, Isaac",
+            "COULSON, Chloe",
+            "DENMAN, Michael"
+          ],
+          "via": "text",
+          "ranks": {
+            "ONP": 1,
+            "LNP": 2,
+            "ALP": 4,
+            "GRN": 5
+          }
         },
         "eastern-victoria": {
-          "status": "pending"
+          "atl": [
+            "B",
+            "I",
+            "H",
+            "C",
+            "E"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ONP": 1,
+            "LNP": 4
+          }
         }
       }
     },
@@ -33812,13 +34674,26 @@
       ],
       "party": "ONP",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-11",
       "orders": {
         "greenvale": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "E",
+            "M",
+            "F",
+            "C",
+            "I"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ONP": 1,
+            "LNP": 4
+          }
         }
       }
     },
@@ -41984,13 +42859,62 @@
       ],
       "party": "ALP",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-11",
       "orders": {
         "greenvale": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "WALTERS, Iwan",
+            "FURINA, Rosanna",
+            "MCGINNESS, Declan",
+            "SMELOV, Kirill",
+            "SAID, Hassan",
+            "ZOUGHAIB, Yehya",
+            "YOHANNA, Mazen",
+            "TITHERIDGE, Michael",
+            "OVEREND, Jim",
+            "MOORE, Chris"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 3,
+            "LNP": 9,
+            "ONP": 10
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 3,
+              "of_n": 9
+            }
+          ]
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "K",
+            "L",
+            "A",
+            "D",
+            "I",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 4,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 4,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -42296,13 +43220,62 @@
       ],
       "party": "ALP",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-11",
       "orders": {
         "greenvale": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "WALTERS, Iwan",
+            "FURINA, Rosanna",
+            "MCGINNESS, Declan",
+            "SMELOV, Kirill",
+            "SAID, Hassan",
+            "ZOUGHAIB, Yehya",
+            "YOHANNA, Mazen",
+            "TITHERIDGE, Michael",
+            "OVEREND, Jim",
+            "MOORE, Chris"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 3,
+            "LNP": 9,
+            "ONP": 10
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 3,
+              "of_n": 9
+            }
+          ]
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "K",
+            "L",
+            "A",
+            "D",
+            "I",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 4,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 4,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -42322,10 +43295,26 @@
       ],
       "party": "GRN",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-11",
       "orders": {
         "hastings": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "WILLOUGHBY, Isaac",
+            "DENMAN, Michael",
+            "COULSON, Chloe",
+            "MERCURIO, Paul",
+            "SCHIEFLER, Frank",
+            "SMART, Jason",
+            "ANGELICO, Peter"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 7
+          }
         },
         "mornington": {
           "status": "read",
@@ -42368,7 +43357,19 @@
           }
         },
         "eastern-victoria": {
-          "status": "pending"
+          "atl": [
+            "K",
+            "A",
+            "F",
+            "D",
+            "G"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -67276,9 +68277,11 @@
       ],
       "party": "AJP",
       "candidate": null,
+      "read_on": "2026-12-11",
       "orders": {
         "greenvale": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -68101,13 +69104,26 @@
       ],
       "party": "AJP",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-11",
       "orders": {
         "hastings": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         },
         "eastern-victoria": {
-          "status": "pending"
+          "atl": [
+            "F",
+            "K",
+            "D",
+            "J",
+            "G"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 2,
+            "ALP": 5
+          }
         }
       }
     },
@@ -71480,19 +72496,90 @@
       ],
       "party": "LIB",
       "candidate": null,
-      "read_on": "2026-11-21",
+      "read_on": "2026-12-11",
       "orders": {
         "greenvale": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "OVEREND, Jim",
+            "ZOUGHAIB, Yehya",
+            "TITHERIDGE, Michael",
+            "FURINA, Rosanna",
+            "WALTERS, Iwan",
+            "SAID, Hassan",
+            "YOHANNA, Mazen",
+            "MCGINNESS, Declan",
+            "SMELOV, Kirill",
+            "MOORE, Chris"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ALP": 5,
+            "GRN": 8,
+            "ONP": 10
+          }
         },
         "sunbury": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "COTTOM, Simmone",
+            "STAFFORD, John",
+            "BATRES, Elmer",
+            "VINE, Geoff",
+            "DABROWSKI, Elita",
+            "MEDCRAFT, Steve Jack",
+            "BETHI, Bhasker Reddy",
+            "MOHR, Rohanna",
+            "BULL, Josh",
+            "GRANGER-BROWN, Lauren",
+            "BREMNER, Adam"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 5,
+            "ALP": 9,
+            "GRN": 10
+          },
+          "flags": [
+            {
+              "ahead": "ONP",
+              "of": "ALP",
+              "ahead_n": 5,
+              "of_n": 9
+            }
+          ]
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "C",
+            "H",
+            "E",
+            "M",
+            "I"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 3
+          }
         },
         "western-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "C",
+            "L",
+            "A",
+            "K",
+            "H"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 4
+          }
         }
       }
     },
@@ -75272,13 +76359,41 @@
       ],
       "party": "OTH",
       "candidate": null,
-      "read_on": "2026-11-23",
+      "read_on": "2026-12-11",
       "orders": {
         "glen-waverley": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "NADARAJAH, Segar",
+            "COX, Brad",
+            "SUN, Jacky",
+            "DOBIE, Anna",
+            "MULLAHY, John",
+            "WHITE, Toyo",
+            "SIOW, Nicholas"
+          ],
+          "via": "text",
+          "ranks": {
+            "ONP": 2,
+            "LNP": 3,
+            "ALP": 5,
+            "GRN": 6
+          }
         },
         "north-eastern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "E",
+            "I",
+            "G",
+            "H",
+            "F"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ONP": 3,
+            "LNP": 4
+          }
         }
       }
     },
@@ -75756,9 +76871,11 @@
       ],
       "party": "OTH",
       "candidate": null,
+      "read_on": "2026-12-11",
       "orders": {
         "greenvale": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -75794,9 +76911,11 @@
       ],
       "party": "IND",
       "candidate": "greenvale/hassan-said",
+      "read_on": "2026-12-11",
       "orders": {
         "greenvale": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -78256,9 +79375,11 @@
       ],
       "party": null,
       "candidate": null,
+      "read_on": "2026-12-11",
       "orders": {
         "greenvale": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -88644,16 +89765,72 @@
       ],
       "party": "LIB",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-11",
       "orders": {
         "greenvale": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "OVEREND, Jim",
+            "ZOUGHAIB, Yehya",
+            "TITHERIDGE, Michael",
+            "FURINA, Rosanna",
+            "WALTERS, Iwan",
+            "SAID, Hassan",
+            "YOHANNA, Mazen",
+            "MCGINNESS, Declan",
+            "SMELOV, Kirill",
+            "MOORE, Chris"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ALP": 5,
+            "GRN": 8,
+            "ONP": 10
+          }
         },
         "kalkallo": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "DADISHO, Eddie",
+            "DOBSON, Jeanette",
+            "STEANS, Troy",
+            "LYNCH, Matthew",
+            "SPENCE, Ros",
+            "TIWARI, Payal",
+            "ISLAM, Rebeca",
+            "MILLETT, Courtney"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 3,
+            "ALP": 5,
+            "GRN": 6
+          },
+          "flags": [
+            {
+              "ahead": "ONP",
+              "of": "ALP",
+              "ahead_n": 3,
+              "of_n": 5
+            }
+          ]
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "C",
+            "H",
+            "E",
+            "M",
+            "I"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 3
+          }
         }
       }
     },
@@ -95422,13 +96599,62 @@
       ],
       "party": "ALP",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-11",
       "orders": {
         "greenvale": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "WALTERS, Iwan",
+            "FURINA, Rosanna",
+            "MCGINNESS, Declan",
+            "SMELOV, Kirill",
+            "SAID, Hassan",
+            "ZOUGHAIB, Yehya",
+            "YOHANNA, Mazen",
+            "TITHERIDGE, Michael",
+            "OVEREND, Jim",
+            "MOORE, Chris"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 3,
+            "LNP": 9,
+            "ONP": 10
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 3,
+              "of_n": 9
+            }
+          ]
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "K",
+            "L",
+            "A",
+            "D",
+            "I",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 4,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 4,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -96050,16 +97276,78 @@
       ],
       "party": "LIB",
       "candidate": null,
-      "read_on": "2026-11-23",
+      "read_on": "2026-12-11",
       "orders": {
         "glen-waverley": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "SUN, Jacky",
+            "NADARAJAH, Segar",
+            "DOBIE, Anna",
+            "COX, Brad",
+            "MULLAHY, John",
+            "WHITE, Toyo",
+            "SIOW, Nicholas"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 4,
+            "ALP": 5,
+            "GRN": 6
+          },
+          "flags": [
+            {
+              "ahead": "ONP",
+              "of": "ALP",
+              "ahead_n": 4,
+              "of_n": 5
+            }
+          ]
         },
         "ringwood": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "McGOWAN, Nick",
+            "NORTON, Christopher William",
+            "HUANG, Elaine",
+            "CUTTS, Prue",
+            "O'CONNOR, John",
+            "WALKER, Lyndon",
+            "HALSE, Rachel",
+            "MILLS, Amy",
+            "GARDNER, Jack"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 5,
+            "ALP": 7,
+            "GRN": 8
+          },
+          "flags": [
+            {
+              "ahead": "ONP",
+              "of": "ALP",
+              "ahead_n": 5,
+              "of_n": 7
+            }
+          ]
         },
         "north-eastern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "H",
+            "E",
+            "I",
+            "F",
+            "G"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 5
+          }
         }
       }
     },
@@ -96326,13 +97614,49 @@
       ],
       "party": "LIB",
       "candidate": null,
-      "read_on": "2026-11-23",
+      "read_on": "2026-12-11",
       "orders": {
         "glen-waverley": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "SUN, Jacky",
+            "NADARAJAH, Segar",
+            "DOBIE, Anna",
+            "COX, Brad",
+            "MULLAHY, John",
+            "WHITE, Toyo",
+            "SIOW, Nicholas"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 4,
+            "ALP": 5,
+            "GRN": 6
+          },
+          "flags": [
+            {
+              "ahead": "ONP",
+              "of": "ALP",
+              "ahead_n": 4,
+              "of_n": 5
+            }
+          ]
         },
         "north-eastern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "H",
+            "E",
+            "I",
+            "F",
+            "G"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 5
+          }
         }
       }
     },
@@ -96602,9 +97926,29 @@
       ],
       "party": null,
       "candidate": null,
+      "read_on": "2026-12-11",
       "orders": {
         "greenvale": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "MOORE, Chris",
+            "TITHERIDGE, Michael",
+            "YOHANNA, Mazen",
+            "OVEREND, Jim",
+            "ZOUGHAIB, Yehya",
+            "SAID, Hassan",
+            "SMELOV, Kirill",
+            "FURINA, Rosanna",
+            "MCGINNESS, Declan",
+            "WALTERS, Iwan"
+          ],
+          "via": "text",
+          "ranks": {
+            "ONP": 1,
+            "LNP": 4,
+            "GRN": 9,
+            "ALP": 10
+          }
         }
       }
     },
@@ -97305,13 +98649,44 @@
       ],
       "party": "LIB",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-11",
       "orders": {
         "greenvale": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "OVEREND, Jim",
+            "ZOUGHAIB, Yehya",
+            "TITHERIDGE, Michael",
+            "FURINA, Rosanna",
+            "WALTERS, Iwan",
+            "SAID, Hassan",
+            "YOHANNA, Mazen",
+            "MCGINNESS, Declan",
+            "SMELOV, Kirill",
+            "MOORE, Chris"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ALP": 5,
+            "GRN": 8,
+            "ONP": 10
+          }
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "C",
+            "H",
+            "E",
+            "M",
+            "I"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 3
+          }
         }
       }
     },
@@ -98034,9 +99409,11 @@
       ],
       "party": "IND",
       "candidate": "hastings/jason-smart",
+      "read_on": "2026-12-11",
       "orders": {
         "hastings": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -98516,13 +99893,62 @@
       ],
       "party": "ALP",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-11",
       "orders": {
         "greenvale": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "WALTERS, Iwan",
+            "FURINA, Rosanna",
+            "MCGINNESS, Declan",
+            "SMELOV, Kirill",
+            "SAID, Hassan",
+            "ZOUGHAIB, Yehya",
+            "YOHANNA, Mazen",
+            "TITHERIDGE, Michael",
+            "OVEREND, Jim",
+            "MOORE, Chris"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 3,
+            "LNP": 9,
+            "ONP": 10
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 3,
+              "of_n": 9
+            }
+          ]
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "K",
+            "L",
+            "A",
+            "D",
+            "I",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 4,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 4,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -98973,13 +100399,62 @@
       ],
       "party": "ALP",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-11",
       "orders": {
         "greenvale": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "WALTERS, Iwan",
+            "FURINA, Rosanna",
+            "MCGINNESS, Declan",
+            "SMELOV, Kirill",
+            "SAID, Hassan",
+            "ZOUGHAIB, Yehya",
+            "YOHANNA, Mazen",
+            "TITHERIDGE, Michael",
+            "OVEREND, Jim",
+            "MOORE, Chris"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 3,
+            "LNP": 9,
+            "ONP": 10
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 3,
+              "of_n": 9
+            }
+          ]
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "K",
+            "L",
+            "A",
+            "D",
+            "I",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 4,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 4,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
