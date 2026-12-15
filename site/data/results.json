@@ -19,8 +19,8 @@
   },
   "profile": "2026",
   "counting_starts": "2026-11-28T18:00:00+11:00",
-  "updated": "2026-12-14T13:21:16Z",
-  "vec_updated": "Sunday, 13 December 2026 18:00:07",
+  "updated": "2026-12-15T11:18:11Z",
+  "vec_updated": "Tuesday, 15 December 2026 20:18:04",
   "call_rule": {
     "buffer_pct_of_enrolment": 1.0,
     "buffer_min_votes": 250,
@@ -31,43 +31,39 @@
   },
   "tally": {
     "called": {
-      "LNP": 67,
+      "LNP": 72,
       "GRN": 9,
-      "ONP": 1,
-      "ALP": 1
+      "ALP": 3,
+      "ONP": 2
     },
     "leading": {
-      "LNP": 7,
-      "ALP": 2,
-      "ONP": 1
+      "LNP": 2
     },
     "undecided": 0,
     "counted_seats": 88,
     "majority": 45,
     "assessed": {
       "LNP": {
-        "leading": 4,
-        "declared": 20,
-        "won": 47,
-        "in_doubt": 3
+        "declared": 68,
+        "won": 4,
+        "leading": 1,
+        "in_doubt": 1
       },
       "GRN": {
-        "won": 9
+        "declared": 9
       },
       "ALP": {
-        "leading": 2,
-        "declared": 1
+        "declared": 3
       },
       "ONP": {
-        "won": 1,
-        "leading": 1
+        "declared": 2
       }
     },
     "counts": {
-      "declared": 21,
-      "won": 57,
-      "leading": 7,
-      "in_doubt": 3,
+      "declared": 82,
+      "won": 4,
+      "leading": 1,
+      "in_doubt": 1,
       "recount": 0,
       "changed_hands": 53
     }
@@ -76,8 +72,8 @@
     "albert-park": {
       "name": "Albert Park",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Albert-Park-District-results",
-      "vec_updated": "Monday, 14 December 2026 22:10:35",
-      "fetched": "2026-12-14T13:20:51Z",
+      "vec_updated": null,
+      "fetched": "2026-12-15T11:18:00Z",
       "enrolment": 51117,
       "formal": 42607,
       "informal": 2012,
@@ -85,8 +81,11 @@
       "counted_pct": 87.3,
       "centres_counted": 18,
       "centres_total": 18,
-      "declared": false,
-      "elected": null,
+      "declared": true,
+      "elected": {
+        "name": "COOK, Andrew",
+        "party": "LIB"
+      },
       "candidates": [
         {
           "id": "c3",
@@ -172,8 +171,8 @@
       },
       "margin_votes": 1773,
       "uncounted_estimate": 1871,
-      "status": "leading",
-      "called_by": null,
+      "status": "called",
+      "called_by": "vec",
       "holder": "ALP",
       "changes_hands": true,
       "swing_2cp": null,
@@ -186,12 +185,12 @@
         "postal_counted": 6889,
         "outstanding": 1871
       },
-      "vec_stage": "Provisional",
+      "vec_stage": null,
       "recount": false,
       "dop_url": null,
-      "assessment": "leading",
+      "assessment": "declared",
       "doubt_reason": null,
-      "trail_needs_pct": 97.4,
+      "trail_needs_pct": null,
       "tcp_counted": 42607,
       "tcp_pending": 0,
       "tcp_types": {
@@ -227,8 +226,8 @@
         "other": 0,
         "postal_not_returned": 2493
       },
-      "changed_at": "2026-12-11T08:25:39Z",
-      "booths_read_at": "2026-12-14T13:20:51Z"
+      "changed_at": "2026-12-15T11:18:00Z",
+      "booths_read_at": "2026-12-15T11:18:00Z"
     },
     "ashwood": {
       "name": "Ashwood",
@@ -389,8 +388,8 @@
     "bass": {
       "name": "Bass",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Bass-District-results",
-      "vec_updated": "Monday, 14 December 2026 22:10:36",
-      "fetched": "2026-12-14T13:20:51Z",
+      "vec_updated": null,
+      "fetched": "2026-12-15T11:18:00Z",
       "enrolment": 57998,
       "formal": 52002,
       "informal": 1592,
@@ -398,8 +397,11 @@
       "counted_pct": 92.4,
       "centres_counted": 25,
       "centres_total": 25,
-      "declared": false,
-      "elected": null,
+      "declared": true,
+      "elected": {
+        "name": "HALSTEAD, Rochelle",
+        "party": "LIB"
+      },
       "candidates": [
         {
           "id": "c4",
@@ -478,7 +480,7 @@
       "margin_votes": 13024,
       "uncounted_estimate": 1593,
       "status": "called",
-      "called_by": "site",
+      "called_by": "vec",
       "holder": "ALP",
       "changes_hands": true,
       "swing_2cp": null,
@@ -491,10 +493,10 @@
         "postal_counted": 7165,
         "outstanding": 1593
       },
-      "vec_stage": "Provisional",
+      "vec_stage": null,
       "recount": false,
       "dop_url": null,
-      "assessment": "won",
+      "assessment": "declared",
       "doubt_reason": null,
       "trail_needs_pct": null,
       "tcp_counted": 52002,
@@ -532,14 +534,14 @@
         "other": 0,
         "postal_not_returned": 1898
       },
-      "changed_at": "2026-12-11T02:53:30Z",
-      "booths_read_at": "2026-12-14T13:20:51Z"
+      "changed_at": "2026-12-15T11:18:00Z",
+      "booths_read_at": "2026-12-15T11:18:00Z"
     },
     "bayswater": {
       "name": "Bayswater",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Bayswater-District-results",
-      "vec_updated": "Friday, 11 December 2026 19:00:02",
-      "fetched": "2026-12-11T08:25:39Z",
+      "vec_updated": null,
+      "fetched": "2026-12-15T11:18:00Z",
       "enrolment": 51511,
       "formal": 44944,
       "informal": 2861,
@@ -547,8 +549,11 @@
       "counted_pct": 92.8,
       "centres_counted": 18,
       "centres_total": 18,
-      "declared": false,
-      "elected": null,
+      "declared": true,
+      "elected": {
+        "name": "KITCHEN, David",
+        "party": "LIB"
+      },
       "candidates": [
         {
           "id": "c4",
@@ -643,7 +648,7 @@
       "margin_votes": 11424,
       "uncounted_estimate": 2303,
       "status": "called",
-      "called_by": "site",
+      "called_by": "vec",
       "holder": "ALP",
       "changes_hands": true,
       "swing_2cp": 16.9,
@@ -656,10 +661,10 @@
         "postal_counted": 6300,
         "outstanding": 2303
       },
-      "vec_stage": "Provisional",
+      "vec_stage": null,
       "recount": false,
       "dop_url": null,
-      "assessment": "won",
+      "assessment": "declared",
       "doubt_reason": null,
       "trail_needs_pct": null,
       "tcp_counted": 44944,
@@ -697,14 +702,14 @@
         "other": 0,
         "postal_not_returned": 1578
       },
-      "changed_at": "2026-12-11T02:53:30Z",
-      "booths_read_at": "2026-12-11T08:25:39Z"
+      "changed_at": "2026-12-15T11:18:00Z",
+      "booths_read_at": "2026-12-15T11:18:00Z"
     },
     "bellarine": {
       "name": "Bellarine",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Bellarine-District-results",
-      "vec_updated": "Saturday, 12 December 2026 13:00:03",
-      "fetched": "2026-12-12T02:19:38Z",
+      "vec_updated": null,
+      "fetched": "2026-12-15T11:18:00Z",
       "enrolment": 59824,
       "formal": 53035,
       "informal": 2807,
@@ -712,8 +717,11 @@
       "counted_pct": 93.3,
       "centres_counted": 15,
       "centres_total": 15,
-      "declared": false,
-      "elected": null,
+      "declared": true,
+      "elected": {
+        "name": "WHITEHEAD, Callum",
+        "party": "LIB"
+      },
       "candidates": [
         {
           "id": "c1",
@@ -808,7 +816,7 @@
       "margin_votes": 9763,
       "uncounted_estimate": 2452,
       "status": "called",
-      "called_by": "site",
+      "called_by": "vec",
       "holder": "ALP",
       "changes_hands": true,
       "swing_2cp": 17.7,
@@ -821,10 +829,10 @@
         "postal_counted": 7846,
         "outstanding": 2452
       },
-      "vec_stage": "Provisional",
+      "vec_stage": null,
       "recount": false,
       "dop_url": null,
-      "assessment": "won",
+      "assessment": "declared",
       "doubt_reason": null,
       "trail_needs_pct": null,
       "tcp_counted": 53035,
@@ -862,14 +870,14 @@
         "other": 0,
         "postal_not_returned": 2047
       },
-      "changed_at": "2026-12-12T02:19:38Z",
-      "booths_read_at": "2026-12-12T02:19:38Z"
+      "changed_at": "2026-12-15T11:18:00Z",
+      "booths_read_at": "2026-12-15T11:18:00Z"
     },
     "benambra": {
       "name": "Benambra",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Benambra-District-results",
-      "vec_updated": "Monday, 14 December 2026 22:10:37",
-      "fetched": "2026-12-14T13:20:51Z",
+      "vec_updated": null,
+      "fetched": "2026-12-15T11:18:00Z",
       "enrolment": 51973,
       "formal": 44048,
       "informal": 2757,
@@ -877,8 +885,11 @@
       "counted_pct": 90.1,
       "centres_counted": 24,
       "centres_total": 24,
-      "declared": false,
-      "elected": null,
+      "declared": true,
+      "elected": {
+        "name": "MARTIN, Steve",
+        "party": "LIB"
+      },
       "candidates": [
         {
           "id": "c5",
@@ -980,8 +991,8 @@
       },
       "margin_votes": 116,
       "uncounted_estimate": 2101,
-      "status": "leading",
-      "called_by": null,
+      "status": "called",
+      "called_by": "vec",
       "holder": "LIB",
       "changes_hands": false,
       "swing_2cp": -0.8,
@@ -994,12 +1005,12 @@
         "postal_counted": 5060,
         "outstanding": 2101
       },
-      "vec_stage": "Provisional",
+      "vec_stage": null,
       "recount": false,
       "dop_url": null,
-      "assessment": "in_doubt",
-      "doubt_reason": "close",
-      "trail_needs_pct": 52.8,
+      "assessment": "declared",
+      "doubt_reason": null,
+      "trail_needs_pct": null,
       "tcp_counted": 44048,
       "tcp_pending": 0,
       "tcp_types": {
@@ -1035,14 +1046,14 @@
         "other": 0,
         "postal_not_returned": 1621
       },
-      "changed_at": "2026-12-12T17:54:09Z",
-      "booths_read_at": "2026-12-14T13:20:51Z"
+      "changed_at": "2026-12-15T11:18:00Z",
+      "booths_read_at": "2026-12-15T11:18:00Z"
     },
     "bendigo-east": {
       "name": "Bendigo East",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Bendigo-East-District-results",
-      "vec_updated": "Sunday, 13 December 2026 01:18:43",
-      "fetched": "2026-12-12T17:54:09Z",
+      "vec_updated": null,
+      "fetched": "2026-12-15T11:18:00Z",
       "enrolment": 56152,
       "formal": 48773,
       "informal": 3347,
@@ -1050,8 +1061,11 @@
       "counted_pct": 92.8,
       "centres_counted": 28,
       "centres_total": 28,
-      "declared": false,
-      "elected": null,
+      "declared": true,
+      "elected": {
+        "name": "LETHLEAN, Andrew",
+        "party": "NAT"
+      },
       "candidates": [
         {
           "id": "c5",
@@ -1154,7 +1168,7 @@
       "margin_votes": 16255,
       "uncounted_estimate": 1977,
       "status": "called",
-      "called_by": "site",
+      "called_by": "vec",
       "holder": "ALP",
       "changes_hands": true,
       "swing_2cp": null,
@@ -1167,10 +1181,10 @@
         "postal_counted": 4130,
         "outstanding": 1977
       },
-      "vec_stage": "Provisional",
+      "vec_stage": null,
       "recount": false,
       "dop_url": null,
-      "assessment": "won",
+      "assessment": "declared",
       "doubt_reason": null,
       "trail_needs_pct": null,
       "tcp_counted": 48773,
@@ -1208,14 +1222,14 @@
         "other": 0,
         "postal_not_returned": 1040
       },
-      "changed_at": "2026-12-12T11:01:18Z",
-      "booths_read_at": "2026-12-12T17:54:09Z"
+      "changed_at": "2026-12-15T11:18:00Z",
+      "booths_read_at": "2026-12-15T11:18:00Z"
     },
     "bendigo-west": {
       "name": "Bendigo West",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Bendigo-West-District-results",
-      "vec_updated": "Sunday, 13 December 2026 01:18:43",
-      "fetched": "2026-12-12T17:54:09Z",
+      "vec_updated": null,
+      "fetched": "2026-12-15T11:18:00Z",
       "enrolment": 49735,
       "formal": 43282,
       "informal": 2333,
@@ -1223,8 +1237,11 @@
       "counted_pct": 91.7,
       "centres_counted": 22,
       "centres_total": 22,
-      "declared": false,
-      "elected": null,
+      "declared": true,
+      "elected": {
+        "name": "HUTCHINGS, David",
+        "party": "NAT"
+      },
       "candidates": [
         {
           "id": "c2",
@@ -1311,7 +1328,7 @@
       "margin_votes": 3922,
       "uncounted_estimate": 1517,
       "status": "called",
-      "called_by": "site",
+      "called_by": "vec",
       "holder": "ALP",
       "changes_hands": true,
       "swing_2cp": null,
@@ -1324,10 +1341,10 @@
         "postal_counted": 3943,
         "outstanding": 1517
       },
-      "vec_stage": "Provisional",
+      "vec_stage": null,
       "recount": false,
       "dop_url": null,
-      "assessment": "won",
+      "assessment": "declared",
       "doubt_reason": null,
       "trail_needs_pct": null,
       "tcp_counted": 43282,
@@ -1365,14 +1382,14 @@
         "other": 0,
         "postal_not_returned": 1014
       },
-      "changed_at": "2026-12-12T11:01:18Z",
-      "booths_read_at": "2026-12-12T17:54:09Z"
+      "changed_at": "2026-12-15T11:18:00Z",
+      "booths_read_at": "2026-12-15T11:18:00Z"
     },
     "bentleigh": {
       "name": "Bentleigh",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Bentleigh-District-results",
-      "vec_updated": "Saturday, 12 December 2026 13:00:03",
-      "fetched": "2026-12-12T02:19:38Z",
+      "vec_updated": null,
+      "fetched": "2026-12-15T11:18:00Z",
       "enrolment": 54956,
       "formal": 49905,
       "informal": 1267,
@@ -1380,8 +1397,11 @@
       "counted_pct": 93.1,
       "centres_counted": 20,
       "centres_total": 20,
-      "declared": false,
-      "elected": null,
+      "declared": true,
+      "elected": {
+        "name": "PUTT, Tynan",
+        "party": "LIB"
+      },
       "candidates": [
         {
           "id": "c1",
@@ -1460,7 +1480,7 @@
       "margin_votes": 11835,
       "uncounted_estimate": 1046,
       "status": "called",
-      "called_by": "site",
+      "called_by": "vec",
       "holder": "ALP",
       "changes_hands": true,
       "swing_2cp": 19.9,
@@ -1473,10 +1493,10 @@
         "postal_counted": 8575,
         "outstanding": 1046
       },
-      "vec_stage": "Provisional",
+      "vec_stage": null,
       "recount": false,
       "dop_url": null,
-      "assessment": "won",
+      "assessment": "declared",
       "doubt_reason": null,
       "trail_needs_pct": null,
       "tcp_counted": 49905,
@@ -1514,8 +1534,8 @@
         "other": 0,
         "postal_not_returned": 2053
       },
-      "changed_at": "2026-12-11T19:05:06Z",
-      "booths_read_at": "2026-12-12T02:19:38Z"
+      "changed_at": "2026-12-15T11:18:00Z",
+      "booths_read_at": "2026-12-15T11:18:00Z"
     },
     "berwick": {
       "name": "Berwick",
@@ -1696,8 +1716,8 @@
     "box-hill": {
       "name": "Box Hill",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Box-Hill-District-results",
-      "vec_updated": "Friday, 11 December 2026 19:00:03",
-      "fetched": "2026-12-11T08:25:39Z",
+      "vec_updated": null,
+      "fetched": "2026-12-15T11:18:00Z",
       "enrolment": 52758,
       "formal": 47031,
       "informal": 1813,
@@ -1705,8 +1725,11 @@
       "counted_pct": 92.6,
       "centres_counted": 21,
       "centres_total": 21,
-      "declared": false,
-      "elected": null,
+      "declared": true,
+      "elected": {
+        "name": "HOUGUET, Sally",
+        "party": "LIB"
+      },
       "candidates": [
         {
           "id": "c4",
@@ -1801,7 +1824,7 @@
       "margin_votes": 7053,
       "uncounted_estimate": 1873,
       "status": "called",
-      "called_by": "site",
+      "called_by": "vec",
       "holder": "ALP",
       "changes_hands": true,
       "swing_2cp": null,
@@ -1814,10 +1837,10 @@
         "postal_counted": 8162,
         "outstanding": 1873
       },
-      "vec_stage": "Provisional",
+      "vec_stage": null,
       "recount": false,
       "dop_url": null,
-      "assessment": "won",
+      "assessment": "declared",
       "doubt_reason": null,
       "trail_needs_pct": null,
       "tcp_counted": 47031,
@@ -1855,8 +1878,8 @@
         "other": 0,
         "postal_not_returned": 2035
       },
-      "changed_at": "2026-12-11T08:25:39Z",
-      "booths_read_at": "2026-12-11T08:25:39Z"
+      "changed_at": "2026-12-15T11:18:00Z",
+      "booths_read_at": "2026-12-15T11:18:00Z"
     },
     "brighton": {
       "name": "Brighton",
@@ -2029,8 +2052,8 @@
     "broadmeadows": {
       "name": "Broadmeadows",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Broadmeadows-District-results",
-      "vec_updated": "Sunday, 13 December 2026 18:00:03",
-      "fetched": "2026-12-13T07:26:32Z",
+      "vec_updated": null,
+      "fetched": "2026-12-15T11:18:00Z",
       "enrolment": 51575,
       "formal": 39505,
       "informal": 4465,
@@ -2038,8 +2061,11 @@
       "counted_pct": 85.3,
       "centres_counted": 17,
       "centres_total": 17,
-      "declared": false,
-      "elected": null,
+      "declared": true,
+      "elected": {
+        "name": "NASIM, Maryam",
+        "party": "GRN"
+      },
       "candidates": [
         {
           "id": "c6",
@@ -2150,7 +2176,7 @@
       "margin_votes": 4353,
       "uncounted_estimate": 3321,
       "status": "called",
-      "called_by": "site",
+      "called_by": "vec",
       "holder": "ALP",
       "changes_hands": true,
       "swing_2cp": null,
@@ -2163,10 +2189,10 @@
         "postal_counted": 7003,
         "outstanding": 3321
       },
-      "vec_stage": "Provisional",
+      "vec_stage": null,
       "recount": false,
       "dop_url": null,
-      "assessment": "won",
+      "assessment": "declared",
       "doubt_reason": null,
       "trail_needs_pct": null,
       "tcp_counted": 39505,
@@ -2204,14 +2230,14 @@
         "other": 0,
         "postal_not_returned": 1445
       },
-      "changed_at": "2026-12-13T07:26:32Z",
-      "booths_read_at": "2026-12-13T07:26:32Z"
+      "changed_at": "2026-12-15T11:18:00Z",
+      "booths_read_at": "2026-12-15T11:18:00Z"
     },
     "brunswick": {
       "name": "Brunswick",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Brunswick-District-results",
-      "vec_updated": "Monday, 14 December 2026 22:10:38",
-      "fetched": "2026-12-14T13:20:51Z",
+      "vec_updated": null,
+      "fetched": "2026-12-15T11:18:00Z",
       "enrolment": 56194,
       "formal": 48192,
       "informal": 2467,
@@ -2219,8 +2245,11 @@
       "counted_pct": 90.2,
       "centres_counted": 20,
       "centres_total": 20,
-      "declared": false,
-      "elected": null,
+      "declared": true,
+      "elected": {
+        "name": "PULFORD, Adam",
+        "party": "GRN"
+      },
       "candidates": [
         {
           "id": "c3",
@@ -2315,7 +2344,7 @@
       "margin_votes": 15048,
       "uncounted_estimate": 1990,
       "status": "called",
-      "called_by": "site",
+      "called_by": "vec",
       "holder": "GRN",
       "changes_hands": false,
       "swing_2cp": null,
@@ -2328,10 +2357,10 @@
         "postal_counted": 5084,
         "outstanding": 1990
       },
-      "vec_stage": "Provisional",
+      "vec_stage": null,
       "recount": false,
       "dop_url": null,
-      "assessment": "won",
+      "assessment": "declared",
       "doubt_reason": null,
       "trail_needs_pct": null,
       "tcp_counted": 48192,
@@ -2369,8 +2398,8 @@
         "other": 0,
         "postal_not_returned": 1869
       },
-      "changed_at": "2026-12-12T02:19:38Z",
-      "booths_read_at": "2026-12-14T13:20:51Z"
+      "changed_at": "2026-12-15T11:18:00Z",
+      "booths_read_at": "2026-12-15T11:18:00Z"
     },
     "bulleen": {
       "name": "Bulleen",
@@ -2711,8 +2740,8 @@
     "carrum": {
       "name": "Carrum",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Carrum-District-results",
-      "vec_updated": "Saturday, 12 December 2026 13:00:05",
-      "fetched": "2026-12-12T02:19:38Z",
+      "vec_updated": null,
+      "fetched": "2026-12-15T11:18:00Z",
       "enrolment": 54535,
       "formal": 47289,
       "informal": 2557,
@@ -2720,8 +2749,11 @@
       "counted_pct": 91.4,
       "centres_counted": 17,
       "centres_total": 17,
-      "declared": false,
-      "elected": null,
+      "declared": true,
+      "elected": {
+        "name": "SHELLEY, Jeff",
+        "party": "LIB"
+      },
       "candidates": [
         {
           "id": "c8",
@@ -2816,7 +2848,7 @@
       "margin_votes": 9999,
       "uncounted_estimate": 2294,
       "status": "called",
-      "called_by": "site",
+      "called_by": "vec",
       "holder": "ALP",
       "changes_hands": true,
       "swing_2cp": 20.5,
@@ -2829,10 +2861,10 @@
         "postal_counted": 6717,
         "outstanding": 2294
       },
-      "vec_stage": "Provisional",
+      "vec_stage": null,
       "recount": false,
       "dop_url": null,
-      "assessment": "won",
+      "assessment": "declared",
       "doubt_reason": null,
       "trail_needs_pct": null,
       "tcp_counted": 47289,
@@ -2866,8 +2898,8 @@
         "other": 0,
         "postal_not_returned": 1474
       },
-      "changed_at": "2026-12-11T19:05:06Z",
-      "booths_read_at": "2026-12-12T02:19:38Z"
+      "changed_at": "2026-12-15T11:18:00Z",
+      "booths_read_at": "2026-12-15T11:18:00Z"
     },
     "caulfield": {
       "name": "Caulfield",
@@ -3032,8 +3064,8 @@
     "clarinda": {
       "name": "Clarinda",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Clarinda-District-results",
-      "vec_updated": "Friday, 11 December 2026 19:00:05",
-      "fetched": "2026-12-11T08:25:39Z",
+      "vec_updated": null,
+      "fetched": "2026-12-15T11:18:00Z",
       "enrolment": 49578,
       "formal": 42327,
       "informal": 2895,
@@ -3041,8 +3073,11 @@
       "counted_pct": 91.2,
       "centres_counted": 23,
       "centres_total": 23,
-      "declared": false,
-      "elected": null,
+      "declared": true,
+      "elected": {
+        "name": "PAGANIS, John",
+        "party": "LIB"
+      },
       "candidates": [
         {
           "id": "c7",
@@ -3128,8 +3163,8 @@
       },
       "margin_votes": 2871,
       "uncounted_estimate": 2557,
-      "status": "leading",
-      "called_by": null,
+      "status": "called",
+      "called_by": "vec",
       "holder": "ALP",
       "changes_hands": true,
       "swing_2cp": 13.8,
@@ -3142,12 +3177,12 @@
         "postal_counted": 6756,
         "outstanding": 2557
       },
-      "vec_stage": "Provisional",
+      "vec_stage": null,
       "recount": false,
       "dop_url": null,
-      "assessment": "leading",
+      "assessment": "declared",
       "doubt_reason": null,
-      "trail_needs_pct": 106.1,
+      "trail_needs_pct": null,
       "tcp_counted": 42327,
       "tcp_pending": 0,
       "tcp_types": {
@@ -3183,14 +3218,14 @@
         "other": 0,
         "postal_not_returned": 1292
       },
-      "changed_at": "2026-12-11T08:25:39Z",
-      "booths_read_at": "2026-12-11T08:25:39Z"
+      "changed_at": "2026-12-15T11:18:00Z",
+      "booths_read_at": "2026-12-15T11:18:00Z"
     },
     "cranbourne": {
       "name": "Cranbourne",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Cranbourne-District-results",
-      "vec_updated": "Friday, 11 December 2026 19:00:05",
-      "fetched": "2026-12-11T08:25:39Z",
+      "vec_updated": null,
+      "fetched": "2026-12-15T11:18:00Z",
       "enrolment": 58761,
       "formal": 49813,
       "informal": 3496,
@@ -3198,8 +3233,11 @@
       "counted_pct": 90.7,
       "centres_counted": 17,
       "centres_total": 17,
-      "declared": false,
-      "elected": null,
+      "declared": true,
+      "elected": {
+        "name": "TRIPODI, Gino",
+        "party": "LIB"
+      },
       "candidates": [
         {
           "id": "c4",
@@ -3294,7 +3332,7 @@
       "margin_votes": 9585,
       "uncounted_estimate": 2810,
       "status": "called",
-      "called_by": "site",
+      "called_by": "vec",
       "holder": "ALP",
       "changes_hands": true,
       "swing_2cp": 18.6,
@@ -3307,10 +3345,10 @@
         "postal_counted": 7765,
         "outstanding": 2810
       },
-      "vec_stage": "Provisional",
+      "vec_stage": null,
       "recount": false,
       "dop_url": null,
-      "assessment": "won",
+      "assessment": "declared",
       "doubt_reason": null,
       "trail_needs_pct": null,
       "tcp_counted": 49813,
@@ -3348,8 +3386,8 @@
         "other": 0,
         "postal_not_returned": 1394
       },
-      "changed_at": "2026-12-11T08:25:39Z",
-      "booths_read_at": "2026-12-11T08:25:39Z"
+      "changed_at": "2026-12-15T11:18:00Z",
+      "booths_read_at": "2026-12-15T11:18:00Z"
     },
     "croydon": {
       "name": "Croydon",
@@ -3519,8 +3557,8 @@
     "dandenong": {
       "name": "Dandenong",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Dandenong-District-results",
-      "vec_updated": "Monday, 14 December 2026 22:10:39",
-      "fetched": "2026-12-14T13:20:51Z",
+      "vec_updated": null,
+      "fetched": "2026-12-15T11:18:00Z",
       "enrolment": 54251,
       "formal": 42603,
       "informal": 4858,
@@ -3528,8 +3566,11 @@
       "counted_pct": 87.5,
       "centres_counted": 21,
       "centres_total": 21,
-      "declared": false,
-      "elected": null,
+      "declared": true,
+      "elected": {
+        "name": "WILLIAMS, Gabrielle",
+        "party": "ALP"
+      },
       "candidates": [
         {
           "id": "c5",
@@ -3623,8 +3664,8 @@
       },
       "margin_votes": 2741,
       "uncounted_estimate": 3454,
-      "status": "leading",
-      "called_by": null,
+      "status": "called",
+      "called_by": "vec",
       "holder": "ALP",
       "changes_hands": false,
       "swing_2cp": -15.9,
@@ -3637,12 +3678,12 @@
         "postal_counted": 5984,
         "outstanding": 3454
       },
-      "vec_stage": "Provisional",
+      "vec_stage": null,
       "recount": false,
       "dop_url": null,
-      "assessment": "leading",
+      "assessment": "declared",
       "doubt_reason": null,
-      "trail_needs_pct": 89.7,
+      "trail_needs_pct": null,
       "tcp_counted": 42603,
       "tcp_pending": 0,
       "tcp_types": {
@@ -3655,8 +3696,8 @@
           11026
         ],
         "Postal": [
-          2897,
-          3045
+          2914,
+          3070
         ],
         "Absent": [
           662,
@@ -3678,14 +3719,14 @@
         "other": 0,
         "postal_not_returned": 1440
       },
-      "changed_at": "2026-12-14T13:20:51Z",
-      "booths_read_at": "2026-12-14T13:20:51Z"
+      "changed_at": "2026-12-15T11:18:00Z",
+      "booths_read_at": "2026-12-15T11:18:00Z"
     },
     "eildon": {
       "name": "Eildon",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Eildon-District-results",
-      "vec_updated": "Friday, 11 December 2026 19:00:05",
-      "fetched": "2026-12-11T08:25:39Z",
+      "vec_updated": null,
+      "fetched": "2026-12-15T11:18:00Z",
       "enrolment": 51711,
       "formal": 45447,
       "informal": 2448,
@@ -3693,8 +3734,11 @@
       "counted_pct": 92.6,
       "centres_counted": 39,
       "centres_total": 39,
-      "declared": false,
-      "elected": null,
+      "declared": true,
+      "elected": {
+        "name": "MCLEISH, Cindy",
+        "party": "LIB"
+      },
       "candidates": [
         {
           "id": "c2",
@@ -3789,7 +3833,7 @@
       "margin_votes": 12299,
       "uncounted_estimate": 1765,
       "status": "called",
-      "called_by": "site",
+      "called_by": "vec",
       "holder": "LIB",
       "changes_hands": false,
       "swing_2cp": null,
@@ -3802,10 +3846,10 @@
         "postal_counted": 6819,
         "outstanding": 1765
       },
-      "vec_stage": "Provisional",
+      "vec_stage": null,
       "recount": false,
       "dop_url": null,
-      "assessment": "won",
+      "assessment": "declared",
       "doubt_reason": null,
       "trail_needs_pct": null,
       "tcp_counted": 45447,
@@ -3839,14 +3883,14 @@
         "other": 0,
         "postal_not_returned": 1930
       },
-      "changed_at": "2026-12-11T02:53:30Z",
-      "booths_read_at": "2026-12-11T08:25:39Z"
+      "changed_at": "2026-12-15T11:18:00Z",
+      "booths_read_at": "2026-12-15T11:18:00Z"
     },
     "eltham": {
       "name": "Eltham",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Eltham-District-results",
-      "vec_updated": "Monday, 14 December 2026 22:10:40",
-      "fetched": "2026-12-14T13:20:51Z",
+      "vec_updated": null,
+      "fetched": "2026-12-15T11:18:00Z",
       "enrolment": 50567,
       "formal": 46131,
       "informal": 1657,
@@ -3854,8 +3898,11 @@
       "counted_pct": 94.5,
       "centres_counted": 18,
       "centres_total": 18,
-      "declared": false,
-      "elected": null,
+      "declared": true,
+      "elected": {
+        "name": "BYRNES, Paul",
+        "party": "LIB"
+      },
       "candidates": [
         {
           "id": "c2",
@@ -3942,7 +3989,7 @@
       "margin_votes": 7461,
       "uncounted_estimate": 1616,
       "status": "called",
-      "called_by": "site",
+      "called_by": "vec",
       "holder": "ALP",
       "changes_hands": true,
       "swing_2cp": null,
@@ -3955,10 +4002,10 @@
         "postal_counted": 6754,
         "outstanding": 1616
       },
-      "vec_stage": "Provisional",
+      "vec_stage": null,
       "recount": false,
       "dop_url": null,
-      "assessment": "won",
+      "assessment": "declared",
       "doubt_reason": null,
       "trail_needs_pct": null,
       "tcp_counted": 46131,
@@ -3992,14 +4039,14 @@
         "other": 0,
         "postal_not_returned": 1533
       },
-      "changed_at": "2026-12-11T08:25:39Z",
-      "booths_read_at": "2026-12-14T13:20:51Z"
+      "changed_at": "2026-12-15T11:18:00Z",
+      "booths_read_at": "2026-12-15T11:18:00Z"
     },
     "essendon": {
       "name": "Essendon",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Essendon-District-results",
-      "vec_updated": "Friday, 11 December 2026 19:00:05",
-      "fetched": "2026-12-11T08:25:39Z",
+      "vec_updated": null,
+      "fetched": "2026-12-15T11:18:00Z",
       "enrolment": 53729,
       "formal": 46486,
       "informal": 2767,
@@ -4007,8 +4054,11 @@
       "counted_pct": 91.7,
       "centres_counted": 15,
       "centres_total": 15,
-      "declared": false,
-      "elected": null,
+      "declared": true,
+      "elected": {
+        "name": "LE DEUX, Tommy",
+        "party": "LIB"
+      },
       "candidates": [
         {
           "id": "c3",
@@ -4102,8 +4152,8 @@
       },
       "margin_votes": 1628,
       "uncounted_estimate": 2346,
-      "status": "leading",
-      "called_by": null,
+      "status": "called",
+      "called_by": "vec",
       "holder": "ALP",
       "changes_hands": true,
       "swing_2cp": null,
@@ -4116,12 +4166,12 @@
         "postal_counted": 7133,
         "outstanding": 2346
       },
-      "vec_stage": "Provisional",
+      "vec_stage": null,
       "recount": false,
       "dop_url": null,
-      "assessment": "in_doubt",
-      "doubt_reason": "final_two",
-      "trail_needs_pct": 84.7,
+      "assessment": "declared",
+      "doubt_reason": null,
+      "trail_needs_pct": null,
       "tcp_counted": 46486,
       "tcp_pending": 0,
       "tcp_types": {
@@ -4153,14 +4203,14 @@
         "other": 0,
         "postal_not_returned": 1515
       },
-      "changed_at": "2026-12-11T08:25:39Z",
-      "booths_read_at": "2026-12-11T08:25:39Z"
+      "changed_at": "2026-12-15T11:18:00Z",
+      "booths_read_at": "2026-12-15T11:18:00Z"
     },
     "eureka": {
       "name": "Eureka",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Eureka-District-results",
-      "vec_updated": "Monday, 14 December 2026 22:10:41",
-      "fetched": "2026-12-14T13:20:51Z",
+      "vec_updated": null,
+      "fetched": "2026-12-15T11:18:00Z",
       "enrolment": 58117,
       "formal": 50242,
       "informal": 3725,
@@ -4168,8 +4218,11 @@
       "counted_pct": 92.9,
       "centres_counted": 28,
       "centres_total": 28,
-      "declared": false,
-      "elected": null,
+      "declared": true,
+      "elected": {
+        "name": "BALLINGER, Paul",
+        "party": "ONP"
+      },
       "candidates": [
         {
           "id": "c7",
@@ -4272,7 +4325,7 @@
       "margin_votes": 7224,
       "uncounted_estimate": 2722,
       "status": "called",
-      "called_by": "site",
+      "called_by": "vec",
       "holder": "ALP",
       "changes_hands": true,
       "swing_2cp": null,
@@ -4285,10 +4338,10 @@
         "postal_counted": 5875,
         "outstanding": 2722
       },
-      "vec_stage": "Provisional",
+      "vec_stage": null,
       "recount": false,
       "dop_url": null,
-      "assessment": "won",
+      "assessment": "declared",
       "doubt_reason": null,
       "trail_needs_pct": null,
       "tcp_counted": 50242,
@@ -4301,14 +4354,14 @@
         "other": 0,
         "postal_not_returned": 1290
       },
-      "changed_at": "2026-12-12T11:01:18Z",
-      "booths_read_at": "2026-12-14T13:20:51Z"
+      "changed_at": "2026-12-15T11:18:00Z",
+      "booths_read_at": "2026-12-15T11:18:00Z"
     },
     "euroa": {
       "name": "Euroa",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Euroa-District-results",
-      "vec_updated": "Monday, 14 December 2026 22:10:42",
-      "fetched": "2026-12-14T13:20:51Z",
+      "vec_updated": null,
+      "fetched": "2026-12-15T11:18:00Z",
       "enrolment": 53147,
       "formal": 46304,
       "informal": 2306,
@@ -4316,8 +4369,11 @@
       "counted_pct": 91.5,
       "centres_counted": 33,
       "centres_total": 33,
-      "declared": false,
-      "elected": null,
+      "declared": true,
+      "elected": {
+        "name": "CLEELAND, Annabelle",
+        "party": "NAT"
+      },
       "candidates": [
         {
           "id": "c1",
@@ -4404,7 +4460,7 @@
       "margin_votes": 11692,
       "uncounted_estimate": 1810,
       "status": "called",
-      "called_by": "site",
+      "called_by": "vec",
       "holder": "NAT",
       "changes_hands": false,
       "swing_2cp": null,
@@ -4417,10 +4473,10 @@
         "postal_counted": 5943,
         "outstanding": 1810
       },
-      "vec_stage": "Provisional",
+      "vec_stage": null,
       "recount": false,
       "dop_url": null,
-      "assessment": "won",
+      "assessment": "declared",
       "doubt_reason": null,
       "trail_needs_pct": null,
       "tcp_counted": 46304,
@@ -4458,14 +4514,14 @@
         "other": 0,
         "postal_not_returned": 1149
       },
-      "changed_at": "2026-12-14T13:20:51Z",
-      "booths_read_at": "2026-12-14T13:20:51Z"
+      "changed_at": "2026-12-15T11:18:00Z",
+      "booths_read_at": "2026-12-15T11:18:00Z"
     },
     "evelyn": {
       "name": "Evelyn",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Evelyn-District-results",
-      "vec_updated": "Monday, 14 December 2026 22:10:42",
-      "fetched": "2026-12-14T13:20:51Z",
+      "vec_updated": null,
+      "fetched": "2026-12-15T11:18:00Z",
       "enrolment": 53163,
       "formal": 47711,
       "informal": 2102,
@@ -4473,8 +4529,11 @@
       "counted_pct": 93.7,
       "centres_counted": 21,
       "centres_total": 21,
-      "declared": false,
-      "elected": null,
+      "declared": true,
+      "elected": {
+        "name": "VALLENCE, Bridget",
+        "party": "LIB"
+      },
       "candidates": [
         {
           "id": "c4",
@@ -4561,7 +4620,7 @@
       "margin_votes": 18809,
       "uncounted_estimate": 1990,
       "status": "called",
-      "called_by": "site",
+      "called_by": "vec",
       "holder": "LIB",
       "changes_hands": false,
       "swing_2cp": null,
@@ -4574,10 +4633,10 @@
         "postal_counted": 6981,
         "outstanding": 1990
       },
-      "vec_stage": "Provisional",
+      "vec_stage": null,
       "recount": false,
       "dop_url": null,
-      "assessment": "won",
+      "assessment": "declared",
       "doubt_reason": null,
       "trail_needs_pct": null,
       "tcp_counted": 47711,
@@ -4615,14 +4674,14 @@
         "other": 0,
         "postal_not_returned": 1559
       },
-      "changed_at": "2026-12-11T08:25:39Z",
-      "booths_read_at": "2026-12-14T13:20:51Z"
+      "changed_at": "2026-12-15T11:18:00Z",
+      "booths_read_at": "2026-12-15T11:18:00Z"
     },
     "footscray": {
       "name": "Footscray",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Footscray-District-results",
-      "vec_updated": "Saturday, 12 December 2026 13:00:06",
-      "fetched": "2026-12-12T02:19:38Z",
+      "vec_updated": null,
+      "fetched": "2026-12-15T11:18:00Z",
       "enrolment": 51960,
       "formal": 42103,
       "informal": 4596,
@@ -4630,8 +4689,11 @@
       "counted_pct": 89.9,
       "centres_counted": 16,
       "centres_total": 16,
-      "declared": false,
-      "elected": null,
+      "declared": true,
+      "elected": {
+        "name": "PEREYRA, Elena",
+        "party": "GRN"
+      },
       "candidates": [
         {
           "id": "c2",
@@ -4782,7 +4844,7 @@
       "margin_votes": 13113,
       "uncounted_estimate": 3653,
       "status": "called",
-      "called_by": "site",
+      "called_by": "vec",
       "holder": "ALP",
       "changes_hands": true,
       "swing_2cp": null,
@@ -4795,10 +4857,10 @@
         "postal_counted": 6101,
         "outstanding": 3653
       },
-      "vec_stage": "Provisional",
+      "vec_stage": null,
       "recount": false,
       "dop_url": null,
-      "assessment": "won",
+      "assessment": "declared",
       "doubt_reason": null,
       "trail_needs_pct": null,
       "tcp_counted": 42103,
@@ -4809,7 +4871,7 @@
           0
         ],
         "Early": [
-          14110,
+          13956,
           0
         ],
         "Postal": [
@@ -4836,14 +4898,14 @@
         "other": 0,
         "postal_not_returned": 1644
       },
-      "changed_at": "2026-12-11T19:05:06Z",
-      "booths_read_at": "2026-12-12T02:19:38Z"
+      "changed_at": "2026-12-15T11:18:00Z",
+      "booths_read_at": "2026-12-15T11:18:00Z"
     },
     "frankston": {
       "name": "Frankston",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Frankston-District-results",
-      "vec_updated": "Monday, 14 December 2026 22:10:43",
-      "fetched": "2026-12-14T13:20:51Z",
+      "vec_updated": null,
+      "fetched": "2026-12-15T11:18:00Z",
       "enrolment": 51237,
       "formal": 42676,
       "informal": 3203,
@@ -4851,8 +4913,11 @@
       "counted_pct": 89.5,
       "centres_counted": 17,
       "centres_total": 17,
-      "declared": false,
-      "elected": null,
+      "declared": true,
+      "elected": {
+        "name": "AMBRY, Bree",
+        "party": "LIB"
+      },
       "candidates": [
         {
           "id": "c7",
@@ -4971,7 +5036,7 @@
       "margin_votes": 4768,
       "uncounted_estimate": 2406,
       "status": "called",
-      "called_by": "site",
+      "called_by": "vec",
       "holder": "ALP",
       "changes_hands": true,
       "swing_2cp": null,
@@ -4984,10 +5049,10 @@
         "postal_counted": 6049,
         "outstanding": 2406
       },
-      "vec_stage": "Provisional",
+      "vec_stage": null,
       "recount": false,
       "dop_url": null,
-      "assessment": "won",
+      "assessment": "declared",
       "doubt_reason": null,
       "trail_needs_pct": null,
       "tcp_counted": 42676,
@@ -5025,14 +5090,14 @@
         "other": 0,
         "postal_not_returned": 1654
       },
-      "changed_at": "2026-12-14T13:20:51Z",
-      "booths_read_at": "2026-12-14T13:20:51Z"
+      "changed_at": "2026-12-15T11:18:00Z",
+      "booths_read_at": "2026-12-15T11:18:00Z"
     },
     "geelong": {
       "name": "Geelong",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Geelong-District-results",
-      "vec_updated": "Friday, 11 December 2026 19:00:06",
-      "fetched": "2026-12-11T08:25:39Z",
+      "vec_updated": null,
+      "fetched": "2026-12-15T11:18:00Z",
       "enrolment": 53903,
       "formal": 46926,
       "informal": 2393,
@@ -5040,8 +5105,11 @@
       "counted_pct": 91.5,
       "centres_counted": 24,
       "centres_total": 24,
-      "declared": false,
-      "elected": null,
+      "declared": true,
+      "elected": {
+        "name": "POBJOY, Andy",
+        "party": "LIB"
+      },
       "candidates": [
         {
           "id": "c2",
@@ -5136,7 +5204,7 @@
       "margin_votes": 4286,
       "uncounted_estimate": 1563,
       "status": "called",
-      "called_by": "site",
+      "called_by": "vec",
       "holder": "ALP",
       "changes_hands": true,
       "swing_2cp": null,
@@ -5149,10 +5217,10 @@
         "postal_counted": 6111,
         "outstanding": 1563
       },
-      "vec_stage": "Provisional",
+      "vec_stage": null,
       "recount": false,
       "dop_url": null,
-      "assessment": "won",
+      "assessment": "declared",
       "doubt_reason": null,
       "trail_needs_pct": null,
       "tcp_counted": 46926,
@@ -5190,14 +5258,14 @@
         "other": 0,
         "postal_not_returned": 1410
       },
-      "changed_at": "2026-12-11T08:25:39Z",
-      "booths_read_at": "2026-12-11T08:25:39Z"
+      "changed_at": "2026-12-15T11:18:00Z",
+      "booths_read_at": "2026-12-15T11:18:00Z"
     },
     "gippsland-east": {
       "name": "Gippsland East",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Gippsland-East-District-results",
-      "vec_updated": "Monday, 14 December 2026 22:10:43",
-      "fetched": "2026-12-14T13:20:51Z",
+      "vec_updated": null,
+      "fetched": "2026-12-15T11:18:00Z",
       "enrolment": 51687,
       "formal": 44671,
       "informal": 2345,
@@ -5205,8 +5273,11 @@
       "counted_pct": 91.0,
       "centres_counted": 35,
       "centres_total": 35,
-      "declared": false,
-      "elected": null,
+      "declared": true,
+      "elected": {
+        "name": "RENDELL, Gemma",
+        "party": "NAT"
+      },
       "candidates": [
         {
           "id": "c4",
@@ -5293,7 +5364,7 @@
       "margin_votes": 8051,
       "uncounted_estimate": 1979,
       "status": "called",
-      "called_by": "site",
+      "called_by": "vec",
       "holder": "NAT",
       "changes_hands": false,
       "swing_2cp": null,
@@ -5306,10 +5377,10 @@
         "postal_counted": 4338,
         "outstanding": 1979
       },
-      "vec_stage": "Provisional",
+      "vec_stage": null,
       "recount": false,
       "dop_url": null,
-      "assessment": "won",
+      "assessment": "declared",
       "doubt_reason": null,
       "trail_needs_pct": null,
       "tcp_counted": 44671,
@@ -5347,8 +5418,8 @@
         "other": 0,
         "postal_not_returned": 1256
       },
-      "changed_at": "2026-12-11T08:25:39Z",
-      "booths_read_at": "2026-12-14T13:20:51Z"
+      "changed_at": "2026-12-15T11:18:00Z",
+      "booths_read_at": "2026-12-15T11:18:00Z"
     },
     "gippsland-south": {
       "name": "Gippsland South",
@@ -5513,8 +5584,8 @@
     "glen-waverley": {
       "name": "Glen Waverley",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Glen-Waverley-District-results",
-      "vec_updated": "Friday, 11 December 2026 19:00:07",
-      "fetched": "2026-12-11T08:25:39Z",
+      "vec_updated": null,
+      "fetched": "2026-12-15T11:18:00Z",
       "enrolment": 50821,
       "formal": 44959,
       "informal": 1900,
@@ -5522,8 +5593,11 @@
       "counted_pct": 92.2,
       "centres_counted": 21,
       "centres_total": 21,
-      "declared": false,
-      "elected": null,
+      "declared": true,
+      "elected": {
+        "name": "SUN, Jacky",
+        "party": "LIB"
+      },
       "candidates": [
         {
           "id": "c1",
@@ -5610,7 +5684,7 @@
       "margin_votes": 12149,
       "uncounted_estimate": 1776,
       "status": "called",
-      "called_by": "site",
+      "called_by": "vec",
       "holder": "ALP",
       "changes_hands": true,
       "swing_2cp": 16.8,
@@ -5623,10 +5697,10 @@
         "postal_counted": 7709,
         "outstanding": 1776
       },
-      "vec_stage": "Provisional",
+      "vec_stage": null,
       "recount": false,
       "dop_url": null,
-      "assessment": "won",
+      "assessment": "declared",
       "doubt_reason": null,
       "trail_needs_pct": null,
       "tcp_counted": 44959,
@@ -5664,14 +5738,14 @@
         "other": 0,
         "postal_not_returned": 1893
       },
-      "changed_at": "2026-12-11T08:25:39Z",
-      "booths_read_at": "2026-12-11T08:25:39Z"
+      "changed_at": "2026-12-15T11:18:00Z",
+      "booths_read_at": "2026-12-15T11:18:00Z"
     },
     "greenvale": {
       "name": "Greenvale",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Greenvale-District-results",
-      "vec_updated": "Monday, 14 December 2026 22:10:45",
-      "fetched": "2026-12-14T13:20:51Z",
+      "vec_updated": null,
+      "fetched": "2026-12-15T11:18:00Z",
       "enrolment": 55541,
       "formal": 43081,
       "informal": 4793,
@@ -5679,8 +5753,11 @@
       "counted_pct": 86.2,
       "centres_counted": 15,
       "centres_total": 15,
-      "declared": false,
-      "elected": null,
+      "declared": true,
+      "elected": {
+        "name": "OVEREND, Jim",
+        "party": "LIB"
+      },
       "candidates": [
         {
           "id": "c9",
@@ -5791,7 +5868,7 @@
       "margin_votes": 5355,
       "uncounted_estimate": 4095,
       "status": "called",
-      "called_by": "site",
+      "called_by": "vec",
       "holder": "ALP",
       "changes_hands": true,
       "swing_2cp": 13.1,
@@ -5804,10 +5881,10 @@
         "postal_counted": 9268,
         "outstanding": 4095
       },
-      "vec_stage": "Provisional",
+      "vec_stage": null,
       "recount": false,
       "dop_url": null,
-      "assessment": "won",
+      "assessment": "declared",
       "doubt_reason": null,
       "trail_needs_pct": null,
       "tcp_counted": 43081,
@@ -5820,14 +5897,14 @@
         "other": 0,
         "postal_not_returned": 1433
       },
-      "changed_at": "2026-12-12T11:01:18Z",
-      "booths_read_at": "2026-12-14T13:20:51Z"
+      "changed_at": "2026-12-15T11:18:00Z",
+      "booths_read_at": "2026-12-15T11:18:00Z"
     },
     "hastings": {
       "name": "Hastings",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Hastings-District-results",
-      "vec_updated": "Friday, 11 December 2026 19:00:07",
-      "fetched": "2026-12-11T08:25:39Z",
+      "vec_updated": null,
+      "fetched": "2026-12-15T11:18:00Z",
       "enrolment": 50849,
       "formal": 44747,
       "informal": 2373,
@@ -5835,8 +5912,11 @@
       "counted_pct": 92.7,
       "centres_counted": 16,
       "centres_total": 16,
-      "declared": false,
-      "elected": null,
+      "declared": true,
+      "elected": {
+        "name": "SCHIEFLER, Frank",
+        "party": "LIB"
+      },
       "candidates": [
         {
           "id": "c5",
@@ -5923,7 +6003,7 @@
       "margin_votes": 13357,
       "uncounted_estimate": 2079,
       "status": "called",
-      "called_by": "site",
+      "called_by": "vec",
       "holder": "ALP",
       "changes_hands": true,
       "swing_2cp": null,
@@ -5936,10 +6016,10 @@
         "postal_counted": 6020,
         "outstanding": 2079
       },
-      "vec_stage": "Provisional",
+      "vec_stage": null,
       "recount": false,
       "dop_url": null,
-      "assessment": "won",
+      "assessment": "declared",
       "doubt_reason": null,
       "trail_needs_pct": null,
       "tcp_counted": 44747,
@@ -5977,8 +6057,8 @@
         "other": 0,
         "postal_not_returned": 1177
       },
-      "changed_at": "2026-12-10T09:31:24Z",
-      "booths_read_at": "2026-12-11T08:25:39Z"
+      "changed_at": "2026-12-15T11:18:00Z",
+      "booths_read_at": "2026-12-15T11:18:00Z"
     },
     "hawthorn": {
       "name": "Hawthorn",
@@ -6143,8 +6223,8 @@
     "ivanhoe": {
       "name": "Ivanhoe",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ivanhoe-District-results",
-      "vec_updated": "Monday, 14 December 2026 22:10:46",
-      "fetched": "2026-12-14T13:20:51Z",
+      "vec_updated": null,
+      "fetched": "2026-12-15T11:18:00Z",
       "enrolment": 50245,
       "formal": 43632,
       "informal": 2735,
@@ -6152,8 +6232,11 @@
       "counted_pct": 92.3,
       "centres_counted": 16,
       "centres_total": 16,
-      "declared": false,
-      "elected": null,
+      "declared": true,
+      "elected": {
+        "name": "LOPEZ RIOS, Oscar",
+        "party": "LIB"
+      },
       "candidates": [
         {
           "id": "c4",
@@ -6247,8 +6330,8 @@
       },
       "margin_votes": 1058,
       "uncounted_estimate": 2090,
-      "status": "leading",
-      "called_by": null,
+      "status": "called",
+      "called_by": "vec",
       "holder": "ALP",
       "changes_hands": true,
       "swing_2cp": null,
@@ -6261,12 +6344,12 @@
         "postal_counted": 5220,
         "outstanding": 2090
       },
-      "vec_stage": "Provisional",
+      "vec_stage": null,
       "recount": false,
       "dop_url": null,
-      "assessment": "in_doubt",
-      "doubt_reason": "final_two",
-      "trail_needs_pct": 75.3,
+      "assessment": "declared",
+      "doubt_reason": null,
+      "trail_needs_pct": null,
       "tcp_counted": 43632,
       "tcp_pending": 0,
       "tcp_types": null,
@@ -6277,14 +6360,14 @@
         "other": 0,
         "postal_not_returned": 1344
       },
-      "changed_at": "2026-12-11T08:25:39Z",
-      "booths_read_at": "2026-12-14T13:20:51Z"
+      "changed_at": "2026-12-15T11:18:00Z",
+      "booths_read_at": "2026-12-15T11:18:00Z"
     },
     "kalkallo": {
       "name": "Kalkallo",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Kalkallo-District-results",
-      "vec_updated": "Monday, 14 December 2026 22:10:46",
-      "fetched": "2026-12-14T13:20:51Z",
+      "vec_updated": null,
+      "fetched": "2026-12-15T11:18:00Z",
       "enrolment": 70361,
       "formal": 57286,
       "informal": 4861,
@@ -6292,8 +6375,11 @@
       "counted_pct": 88.3,
       "centres_counted": 18,
       "centres_total": 18,
-      "declared": false,
-      "elected": null,
+      "declared": true,
+      "elected": {
+        "name": "DADISHO, Eddie",
+        "party": "LIB"
+      },
       "candidates": [
         {
           "id": "c2",
@@ -6388,7 +6474,7 @@
       "margin_votes": 13144,
       "uncounted_estimate": 4654,
       "status": "called",
-      "called_by": "site",
+      "called_by": "vec",
       "holder": "ALP",
       "changes_hands": true,
       "swing_2cp": 27.9,
@@ -6401,10 +6487,10 @@
         "postal_counted": 11969,
         "outstanding": 4654
       },
-      "vec_stage": "Provisional",
+      "vec_stage": null,
       "recount": false,
       "dop_url": null,
-      "assessment": "won",
+      "assessment": "declared",
       "doubt_reason": null,
       "trail_needs_pct": null,
       "tcp_counted": 57286,
@@ -6442,8 +6528,8 @@
         "other": 0,
         "postal_not_returned": 2184
       },
-      "changed_at": "2026-12-14T13:20:51Z",
-      "booths_read_at": "2026-12-14T13:20:51Z"
+      "changed_at": "2026-12-15T11:18:00Z",
+      "booths_read_at": "2026-12-15T11:18:00Z"
     },
     "kew": {
       "name": "Kew",
@@ -6632,11 +6718,11 @@
     "kororoit": {
       "name": "Kororoit",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Kororoit-District-results",
-      "vec_updated": "Friday, 11 December 2026 19:00:07",
-      "fetched": "2026-12-11T08:25:39Z",
+      "vec_updated": "Tuesday, 15 December 2026 20:17:57",
+      "fetched": "2026-12-15T11:18:00Z",
       "enrolment": 61816,
-      "formal": 50752,
-      "informal": 4538,
+      "formal": 50684,
+      "informal": 4606,
       "total": 55290,
       "counted_pct": 89.4,
       "centres_counted": 16,
@@ -6649,47 +6735,47 @@
           "name": "CHAKOMA, Jack",
           "party": "LIB",
           "party_name": "Liberal",
-          "votes": 13919,
-          "pct": 27.43
+          "votes": 13908,
+          "pct": 27.44
         },
         {
           "id": "c7",
           "name": "GRIGOROVITCH, Luba",
           "party": "ALP",
           "party_name": "Australian Labor Party",
-          "votes": 13281,
-          "pct": 26.17
+          "votes": 13269,
+          "pct": 26.18
         },
         {
           "id": "c8",
           "name": "MELNIKOV, Seva",
           "party": "ONP",
           "party_name": "One Nation Victoria",
-          "votes": 10799,
-          "pct": 21.28
+          "votes": 10790,
+          "pct": 21.29
         },
         {
           "id": "c3",
           "name": "MCDONALD, Joyce",
           "party": "GRN",
           "party_name": "The Greens",
-          "votes": 5445,
-          "pct": 10.73
+          "votes": 5431,
+          "pct": 10.72
         },
         {
           "id": "c5",
           "name": "HASSAN, Rayan",
           "party": "VS",
           "party_name": "Victorian Socialists",
-          "votes": 2613,
-          "pct": 5.15
+          "votes": 2606,
+          "pct": 5.14
         },
         {
           "id": "c2",
           "name": "PATTERSON, Nick",
           "party": "FF",
           "party_name": "Family First",
-          "votes": 1885,
+          "votes": 1878,
           "pct": 3.71
         },
         {
@@ -6697,7 +6783,7 @@
           "name": "SOUTHERN, Donna",
           "party": "WEST",
           "party_name": "The West Party",
-          "votes": 1390,
+          "votes": 1387,
           "pct": 2.74
         },
         {
@@ -6705,15 +6791,15 @@
           "name": "KANDPAL, Vasundhara",
           "party": "AJP",
           "party_name": "Animal Justice Party",
-          "votes": 952,
-          "pct": 1.88
+          "votes": 950,
+          "pct": 1.87
         },
         {
           "id": "c4",
           "name": "PIDI, Divya",
           "party": "OTH",
           "party_name": "The Republican",
-          "votes": 468,
+          "votes": 465,
           "pct": 0.92
         }
       ],
@@ -6723,40 +6809,40 @@
           "name": "CHAKOMA, Jack",
           "party": "LIB",
           "party_name": "Liberal",
-          "votes": 28286,
-          "pct": 56.18
+          "votes": 28340,
+          "pct": 55.92
         },
         {
           "id": "c7",
           "name": "GRIGOROVITCH, Luba",
           "party": "ALP",
           "party_name": "Australian Labor Party",
-          "votes": 22063,
-          "pct": 43.82
+          "votes": 22344,
+          "pct": 44.08
         }
       ],
-      "tcp_basis": "2cp",
+      "tcp_basis": "distribution",
       "leader": {
         "id": "c6",
         "name": "CHAKOMA, Jack",
         "party": "LIB",
-        "basis": "2cp"
+        "basis": "distribution"
       },
-      "margin_votes": 6223,
-      "uncounted_estimate": 3923,
+      "margin_votes": 5996,
+      "uncounted_estimate": 3991,
       "status": "called",
       "called_by": "site",
       "holder": "ALP",
       "changes_hands": true,
-      "swing_2cp": 20.4,
+      "swing_2cp": 20.2,
       "declaration_votes": {
         "early_cast": 32699,
         "postal_returned": 9325,
         "postal_applications": 11037,
         "as_of": "2026-12-11",
-        "early_counted": 30105,
+        "early_counted": 30037,
         "postal_counted": 7996,
-        "outstanding": 3923
+        "outstanding": 3991
       },
       "vec_stage": "Provisional",
       "recount": false,
@@ -6764,16 +6850,16 @@
       "assessment": "won",
       "doubt_reason": null,
       "trail_needs_pct": null,
-      "tcp_counted": 50349,
-      "tcp_pending": 403,
+      "tcp_counted": 50684,
+      "tcp_pending": 0,
       "tcp_types": {
         "Ordinary": [
           5493,
           5026
         ],
         "Early": [
-          17157,
-          12947
+          17123,
+          12913
         ],
         "Postal": [
           4680,
@@ -6784,25 +6870,25 @@
           772
         ],
         "Provisional": [
-          8,
-          3
+          223,
+          189
         ]
       },
       "to_count": {
-        "total": 3923,
+        "total": 3991,
         "postal": 1329,
-        "early": 2594,
+        "early": 2662,
         "other": 0,
         "postal_not_returned": 1712
       },
-      "changed_at": "2026-12-11T02:53:30Z",
-      "booths_read_at": "2026-12-11T08:25:39Z"
+      "changed_at": "2026-12-15T11:18:00Z",
+      "booths_read_at": "2026-12-15T11:18:00Z"
     },
     "lara": {
       "name": "Lara",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Lara-District-results",
-      "vec_updated": "Saturday, 12 December 2026 13:00:08",
-      "fetched": "2026-12-12T02:19:38Z",
+      "vec_updated": null,
+      "fetched": "2026-12-15T11:18:00Z",
       "enrolment": 51659,
       "formal": 43440,
       "informal": 3191,
@@ -6810,8 +6896,11 @@
       "counted_pct": 90.3,
       "centres_counted": 20,
       "centres_total": 20,
-      "declared": false,
-      "elected": null,
+      "declared": true,
+      "elected": {
+        "name": "SPYROS, Steven",
+        "party": "ONP"
+      },
       "candidates": [
         {
           "id": "c5",
@@ -6905,8 +6994,8 @@
       },
       "margin_votes": 2612,
       "uncounted_estimate": 2524,
-      "status": "leading",
-      "called_by": null,
+      "status": "called",
+      "called_by": "vec",
       "holder": "ALP",
       "changes_hands": true,
       "swing_2cp": null,
@@ -6919,12 +7008,12 @@
         "postal_counted": 4898,
         "outstanding": 2524
       },
-      "vec_stage": "Provisional",
+      "vec_stage": null,
       "recount": false,
       "dop_url": null,
-      "assessment": "leading",
+      "assessment": "declared",
       "doubt_reason": null,
-      "trail_needs_pct": 101.7,
+      "trail_needs_pct": null,
       "tcp_counted": 43440,
       "tcp_pending": 0,
       "tcp_types": {
@@ -6933,8 +7022,8 @@
           6085
         ],
         "Early": [
-          13260,
-          11110
+          13290,
+          11131
         ],
         "Postal": [
           2566,
@@ -6960,14 +7049,14 @@
         "other": 0,
         "postal_not_returned": 1138
       },
-      "changed_at": "2026-12-11T19:05:06Z",
-      "booths_read_at": "2026-12-12T02:19:38Z"
+      "changed_at": "2026-12-15T11:18:00Z",
+      "booths_read_at": "2026-12-15T11:18:00Z"
     },
     "laverton": {
       "name": "Laverton",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Laverton-District-results",
-      "vec_updated": "Sunday, 13 December 2026 18:00:07",
-      "fetched": "2026-12-13T07:26:32Z",
+      "vec_updated": null,
+      "fetched": "2026-12-15T11:18:00Z",
       "enrolment": 56046,
       "formal": 45415,
       "informal": 4057,
@@ -6975,8 +7064,11 @@
       "counted_pct": 88.3,
       "centres_counted": 16,
       "centres_total": 16,
-      "declared": false,
-      "elected": null,
+      "declared": true,
+      "elected": {
+        "name": "CONNOLLY, Sarah",
+        "party": "ALP"
+      },
       "candidates": [
         {
           "id": "c5",
@@ -7078,8 +7170,8 @@
       },
       "margin_votes": 2995,
       "uncounted_estimate": 3306,
-      "status": "leading",
-      "called_by": null,
+      "status": "called",
+      "called_by": "vec",
       "holder": "ALP",
       "changes_hands": false,
       "swing_2cp": -14.7,
@@ -7092,12 +7184,12 @@
         "postal_counted": 6080,
         "outstanding": 3306
       },
-      "vec_stage": "Provisional",
+      "vec_stage": null,
       "recount": false,
       "dop_url": null,
-      "assessment": "leading",
+      "assessment": "declared",
       "doubt_reason": null,
-      "trail_needs_pct": 95.3,
+      "trail_needs_pct": null,
       "tcp_counted": 45415,
       "tcp_pending": 0,
       "tcp_types": {
@@ -7133,8 +7225,8 @@
         "other": 0,
         "postal_not_returned": 1376
       },
-      "changed_at": "2026-12-12T11:01:18Z",
-      "booths_read_at": "2026-12-13T07:26:32Z"
+      "changed_at": "2026-12-15T11:18:00Z",
+      "booths_read_at": "2026-12-15T11:18:00Z"
     },
     "lowan": {
       "name": "Lowan",
@@ -7307,8 +7399,8 @@
     "macedon": {
       "name": "Macedon",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Macedon-District-results",
-      "vec_updated": "Monday, 14 December 2026 22:10:48",
-      "fetched": "2026-12-14T13:20:51Z",
+      "vec_updated": null,
+      "fetched": "2026-12-15T11:18:00Z",
       "enrolment": 51446,
       "formal": 45839,
       "informal": 2329,
@@ -7316,8 +7408,11 @@
       "counted_pct": 93.6,
       "centres_counted": 25,
       "centres_total": 25,
-      "declared": false,
-      "elected": null,
+      "declared": true,
+      "elected": {
+        "name": "KENDALL, Kate",
+        "party": "LIB"
+      },
       "candidates": [
         {
           "id": "c8",
@@ -7420,7 +7515,7 @@
       "margin_votes": 7929,
       "uncounted_estimate": 1855,
       "status": "called",
-      "called_by": "site",
+      "called_by": "vec",
       "holder": "ALP",
       "changes_hands": true,
       "swing_2cp": null,
@@ -7433,10 +7528,10 @@
         "postal_counted": 6869,
         "outstanding": 1855
       },
-      "vec_stage": "Provisional",
+      "vec_stage": null,
       "recount": false,
       "dop_url": null,
-      "assessment": "won",
+      "assessment": "declared",
       "doubt_reason": null,
       "trail_needs_pct": null,
       "tcp_counted": 45839,
@@ -7474,8 +7569,8 @@
         "other": 0,
         "postal_not_returned": 1532
       },
-      "changed_at": "2026-12-14T13:20:51Z",
-      "booths_read_at": "2026-12-14T13:20:51Z"
+      "changed_at": "2026-12-15T11:18:00Z",
+      "booths_read_at": "2026-12-15T11:18:00Z"
     },
     "malvern": {
       "name": "Malvern",
@@ -7640,8 +7735,8 @@
     "melbourne": {
       "name": "Melbourne",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Melbourne-District-results",
-      "vec_updated": "Monday, 14 December 2026 22:10:49",
-      "fetched": "2026-12-14T13:20:52Z",
+      "vec_updated": null,
+      "fetched": "2026-12-15T11:18:00Z",
       "enrolment": 57336,
       "formal": 47176,
       "informal": 2236,
@@ -7649,8 +7744,11 @@
       "counted_pct": 86.2,
       "centres_counted": 15,
       "centres_total": 15,
-      "declared": false,
-      "elected": null,
+      "declared": true,
+      "elected": {
+        "name": "SANDELL, Ellen",
+        "party": "GRN"
+      },
       "candidates": [
         {
           "id": "c2",
@@ -7753,7 +7851,7 @@
       "margin_votes": 16638,
       "uncounted_estimate": 1890,
       "status": "called",
-      "called_by": "site",
+      "called_by": "vec",
       "holder": "GRN",
       "changes_hands": false,
       "swing_2cp": null,
@@ -7766,10 +7864,10 @@
         "postal_counted": 6299,
         "outstanding": 1890
       },
-      "vec_stage": "Provisional",
+      "vec_stage": null,
       "recount": false,
       "dop_url": null,
-      "assessment": "won",
+      "assessment": "declared",
       "doubt_reason": null,
       "trail_needs_pct": null,
       "tcp_counted": 47176,
@@ -7807,23 +7905,26 @@
         "other": 0,
         "postal_not_returned": 2303
       },
-      "changed_at": "2026-12-11T08:25:39Z",
-      "booths_read_at": "2026-12-14T13:20:52Z"
+      "changed_at": "2026-12-15T11:18:00Z",
+      "booths_read_at": "2026-12-15T11:18:00Z"
     },
     "melton": {
       "name": "Melton",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Melton-District-results",
-      "vec_updated": "Monday, 14 December 2026 22:10:49",
-      "fetched": "2026-12-14T13:20:52Z",
+      "vec_updated": null,
+      "fetched": "2026-12-15T11:18:00Z",
       "enrolment": 60210,
-      "formal": 47515,
-      "informal": 5099,
-      "total": 52614,
+      "formal": 47483,
+      "informal": 5117,
+      "total": 52600,
       "counted_pct": 87.4,
       "centres_counted": 14,
       "centres_total": 14,
-      "declared": false,
-      "elected": null,
+      "declared": true,
+      "elected": {
+        "name": "BINGHAM, Jarrod",
+        "party": "LIB"
+      },
       "candidates": [
         {
           "id": "c11",
@@ -7831,7 +7932,7 @@
           "party": "ONP",
           "party_name": "One Nation Victoria",
           "votes": 14553,
-          "pct": 30.63
+          "pct": 30.65
         },
         {
           "id": "c6",
@@ -7839,22 +7940,22 @@
           "party": "LIB",
           "party_name": "Liberal",
           "votes": 12684,
-          "pct": 26.69
+          "pct": 26.71
         },
         {
           "id": "c8",
           "name": "BORG, Broden",
           "party": "ALP",
           "party_name": "Australian Labor Party",
-          "votes": 9338,
-          "pct": 19.65
+          "votes": 9310,
+          "pct": 19.61
         },
         {
           "id": "c4",
           "name": "LEVCHENKOVA, Veronika",
           "party": "GRN",
           "party_name": "The Greens",
-          "votes": 5368,
+          "votes": 5366,
           "pct": 11.3
         },
         {
@@ -7862,7 +7963,7 @@
           "name": "LEGRO, Hayden",
           "party": "WEST",
           "party_name": "The West Party",
-          "votes": 1498,
+          "votes": 1496,
           "pct": 3.15
         },
         {
@@ -7920,16 +8021,16 @@
           "name": "BINGHAM, Jarrod",
           "party": "LIB",
           "party_name": "Liberal",
-          "votes": 28818,
-          "pct": 60.65
+          "votes": 28806,
+          "pct": 60.67
         },
         {
           "id": "c11",
           "name": "KATSELIS, Matthew",
           "party": "ONP",
           "party_name": "One Nation Victoria",
-          "votes": 18697,
-          "pct": 39.35
+          "votes": 18677,
+          "pct": 39.33
         }
       ],
       "tcp_basis": "distribution",
@@ -7939,10 +8040,10 @@
         "party": "LIB",
         "basis": "distribution"
       },
-      "margin_votes": 10121,
-      "uncounted_estimate": 4197,
+      "margin_votes": 10129,
+      "uncounted_estimate": 4229,
       "status": "called",
-      "called_by": "site",
+      "called_by": "vec",
       "holder": "ALP",
       "changes_hands": true,
       "swing_2cp": null,
@@ -7951,28 +8052,28 @@
         "postal_returned": 8643,
         "postal_applications": 10259,
         "as_of": "2026-12-11",
-        "early_counted": 27341,
+        "early_counted": 27309,
         "postal_counted": 7388,
-        "outstanding": 4197
+        "outstanding": 4229
       },
-      "vec_stage": "Provisional",
+      "vec_stage": null,
       "recount": false,
       "dop_url": null,
-      "assessment": "won",
+      "assessment": "declared",
       "doubt_reason": null,
       "trail_needs_pct": null,
-      "tcp_counted": 47515,
+      "tcp_counted": 47483,
       "tcp_pending": 0,
       "tcp_types": null,
       "to_count": {
-        "total": 4197,
+        "total": 4229,
         "postal": 1255,
-        "early": 2942,
+        "early": 2974,
         "other": 0,
         "postal_not_returned": 1616
       },
-      "changed_at": "2026-12-13T07:26:32Z",
-      "booths_read_at": "2026-12-14T13:20:52Z"
+      "changed_at": "2026-12-15T11:18:00Z",
+      "booths_read_at": "2026-12-15T11:18:00Z"
     },
     "mildura": {
       "name": "Mildura",
@@ -8305,8 +8406,8 @@
     "monbulk": {
       "name": "Monbulk",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Monbulk-District-results",
-      "vec_updated": "Saturday, 12 December 2026 13:00:10",
-      "fetched": "2026-12-12T02:19:38Z",
+      "vec_updated": null,
+      "fetched": "2026-12-15T11:18:00Z",
       "enrolment": 50003,
       "formal": 44711,
       "informal": 1840,
@@ -8314,8 +8415,11 @@
       "counted_pct": 93.1,
       "centres_counted": 23,
       "centres_total": 23,
-      "declared": false,
-      "elected": null,
+      "declared": true,
+      "elected": {
+        "name": "FITZMAURICE, Clare",
+        "party": "LIB"
+      },
       "candidates": [
         {
           "id": "c1",
@@ -8402,7 +8506,7 @@
       "margin_votes": 3497,
       "uncounted_estimate": 1443,
       "status": "called",
-      "called_by": "site",
+      "called_by": "vec",
       "holder": "ALP",
       "changes_hands": true,
       "swing_2cp": null,
@@ -8415,10 +8519,10 @@
         "postal_counted": 6802,
         "outstanding": 1443
       },
-      "vec_stage": "Provisional",
+      "vec_stage": null,
       "recount": false,
       "dop_url": null,
-      "assessment": "won",
+      "assessment": "declared",
       "doubt_reason": null,
       "trail_needs_pct": null,
       "tcp_counted": 44711,
@@ -8456,14 +8560,14 @@
         "other": 0,
         "postal_not_returned": 1361
       },
-      "changed_at": "2026-12-11T19:05:06Z",
-      "booths_read_at": "2026-12-12T02:19:38Z"
+      "changed_at": "2026-12-15T11:18:00Z",
+      "booths_read_at": "2026-12-15T11:18:00Z"
     },
     "mordialloc": {
       "name": "Mordialloc",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Mordialloc-District-results",
-      "vec_updated": "Friday, 11 December 2026 19:00:09",
-      "fetched": "2026-12-11T08:25:39Z",
+      "vec_updated": null,
+      "fetched": "2026-12-15T11:18:00Z",
       "enrolment": 54102,
       "formal": 48417,
       "informal": 2185,
@@ -8471,8 +8575,11 @@
       "counted_pct": 93.5,
       "centres_counted": 17,
       "centres_total": 17,
-      "declared": false,
-      "elected": null,
+      "declared": true,
+      "elected": {
+        "name": "O'HALLORAN, Paul",
+        "party": "LIB"
+      },
       "candidates": [
         {
           "id": "c1",
@@ -8567,7 +8674,7 @@
       "margin_votes": 11371,
       "uncounted_estimate": 2038,
       "status": "called",
-      "called_by": "site",
+      "called_by": "vec",
       "holder": "ALP",
       "changes_hands": true,
       "swing_2cp": 19.9,
@@ -8580,10 +8687,10 @@
         "postal_counted": 6621,
         "outstanding": 2038
       },
-      "vec_stage": "Provisional",
+      "vec_stage": null,
       "recount": false,
       "dop_url": null,
-      "assessment": "won",
+      "assessment": "declared",
       "doubt_reason": null,
       "trail_needs_pct": null,
       "tcp_counted": 48417,
@@ -8621,8 +8728,8 @@
         "other": 0,
         "postal_not_returned": 1357
       },
-      "changed_at": "2026-12-11T08:25:39Z",
-      "booths_read_at": "2026-12-11T08:25:39Z"
+      "changed_at": "2026-12-15T11:18:00Z",
+      "booths_read_at": "2026-12-15T11:18:00Z"
     },
     "mornington": {
       "name": "Mornington",
@@ -8787,8 +8894,8 @@
     "morwell": {
       "name": "Morwell",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Morwell-District-results",
-      "vec_updated": "Friday, 11 December 2026 19:00:10",
-      "fetched": "2026-12-11T08:25:39Z",
+      "vec_updated": null,
+      "fetched": "2026-12-15T11:18:00Z",
       "enrolment": 55328,
       "formal": 47131,
       "informal": 2719,
@@ -8796,8 +8903,11 @@
       "counted_pct": 90.1,
       "centres_counted": 20,
       "centres_total": 20,
-      "declared": false,
-      "elected": null,
+      "declared": true,
+      "elected": {
+        "name": "CAMERON, Martin",
+        "party": "NAT"
+      },
       "candidates": [
         {
           "id": "c7",
@@ -8884,7 +8994,7 @@
       "margin_votes": 4827,
       "uncounted_estimate": 2213,
       "status": "called",
-      "called_by": "site",
+      "called_by": "vec",
       "holder": "NAT",
       "changes_hands": false,
       "swing_2cp": null,
@@ -8897,10 +9007,10 @@
         "postal_counted": 3659,
         "outstanding": 2213
       },
-      "vec_stage": "Provisional",
+      "vec_stage": null,
       "recount": false,
       "dop_url": null,
-      "assessment": "won",
+      "assessment": "declared",
       "doubt_reason": null,
       "trail_needs_pct": null,
       "tcp_counted": 47131,
@@ -8934,14 +9044,14 @@
         "other": 0,
         "postal_not_returned": 931
       },
-      "changed_at": "2026-12-11T08:25:39Z",
-      "booths_read_at": "2026-12-11T08:25:39Z"
+      "changed_at": "2026-12-15T11:18:00Z",
+      "booths_read_at": "2026-12-15T11:18:00Z"
     },
     "mulgrave": {
       "name": "Mulgrave",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Mulgrave-District-results",
-      "vec_updated": "Friday, 11 December 2026 19:00:10",
-      "fetched": "2026-12-11T08:25:39Z",
+      "vec_updated": null,
+      "fetched": "2026-12-15T11:18:00Z",
       "enrolment": 48090,
       "formal": 40580,
       "informal": 3099,
@@ -8949,8 +9059,11 @@
       "counted_pct": 90.8,
       "centres_counted": 19,
       "centres_total": 19,
-      "declared": false,
-      "elected": null,
+      "declared": true,
+      "elected": {
+        "name": "TRAN, Charles",
+        "party": "LIB"
+      },
       "candidates": [
         {
           "id": "c3",
@@ -9045,7 +9158,7 @@
       "margin_votes": 5470,
       "uncounted_estimate": 2544,
       "status": "called",
-      "called_by": "site",
+      "called_by": "vec",
       "holder": "ALP",
       "changes_hands": true,
       "swing_2cp": 16.9,
@@ -9058,10 +9171,10 @@
         "postal_counted": 6558,
         "outstanding": 2544
       },
-      "vec_stage": "Provisional",
+      "vec_stage": null,
       "recount": false,
       "dop_url": null,
-      "assessment": "won",
+      "assessment": "declared",
       "doubt_reason": null,
       "trail_needs_pct": null,
       "tcp_counted": 40580,
@@ -9072,8 +9185,8 @@
           4183
         ],
         "Early": [
-          13045,
-          9788
+          13052,
+          9791
         ],
         "Postal": [
           3781,
@@ -9081,7 +9194,7 @@
         ],
         "Absent": [
           703,
-          592
+          596
         ],
         "MarkedAsVoted": [
           3,
@@ -9099,14 +9212,14 @@
         "other": 0,
         "postal_not_returned": 1304
       },
-      "changed_at": "2026-12-11T08:25:39Z",
-      "booths_read_at": "2026-12-11T08:25:39Z"
+      "changed_at": "2026-12-15T11:18:00Z",
+      "booths_read_at": "2026-12-15T11:18:00Z"
     },
     "murray-plains": {
       "name": "Murray Plains",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Murray-Plains-District-results",
-      "vec_updated": "Friday, 11 December 2026 19:00:10",
-      "fetched": "2026-12-11T08:25:39Z",
+      "vec_updated": null,
+      "fetched": "2026-12-15T11:18:00Z",
       "enrolment": 48371,
       "formal": 41833,
       "informal": 2170,
@@ -9114,8 +9227,11 @@
       "counted_pct": 91.0,
       "centres_counted": 36,
       "centres_total": 36,
-      "declared": false,
-      "elected": null,
+      "declared": true,
+      "elected": {
+        "name": "HOSKING, Brett",
+        "party": "NAT"
+      },
       "candidates": [
         {
           "id": "c4",
@@ -9202,7 +9318,7 @@
       "margin_votes": 2133,
       "uncounted_estimate": 1365,
       "status": "called",
-      "called_by": "site",
+      "called_by": "vec",
       "holder": "NAT",
       "changes_hands": false,
       "swing_2cp": null,
@@ -9215,10 +9331,10 @@
         "postal_counted": 3181,
         "outstanding": 1365
       },
-      "vec_stage": "Provisional",
+      "vec_stage": null,
       "recount": false,
       "dop_url": null,
-      "assessment": "won",
+      "assessment": "declared",
       "doubt_reason": null,
       "trail_needs_pct": null,
       "tcp_counted": 41833,
@@ -9256,14 +9372,14 @@
         "other": 0,
         "postal_not_returned": 764
       },
-      "changed_at": "2026-12-11T02:53:30Z",
-      "booths_read_at": "2026-12-11T08:25:39Z"
+      "changed_at": "2026-12-15T11:18:00Z",
+      "booths_read_at": "2026-12-15T11:18:00Z"
     },
     "narracan": {
       "name": "Narracan",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Narracan-District-results",
-      "vec_updated": "Friday, 11 December 2026 19:00:10",
-      "fetched": "2026-12-11T08:25:39Z",
+      "vec_updated": null,
+      "fetched": "2026-12-15T11:18:00Z",
       "enrolment": 55254,
       "formal": 50251,
       "informal": 1230,
@@ -9271,8 +9387,11 @@
       "counted_pct": 93.2,
       "centres_counted": 32,
       "centres_total": 32,
-      "declared": false,
-      "elected": null,
+      "declared": true,
+      "elected": {
+        "name": "FARNHAM, Wayne",
+        "party": "LIB"
+      },
       "candidates": [
         {
           "id": "c5",
@@ -9351,7 +9470,7 @@
       "margin_votes": 5851,
       "uncounted_estimate": 1324,
       "status": "called",
-      "called_by": "site",
+      "called_by": "vec",
       "holder": "LIB",
       "changes_hands": false,
       "swing_2cp": null,
@@ -9364,10 +9483,10 @@
         "postal_counted": 6360,
         "outstanding": 1324
       },
-      "vec_stage": "Provisional",
+      "vec_stage": null,
       "recount": false,
       "dop_url": null,
-      "assessment": "won",
+      "assessment": "declared",
       "doubt_reason": null,
       "trail_needs_pct": null,
       "tcp_counted": 50251,
@@ -9401,14 +9520,14 @@
         "other": 0,
         "postal_not_returned": 1717
       },
-      "changed_at": "2026-12-11T02:53:30Z",
-      "booths_read_at": "2026-12-11T08:25:39Z"
+      "changed_at": "2026-12-15T11:18:00Z",
+      "booths_read_at": "2026-12-15T11:18:00Z"
     },
     "narre-warren-north": {
       "name": "Narre Warren North",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Narre-Warren-North-District-results",
-      "vec_updated": "Saturday, 12 December 2026 13:00:11",
-      "fetched": "2026-12-12T02:19:38Z",
+      "vec_updated": null,
+      "fetched": "2026-12-15T11:18:00Z",
       "enrolment": 53493,
       "formal": 45165,
       "informal": 3232,
@@ -9416,8 +9535,11 @@
       "counted_pct": 90.5,
       "centres_counted": 16,
       "centres_total": 16,
-      "declared": false,
-      "elected": null,
+      "declared": true,
+      "elected": {
+        "name": "NATHANIELSZ, Shemane",
+        "party": "LIB"
+      },
       "candidates": [
         {
           "id": "c1",
@@ -9512,7 +9634,7 @@
       "margin_votes": 7183,
       "uncounted_estimate": 2447,
       "status": "called",
-      "called_by": "site",
+      "called_by": "vec",
       "holder": "ALP",
       "changes_hands": true,
       "swing_2cp": 17.1,
@@ -9525,10 +9647,10 @@
         "postal_counted": 7340,
         "outstanding": 2447
       },
-      "vec_stage": "Provisional",
+      "vec_stage": null,
       "recount": false,
       "dop_url": null,
-      "assessment": "won",
+      "assessment": "declared",
       "doubt_reason": null,
       "trail_needs_pct": null,
       "tcp_counted": 45165,
@@ -9566,14 +9688,14 @@
         "other": 0,
         "postal_not_returned": 1224
       },
-      "changed_at": "2026-12-11T19:05:06Z",
-      "booths_read_at": "2026-12-12T02:19:38Z"
+      "changed_at": "2026-12-15T11:18:00Z",
+      "booths_read_at": "2026-12-15T11:18:00Z"
     },
     "narre-warren-south": {
       "name": "Narre Warren South",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Narre-Warren-South-District-results",
-      "vec_updated": "Friday, 11 December 2026 19:00:11",
-      "fetched": "2026-12-11T08:25:39Z",
+      "vec_updated": null,
+      "fetched": "2026-12-15T11:18:00Z",
       "enrolment": 57195,
       "formal": 48319,
       "informal": 3664,
@@ -9581,8 +9703,11 @@
       "counted_pct": 90.9,
       "centres_counted": 18,
       "centres_total": 18,
-      "declared": false,
-      "elected": null,
+      "declared": true,
+      "elected": {
+        "name": "PETERSON, Norliah",
+        "party": "LIB"
+      },
       "candidates": [
         {
           "id": "c7",
@@ -9676,8 +9801,8 @@
       },
       "margin_votes": 2277,
       "uncounted_estimate": 2796,
-      "status": "leading",
-      "called_by": null,
+      "status": "called",
+      "called_by": "vec",
       "holder": "ALP",
       "changes_hands": true,
       "swing_2cp": 10.9,
@@ -9690,12 +9815,12 @@
         "postal_counted": 7225,
         "outstanding": 2796
       },
-      "vec_stage": "Provisional",
+      "vec_stage": null,
       "recount": false,
       "dop_url": null,
-      "assessment": "leading",
+      "assessment": "declared",
       "doubt_reason": null,
-      "trail_needs_pct": 90.7,
+      "trail_needs_pct": null,
       "tcp_counted": 48319,
       "tcp_pending": 0,
       "tcp_types": {
@@ -9731,14 +9856,14 @@
         "other": 0,
         "postal_not_returned": 1237
       },
-      "changed_at": "2026-12-11T08:25:39Z",
-      "booths_read_at": "2026-12-11T08:25:39Z"
+      "changed_at": "2026-12-15T11:18:00Z",
+      "booths_read_at": "2026-12-15T11:18:00Z"
     },
     "nepean": {
       "name": "Nepean",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Nepean-District-results",
-      "vec_updated": "Friday, 11 December 2026 19:00:11",
-      "fetched": "2026-12-11T08:25:39Z",
+      "vec_updated": null,
+      "fetched": "2026-12-15T11:18:00Z",
       "enrolment": 51871,
       "formal": 44518,
       "informal": 2881,
@@ -9746,8 +9871,11 @@
       "counted_pct": 91.4,
       "centres_counted": 12,
       "centres_total": 12,
-      "declared": false,
-      "elected": null,
+      "declared": true,
+      "elected": {
+        "name": "MARSH, Anthony",
+        "party": "LIB"
+      },
       "candidates": [
         {
           "id": "c8",
@@ -9850,7 +9978,7 @@
       "margin_votes": 15356,
       "uncounted_estimate": 2724,
       "status": "called",
-      "called_by": "site",
+      "called_by": "vec",
       "holder": "LIB",
       "changes_hands": false,
       "swing_2cp": null,
@@ -9863,10 +9991,10 @@
         "postal_counted": 6655,
         "outstanding": 2724
       },
-      "vec_stage": "Provisional",
+      "vec_stage": null,
       "recount": false,
       "dop_url": null,
-      "assessment": "won",
+      "assessment": "declared",
       "doubt_reason": null,
       "trail_needs_pct": null,
       "tcp_counted": 44518,
@@ -9904,14 +10032,14 @@
         "other": 0,
         "postal_not_returned": 2328
       },
-      "changed_at": "2026-12-11T02:53:30Z",
-      "booths_read_at": "2026-12-11T08:25:39Z"
+      "changed_at": "2026-12-15T11:18:00Z",
+      "booths_read_at": "2026-12-15T11:18:00Z"
     },
     "niddrie": {
       "name": "Niddrie",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Niddrie-District-results",
-      "vec_updated": "Saturday, 12 December 2026 13:00:11",
-      "fetched": "2026-12-12T02:19:38Z",
+      "vec_updated": null,
+      "fetched": "2026-12-15T11:18:00Z",
       "enrolment": 52610,
       "formal": 44689,
       "informal": 3884,
@@ -9919,8 +10047,11 @@
       "counted_pct": 92.3,
       "centres_counted": 18,
       "centres_total": 18,
-      "declared": false,
-      "elected": null,
+      "declared": true,
+      "elected": {
+        "name": "BYRNE, Samantha",
+        "party": "LIB"
+      },
       "candidates": [
         {
           "id": "c4",
@@ -10039,7 +10170,7 @@
       "margin_votes": 12257,
       "uncounted_estimate": 3243,
       "status": "called",
-      "called_by": "site",
+      "called_by": "vec",
       "holder": "ALP",
       "changes_hands": true,
       "swing_2cp": 20.4,
@@ -10052,10 +10183,10 @@
         "postal_counted": 8136,
         "outstanding": 3243
       },
-      "vec_stage": "Provisional",
+      "vec_stage": null,
       "recount": false,
       "dop_url": null,
-      "assessment": "won",
+      "assessment": "declared",
       "doubt_reason": null,
       "trail_needs_pct": null,
       "tcp_counted": 44689,
@@ -10093,14 +10224,14 @@
         "other": 0,
         "postal_not_returned": 1358
       },
-      "changed_at": "2026-12-11T19:05:06Z",
-      "booths_read_at": "2026-12-12T02:19:38Z"
+      "changed_at": "2026-12-15T11:18:00Z",
+      "booths_read_at": "2026-12-15T11:18:00Z"
     },
     "northcote": {
       "name": "Northcote",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Northcote-District-results",
-      "vec_updated": "Monday, 14 December 2026 22:10:55",
-      "fetched": "2026-12-14T13:20:52Z",
+      "vec_updated": null,
+      "fetched": "2026-12-15T11:18:00Z",
       "enrolment": 53893,
       "formal": 47228,
       "informal": 2439,
@@ -10108,8 +10239,11 @@
       "counted_pct": 92.2,
       "centres_counted": 18,
       "centres_total": 18,
-      "declared": false,
-      "elected": null,
+      "declared": true,
+      "elected": {
+        "name": "GOME, Campbell",
+        "party": "GRN"
+      },
       "candidates": [
         {
           "id": "c10",
@@ -10220,7 +10354,7 @@
       "margin_votes": 9792,
       "uncounted_estimate": 1829,
       "status": "called",
-      "called_by": "site",
+      "called_by": "vec",
       "holder": "ALP",
       "changes_hands": true,
       "swing_2cp": 10.6,
@@ -10233,10 +10367,10 @@
         "postal_counted": 4325,
         "outstanding": 1829
       },
-      "vec_stage": "Provisional",
+      "vec_stage": null,
       "recount": false,
       "dop_url": null,
-      "assessment": "won",
+      "assessment": "declared",
       "doubt_reason": null,
       "trail_needs_pct": null,
       "tcp_counted": 47228,
@@ -10274,8 +10408,8 @@
         "other": 0,
         "postal_not_returned": 1405
       },
-      "changed_at": "2026-12-14T13:20:52Z",
-      "booths_read_at": "2026-12-14T13:20:52Z"
+      "changed_at": "2026-12-15T11:18:00Z",
+      "booths_read_at": "2026-12-15T11:18:00Z"
     },
     "oakleigh": {
       "name": "Oakleigh",
@@ -10432,8 +10566,8 @@
     "ovens-valley": {
       "name": "Ovens Valley",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ovens-Valley-District-results",
-      "vec_updated": "Monday, 14 December 2026 22:10:56",
-      "fetched": "2026-12-14T13:20:52Z",
+      "vec_updated": null,
+      "fetched": "2026-12-15T11:18:00Z",
       "enrolment": 49586,
       "formal": 42082,
       "informal": 2781,
@@ -10441,8 +10575,11 @@
       "counted_pct": 90.5,
       "centres_counted": 33,
       "centres_total": 33,
-      "declared": false,
-      "elected": null,
+      "declared": true,
+      "elected": {
+        "name": "McCURDY, Tim",
+        "party": "NAT"
+      },
       "candidates": [
         {
           "id": "c1",
@@ -10545,7 +10682,7 @@
       "margin_votes": 11514,
       "uncounted_estimate": 1858,
       "status": "called",
-      "called_by": "site",
+      "called_by": "vec",
       "holder": "NAT",
       "changes_hands": false,
       "swing_2cp": null,
@@ -10558,10 +10695,10 @@
         "postal_counted": 4626,
         "outstanding": 1858
       },
-      "vec_stage": "Provisional",
+      "vec_stage": null,
       "recount": false,
       "dop_url": null,
-      "assessment": "won",
+      "assessment": "declared",
       "doubt_reason": null,
       "trail_needs_pct": null,
       "tcp_counted": 42082,
@@ -10599,14 +10736,14 @@
         "other": 0,
         "postal_not_returned": 1139
       },
-      "changed_at": "2026-12-12T11:01:18Z",
-      "booths_read_at": "2026-12-14T13:20:52Z"
+      "changed_at": "2026-12-15T11:18:00Z",
+      "booths_read_at": "2026-12-15T11:18:00Z"
     },
     "pakenham": {
       "name": "Pakenham",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Pakenham-District-results",
-      "vec_updated": "Monday, 14 December 2026 22:10:57",
-      "fetched": "2026-12-14T13:20:52Z",
+      "vec_updated": null,
+      "fetched": "2026-12-15T11:18:00Z",
       "enrolment": 55910,
       "formal": 47659,
       "informal": 3539,
@@ -10614,8 +10751,11 @@
       "counted_pct": 91.6,
       "centres_counted": 15,
       "centres_total": 15,
-      "declared": false,
-      "elected": null,
+      "declared": true,
+      "elected": {
+        "name": "DYSON, Radmila",
+        "party": "LIB"
+      },
       "candidates": [
         {
           "id": "c7",
@@ -10726,7 +10866,7 @@
       "margin_votes": 11311,
       "uncounted_estimate": 3152,
       "status": "called",
-      "called_by": "site",
+      "called_by": "vec",
       "holder": "ALP",
       "changes_hands": true,
       "swing_2cp": null,
@@ -10739,10 +10879,10 @@
         "postal_counted": 7350,
         "outstanding": 3152
       },
-      "vec_stage": "Provisional",
+      "vec_stage": null,
       "recount": false,
       "dop_url": null,
-      "assessment": "won",
+      "assessment": "declared",
       "doubt_reason": null,
       "trail_needs_pct": null,
       "tcp_counted": 47659,
@@ -10780,14 +10920,14 @@
         "other": 0,
         "postal_not_returned": 1559
       },
-      "changed_at": "2026-12-12T11:01:18Z",
-      "booths_read_at": "2026-12-14T13:20:52Z"
+      "changed_at": "2026-12-15T11:18:00Z",
+      "booths_read_at": "2026-12-15T11:18:00Z"
     },
     "pascoe-vale": {
       "name": "Pascoe Vale",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Pascoe-Vale-District-results",
-      "vec_updated": "Monday, 14 December 2026 22:10:57",
-      "fetched": "2026-12-14T13:20:52Z",
+      "vec_updated": null,
+      "fetched": "2026-12-15T11:18:00Z",
       "enrolment": 52169,
       "formal": 44831,
       "informal": 2582,
@@ -10795,8 +10935,11 @@
       "counted_pct": 90.9,
       "centres_counted": 22,
       "centres_total": 22,
-      "declared": false,
-      "elected": null,
+      "declared": true,
+      "elected": {
+        "name": "PANOPOULOS, Angelica",
+        "party": "GRN"
+      },
       "candidates": [
         {
           "id": "c5",
@@ -10907,7 +11050,7 @@
       "margin_votes": 13523,
       "uncounted_estimate": 2226,
       "status": "called",
-      "called_by": "site",
+      "called_by": "vec",
       "holder": "ALP",
       "changes_hands": true,
       "swing_2cp": null,
@@ -10920,10 +11063,10 @@
         "postal_counted": 6263,
         "outstanding": 2226
       },
-      "vec_stage": "Provisional",
+      "vec_stage": null,
       "recount": false,
       "dop_url": null,
-      "assessment": "won",
+      "assessment": "declared",
       "doubt_reason": null,
       "trail_needs_pct": null,
       "tcp_counted": 44831,
@@ -10961,14 +11104,14 @@
         "other": 0,
         "postal_not_returned": 1285
       },
-      "changed_at": "2026-12-14T13:20:52Z",
-      "booths_read_at": "2026-12-14T13:20:52Z"
+      "changed_at": "2026-12-15T11:18:00Z",
+      "booths_read_at": "2026-12-15T11:18:00Z"
     },
     "point-cook": {
       "name": "Point Cook",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Point-Cook-District-results",
-      "vec_updated": "Friday, 11 December 2026 19:00:12",
-      "fetched": "2026-12-11T08:25:39Z",
+      "vec_updated": null,
+      "fetched": "2026-12-15T11:18:00Z",
       "enrolment": 55756,
       "formal": 47726,
       "informal": 3139,
@@ -10976,8 +11119,11 @@
       "counted_pct": 91.2,
       "centres_counted": 12,
       "centres_total": 12,
-      "declared": false,
-      "elected": null,
+      "declared": true,
+      "elected": {
+        "name": "REDDY, Raja",
+        "party": "LIB"
+      },
       "candidates": [
         {
           "id": "c8",
@@ -11080,7 +11226,7 @@
       "margin_votes": 5232,
       "uncounted_estimate": 2331,
       "status": "called",
-      "called_by": "site",
+      "called_by": "vec",
       "holder": "ALP",
       "changes_hands": true,
       "swing_2cp": 13.8,
@@ -11093,10 +11239,10 @@
         "postal_counted": 5938,
         "outstanding": 2331
       },
-      "vec_stage": "Provisional",
+      "vec_stage": null,
       "recount": false,
       "dop_url": null,
-      "assessment": "won",
+      "assessment": "declared",
       "doubt_reason": null,
       "trail_needs_pct": null,
       "tcp_counted": 47726,
@@ -11134,14 +11280,14 @@
         "other": 0,
         "postal_not_returned": 1289
       },
-      "changed_at": "2026-12-11T08:25:39Z",
-      "booths_read_at": "2026-12-11T08:25:39Z"
+      "changed_at": "2026-12-15T11:18:00Z",
+      "booths_read_at": "2026-12-15T11:18:00Z"
     },
     "polwarth": {
       "name": "Polwarth",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Polwarth-District-results",
-      "vec_updated": "Friday, 11 December 2026 19:00:12",
-      "fetched": "2026-12-11T08:25:39Z",
+      "vec_updated": null,
+      "fetched": "2026-12-15T11:18:00Z",
       "enrolment": 55081,
       "formal": 48975,
       "informal": 2325,
@@ -11149,8 +11295,11 @@
       "counted_pct": 93.1,
       "centres_counted": 32,
       "centres_total": 32,
-      "declared": false,
-      "elected": null,
+      "declared": true,
+      "elected": {
+        "name": "RIORDAN, Richard",
+        "party": "LIB"
+      },
       "candidates": [
         {
           "id": "c2",
@@ -11237,7 +11386,7 @@
       "margin_votes": 13095,
       "uncounted_estimate": 1471,
       "status": "called",
-      "called_by": "site",
+      "called_by": "vec",
       "holder": "LIB",
       "changes_hands": false,
       "swing_2cp": null,
@@ -11250,36 +11399,15 @@
         "postal_counted": 5264,
         "outstanding": 1471
       },
-      "vec_stage": "Provisional",
+      "vec_stage": null,
       "recount": false,
       "dop_url": null,
-      "assessment": "won",
+      "assessment": "declared",
       "doubt_reason": null,
       "trail_needs_pct": null,
       "tcp_counted": 48975,
       "tcp_pending": 0,
-      "tcp_types": {
-        "Ordinary": [
-          10505,
-          6476
-        ],
-        "Early": [
-          14992,
-          9502
-        ],
-        "Postal": [
-          2978,
-          1319
-        ],
-        "Absent": [
-          1033,
-          852
-        ],
-        "Provisional": [
-          170,
-          130
-        ]
-      },
+      "tcp_types": null,
       "to_count": {
         "total": 1471,
         "postal": 753,
@@ -11287,14 +11415,14 @@
         "other": 0,
         "postal_not_returned": 1544
       },
-      "changed_at": "2026-12-11T02:53:30Z",
-      "booths_read_at": "2026-12-11T08:25:39Z"
+      "changed_at": "2026-12-15T11:18:00Z",
+      "booths_read_at": "2026-12-15T11:18:00Z"
     },
     "prahran": {
       "name": "Prahran",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Prahran-District-results",
-      "vec_updated": "Monday, 14 December 2026 22:10:58",
-      "fetched": "2026-12-14T13:20:52Z",
+      "vec_updated": null,
+      "fetched": "2026-12-15T11:18:00Z",
       "enrolment": 49678,
       "formal": 40756,
       "informal": 2756,
@@ -11302,8 +11430,11 @@
       "counted_pct": 87.6,
       "centres_counted": 20,
       "centres_total": 20,
-      "declared": false,
-      "elected": null,
+      "declared": true,
+      "elected": {
+        "name": "WESTAWAY, Rachel",
+        "party": "LIB"
+      },
       "candidates": [
         {
           "id": "c4",
@@ -11437,8 +11568,8 @@
       },
       "margin_votes": 716,
       "uncounted_estimate": 2256,
-      "status": "leading",
-      "called_by": null,
+      "status": "called",
+      "called_by": "vec",
       "holder": "LIB",
       "changes_hands": false,
       "swing_2cp": 12.9,
@@ -11451,40 +11582,15 @@
         "postal_counted": 6820,
         "outstanding": 2256
       },
-      "vec_stage": "Provisional",
+      "vec_stage": null,
       "recount": false,
       "dop_url": null,
-      "assessment": "leading",
+      "assessment": "declared",
       "doubt_reason": null,
-      "trail_needs_pct": 65.9,
+      "trail_needs_pct": null,
       "tcp_counted": 40756,
       "tcp_pending": 0,
-      "tcp_types": {
-        "Ordinary": [
-          4060,
-          5592
-        ],
-        "Early": [
-          11393,
-          10447
-        ],
-        "Postal": [
-          4120,
-          2700
-        ],
-        "Absent": [
-          918,
-          1076
-        ],
-        "MarkedAsVoted": [
-          1,
-          3
-        ],
-        "Provisional": [
-          214,
-          232
-        ]
-      },
+      "tcp_types": null,
       "to_count": {
         "total": 2256,
         "postal": 856,
@@ -11492,14 +11598,14 @@
         "other": 0,
         "postal_not_returned": 2588
       },
-      "changed_at": "2026-12-11T08:25:39Z",
-      "booths_read_at": "2026-12-14T13:20:52Z"
+      "changed_at": "2026-12-15T11:18:00Z",
+      "booths_read_at": "2026-12-15T11:18:00Z"
     },
     "preston": {
       "name": "Preston",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Preston-District-results",
-      "vec_updated": "Monday, 14 December 2026 22:10:59",
-      "fetched": "2026-12-14T13:20:52Z",
+      "vec_updated": null,
+      "fetched": "2026-12-15T11:18:00Z",
       "enrolment": 53545,
       "formal": 43846,
       "informal": 4089,
@@ -11507,8 +11613,11 @@
       "counted_pct": 89.5,
       "centres_counted": 19,
       "centres_total": 19,
-      "declared": false,
-      "elected": null,
+      "declared": true,
+      "elected": {
+        "name": "SANGARYA, Loki",
+        "party": "GRN"
+      },
       "candidates": [
         {
           "id": "c11",
@@ -11627,7 +11736,7 @@
       "margin_votes": 9940,
       "uncounted_estimate": 2968,
       "status": "called",
-      "called_by": "site",
+      "called_by": "vec",
       "holder": "ALP",
       "changes_hands": true,
       "swing_2cp": null,
@@ -11640,40 +11749,15 @@
         "postal_counted": 5846,
         "outstanding": 2968
       },
-      "vec_stage": "Provisional",
+      "vec_stage": null,
       "recount": false,
       "dop_url": null,
-      "assessment": "won",
+      "assessment": "declared",
       "doubt_reason": null,
       "trail_needs_pct": null,
       "tcp_counted": 43846,
       "tcp_pending": 0,
-      "tcp_types": {
-        "Ordinary": [
-          8287,
-          0
-        ],
-        "Early": [
-          12555,
-          0
-        ],
-        "Postal": [
-          3054,
-          0
-        ],
-        "Absent": [
-          1271,
-          0
-        ],
-        "MarkedAsVoted": [
-          0,
-          0
-        ],
-        "Provisional": [
-          90,
-          0
-        ]
-      },
+      "tcp_types": null,
       "to_count": {
         "total": 2968,
         "postal": 1062,
@@ -11681,14 +11765,14 @@
         "other": 0,
         "postal_not_returned": 1284
       },
-      "changed_at": "2026-12-12T11:01:18Z",
-      "booths_read_at": "2026-12-14T13:20:52Z"
+      "changed_at": "2026-12-15T11:18:00Z",
+      "booths_read_at": "2026-12-15T11:18:00Z"
     },
     "richmond": {
       "name": "Richmond",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Richmond-District-results",
-      "vec_updated": "Monday, 14 December 2026 22:10:59",
-      "fetched": "2026-12-14T13:20:52Z",
+      "vec_updated": null,
+      "fetched": "2026-12-15T11:18:00Z",
       "enrolment": 49900,
       "formal": 41876,
       "informal": 2180,
@@ -11696,8 +11780,11 @@
       "counted_pct": 88.3,
       "centres_counted": 16,
       "centres_total": 16,
-      "declared": false,
-      "elected": null,
+      "declared": true,
+      "elected": {
+        "name": "de VIETRI, Gabrielle",
+        "party": "GRN"
+      },
       "candidates": [
         {
           "id": "c8",
@@ -11800,7 +11887,7 @@
       "margin_votes": 13864,
       "uncounted_estimate": 1693,
       "status": "called",
-      "called_by": "site",
+      "called_by": "vec",
       "holder": "GRN",
       "changes_hands": false,
       "swing_2cp": null,
@@ -11813,40 +11900,15 @@
         "postal_counted": 4752,
         "outstanding": 1693
       },
-      "vec_stage": "Provisional",
+      "vec_stage": null,
       "recount": false,
       "dop_url": null,
-      "assessment": "won",
+      "assessment": "declared",
       "doubt_reason": null,
       "trail_needs_pct": null,
       "tcp_counted": 41876,
       "tcp_pending": 0,
-      "tcp_types": {
-        "Ordinary": [
-          7231,
-          0
-        ],
-        "Early": [
-          13960,
-          0
-        ],
-        "Postal": [
-          2551,
-          0
-        ],
-        "Absent": [
-          1461,
-          0
-        ],
-        "MarkedAsVoted": [
-          2,
-          0
-        ],
-        "Provisional": [
-          255,
-          0
-        ]
-      },
+      "tcp_types": null,
       "to_count": {
         "total": 1693,
         "postal": 615,
@@ -11854,8 +11916,8 @@
         "other": 0,
         "postal_not_returned": 1837
       },
-      "changed_at": "2026-12-11T08:25:39Z",
-      "booths_read_at": "2026-12-14T13:20:52Z"
+      "changed_at": "2026-12-15T11:18:00Z",
+      "booths_read_at": "2026-12-15T11:18:00Z"
     },
     "ringwood": {
       "name": "Ringwood",
@@ -12036,8 +12098,8 @@
     "ripon": {
       "name": "Ripon",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ripon-District-results",
-      "vec_updated": "Monday, 14 December 2026 22:11:00",
-      "fetched": "2026-12-14T13:20:52Z",
+      "vec_updated": "Tuesday, 15 December 2026 20:18:02",
+      "fetched": "2026-12-15T11:18:00Z",
       "enrolment": 54525,
       "formal": 45813,
       "informal": 4528,
@@ -12203,7 +12265,7 @@
         "postal_not_returned": 1912
       },
       "changed_at": "2026-12-14T13:20:52Z",
-      "booths_read_at": "2026-12-14T13:20:52Z"
+      "booths_read_at": "2026-12-15T11:18:00Z"
     },
     "rowville": {
       "name": "Rowville",
@@ -12512,8 +12574,8 @@
     "shepparton": {
       "name": "Shepparton",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Shepparton-District-results",
-      "vec_updated": "Friday, 11 December 2026 19:00:14",
-      "fetched": "2026-12-11T08:25:39Z",
+      "vec_updated": null,
+      "fetched": "2026-12-15T11:18:00Z",
       "enrolment": 52626,
       "formal": 43546,
       "informal": 3416,
@@ -12521,8 +12583,11 @@
       "counted_pct": 89.2,
       "centres_counted": 30,
       "centres_total": 30,
-      "declared": false,
-      "elected": null,
+      "declared": true,
+      "elected": {
+        "name": "SALI, Shane",
+        "party": "NAT"
+      },
       "candidates": [
         {
           "id": "c1",
@@ -12625,7 +12690,7 @@
       "margin_votes": 12522,
       "uncounted_estimate": 2418,
       "status": "called",
-      "called_by": "site",
+      "called_by": "vec",
       "holder": "NAT",
       "changes_hands": false,
       "swing_2cp": null,
@@ -12638,10 +12703,10 @@
         "postal_counted": 3504,
         "outstanding": 2418
       },
-      "vec_stage": "Provisional",
+      "vec_stage": null,
       "recount": false,
       "dop_url": null,
-      "assessment": "won",
+      "assessment": "declared",
       "doubt_reason": null,
       "trail_needs_pct": null,
       "tcp_counted": 43546,
@@ -12679,14 +12744,14 @@
         "other": 0,
         "postal_not_returned": 1555
       },
-      "changed_at": "2026-12-11T02:53:30Z",
-      "booths_read_at": "2026-12-11T08:25:39Z"
+      "changed_at": "2026-12-15T11:18:00Z",
+      "booths_read_at": "2026-12-15T11:18:00Z"
     },
     "south-barwon": {
       "name": "South Barwon",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/South-Barwon-District-results",
-      "vec_updated": "Friday, 11 December 2026 19:00:14",
-      "fetched": "2026-12-11T08:25:39Z",
+      "vec_updated": null,
+      "fetched": "2026-12-15T11:18:00Z",
       "enrolment": 61036,
       "formal": 54318,
       "informal": 2716,
@@ -12694,8 +12759,11 @@
       "counted_pct": 93.4,
       "centres_counted": 21,
       "centres_total": 21,
-      "declared": false,
-      "elected": null,
+      "declared": true,
+      "elected": {
+        "name": "PETTIT, Libby",
+        "party": "LIB"
+      },
       "candidates": [
         {
           "id": "c8",
@@ -12790,7 +12858,7 @@
       "margin_votes": 8540,
       "uncounted_estimate": 2043,
       "status": "called",
-      "called_by": "site",
+      "called_by": "vec",
       "holder": "ALP",
       "changes_hands": true,
       "swing_2cp": null,
@@ -12803,10 +12871,10 @@
         "postal_counted": 8115,
         "outstanding": 2043
       },
-      "vec_stage": "Provisional",
+      "vec_stage": null,
       "recount": false,
       "dop_url": null,
-      "assessment": "won",
+      "assessment": "declared",
       "doubt_reason": null,
       "trail_needs_pct": null,
       "tcp_counted": 54318,
@@ -12817,7 +12885,7 @@
           0
         ],
         "Early": [
-          17507,
+          17817,
           0
         ],
         "Postal": [
@@ -12825,7 +12893,7 @@
           0
         ],
         "Absent": [
-          367,
+          750,
           0
         ],
         "MarkedAsVoted": [
@@ -12844,8 +12912,8 @@
         "other": 0,
         "postal_not_returned": 2122
       },
-      "changed_at": "2026-12-11T08:25:39Z",
-      "booths_read_at": "2026-12-11T08:25:39Z"
+      "changed_at": "2026-12-15T11:18:00Z",
+      "booths_read_at": "2026-12-15T11:18:00Z"
     },
     "south-west-coast": {
       "name": "South-West Coast",
@@ -13178,15 +13246,15 @@
     "sunbury": {
       "name": "Sunbury",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Sunbury-District-results",
-      "vec_updated": "Monday, 14 December 2026 22:11:04",
-      "fetched": "2026-12-14T13:20:52Z",
+      "vec_updated": "Tuesday, 15 December 2026 20:18:04",
+      "fetched": "2026-12-15T11:18:00Z",
       "enrolment": 51664,
       "formal": 44043,
       "informal": 3678,
       "total": 47721,
       "counted_pct": 92.4,
-      "centres_counted": 14,
-      "centres_total": 14,
+      "centres_counted": 0,
+      "centres_total": 0,
       "declared": false,
       "elected": null,
       "candidates": [
@@ -13217,8 +13285,8 @@
         {
           "id": "c10",
           "name": "GRANGER-BROWN, Lauren",
-          "party": "OTH",
-          "party_name": "BROWN, Lauren",
+          "party": "GRN",
+          "party_name": "The Greens",
           "votes": 4277,
           "pct": 9.71
         },
@@ -13305,9 +13373,9 @@
         "basis": "distribution"
       },
       "margin_votes": 10013,
-      "uncounted_estimate": 3068,
-      "status": "called",
-      "called_by": "site",
+      "uncounted_estimate": 34339,
+      "status": "leading",
+      "called_by": null,
       "holder": "ALP",
       "changes_hands": true,
       "swing_2cp": null,
@@ -13316,23 +13384,23 @@
         "postal_returned": 7605,
         "postal_applications": 8729,
         "as_of": "2026-12-11",
-        "early_counted": 24672,
-        "postal_counted": 6599,
-        "outstanding": 3068
+        "early_counted": 0,
+        "postal_counted": 0,
+        "outstanding": 34339
       },
       "vec_stage": "Provisional",
       "recount": false,
       "dop_url": null,
-      "assessment": "won",
+      "assessment": "leading",
       "doubt_reason": null,
-      "trail_needs_pct": null,
+      "trail_needs_pct": 64.6,
       "tcp_counted": 44043,
       "tcp_pending": 0,
       "tcp_types": null,
       "to_count": {
-        "total": 3068,
-        "postal": 1006,
-        "early": 2062,
+        "total": 34339,
+        "postal": 7605,
+        "early": 26734,
         "other": 0,
         "postal_not_returned": 1124
       },
@@ -13342,15 +13410,15 @@
     "sydenham": {
       "name": "Sydenham",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Sydenham-District-results",
-      "vec_updated": "Friday, 11 December 2026 19:00:16",
-      "fetched": "2026-12-11T08:25:39Z",
+      "vec_updated": "Tuesday, 15 December 2026 20:18:04",
+      "fetched": "2026-12-15T11:18:00Z",
       "enrolment": 64794,
-      "formal": 53011,
-      "informal": 6184,
-      "total": 59195,
+      "formal": 52883,
+      "informal": 6313,
+      "total": 59196,
       "counted_pct": 91.4,
-      "centres_counted": 15,
-      "centres_total": 15,
+      "centres_counted": 0,
+      "centres_total": 0,
       "declared": false,
       "elected": null,
       "candidates": [
@@ -13359,47 +13427,47 @@
           "name": "MOUSSI, Nathalie",
           "party": "LIB",
           "party_name": "Liberal",
-          "votes": 15192,
-          "pct": 28.66
+          "votes": 15195,
+          "pct": 28.73
         },
         {
           "id": "c6",
           "name": "BAUCH, Joh",
           "party": "ONP",
           "party_name": "One Nation Victoria",
-          "votes": 13857,
-          "pct": 26.14
+          "votes": 13799,
+          "pct": 26.09
         },
         {
           "id": "c10",
           "name": "RASIC, Uros",
           "party": "ALP",
           "party_name": "Australian Labor Party",
-          "votes": 10877,
-          "pct": 20.52
+          "votes": 10883,
+          "pct": 20.58
         },
         {
           "id": "c11",
           "name": "JANE, Maggie",
           "party": "GRN",
           "party_name": "The Greens",
-          "votes": 5077,
-          "pct": 9.58
+          "votes": 5073,
+          "pct": 9.59
         },
         {
           "id": "c12",
           "name": "KHAN, Shania",
           "party": "VS",
           "party_name": "Victorian Socialists",
-          "votes": 1834,
-          "pct": 3.46
+          "votes": 1824,
+          "pct": 3.45
         },
         {
           "id": "c2",
           "name": "CROES, Nancy G",
           "party": "FF",
           "party_name": "Family First",
-          "votes": 1527,
+          "votes": 1525,
           "pct": 2.88
         },
         {
@@ -13407,48 +13475,48 @@
           "name": "VANDENBERG, Ashleigh",
           "party": "IND",
           "party_name": null,
-          "votes": 1315,
-          "pct": 2.48
+          "votes": 1298,
+          "pct": 2.45
         },
         {
           "id": "c5",
           "name": "KERR, Maria",
           "party": "IND",
           "party_name": null,
-          "votes": 1224,
-          "pct": 2.31
+          "votes": 1213,
+          "pct": 2.29
         },
         {
           "id": "c8",
           "name": "SINCLAIR, Brandon",
           "party": "DLP",
           "party_name": "Labour DLP",
-          "votes": 706,
-          "pct": 1.33
+          "votes": 693,
+          "pct": 1.31
         },
         {
           "id": "c9",
           "name": "POON, Bruce",
           "party": "AJP",
           "party_name": "Animal Justice Party",
-          "votes": 655,
-          "pct": 1.24
+          "votes": 649,
+          "pct": 1.23
         },
         {
           "id": "c4",
           "name": "LANCASHIRE, Bruce",
           "party": "WEST",
           "party_name": "The West Party",
-          "votes": 525,
-          "pct": 0.99
+          "votes": 513,
+          "pct": 0.97
         },
         {
           "id": "c3",
           "name": "LANKALA KENDERLA, Laxmi",
           "party": "OTH",
           "party_name": "The Republican",
-          "votes": 222,
-          "pct": 0.42
+          "votes": 218,
+          "pct": 0.41
         }
       ],
       "tcp": [
@@ -13457,29 +13525,29 @@
           "name": "MOUSSI, Nathalie",
           "party": "LIB",
           "party_name": "Liberal",
-          "votes": 33076,
-          "pct": 62.4
+          "votes": 32996,
+          "pct": 62.39
         },
         {
           "id": "c10",
           "name": "RASIC, Uros",
           "party": "ALP",
           "party_name": "Australian Labor Party",
-          "votes": 19928,
-          "pct": 37.6
+          "votes": 19887,
+          "pct": 37.61
         }
       ],
-      "tcp_basis": "2cp",
+      "tcp_basis": "distribution",
       "leader": {
         "id": "c7",
         "name": "MOUSSI, Nathalie",
         "party": "LIB",
-        "basis": "2cp"
+        "basis": "distribution"
       },
-      "margin_votes": 13148,
-      "uncounted_estimate": 5122,
-      "status": "called",
-      "called_by": "site",
+      "margin_votes": 13109,
+      "uncounted_estimate": 44885,
+      "status": "leading",
+      "called_by": null,
       "holder": "ALP",
       "changes_hands": true,
       "swing_2cp": 21.1,
@@ -13488,68 +13556,46 @@
         "postal_returned": 11047,
         "postal_applications": 12631,
         "as_of": "2026-12-11",
-        "early_counted": 30217,
-        "postal_counted": 9546,
-        "outstanding": 5122
+        "early_counted": 0,
+        "postal_counted": 0,
+        "outstanding": 44885
       },
       "vec_stage": "Provisional",
       "recount": false,
       "dop_url": null,
-      "assessment": "won",
-      "doubt_reason": null,
-      "trail_needs_pct": null,
-      "tcp_counted": 53004,
-      "tcp_pending": 7,
-      "tcp_types": {
-        "Ordinary": [
-          6641,
-          4484
-        ],
-        "Early": [
-          18942,
-          11271
-        ],
-        "Postal": [
-          6225,
-          3320
-        ],
-        "Absent": [
-          1062,
-          706
-        ],
-        "MarkedAsVoted": [
-          1,
-          0
-        ],
-        "Provisional": [
-          205,
-          147
-        ]
-      },
+      "assessment": "in_doubt",
+      "doubt_reason": "final_two",
+      "trail_needs_pct": 64.6,
+      "tcp_counted": 52883,
+      "tcp_pending": 0,
+      "tcp_types": null,
       "to_count": {
-        "total": 5122,
-        "postal": 1501,
-        "early": 3621,
+        "total": 44885,
+        "postal": 11047,
+        "early": 33838,
         "other": 0,
         "postal_not_returned": 1584
       },
-      "changed_at": "2026-12-11T02:53:30Z",
+      "changed_at": "2026-12-15T11:18:00Z",
       "booths_read_at": "2026-12-11T08:25:39Z"
     },
     "tarneit": {
       "name": "Tarneit",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Tarneit-District-results",
-      "vec_updated": "Saturday, 12 December 2026 13:00:16",
-      "fetched": "2026-12-12T02:19:38Z",
+      "vec_updated": null,
+      "fetched": "2026-12-15T11:18:00Z",
       "enrolment": 60755,
       "formal": 49258,
       "informal": 5167,
       "total": 54425,
       "counted_pct": 89.6,
-      "centres_counted": 17,
-      "centres_total": 17,
-      "declared": false,
-      "elected": null,
+      "centres_counted": 0,
+      "centres_total": 0,
+      "declared": true,
+      "elected": {
+        "name": "UPPARLAPALLE, Venkat Ram",
+        "party": "LIB"
+      },
       "candidates": [
         {
           "id": "c11",
@@ -13674,9 +13720,9 @@
         "basis": "distribution"
       },
       "margin_votes": 4552,
-      "uncounted_estimate": 3229,
+      "uncounted_estimate": 38301,
       "status": "called",
-      "called_by": "site",
+      "called_by": "vec",
       "holder": "ALP",
       "changes_hands": true,
       "swing_2cp": 17.2,
@@ -13685,68 +13731,46 @@
         "postal_returned": 7428,
         "postal_applications": 8861,
         "as_of": "2026-12-11",
-        "early_counted": 28679,
-        "postal_counted": 6393,
-        "outstanding": 3229
+        "early_counted": 0,
+        "postal_counted": 0,
+        "outstanding": 38301
       },
-      "vec_stage": "Provisional",
+      "vec_stage": null,
       "recount": false,
       "dop_url": null,
-      "assessment": "won",
+      "assessment": "declared",
       "doubt_reason": null,
       "trail_needs_pct": null,
       "tcp_counted": 49258,
       "tcp_pending": 0,
-      "tcp_types": {
-        "Ordinary": [
-          6556,
-          6278
-        ],
-        "Early": [
-          16162,
-          12517
-        ],
-        "Postal": [
-          3618,
-          2775
-        ],
-        "Absent": [
-          403,
-          481
-        ],
-        "MarkedAsVoted": [
-          2,
-          3
-        ],
-        "Provisional": [
-          204,
-          259
-        ]
-      },
+      "tcp_types": null,
       "to_count": {
-        "total": 3229,
-        "postal": 1035,
-        "early": 2194,
+        "total": 38301,
+        "postal": 7428,
+        "early": 30873,
         "other": 0,
         "postal_not_returned": 1433
       },
-      "changed_at": "2026-12-11T19:05:06Z",
+      "changed_at": "2026-12-15T11:18:00Z",
       "booths_read_at": "2026-12-12T02:19:38Z"
     },
     "thomastown": {
       "name": "Thomastown",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Thomastown-District-results",
-      "vec_updated": "Friday, 11 December 2026 19:00:16",
-      "fetched": "2026-12-11T08:25:39Z",
+      "vec_updated": null,
+      "fetched": "2026-12-15T11:18:00Z",
       "enrolment": 56190,
       "formal": 47366,
       "informal": 2644,
       "total": 50010,
       "counted_pct": 89.0,
-      "centres_counted": 17,
-      "centres_total": 17,
-      "declared": false,
-      "elected": null,
+      "centres_counted": 0,
+      "centres_total": 0,
+      "declared": true,
+      "elected": {
+        "name": "STOJCEVSKI, Belinda",
+        "party": "LIB"
+      },
       "candidates": [
         {
           "id": "c2",
@@ -13823,9 +13847,9 @@
         "basis": "distribution"
       },
       "margin_votes": 3888,
-      "uncounted_estimate": 1945,
+      "uncounted_estimate": 33991,
       "status": "called",
-      "called_by": "site",
+      "called_by": "vec",
       "holder": "ALP",
       "changes_hands": true,
       "swing_2cp": 20.1,
@@ -13834,52 +13858,27 @@
         "postal_returned": 10085,
         "postal_applications": 11433,
         "as_of": "2026-12-11",
-        "early_counted": 23324,
-        "postal_counted": 8722,
-        "outstanding": 1945
+        "early_counted": 0,
+        "postal_counted": 0,
+        "outstanding": 33991
       },
-      "vec_stage": "Provisional",
+      "vec_stage": null,
       "recount": false,
       "dop_url": null,
-      "assessment": "won",
+      "assessment": "declared",
       "doubt_reason": null,
       "trail_needs_pct": null,
       "tcp_counted": 47366,
       "tcp_pending": 0,
-      "tcp_types": {
-        "Ordinary": [
-          6835,
-          7186
-        ],
-        "Early": [
-          5337,
-          3952
-        ],
-        "Postal": [
-          5051,
-          3671
-        ],
-        "Absent": [
-          459,
-          419
-        ],
-        "MarkedAsVoted": [
-          0,
-          1
-        ],
-        "Provisional": [
-          211,
-          209
-        ]
-      },
+      "tcp_types": null,
       "to_count": {
-        "total": 1945,
-        "postal": 1363,
-        "early": 582,
+        "total": 33991,
+        "postal": 10085,
+        "early": 23906,
         "other": 0,
         "postal_not_returned": 1348
       },
-      "changed_at": "2026-12-11T08:25:39Z",
+      "changed_at": "2026-12-15T11:18:00Z",
       "booths_read_at": "2026-12-11T08:25:39Z"
     },
     "warrandyte": {
@@ -14037,17 +14036,20 @@
     "wendouree": {
       "name": "Wendouree",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Wendouree-District-results",
-      "vec_updated": "Friday, 11 December 2026 19:00:17",
-      "fetched": "2026-12-11T08:25:39Z",
+      "vec_updated": null,
+      "fetched": "2026-12-15T11:18:00Z",
       "enrolment": 53581,
       "formal": 46339,
       "informal": 2492,
       "total": 48831,
       "counted_pct": 91.1,
-      "centres_counted": 17,
-      "centres_total": 17,
-      "declared": false,
-      "elected": null,
+      "centres_counted": 0,
+      "centres_total": 0,
+      "declared": true,
+      "elected": {
+        "name": "RONAN, Gav",
+        "party": "LIB"
+      },
       "candidates": [
         {
           "id": "c5",
@@ -14132,9 +14134,9 @@
         "basis": "distribution"
       },
       "margin_votes": 4673,
-      "uncounted_estimate": 2025,
+      "uncounted_estimate": 34158,
       "status": "called",
-      "called_by": "site",
+      "called_by": "vec",
       "holder": "ALP",
       "changes_hands": true,
       "swing_2cp": 18.5,
@@ -14143,64 +14145,46 @@
         "postal_returned": 5224,
         "postal_applications": 6338,
         "as_of": "2026-12-11",
-        "early_counted": 27669,
-        "postal_counted": 4464,
-        "outstanding": 2025
+        "early_counted": 0,
+        "postal_counted": 0,
+        "outstanding": 34158
       },
-      "vec_stage": "Provisional",
+      "vec_stage": null,
       "recount": false,
       "dop_url": null,
-      "assessment": "won",
+      "assessment": "declared",
       "doubt_reason": null,
       "trail_needs_pct": null,
       "tcp_counted": 46339,
       "tcp_pending": 0,
-      "tcp_types": {
-        "Ordinary": [
-          6276,
-          6256
-        ],
-        "Early": [
-          15903,
-          11366
-        ],
-        "Postal": [
-          2410,
-          2054
-        ],
-        "Absent": [
-          712,
-          645
-        ],
-        "Provisional": [
-          171,
-          146
-        ]
-      },
+      "tcp_types": null,
       "to_count": {
-        "total": 2025,
-        "postal": 760,
-        "early": 1265,
+        "total": 34158,
+        "postal": 5224,
+        "early": 28934,
         "other": 0,
         "postal_not_returned": 1114
       },
-      "changed_at": "2026-12-11T08:25:39Z",
+      "changed_at": "2026-12-15T11:18:00Z",
       "booths_read_at": "2026-12-11T08:25:39Z"
     },
     "werribee": {
       "name": "Werribee",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Werribee-District-results",
-      "vec_updated": "Friday, 11 December 2026 19:00:17",
-      "fetched": "2026-12-11T08:25:39Z",
+      "vec_updated": null,
+      "fetched": "2026-12-15T11:18:00Z",
       "enrolment": 62801,
       "formal": 52201,
       "informal": 4070,
       "total": 56271,
       "counted_pct": 89.6,
-      "centres_counted": 17,
-      "centres_total": 17,
-      "declared": false,
-      "elected": null,
+      "centres_counted": 0,
+      "centres_total": 0,
+      "declared": true,
+      "elected": {
+        "name": "CLARK, Reece",
+        "party": "LIB"
+      },
       "candidates": [
         {
           "id": "c4",
@@ -14309,9 +14293,9 @@
         "basis": "distribution"
       },
       "margin_votes": 7807,
-      "uncounted_estimate": 3208,
+      "uncounted_estimate": 40051,
       "status": "called",
-      "called_by": "site",
+      "called_by": "vec",
       "holder": "ALP",
       "changes_hands": true,
       "swing_2cp": 18.0,
@@ -14320,68 +14304,46 @@
         "postal_returned": 7019,
         "postal_applications": 8372,
         "as_of": "2026-12-11",
-        "early_counted": 30841,
-        "postal_counted": 6002,
-        "outstanding": 3208
+        "early_counted": 0,
+        "postal_counted": 0,
+        "outstanding": 40051
       },
-      "vec_stage": "Provisional",
+      "vec_stage": null,
       "recount": false,
       "dop_url": null,
-      "assessment": "won",
+      "assessment": "declared",
       "doubt_reason": null,
       "trail_needs_pct": null,
       "tcp_counted": 52201,
       "tcp_pending": 0,
-      "tcp_types": {
-        "Ordinary": [
-          7620,
-          6196
-        ],
-        "Early": [
-          18141,
-          12670
-        ],
-        "Postal": [
-          3426,
-          2576
-        ],
-        "Absent": [
-          635,
-          515
-        ],
-        "MarkedAsVoted": [
-          0,
-          2
-        ],
-        "Provisional": [
-          177,
-          213
-        ]
-      },
+      "tcp_types": null,
       "to_count": {
-        "total": 3208,
-        "postal": 1017,
-        "early": 2191,
+        "total": 40051,
+        "postal": 7019,
+        "early": 33032,
         "other": 0,
         "postal_not_returned": 1353
       },
-      "changed_at": "2026-12-11T08:25:39Z",
+      "changed_at": "2026-12-15T11:18:00Z",
       "booths_read_at": "2026-12-11T08:25:39Z"
     },
     "williamstown": {
       "name": "Williamstown",
       "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Williamstown-District-results",
-      "vec_updated": "Monday, 14 December 2026 22:11:07",
-      "fetched": "2026-12-14T13:20:52Z",
+      "vec_updated": null,
+      "fetched": "2026-12-15T11:18:00Z",
       "enrolment": 50405,
       "formal": 43243,
       "informal": 2995,
       "total": 46238,
       "counted_pct": 91.7,
-      "centres_counted": 19,
-      "centres_total": 19,
-      "declared": false,
-      "elected": null,
+      "centres_counted": 0,
+      "centres_total": 0,
+      "declared": true,
+      "elected": {
+        "name": "HOCKING, Ben",
+        "party": "GRN"
+      },
       "candidates": [
         {
           "id": "c9",
@@ -14482,9 +14444,9 @@
         "basis": "distribution"
       },
       "margin_votes": 6077,
-      "uncounted_estimate": 1958,
+      "uncounted_estimate": 31921,
       "status": "called",
-      "called_by": "site",
+      "called_by": "vec",
       "holder": "ALP",
       "changes_hands": true,
       "swing_2cp": null,
@@ -14493,27 +14455,27 @@
         "postal_returned": 6253,
         "postal_applications": 7638,
         "as_of": "2026-12-11",
-        "early_counted": 24575,
-        "postal_counted": 5388,
-        "outstanding": 1958
+        "early_counted": 0,
+        "postal_counted": 0,
+        "outstanding": 31921
       },
-      "vec_stage": "Provisional",
+      "vec_stage": null,
       "recount": false,
       "dop_url": null,
-      "assessment": "won",
+      "assessment": "declared",
       "doubt_reason": null,
       "trail_needs_pct": null,
       "tcp_counted": 43243,
       "tcp_pending": 0,
       "tcp_types": null,
       "to_count": {
-        "total": 1958,
-        "postal": 865,
-        "early": 1093,
+        "total": 31921,
+        "postal": 6253,
+        "early": 25668,
         "other": 0,
         "postal_not_returned": 1385
       },
-      "changed_at": "2026-12-12T02:19:38Z",
+      "changed_at": "2026-12-15T11:18:00Z",
       "booths_read_at": "2026-12-14T13:20:52Z"
     },
     "yan-yean": {
