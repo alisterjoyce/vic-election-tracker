@@ -9,17 +9,16 @@
       "counting_hours": "{from, to (hours, Melbourne time), max_gap_minutes}: when the Results page expects a run at least every max_gap_minutes"
     }
   },
-  "updated": "2026-12-16T05:45:48Z",
+  "updated": "2026-12-16T09:30:31Z",
   "last": {
     "trigger": "schedule",
-    "pass": "slow",
-    "started": "2026-12-16T05:44:28Z",
-    "finished": "2026-12-16T05:45:48Z",
-    "pages": 140,
+    "pass": "fast",
+    "started": "2026-12-16T09:29:29Z",
+    "finished": "2026-12-16T09:30:31Z",
+    "pages": 93,
     "changed": [
       "results.json",
       "results_history.json",
-      "results_lc.json",
       "results_2026/index.json"
     ]
   },
@@ -27,10 +26,14 @@
     "fast": {
       "trigger": "schedule",
       "pass": "fast",
-      "started": "2026-12-15T15:23:23Z",
-      "finished": "2026-12-15T15:24:19Z",
-      "pages": 91,
-      "changed": []
+      "started": "2026-12-16T09:29:29Z",
+      "finished": "2026-12-16T09:30:31Z",
+      "pages": 93,
+      "changed": [
+        "results.json",
+        "results_history.json",
+        "results_2026/index.json"
+      ]
     },
     "slow": {
       "trigger": "schedule",
@@ -47,6 +50,18 @@
     }
   },
   "recent": [
+    {
+      "trigger": "schedule",
+      "pass": "fast",
+      "started": "2026-12-16T09:29:29Z",
+      "finished": "2026-12-16T09:30:31Z",
+      "pages": 93,
+      "changed": [
+        "results.json",
+        "results_history.json",
+        "results_2026/index.json"
+      ]
+    },
     {
       "trigger": "schedule",
       "pass": "slow",
@@ -488,18 +503,6 @@
       "started": "2026-12-05T10:24:57Z",
       "finished": "2026-12-05T10:26:37Z",
       "pages": 262,
-      "changed": [
-        "results.json",
-        "results_history.json",
-        "results_2026/index.json"
-      ]
-    },
-    {
-      "trigger": "schedule",
-      "pass": "fast",
-      "started": "2026-12-05T02:52:36Z",
-      "finished": "2026-12-05T02:53:24Z",
-      "pages": 91,
       "changed": [
         "results.json",
         "results_history.json",
