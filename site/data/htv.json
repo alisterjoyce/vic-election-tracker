@@ -17,15 +17,15 @@
   "registration_opens": "2026-11-10",
   "registration_closes": "2026-11-20",
   "source_url": "https://www.vec.vic.gov.au/voting/2026-state-election/how-to-vote-cards",
-  "last_checked": "2026-12-17T11:28:01Z",
-  "pending": 802,
+  "last_checked": "2026-12-17T22:40:52Z",
+  "pending": 711,
   "coverage": {
     "cards": 1425,
     "listings": 4817,
-    "orders_read": 3432,
+    "orders_read": 3503,
     "orders_image": 46,
     "orders_same_as": 151,
-    "orders_unreadable": 432,
+    "orders_unreadable": 452,
     "districts_with_cards": 88,
     "regions_with_cards": 8,
     "by_party": {
@@ -150,11 +150,14 @@
       ],
       "party": "IND",
       "candidate": "macedon/michael-seton",
+      "read_on": "2026-12-18",
       "orders": {
         "macedon": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "status": "partial",
+          "order": [
+            "SETON, Michael"
+          ],
+          "via": "text"
         }
       }
     },
@@ -2935,16 +2938,59 @@
       ],
       "party": "ALP",
       "candidate": null,
+      "read_on": "2026-12-18",
       "orders": {
         "malvern": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "MARTIN, Peter",
+            "ZIGOURAS, Christina",
+            "KATSIKIS, Georgia",
+            "LEONARD, Gavin",
+            "SEGAL, David",
+            "HAMER, Amelia",
+            "BODE, Edward"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 3,
+            "LNP": 6,
+            "ONP": 7
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 3,
+              "of_n": 6
+            }
+          ]
         },
         "southern-metropolitan": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "atl": [
+            "A",
+            "C",
+            "K",
+            "B",
+            "G",
+            "F"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 3,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 3,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -5020,16 +5066,61 @@
       ],
       "party": "ALP",
       "candidate": null,
+      "read_on": "2026-12-18",
       "orders": {
         "macedon": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "DEATH, Annette",
+            "KORINFSKY, Natalie",
+            "WILSON, Catherine",
+            "MCRAE MCLEOD, Marley",
+            "SETON, Michael",
+            "BONANNO, Dom",
+            "KENDALL, Kate",
+            "MAYNE, Bernadette",
+            "PAROLIN, Damien"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 4,
+            "LNP": 7,
+            "ONP": 9
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 4,
+              "of_n": 7
+            }
+          ]
         },
         "northern-victoria": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "atl": [
+            "C",
+            "I",
+            "L",
+            "K",
+            "E",
+            "J"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 4,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 4,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -5383,16 +5474,60 @@
       ],
       "party": "ALP",
       "candidate": null,
+      "read_on": "2026-12-18",
       "orders": {
         "lowan": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "PAVLOVICH, Sue",
+            "MORAN, Jeff",
+            "DOWNEY, Jos",
+            "HYSLOP, Karen",
+            "BUTLER, Kieran",
+            "KEALY, Emma",
+            "ELMES, Lee-Ann",
+            "PARTRIDGE, Andrew"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 2,
+            "LNP": 6,
+            "ONP": 8
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 2,
+              "of_n": 6
+            }
+          ]
         },
         "western-victoria": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "atl": [
+            "C",
+            "D",
+            "A",
+            "M",
+            "E",
+            "F"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 3,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 3,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -9912,11 +10047,11 @@
       ],
       "party": "IND",
       "candidate": "malvern/christina-zigouras",
+      "read_on": "2026-12-18",
       "orders": {
         "malvern": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -10191,21 +10326,85 @@
       ],
       "party": "ALP",
       "candidate": null,
+      "read_on": "2026-12-18",
       "orders": {
         "malvern": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "MARTIN, Peter",
+            "ZIGOURAS, Christina",
+            "KATSIKIS, Georgia",
+            "LEONARD, Gavin",
+            "SEGAL, David",
+            "HAMER, Amelia",
+            "BODE, Edward"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 3,
+            "LNP": 6,
+            "ONP": 7
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 3,
+              "of_n": 6
+            }
+          ]
         },
         "oakleigh": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "DIMOPOULOS, Steve",
+            "HSIEH, Hsiang-Han",
+            "BUGTER, Rowdy",
+            "JUNG, Martin",
+            "GRINTER, Matthew",
+            "CARTER, Brooke"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 2,
+            "LNP": 4,
+            "ONP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 2,
+              "of_n": 4
+            }
+          ]
         },
         "southern-metropolitan": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "atl": [
+            "A",
+            "C",
+            "K",
+            "B",
+            "G",
+            "F"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 3,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 3,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -10408,21 +10607,90 @@
       ],
       "party": "ALP",
       "candidate": null,
+      "read_on": "2026-12-18",
       "orders": {
         "laverton": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "CONNOLLY, Sarah",
+            "MANSOURI JAJAEE, Shohre",
+            "CHITTEDI, Suchithra",
+            "RUDD, Van Thanh",
+            "NGUYEN, Lucy",
+            "MENDELSOHN, Emma",
+            "NOUNE, Ghada",
+            "GARCIA, Jo",
+            "PAREDES, Rufo"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 5,
+            "LNP": 7,
+            "ONP": 9
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 5,
+              "of_n": 7
+            }
+          ]
         },
         "williamstown": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "HORNE, Melissa",
+            "HOCKING, Ben",
+            "MARTIN, Oskar",
+            "YARRA, Sagar Reddy",
+            "BRIFFA, Tony",
+            "GANNON, Gill",
+            "O'REGAN, Bruce",
+            "LINDEMANN, Paul",
+            "LOUGHNAN, Catherine"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 2,
+            "LNP": 8,
+            "ONP": 9
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 2,
+              "of_n": 8
+            }
+          ]
         },
         "western-metropolitan": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "atl": [
+            "E",
+            "D",
+            "B",
+            "I",
+            "H",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 4,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 4,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -10705,16 +10973,41 @@
       ],
       "party": "VS",
       "candidate": null,
+      "read_on": "2026-12-18",
       "orders": {
         "malvern": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "LEONARD, Gavin",
+            "KATSIKIS, Georgia",
+            "MARTIN, Peter",
+            "ZIGOURAS, Christina",
+            "HAMER, Amelia",
+            "SEGAL, David",
+            "BODE, Edward"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 2,
+            "ALP": 3,
+            "LNP": 5,
+            "ONP": 7
+          }
         },
         "southern-metropolitan": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "atl": [
+            "G",
+            "K",
+            "C",
+            "B",
+            "A"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 2,
+            "ALP": 5
+          }
         }
       }
     },
@@ -10733,21 +11026,93 @@
       ],
       "party": "ALP",
       "candidate": null,
+      "read_on": "2026-12-18",
       "orders": {
         "laverton": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "CONNOLLY, Sarah",
+            "MANSOURI JAJAEE, Shohre",
+            "CHITTEDI, Suchithra",
+            "RUDD, Van Thanh",
+            "NGUYEN, Lucy",
+            "MENDELSOHN, Emma",
+            "NOUNE, Ghada",
+            "GARCIA, Jo",
+            "PAREDES, Rufo"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 5,
+            "LNP": 7,
+            "ONP": 9
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 5,
+              "of_n": 7
+            }
+          ]
         },
         "tarneit": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "WIGHT, Dylan",
+            "MOINUDDIN, Aijaz",
+            "RAHN, Maurita",
+            "RIFAI, A. Raheem",
+            "ISLAM, SM Zaberul",
+            "VAN KEULEN, Leah",
+            "AHMED, Rahima Ibrahim",
+            "ELSBURY, Andrew",
+            "SUDHAGANI, Sindhu",
+            "UPPARLAPALLE, Venkat Ram",
+            "NIYONGABIRE, Horizana",
+            "VILLAGONZALO, Walter"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 4,
+            "LNP": 10,
+            "ONP": 12
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 4,
+              "of_n": 10
+            }
+          ]
         },
         "western-metropolitan": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "atl": [
+            "E",
+            "D",
+            "B",
+            "I",
+            "H",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 4,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 4,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -11688,16 +12053,43 @@
       ],
       "party": "VS",
       "candidate": null,
+      "read_on": "2026-12-18",
       "orders": {
         "macedon": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "WILSON, Catherine",
+            "MCRAE MCLEOD, Marley",
+            "KORINFSKY, Natalie",
+            "DEATH, Annette",
+            "BONANNO, Dom",
+            "SETON, Michael",
+            "KENDALL, Kate",
+            "MAYNE, Bernadette",
+            "PAROLIN, Damien"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 2,
+            "ALP": 4,
+            "LNP": 7,
+            "ONP": 9
+          }
         },
         "northern-victoria": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "atl": [
+            "M",
+            "K",
+            "I",
+            "L",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 2,
+            "ALP": 5
+          }
         }
       }
     },
@@ -13541,17 +13933,17 @@
       "orders": {
         "laverton": {
           "status": "pending",
-          "tried": "2026-12-17",
+          "tried": "2026-12-18",
           "note": "the VEC's link to this card didn't open"
         },
         "st-albans": {
           "status": "pending",
-          "tried": "2026-12-17",
+          "tried": "2026-12-18",
           "note": "the VEC's link to this card didn't open"
         },
         "western-metropolitan": {
           "status": "pending",
-          "tried": "2026-12-17",
+          "tried": "2026-12-18",
           "note": "the VEC's link to this card didn't open"
         }
       }
@@ -13907,21 +14299,92 @@
       ],
       "party": "ALP",
       "candidate": null,
+      "read_on": "2026-12-18",
       "orders": {
         "lowan": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "PAVLOVICH, Sue",
+            "MORAN, Jeff",
+            "DOWNEY, Jos",
+            "HYSLOP, Karen",
+            "BUTLER, Kieran",
+            "KEALY, Emma",
+            "ELMES, Lee-Ann",
+            "PARTRIDGE, Andrew"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 2,
+            "LNP": 6,
+            "ONP": 8
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 2,
+              "of_n": 6
+            }
+          ]
         },
         "ripon": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "HAYLETT, Martha",
+            "WOJTKOWSKI, Krzysztof",
+            "QUINCE, Bernard",
+            "DRYLIE, Tim",
+            "BRENNAN-JONES, Taylah",
+            "SKRUZNY, Ronald",
+            "BARRY, Jeff",
+            "READ, Megan",
+            "ARMSTRONG, Jo",
+            "MCGRATH, Mark",
+            "ANDREI, Trevor Scott",
+            "BUXTON, Donna"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 4,
+            "LNP": 8,
+            "ONP": 12
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 4,
+              "of_n": 8
+            }
+          ]
         },
         "western-victoria": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "atl": [
+            "C",
+            "D",
+            "A",
+            "M",
+            "E",
+            "F"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 3,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 3,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -15967,21 +16430,69 @@
       ],
       "party": "ALP",
       "candidate": null,
+      "read_on": "2026-12-18",
       "orders": {
         "malvern": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "MARTIN, Peter",
+            "ZIGOURAS, Christina",
+            "KATSIKIS, Georgia",
+            "LEONARD, Gavin",
+            "SEGAL, David",
+            "HAMER, Amelia",
+            "BODE, Edward"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 3,
+            "LNP": 6,
+            "ONP": 7
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 3,
+              "of_n": 6
+            }
+          ]
         },
         "prahran": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "status": "partial",
+          "order": [
+            "HOPPER, Meghan"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1
+          }
         },
         "southern-metropolitan": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "atl": [
+            "A",
+            "C",
+            "K",
+            "B",
+            "G",
+            "F"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 3,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 3,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -18608,16 +19119,42 @@
       ],
       "party": "VS",
       "candidate": null,
+      "read_on": "2026-12-18",
       "orders": {
         "lowan": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "DOWNEY, Jos",
+            "MORAN, Jeff",
+            "BUTLER, Kieran",
+            "PAVLOVICH, Sue",
+            "HYSLOP, Karen",
+            "KEALY, Emma",
+            "ELMES, Lee-Ann",
+            "PARTRIDGE, Andrew"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 2,
+            "ALP": 4,
+            "LNP": 6,
+            "ONP": 8
+          }
         },
         "western-victoria": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "atl": [
+            "G",
+            "J",
+            "A",
+            "D",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 3,
+            "ALP": 5
+          }
         }
       }
     },
@@ -19929,16 +20466,43 @@
       ],
       "party": "VS",
       "candidate": null,
+      "read_on": "2026-12-18",
       "orders": {
         "laverton": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "RUDD, Van Thanh",
+            "NGUYEN, Lucy",
+            "MANSOURI JAJAEE, Shohre",
+            "CONNOLLY, Sarah",
+            "MENDELSOHN, Emma",
+            "CHITTEDI, Suchithra",
+            "NOUNE, Ghada",
+            "GARCIA, Jo",
+            "PAREDES, Rufo"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 2,
+            "ALP": 4,
+            "LNP": 7,
+            "ONP": 9
+          }
         },
         "western-metropolitan": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "atl": [
+            "D",
+            "I",
+            "B",
+            "F",
+            "E"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 2,
+            "ALP": 5
+          }
         }
       }
     },
@@ -20188,16 +20752,15 @@
       ],
       "party": "NAT",
       "candidate": null,
+      "read_on": "2026-12-18",
       "orders": {
         "lowan": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         },
         "western-victoria": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -20788,7 +21351,7 @@
       "orders": {
         "laverton": {
           "status": "pending",
-          "tried": "2026-12-17",
+          "tried": "2026-12-18",
           "note": "the VEC's link to this card didn't open"
         }
       }
@@ -22954,16 +23517,51 @@
       ],
       "party": "LIB",
       "candidate": null,
+      "read_on": "2026-12-18",
       "orders": {
         "macedon": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "KENDALL, Kate",
+            "MAYNE, Bernadette",
+            "SETON, Michael",
+            "BONANNO, Dom",
+            "PAROLIN, Damien",
+            "KORINFSKY, Natalie",
+            "DEATH, Annette",
+            "MCRAE MCLEOD, Marley",
+            "WILSON, Catherine"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 5,
+            "ALP": 7,
+            "GRN": 8
+          },
+          "flags": [
+            {
+              "ahead": "ONP",
+              "of": "ALP",
+              "ahead_n": 5,
+              "of_n": 7
+            }
+          ]
         },
         "northern-victoria": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "atl": [
+            "J",
+            "D",
+            "F",
+            "H",
+            "E"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 4
+          }
         }
       }
     },
@@ -23036,16 +23634,51 @@
       ],
       "party": "LIB",
       "candidate": null,
+      "read_on": "2026-12-18",
       "orders": {
         "laverton": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "NOUNE, Ghada",
+            "GARCIA, Jo",
+            "MENDELSOHN, Emma",
+            "PAREDES, Rufo",
+            "MANSOURI JAJAEE, Shohre",
+            "CHITTEDI, Suchithra",
+            "CONNOLLY, Sarah",
+            "NGUYEN, Lucy",
+            "RUDD, Van Thanh"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 4,
+            "ALP": 7,
+            "GRN": 8
+          },
+          "flags": [
+            {
+              "ahead": "ONP",
+              "of": "ALP",
+              "ahead_n": 4,
+              "of_n": 7
+            }
+          ]
         },
         "western-metropolitan": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "atl": [
+            "C",
+            "L",
+            "A",
+            "K",
+            "H"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 4
+          }
         }
       }
     },
@@ -26263,16 +26896,49 @@
       ],
       "party": "LIB",
       "candidate": null,
+      "read_on": "2026-12-18",
       "orders": {
         "malvern": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "HAMER, Amelia",
+            "SEGAL, David",
+            "BODE, Edward",
+            "ZIGOURAS, Christina",
+            "MARTIN, Peter",
+            "KATSIKIS, Georgia",
+            "LEONARD, Gavin"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 3,
+            "ALP": 5,
+            "GRN": 6
+          },
+          "flags": [
+            {
+              "ahead": "ONP",
+              "of": "ALP",
+              "ahead_n": 3,
+              "of_n": 5
+            }
+          ]
         },
         "southern-metropolitan": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "atl": [
+            "F",
+            "E",
+            "I",
+            "D",
+            "B"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 4
+          }
         }
       }
     },
@@ -26992,16 +27658,51 @@
       ],
       "party": "LIB",
       "candidate": null,
+      "read_on": "2026-12-18",
       "orders": {
         "macedon": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "KENDALL, Kate",
+            "MAYNE, Bernadette",
+            "SETON, Michael",
+            "BONANNO, Dom",
+            "PAROLIN, Damien",
+            "KORINFSKY, Natalie",
+            "DEATH, Annette",
+            "MCRAE MCLEOD, Marley",
+            "WILSON, Catherine"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 5,
+            "ALP": 7,
+            "GRN": 8
+          },
+          "flags": [
+            {
+              "ahead": "ONP",
+              "of": "ALP",
+              "ahead_n": 5,
+              "of_n": 7
+            }
+          ]
         },
         "northern-victoria": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "atl": [
+            "J",
+            "D",
+            "F",
+            "H",
+            "E"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 4
+          }
         }
       }
     },
@@ -27019,16 +27720,49 @@
       ],
       "party": "LIB",
       "candidate": null,
+      "read_on": "2026-12-18",
       "orders": {
         "malvern": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "HAMER, Amelia",
+            "SEGAL, David",
+            "BODE, Edward",
+            "ZIGOURAS, Christina",
+            "MARTIN, Peter",
+            "KATSIKIS, Georgia",
+            "LEONARD, Gavin"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 3,
+            "ALP": 5,
+            "GRN": 6
+          },
+          "flags": [
+            {
+              "ahead": "ONP",
+              "of": "ALP",
+              "ahead_n": 3,
+              "of_n": 5
+            }
+          ]
         },
         "southern-metropolitan": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "atl": [
+            "F",
+            "E",
+            "I",
+            "D",
+            "B"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 4
+          }
         }
       }
     },
@@ -27224,12 +27958,12 @@
       "orders": {
         "laverton": {
           "status": "pending",
-          "tried": "2026-12-17",
+          "tried": "2026-12-18",
           "note": "the VEC's link to this card didn't open"
         },
         "western-metropolitan": {
           "status": "pending",
-          "tried": "2026-12-17",
+          "tried": "2026-12-18",
           "note": "the VEC's link to this card didn't open"
         }
       }
@@ -29552,16 +30286,32 @@
       ],
       "party": "FF",
       "candidate": null,
+      "read_on": "2026-12-18",
       "orders": {
         "macedon": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "MAYNE, Bernadette",
+            "PAROLIN, Damien",
+            "BONANNO, Dom",
+            "KENDALL, Kate",
+            "SETON, Michael",
+            "DEATH, Annette",
+            "KORINFSKY, Natalie",
+            "MCRAE MCLEOD, Marley",
+            "WILSON, Catherine"
+          ],
+          "via": "text",
+          "ranks": {
+            "ONP": 2,
+            "LNP": 4,
+            "ALP": 6,
+            "GRN": 8
+          }
         },
         "northern-victoria": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -30306,12 +31056,12 @@
       "orders": {
         "laverton": {
           "status": "pending",
-          "tried": "2026-12-17",
+          "tried": "2026-12-18",
           "note": "the VEC's link to this card didn't open"
         },
         "western-metropolitan": {
           "status": "pending",
-          "tried": "2026-12-17",
+          "tried": "2026-12-18",
           "note": "the VEC's link to this card didn't open"
         }
       }
@@ -30760,6 +31510,7 @@
           "same_as": [
             "71",
             "74",
+            "77",
             "78",
             "81",
             "83",
@@ -30772,12 +31523,15 @@
             "268",
             "275",
             "292",
+            "295",
             "305",
             "330",
             "334",
             "373",
+            "399",
             "408",
             "794",
+            "803",
             "1686"
           ],
           "note": "same order as the English card"
@@ -31023,6 +31777,7 @@
           "same_as": [
             "71",
             "74",
+            "77",
             "78",
             "81",
             "83",
@@ -31035,12 +31790,15 @@
             "268",
             "275",
             "292",
+            "295",
             "305",
             "330",
             "334",
             "373",
+            "399",
             "408",
             "794",
+            "803",
             "1686"
           ],
           "note": "same order as the English card"
@@ -31271,6 +32029,7 @@
           "same_as": [
             "71",
             "74",
+            "77",
             "78",
             "81",
             "83",
@@ -31283,12 +32042,15 @@
             "268",
             "275",
             "292",
+            "295",
             "305",
             "330",
             "334",
             "373",
+            "399",
             "408",
             "794",
+            "803",
             "1686"
           ],
           "note": "same order as the English card"
@@ -32231,6 +32993,7 @@
           "same_as": [
             "71",
             "74",
+            "77",
             "78",
             "81",
             "83",
@@ -32243,12 +33006,15 @@
             "268",
             "275",
             "292",
+            "295",
             "305",
             "330",
             "334",
             "373",
+            "399",
             "408",
             "794",
+            "803",
             "1686"
           ],
           "note": "same order as the English card"
@@ -32890,21 +33656,90 @@
       ],
       "party": "ALP",
       "candidate": null,
+      "read_on": "2026-12-18",
       "orders": {
         "laverton": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "CONNOLLY, Sarah",
+            "MANSOURI JAJAEE, Shohre",
+            "CHITTEDI, Suchithra",
+            "RUDD, Van Thanh",
+            "NGUYEN, Lucy",
+            "MENDELSOHN, Emma",
+            "NOUNE, Ghada",
+            "GARCIA, Jo",
+            "PAREDES, Rufo"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 5,
+            "LNP": 7,
+            "ONP": 9
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 5,
+              "of_n": 7
+            }
+          ]
         },
         "point-cook": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "HILAKARI, Mathew",
+            "ALLE, Kirti",
+            "KRISHNA PANDI, Ponraj",
+            "LAINE, Taylor",
+            "GRECH, Mark",
+            "KELLY, Paul",
+            "MEURE, Keith",
+            "REDDY, Raja",
+            "REID, Cameron"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 3,
+            "LNP": 8,
+            "ONP": 9
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 3,
+              "of_n": 8
+            }
+          ]
         },
         "western-metropolitan": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "atl": [
+            "E",
+            "D",
+            "B",
+            "I",
+            "H",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 4,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 4,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -33217,6 +34052,7 @@
           "same_as": [
             "71",
             "74",
+            "77",
             "78",
             "81",
             "83",
@@ -33229,12 +34065,15 @@
             "268",
             "275",
             "292",
+            "295",
             "305",
             "330",
             "334",
             "373",
+            "399",
             "408",
             "794",
+            "803",
             "1686"
           ],
           "note": "same order as the English card"
@@ -33834,21 +34673,69 @@
       ],
       "party": "ALP",
       "candidate": null,
+      "read_on": "2026-12-18",
       "orders": {
         "malvern": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "MARTIN, Peter",
+            "ZIGOURAS, Christina",
+            "KATSIKIS, Georgia",
+            "LEONARD, Gavin",
+            "SEGAL, David",
+            "HAMER, Amelia",
+            "BODE, Edward"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 3,
+            "LNP": 6,
+            "ONP": 7
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 3,
+              "of_n": 6
+            }
+          ]
         },
         "prahran": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "status": "partial",
+          "order": [
+            "HOPPER, Meghan"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1
+          }
         },
         "southern-metropolitan": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "atl": [
+            "A",
+            "C",
+            "K",
+            "B",
+            "G",
+            "F"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 3,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 3,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -34075,7 +34962,9 @@
             "283",
             "284",
             "288",
+            "298",
             "301",
+            "304",
             "331",
             "347",
             "427",
@@ -34785,7 +35674,9 @@
             "283",
             "284",
             "288",
+            "298",
             "301",
+            "304",
             "331",
             "347",
             "427",
@@ -35532,11 +36423,28 @@
       ],
       "party": "IND",
       "candidate": "macedon/dom-bonanno",
+      "read_on": "2026-12-18",
       "orders": {
         "macedon": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "BONANNO, Dom",
+            "SETON, Michael",
+            "PAROLIN, Damien",
+            "MAYNE, Bernadette",
+            "KENDALL, Kate",
+            "DEATH, Annette",
+            "KORINFSKY, Natalie",
+            "MCRAE MCLEOD, Marley",
+            "WILSON, Catherine"
+          ],
+          "via": "text",
+          "ranks": {
+            "ONP": 3,
+            "LNP": 5,
+            "ALP": 6,
+            "GRN": 8
+          }
         }
       }
     },
@@ -35596,16 +36504,42 @@
       ],
       "party": "ONP",
       "candidate": null,
+      "read_on": "2026-12-18",
       "orders": {
         "lowan": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "PARTRIDGE, Andrew",
+            "ELMES, Lee-Ann",
+            "KEALY, Emma",
+            "BUTLER, Kieran",
+            "HYSLOP, Karen",
+            "PAVLOVICH, Sue",
+            "MORAN, Jeff",
+            "DOWNEY, Jos"
+          ],
+          "via": "text",
+          "ranks": {
+            "ONP": 1,
+            "LNP": 3,
+            "ALP": 6,
+            "GRN": 7
+          }
         },
         "western-victoria": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "atl": [
+            "K",
+            "M",
+            "N",
+            "I",
+            "F"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ONP": 1,
+            "LNP": 5
+          }
         }
       }
     },
@@ -35660,16 +36594,42 @@
       ],
       "party": "ONP",
       "candidate": null,
+      "read_on": "2026-12-18",
       "orders": {
         "macedon": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "PAROLIN, Damien",
+            "MAYNE, Bernadette",
+            "BONANNO, Dom",
+            "SETON, Michael",
+            "KENDALL, Kate",
+            "DEATH, Annette",
+            "MCRAE MCLEOD, Marley",
+            "KORINFSKY, Natalie",
+            "WILSON, Catherine"
+          ],
+          "via": "text",
+          "ranks": {
+            "ONP": 1,
+            "LNP": 5,
+            "ALP": 6,
+            "GRN": 7
+          }
         },
         "northern-victoria": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "atl": [
+            "H",
+            "E",
+            "D",
+            "A",
+            "G"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ONP": 1
+          }
         }
       }
     },
@@ -40433,12 +41393,12 @@
       "orders": {
         "laverton": {
           "status": "pending",
-          "tried": "2026-12-17",
+          "tried": "2026-12-18",
           "note": "the VEC's link to this card didn't open"
         },
         "western-metropolitan": {
           "status": "pending",
-          "tried": "2026-12-17",
+          "tried": "2026-12-18",
           "note": "the VEC's link to this card didn't open"
         }
       }
@@ -48945,12 +49905,12 @@
       "orders": {
         "laverton": {
           "status": "pending",
-          "tried": "2026-12-17",
+          "tried": "2026-12-18",
           "note": "the VEC's link to this card didn't open"
         },
         "western-metropolitan": {
           "status": "pending",
-          "tried": "2026-12-17",
+          "tried": "2026-12-18",
           "note": "the VEC's link to this card didn't open"
         }
       }
@@ -51732,16 +52692,18 @@
       ],
       "party": "AJP",
       "candidate": null,
+      "read_on": "2026-12-18",
       "orders": {
         "macedon": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         },
         "northern-victoria": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "atl": [
+            "I"
+          ],
+          "via": "text",
+          "status": "read"
         }
       }
     },
@@ -60488,11 +61450,27 @@
       ],
       "party": "GRN",
       "candidate": null,
+      "read_on": "2026-12-18",
       "orders": {
         "lowan": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "MORAN, Jeff",
+            "DOWNEY, Jos",
+            "PAVLOVICH, Sue",
+            "HYSLOP, Karen",
+            "BUTLER, Kieran",
+            "KEALY, Emma",
+            "ELMES, Lee-Ann",
+            "PARTRIDGE, Andrew"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 6,
+            "ONP": 8
+          }
         },
         "mildura": {
           "status": "read",
@@ -60533,14 +61511,43 @@
           }
         },
         "ripon": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "DRYLIE, Tim",
+            "BRENNAN-JONES, Taylah",
+            "HAYLETT, Martha",
+            "QUINCE, Bernard",
+            "READ, Megan",
+            "ARMSTRONG, Jo",
+            "WOJTKOWSKI, Krzysztof",
+            "MCGRATH, Mark",
+            "SKRUZNY, Ronald",
+            "BARRY, Jeff",
+            "ANDREI, Trevor Scott",
+            "BUXTON, Donna"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 5,
+            "ONP": 12
+          }
         },
         "northern-victoria": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "atl": [
+            "K",
+            "I",
+            "M",
+            "L",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -66076,26 +67083,79 @@
       ],
       "party": "GRN",
       "candidate": null,
+      "read_on": "2026-12-18",
       "orders": {
         "lowan": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "MORAN, Jeff",
+            "DOWNEY, Jos",
+            "PAVLOVICH, Sue",
+            "HYSLOP, Karen",
+            "BUTLER, Kieran",
+            "KEALY, Emma",
+            "ELMES, Lee-Ann",
+            "PARTRIDGE, Andrew"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 6,
+            "ONP": 8
+          }
         },
         "polwarth": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "HOLDEN, Jesse",
+            "TOLLEY, Lula",
+            "HUSSEIN, Hutch",
+            "RIORDAN, Richard",
+            "COLLA, Vince",
+            "CARBINS, Brenton",
+            "MALCOLM, Anna"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 4,
+            "ONP": 7
+          }
         },
         "south-west-coast": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "WATTS, Silver Rose",
+            "SHEPPARD, Hera",
+            "GOVANSTONE, Andrew",
+            "BRITNELL, Roma",
+            "BUCHAN, Tamhas",
+            "HUGHES, Richard"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 4,
+            "ONP": 6
+          }
         },
         "western-victoria": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "atl": [
+            "A",
+            "J",
+            "G",
+            "H",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -66457,11 +67517,27 @@
       ],
       "party": "GRN",
       "candidate": null,
+      "read_on": "2026-12-18",
       "orders": {
         "lowan": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "MORAN, Jeff",
+            "DOWNEY, Jos",
+            "PAVLOVICH, Sue",
+            "HYSLOP, Karen",
+            "BUTLER, Kieran",
+            "KEALY, Emma",
+            "ELMES, Lee-Ann",
+            "PARTRIDGE, Andrew"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 6,
+            "ONP": 8
+          }
         },
         "mildura": {
           "status": "read",
@@ -66483,24 +67559,80 @@
           }
         },
         "polwarth": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "HOLDEN, Jesse",
+            "TOLLEY, Lula",
+            "HUSSEIN, Hutch",
+            "RIORDAN, Richard",
+            "COLLA, Vince",
+            "CARBINS, Brenton",
+            "MALCOLM, Anna"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 4,
+            "ONP": 7
+          }
         },
         "ripon": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "DRYLIE, Tim",
+            "BRENNAN-JONES, Taylah",
+            "HAYLETT, Martha",
+            "QUINCE, Bernard",
+            "READ, Megan",
+            "ARMSTRONG, Jo",
+            "WOJTKOWSKI, Krzysztof",
+            "MCGRATH, Mark",
+            "SKRUZNY, Ronald",
+            "BARRY, Jeff",
+            "ANDREI, Trevor Scott",
+            "BUXTON, Donna"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 5,
+            "ONP": 12
+          }
         },
         "south-west-coast": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "WATTS, Silver Rose",
+            "SHEPPARD, Hera",
+            "GOVANSTONE, Andrew",
+            "BRITNELL, Roma",
+            "BUCHAN, Tamhas",
+            "HUGHES, Richard"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 4,
+            "ONP": 6
+          }
         },
         "western-victoria": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "atl": [
+            "A",
+            "J",
+            "G",
+            "H",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -71399,11 +72531,27 @@
       ],
       "party": "GRN",
       "candidate": null,
+      "read_on": "2026-12-18",
       "orders": {
         "lowan": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "MORAN, Jeff",
+            "DOWNEY, Jos",
+            "PAVLOVICH, Sue",
+            "HYSLOP, Karen",
+            "BUTLER, Kieran",
+            "KEALY, Emma",
+            "ELMES, Lee-Ann",
+            "PARTRIDGE, Andrew"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 6,
+            "ONP": 8
+          }
         },
         "mildura": {
           "status": "read",
@@ -71444,14 +72592,43 @@
           }
         },
         "ripon": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "DRYLIE, Tim",
+            "BRENNAN-JONES, Taylah",
+            "HAYLETT, Martha",
+            "QUINCE, Bernard",
+            "READ, Megan",
+            "ARMSTRONG, Jo",
+            "WOJTKOWSKI, Krzysztof",
+            "MCGRATH, Mark",
+            "SKRUZNY, Ronald",
+            "BARRY, Jeff",
+            "ANDREI, Trevor Scott",
+            "BUXTON, Donna"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 5,
+            "ONP": 12
+          }
         },
         "northern-victoria": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "atl": [
+            "K",
+            "I",
+            "M",
+            "L",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -76573,11 +77750,28 @@
       ],
       "party": "AJP",
       "candidate": null,
+      "read_on": "2026-12-18",
       "orders": {
         "laverton": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "MANSOURI JAJAEE, Shohre",
+            "NGUYEN, Lucy",
+            "RUDD, Van Thanh",
+            "CONNOLLY, Sarah",
+            "NOUNE, Ghada",
+            "MENDELSOHN, Emma",
+            "GARCIA, Jo",
+            "CHITTEDI, Suchithra",
+            "PAREDES, Rufo"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 2,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 9
+          }
         }
       }
     },
@@ -86009,16 +87203,15 @@
       ],
       "party": "OTH",
       "candidate": null,
+      "read_on": "2026-12-18",
       "orders": {
         "lowan": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         },
         "western-victoria": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -89370,16 +90563,15 @@
       ],
       "party": "WEST",
       "candidate": null,
+      "read_on": "2026-12-18",
       "orders": {
         "laverton": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         },
         "western-metropolitan": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -100528,16 +101720,15 @@
       ],
       "party": "OTH",
       "candidate": null,
+      "read_on": "2026-12-18",
       "orders": {
         "lowan": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         },
         "western-victoria": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -100648,16 +101839,15 @@
       ],
       "party": "OTH",
       "candidate": null,
+      "read_on": "2026-12-18",
       "orders": {
         "laverton": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         },
         "western-metropolitan": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -104232,9 +105422,13 @@
           ],
           "same_as": [
             "1125",
+            "1140",
             "1177",
+            "1180",
+            "1183",
             "1190",
             "1198",
+            "1206",
             "1411",
             "1658"
           ],
@@ -104288,8 +105482,10 @@
             "1165",
             "1172",
             "1177",
+            "1180",
             "1181",
             "1182",
+            "1183",
             "1190",
             "1208",
             "1410",
@@ -104318,6 +105514,7 @@
           ],
           "same_as": [
             "1124",
+            "1140",
             "1144",
             "1147",
             "1166",
@@ -104326,7 +105523,9 @@
             "1175",
             "1177",
             "1179",
+            "1183",
             "1190",
+            "1206",
             "1658"
           ],
           "note": "same order as the English card"
@@ -104373,6 +105572,8 @@
           ],
           "same_as": [
             "1125",
+            "1180",
+            "1183",
             "1190",
             "1198",
             "1411"
@@ -104398,8 +105599,10 @@
             "1172",
             "1176",
             "1177",
+            "1180",
             "1181",
             "1182",
+            "1183",
             "1198",
             "1208",
             "1410",
@@ -108449,16 +109652,51 @@
       ],
       "party": "LIB",
       "candidate": null,
+      "read_on": "2026-12-18",
       "orders": {
         "laverton": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "NOUNE, Ghada",
+            "GARCIA, Jo",
+            "MENDELSOHN, Emma",
+            "PAREDES, Rufo",
+            "MANSOURI JAJAEE, Shohre",
+            "CHITTEDI, Suchithra",
+            "CONNOLLY, Sarah",
+            "NGUYEN, Lucy",
+            "RUDD, Van Thanh"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 4,
+            "ALP": 7,
+            "GRN": 8
+          },
+          "flags": [
+            {
+              "ahead": "ONP",
+              "of": "ALP",
+              "ahead_n": 4,
+              "of_n": 7
+            }
+          ]
         },
         "western-metropolitan": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "atl": [
+            "C",
+            "L",
+            "A",
+            "K",
+            "H"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 4
+          }
         }
       }
     },
@@ -108887,16 +110125,15 @@
       ],
       "party": "NAT",
       "candidate": null,
+      "read_on": "2026-12-18",
       "orders": {
         "lowan": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         },
         "western-victoria": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -109154,21 +110391,19 @@
       ],
       "party": "WEST",
       "candidate": null,
+      "read_on": "2026-12-18",
       "orders": {
         "laverton": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         },
         "st-albans": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         },
         "western-metropolitan": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -109358,16 +110593,15 @@
       ],
       "party": "WEST",
       "candidate": null,
+      "read_on": "2026-12-18",
       "orders": {
         "laverton": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         },
         "western-metropolitan": {
-          "status": "pending",
-          "tried": "2026-12-17",
-          "note": "the VEC's link to this card didn't open"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -109972,8 +111206,10 @@
             "E"
           ],
           "same_as": [
+            "571",
             "591",
             "609",
+            "653",
             "686",
             "690",
             "1305",
