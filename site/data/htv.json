@@ -17,15 +17,15 @@
   "registration_opens": "2026-11-10",
   "registration_closes": "2026-11-20",
   "source_url": "https://www.vec.vic.gov.au/voting/2026-state-election/how-to-vote-cards",
-  "last_checked": "2026-12-17T02:58:43Z",
-  "pending": 858,
+  "last_checked": "2026-12-17T11:28:01Z",
+  "pending": 802,
   "coverage": {
     "cards": 1425,
     "listings": 4817,
-    "orders_read": 3382,
+    "orders_read": 3432,
     "orders_image": 46,
     "orders_same_as": 151,
-    "orders_unreadable": 426,
+    "orders_unreadable": 432,
     "districts_with_cards": 88,
     "regions_with_cards": 8,
     "by_party": {
@@ -1143,7 +1143,7 @@
       ],
       "party": "ALP",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-17",
       "orders": {
         "nepean": {
           "status": "read",
@@ -1175,7 +1175,29 @@
           ]
         },
         "eastern-victoria": {
-          "status": "pending"
+          "atl": [
+            "G",
+            "F",
+            "D",
+            "K",
+            "I",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 4,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 4,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -3082,12 +3104,62 @@
       ],
       "party": "ALP",
       "candidate": null,
+      "read_on": "2026-12-17",
       "orders": {
         "northcote": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "THEOPHANOUS, Kat",
+            "GOME, Campbell",
+            "LARKIN, Kath",
+            "HILLMAN, Ian",
+            "PENMAN, Jim",
+            "AWAD, Lynda",
+            "PILLEY, Clive",
+            "KAFEL, Hannah",
+            "CIMBARO, Richard",
+            "BRADBURY, Christopher"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 2,
+            "LNP": 6,
+            "ONP": 10
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 2,
+              "of_n": 6
+            }
+          ]
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "K",
+            "L",
+            "A",
+            "D",
+            "I",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 4,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 4,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -3105,12 +3177,58 @@
       ],
       "party": "ALP",
       "candidate": null,
+      "read_on": "2026-12-17",
       "orders": {
         "oakleigh": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "DIMOPOULOS, Steve",
+            "HSIEH, Hsiang-Han",
+            "BUGTER, Rowdy",
+            "JUNG, Martin",
+            "GRINTER, Matthew",
+            "CARTER, Brooke"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 2,
+            "LNP": 4,
+            "ONP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 2,
+              "of_n": 4
+            }
+          ]
         },
         "southern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "A",
+            "C",
+            "K",
+            "B",
+            "G",
+            "F"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 3,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 3,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -4189,7 +4307,7 @@
       ],
       "party": "ALP",
       "candidate": null,
-      "read_on": "2026-11-21",
+      "read_on": "2026-12-17",
       "orders": {
         "niddrie": {
           "status": "read",
@@ -4223,7 +4341,29 @@
           ]
         },
         "western-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "E",
+            "D",
+            "B",
+            "I",
+            "H",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 4,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 4,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -5964,7 +6104,7 @@
       ],
       "party": "ALP",
       "candidate": null,
-      "read_on": "2026-11-21",
+      "read_on": "2026-12-17",
       "orders": {
         "niddrie": {
           "status": "read",
@@ -5998,10 +6138,58 @@
           ]
         },
         "st-albans": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "SULEYMAN, Natalie",
+            "DAVINDER KAUR",
+            "WALKER, Luân",
+            "HUYNH, Thuc Bao",
+            "NGUYEN, Leanna",
+            "DUNSTAN, Rob",
+            "JANTEN, Kerry",
+            "HAKIZIMANA, Alex",
+            "COWELL, John"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 4,
+            "LNP": 6,
+            "ONP": 9
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 4,
+              "of_n": 6
+            }
+          ]
         },
         "western-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "E",
+            "D",
+            "B",
+            "I",
+            "H",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 4,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 4,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -9951,12 +10139,40 @@
       ],
       "party": "VS",
       "candidate": null,
+      "read_on": "2026-12-17",
       "orders": {
         "oakleigh": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "BUGTER, Rowdy",
+            "HSIEH, Hsiang-Han",
+            "DIMOPOULOS, Steve",
+            "JUNG, Martin",
+            "GRINTER, Matthew",
+            "CARTER, Brooke"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 2,
+            "ALP": 3,
+            "LNP": 4,
+            "ONP": 6
+          }
         },
         "southern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "G",
+            "K",
+            "C",
+            "B",
+            "A"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 2,
+            "ALP": 5
+          }
         }
       }
     },
@@ -12972,7 +13188,7 @@
       ],
       "party": "ALP",
       "candidate": null,
-      "read_on": "2026-11-21",
+      "read_on": "2026-12-17",
       "orders": {
         "niddrie": {
           "status": "read",
@@ -13006,10 +13222,61 @@
           ]
         },
         "sydenham": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "RASIC, Uros",
+            "JANE, Maggie",
+            "KHAN, Shania",
+            "POON, Bruce",
+            "SINCLAIR, Brandon",
+            "MOUSSI, Nathalie",
+            "KERR, Maria",
+            "LANCASHIRE, Bruce",
+            "LANKALA KENDERLA, Laxmi",
+            "CROES, Nancy G",
+            "VANDENBERG, Ashleigh",
+            "BAUCH, Joh"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 2,
+            "LNP": 6,
+            "ONP": 12
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 2,
+              "of_n": 6
+            }
+          ]
         },
         "western-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "E",
+            "D",
+            "B",
+            "I",
+            "H",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 4,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 4,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -14171,7 +14438,7 @@
       ],
       "party": "VS",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-17",
       "orders": {
         "nepean": {
           "status": "read",
@@ -14195,7 +14462,19 @@
           }
         },
         "eastern-victoria": {
-          "status": "pending"
+          "atl": [
+            "A",
+            "J",
+            "K",
+            "F",
+            "G"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 3,
+            "ALP": 5
+          }
         }
       }
     },
@@ -17008,7 +17287,7 @@
       ],
       "party": "VS",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-17",
       "orders": {
         "narre-warren-south": {
           "status": "read",
@@ -17031,7 +17310,19 @@
           }
         },
         "south-eastern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "E",
+            "H",
+            "F",
+            "J",
+            "D"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 2,
+            "ALP": 5
+          }
         }
       }
     },
@@ -19582,7 +19873,7 @@
       ],
       "party": "VS",
       "candidate": null,
-      "read_on": "2026-11-21",
+      "read_on": "2026-12-17",
       "orders": {
         "niddrie": {
           "status": "read",
@@ -19608,7 +19899,19 @@
           }
         },
         "western-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "D",
+            "I",
+            "B",
+            "F",
+            "E"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 2,
+            "ALP": 5
+          }
         }
       }
     },
@@ -19811,12 +20114,44 @@
       ],
       "party": "VS",
       "candidate": null,
+      "read_on": "2026-12-17",
       "orders": {
         "northcote": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "LARKIN, Kath",
+            "GOME, Campbell",
+            "THEOPHANOUS, Kat",
+            "HILLMAN, Ian",
+            "AWAD, Lynda",
+            "PENMAN, Jim",
+            "CIMBARO, Richard",
+            "PILLEY, Clive",
+            "KAFEL, Hannah",
+            "BRADBURY, Christopher"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 2,
+            "ALP": 3,
+            "LNP": 5,
+            "ONP": 10
+          }
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "L",
+            "G",
+            "D",
+            "A",
+            "K"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 3,
+            "ALP": 5
+          }
         }
       }
     },
@@ -21442,12 +21777,45 @@
       ],
       "party": "FF",
       "candidate": null,
+      "read_on": "2026-12-17",
       "orders": {
         "northcote": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "CIMBARO, Richard",
+            "PENMAN, Jim",
+            "HILLMAN, Ian",
+            "BRADBURY, Christopher",
+            "PILLEY, Clive",
+            "THEOPHANOUS, Kat",
+            "AWAD, Lynda",
+            "KAFEL, Hannah",
+            "GOME, Campbell",
+            "LARKIN, Kath"
+          ],
+          "via": "text",
+          "ranks": {
+            "ONP": 4,
+            "ALP": 6,
+            "LNP": 7,
+            "GRN": 9
+          }
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "M",
+            "E",
+            "H",
+            "C",
+            "K"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ONP": 2,
+            "LNP": 4,
+            "ALP": 5
+          }
         }
       }
     },
@@ -22833,7 +23201,7 @@
       ],
       "party": "LIB",
       "candidate": null,
-      "read_on": "2026-11-21",
+      "read_on": "2026-12-17",
       "orders": {
         "niddrie": {
           "status": "read",
@@ -22867,7 +23235,19 @@
           ]
         },
         "western-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "C",
+            "L",
+            "A",
+            "K",
+            "H"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 4
+          }
         }
       }
     },
@@ -22885,12 +23265,52 @@
       ],
       "party": "LIB",
       "candidate": null,
+      "read_on": "2026-12-17",
       "orders": {
         "northcote": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "AWAD, Lynda",
+            "PENMAN, Jim",
+            "CIMBARO, Richard",
+            "BRADBURY, Christopher",
+            "HILLMAN, Ian",
+            "PILLEY, Clive",
+            "THEOPHANOUS, Kat",
+            "KAFEL, Hannah",
+            "GOME, Campbell",
+            "LARKIN, Kath"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 4,
+            "ALP": 7,
+            "GRN": 9
+          },
+          "flags": [
+            {
+              "ahead": "ONP",
+              "of": "ALP",
+              "ahead_n": 4,
+              "of_n": 7
+            }
+          ]
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "C",
+            "H",
+            "E",
+            "M",
+            "I"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 3
+          }
         }
       }
     },
@@ -22931,7 +23351,7 @@
       ],
       "party": "LIB",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-17",
       "orders": {
         "narre-warren-south": {
           "status": "read",
@@ -22962,7 +23382,19 @@
           ]
         },
         "south-eastern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "K",
+            "I",
+            "L",
+            "A",
+            "J"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 4
+          }
         }
       }
     },
@@ -24317,7 +24749,7 @@
       ],
       "party": "LIB",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-17",
       "orders": {
         "nepean": {
           "status": "read",
@@ -24349,7 +24781,19 @@
           ]
         },
         "eastern-victoria": {
-          "status": "pending"
+          "atl": [
+            "C",
+            "E",
+            "I",
+            "B",
+            "H"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 4
+          }
         }
       }
     },
@@ -25967,7 +26411,7 @@
       ],
       "party": "LIB",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-17",
       "orders": {
         "narre-warren-south": {
           "status": "read",
@@ -25998,7 +26442,19 @@
           ]
         },
         "south-eastern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "K",
+            "I",
+            "L",
+            "A",
+            "J"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 4
+          }
         }
       }
     },
@@ -26916,12 +27372,52 @@
       ],
       "party": "LIB",
       "candidate": null,
+      "read_on": "2026-12-17",
       "orders": {
         "northcote": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "AWAD, Lynda",
+            "PENMAN, Jim",
+            "CIMBARO, Richard",
+            "BRADBURY, Christopher",
+            "HILLMAN, Ian",
+            "PILLEY, Clive",
+            "THEOPHANOUS, Kat",
+            "KAFEL, Hannah",
+            "GOME, Campbell",
+            "LARKIN, Kath"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 4,
+            "ALP": 7,
+            "GRN": 9
+          },
+          "flags": [
+            {
+              "ahead": "ONP",
+              "of": "ALP",
+              "ahead_n": 4,
+              "of_n": 7
+            }
+          ]
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "C",
+            "H",
+            "E",
+            "M",
+            "I"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 3
+          }
         }
       }
     },
@@ -27215,7 +27711,7 @@
       ],
       "party": "LIB",
       "candidate": null,
-      "read_on": "2026-11-21",
+      "read_on": "2026-12-17",
       "orders": {
         "niddrie": {
           "status": "read",
@@ -27249,7 +27745,19 @@
           ]
         },
         "western-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "C",
+            "L",
+            "A",
+            "K",
+            "H"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 4
+          }
         }
       }
     },
@@ -27595,7 +28103,7 @@
       ],
       "party": "LIB",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-17",
       "orders": {
         "nepean": {
           "status": "read",
@@ -27627,7 +28135,19 @@
           ]
         },
         "eastern-victoria": {
-          "status": "pending"
+          "atl": [
+            "C",
+            "E",
+            "I",
+            "B",
+            "H"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 4
+          }
         }
       }
     },
@@ -28699,9 +29219,14 @@
       ],
       "party": "IND",
       "candidate": "northcote/ian-hillman",
+      "read_on": "2026-12-17",
       "orders": {
         "northcote": {
-          "status": "pending"
+          "status": "partial",
+          "order": [
+            "HILLMAN, Ian"
+          ],
+          "via": "text"
         }
       }
     },
@@ -29684,7 +30209,7 @@
       ],
       "party": "ALP",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-17",
       "orders": {
         "narre-warren-south": {
           "status": "read",
@@ -29715,7 +30240,29 @@
           ]
         },
         "south-eastern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "D",
+            "F",
+            "H",
+            "E",
+            "I",
+            "K"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 3,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 3,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -30214,6 +30761,7 @@
             "71",
             "74",
             "78",
+            "81",
             "83",
             "87",
             "90",
@@ -30476,6 +31024,7 @@
             "71",
             "74",
             "78",
+            "81",
             "83",
             "87",
             "90",
@@ -30723,6 +31272,7 @@
             "71",
             "74",
             "78",
+            "81",
             "83",
             "87",
             "90",
@@ -30836,6 +31386,7 @@
             "48",
             "51",
             "72",
+            "80",
             "125",
             "128",
             "245",
@@ -30846,6 +31397,7 @@
             "387",
             "390",
             "403",
+            "800",
             "819",
             "1639",
             "1675"
@@ -31680,6 +32232,7 @@
             "71",
             "74",
             "78",
+            "81",
             "83",
             "87",
             "90",
@@ -32665,6 +33218,7 @@
             "71",
             "74",
             "78",
+            "81",
             "83",
             "87",
             "90",
@@ -33081,15 +33635,93 @@
       ],
       "party": "ALP",
       "candidate": null,
+      "read_on": "2026-12-17",
       "orders": {
         "northcote": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "THEOPHANOUS, Kat",
+            "GOME, Campbell",
+            "LARKIN, Kath",
+            "HILLMAN, Ian",
+            "PENMAN, Jim",
+            "AWAD, Lynda",
+            "PILLEY, Clive",
+            "KAFEL, Hannah",
+            "CIMBARO, Richard",
+            "BRADBURY, Christopher"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 2,
+            "LNP": 6,
+            "ONP": 10
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 2,
+              "of_n": 6
+            }
+          ]
         },
         "preston": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "LAMBERT, Nathan",
+            "SANGARYA, Loki",
+            "ASHMORE, Serena",
+            "CHIN, Zheng",
+            "AL KATRANJI, Hamza",
+            "VALENCIA, Julio",
+            "FOWLES, William",
+            "BRYANT, Mark",
+            "DOWER, Simon",
+            "DATE, Tim",
+            "GUARDIANI, Franco"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 2,
+            "LNP": 5,
+            "ONP": 11
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 2,
+              "of_n": 5
+            }
+          ]
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "K",
+            "L",
+            "A",
+            "D",
+            "I",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 4,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 4,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -33405,6 +34037,7 @@
             "48",
             "51",
             "72",
+            "80",
             "125",
             "128",
             "245",
@@ -33415,6 +34048,7 @@
             "387",
             "390",
             "403",
+            "800",
             "819",
             "1639",
             "1675"
@@ -33433,7 +34067,9 @@
           ],
           "same_as": [
             "84",
+            "103",
             "108",
+            "244",
             "270",
             "271",
             "283",
@@ -33441,6 +34077,7 @@
             "288",
             "301",
             "331",
+            "347",
             "427",
             "1672"
           ],
@@ -33832,7 +34469,7 @@
       ],
       "party": "ALP",
       "candidate": null,
-      "read_on": "2026-11-21",
+      "read_on": "2026-12-17",
       "orders": {
         "niddrie": {
           "status": "read",
@@ -33866,7 +34503,29 @@
           ]
         },
         "western-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "E",
+            "D",
+            "B",
+            "I",
+            "H",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 4,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 4,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -34118,7 +34777,9 @@
           ],
           "same_as": [
             "84",
+            "103",
             "108",
+            "244",
             "270",
             "271",
             "283",
@@ -34126,6 +34787,7 @@
             "288",
             "301",
             "331",
+            "347",
             "427",
             "1672"
           ],
@@ -34367,12 +35029,62 @@
       ],
       "party": "ALP",
       "candidate": null,
+      "read_on": "2026-12-17",
       "orders": {
         "northcote": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "THEOPHANOUS, Kat",
+            "GOME, Campbell",
+            "LARKIN, Kath",
+            "HILLMAN, Ian",
+            "PENMAN, Jim",
+            "AWAD, Lynda",
+            "PILLEY, Clive",
+            "KAFEL, Hannah",
+            "CIMBARO, Richard",
+            "BRADBURY, Christopher"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 2,
+            "LNP": 6,
+            "ONP": 10
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 2,
+              "of_n": 6
+            }
+          ]
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "K",
+            "L",
+            "A",
+            "D",
+            "I",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 4,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 4,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -35945,7 +36657,7 @@
       ],
       "party": "ONP",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-17",
       "orders": {
         "nepean": {
           "status": "read",
@@ -35969,7 +36681,19 @@
           }
         },
         "eastern-victoria": {
-          "status": "pending"
+          "atl": [
+            "B",
+            "I",
+            "H",
+            "C",
+            "E"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ONP": 1,
+            "LNP": 4
+          }
         }
       }
     },
@@ -42592,7 +43316,7 @@
       ],
       "party": "ONP",
       "candidate": null,
-      "read_on": "2026-11-21",
+      "read_on": "2026-12-17",
       "orders": {
         "niddrie": {
           "status": "read",
@@ -42618,7 +43342,19 @@
           }
         },
         "western-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "K",
+            "H",
+            "G",
+            "C",
+            "L"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ONP": 1,
+            "LNP": 4
+          }
         }
       }
     },
@@ -43046,7 +43782,7 @@
       ],
       "party": "ONP",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-17",
       "orders": {
         "narre-warren-south": {
           "status": "read",
@@ -43069,7 +43805,19 @@
           }
         },
         "south-eastern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "A",
+            "I",
+            "C",
+            "G",
+            "K"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ONP": 1,
+            "LNP": 5
+          }
         }
       }
     },
@@ -43192,12 +43940,26 @@
       ],
       "party": "ONP",
       "candidate": null,
+      "read_on": "2026-12-17",
       "orders": {
         "northcote": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "E",
+            "M",
+            "F",
+            "C",
+            "I"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ONP": 1,
+            "LNP": 4
+          }
         }
       }
     },
@@ -53176,9 +53938,29 @@
       ],
       "party": "LBT",
       "candidate": null,
+      "read_on": "2026-12-17",
       "orders": {
         "northcote": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "PENMAN, Jim",
+            "CIMBARO, Richard",
+            "PILLEY, Clive",
+            "BRADBURY, Christopher",
+            "AWAD, Lynda",
+            "HILLMAN, Ian",
+            "THEOPHANOUS, Kat",
+            "KAFEL, Hannah",
+            "GOME, Campbell",
+            "LARKIN, Kath"
+          ],
+          "via": "text",
+          "ranks": {
+            "ONP": 4,
+            "LNP": 5,
+            "ALP": 7,
+            "GRN": 9
+          }
         }
       }
     },
@@ -53722,7 +54504,7 @@
       ],
       "party": "LBT",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-17",
       "orders": {
         "narre-warren-south": {
           "status": "read",
@@ -53745,7 +54527,19 @@
           }
         },
         "south-eastern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "I",
+            "A",
+            "K",
+            "G",
+            "F"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ONP": 2,
+            "LNP": 3
+          }
         }
       }
     },
@@ -54296,9 +55090,11 @@
       ],
       "party": null,
       "candidate": null,
+      "read_on": "2026-12-17",
       "orders": {
         "northcote": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -54315,9 +55111,11 @@
       ],
       "party": null,
       "candidate": null,
+      "read_on": "2026-12-17",
       "orders": {
         "northcote": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -78177,7 +78975,7 @@
       ],
       "party": "AJP",
       "candidate": null,
-      "read_on": "2026-11-20",
+      "read_on": "2026-12-17",
       "orders": {
         "nepean": {
           "status": "read",
@@ -78201,7 +78999,19 @@
           }
         },
         "eastern-victoria": {
-          "status": "pending"
+          "atl": [
+            "F",
+            "K",
+            "D",
+            "J",
+            "G"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 2,
+            "ALP": 5
+          }
         }
       }
     },
@@ -85583,7 +86393,7 @@
       ],
       "party": "OTH",
       "candidate": null,
-      "read_on": "2026-11-21",
+      "read_on": "2026-12-17",
       "orders": {
         "niddrie": {
           "status": "read",
@@ -85609,7 +86419,19 @@
           }
         },
         "western-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "A",
+            "L",
+            "C",
+            "K",
+            "H"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 3,
+            "ONP": 4
+          }
         }
       }
     },
@@ -87187,7 +88009,7 @@
       ],
       "party": "WEST",
       "candidate": null,
-      "read_on": "2026-11-21",
+      "read_on": "2026-12-17",
       "orders": {
         "niddrie": {
           "status": "read",
@@ -87213,7 +88035,8 @@
           }
         },
         "western-metropolitan": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -99966,7 +100789,7 @@
       ],
       "party": "OTH",
       "candidate": null,
-      "read_on": "2026-11-21",
+      "read_on": "2026-12-17",
       "orders": {
         "niddrie": {
           "status": "partial",
@@ -99976,7 +100799,8 @@
           "via": "text"
         },
         "western-metropolitan": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -109116,10 +109940,12 @@
             "I"
           ],
           "same_as": [
+            "578",
             "595",
             "599",
             "624",
             "634",
+            "661",
             "671",
             "673",
             "827",
@@ -109254,9 +110080,11 @@
       ],
       "party": null,
       "candidate": null,
+      "read_on": "2026-12-17",
       "orders": {
         "northcote": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -110245,15 +111073,93 @@
       ],
       "party": "ALP",
       "candidate": null,
+      "read_on": "2026-12-17",
       "orders": {
         "northcote": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "THEOPHANOUS, Kat",
+            "GOME, Campbell",
+            "LARKIN, Kath",
+            "HILLMAN, Ian",
+            "PENMAN, Jim",
+            "AWAD, Lynda",
+            "PILLEY, Clive",
+            "KAFEL, Hannah",
+            "CIMBARO, Richard",
+            "BRADBURY, Christopher"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 2,
+            "LNP": 6,
+            "ONP": 10
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 2,
+              "of_n": 6
+            }
+          ]
         },
         "preston": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "LAMBERT, Nathan",
+            "SANGARYA, Loki",
+            "ASHMORE, Serena",
+            "CHIN, Zheng",
+            "AL KATRANJI, Hamza",
+            "VALENCIA, Julio",
+            "FOWLES, William",
+            "BRYANT, Mark",
+            "DOWER, Simon",
+            "DATE, Tim",
+            "GUARDIANI, Franco"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 2,
+            "LNP": 5,
+            "ONP": 11
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 2,
+              "of_n": 5
+            }
+          ]
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "K",
+            "L",
+            "A",
+            "D",
+            "I",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 4,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 4,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -110948,7 +111854,7 @@
       ],
       "party": "LIB",
       "candidate": null,
-      "read_on": "2026-11-21",
+      "read_on": "2026-12-17",
       "orders": {
         "niddrie": {
           "status": "read",
@@ -110982,10 +111888,51 @@
           ]
         },
         "sydenham": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "MOUSSI, Nathalie",
+            "SINCLAIR, Brandon",
+            "CROES, Nancy G",
+            "LANCASHIRE, Bruce",
+            "KERR, Maria",
+            "BAUCH, Joh",
+            "LANKALA KENDERLA, Laxmi",
+            "POON, Bruce",
+            "RASIC, Uros",
+            "JANE, Maggie",
+            "VANDENBERG, Ashleigh",
+            "KHAN, Shania"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 6,
+            "ALP": 9,
+            "GRN": 10
+          },
+          "flags": [
+            {
+              "ahead": "ONP",
+              "of": "ALP",
+              "ahead_n": 6,
+              "of_n": 9
+            }
+          ]
         },
         "western-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "C",
+            "L",
+            "A",
+            "K",
+            "H"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 4
+          }
         }
       }
     },
