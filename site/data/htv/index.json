@@ -10,14 +10,14 @@
   "status": "closed",
   "source_url": "https://www.vec.vic.gov.au/voting/2026-state-election/how-to-vote-cards",
   "registration_closes": "2026-11-20",
-  "last_checked": "2026-12-18T01:55:23Z",
+  "last_checked": "2026-12-18T10:59:48Z",
   "coverage": {
     "cards": 1425,
     "listings": 4817,
-    "orders_read": 3554,
+    "orders_read": 3627,
     "orders_image": 46,
     "orders_same_as": 151,
-    "orders_unreadable": 462,
+    "orders_unreadable": 479,
     "districts_with_cards": 88,
     "regions_with_cards": 8,
     "by_party": {
@@ -1273,9 +1273,9 @@
     "pakenham": {
       "house": "lower",
       "cards": 30,
-      "read": 23,
+      "read": 25,
       "same_as": 0,
-      "unreadable": 1,
+      "unreadable": 5,
       "parties": {
         "ALP": 5,
         "VS": 2,
@@ -1291,9 +1291,9 @@
     "pascoe-vale": {
       "house": "lower",
       "cards": 56,
-      "read": 37,
+      "read": 41,
       "same_as": 7,
-      "unreadable": 0,
+      "unreadable": 3,
       "parties": {
         "ALP": 8,
         "VS": 2,
@@ -1309,9 +1309,9 @@
     "point-cook": {
       "house": "lower",
       "cards": 42,
-      "read": 15,
+      "read": 39,
       "same_as": 0,
-      "unreadable": 0,
+      "unreadable": 3,
       "parties": {
         "ALP": 11,
         "VS": 2,
@@ -1362,7 +1362,7 @@
     "preston": {
       "house": "lower",
       "cards": 53,
-      "read": 34,
+      "read": 36,
       "same_as": 7,
       "unreadable": 0,
       "parties": {
@@ -1582,9 +1582,9 @@
     "tarneit": {
       "house": "lower",
       "cards": 44,
-      "read": 14,
+      "read": 20,
       "same_as": 0,
-      "unreadable": 0,
+      "unreadable": 1,
       "parties": {
         "ALP": 8,
         "VS": 2,
@@ -1653,9 +1653,9 @@
     "werribee": {
       "house": "lower",
       "cards": 41,
-      "read": 14,
+      "read": 21,
       "same_as": 0,
-      "unreadable": 0,
+      "unreadable": 1,
       "parties": {
         "ALP": 10,
         "VS": 2,
@@ -1673,9 +1673,9 @@
     "williamstown": {
       "house": "lower",
       "cards": 40,
-      "read": 22,
+      "read": 23,
       "same_as": 0,
-      "unreadable": 2,
+      "unreadable": 3,
       "parties": {
         "ALP": 10,
         "VS": 2,
@@ -1710,7 +1710,7 @@
     "eastern-victoria": {
       "house": "upper",
       "cards": 123,
-      "read": 81,
+      "read": 83,
       "same_as": 0,
       "unreadable": 30,
       "parties": {
@@ -1754,9 +1754,9 @@
     "northern-metropolitan": {
       "house": "upper",
       "cards": 201,
-      "read": 111,
+      "read": 115,
       "same_as": 3,
-      "unreadable": 29,
+      "unreadable": 30,
       "parties": {
         "ALP": 69,
         "SUS": 1,
@@ -1842,9 +1842,9 @@
     "western-metropolitan": {
       "house": "upper",
       "cards": 197,
-      "read": 60,
+      "read": 81,
       "same_as": 2,
-      "unreadable": 28,
+      "unreadable": 31,
       "parties": {
         "ALP": 60,
         "IND": 1,
@@ -6245,7 +6245,7 @@
       "area": "pascoe-vale",
       "party": "ALP",
       "cards": 8,
-      "read": 4,
+      "read": 7,
       "ranks": {
         "ALP": 1,
         "GRN": 2,
@@ -6313,41 +6313,37 @@
       "area": "point-cook",
       "party": "ALP",
       "cards": 11,
-      "read": 3,
-      "ranks": {
-        "ALP": 1,
-        "GRN": 3,
-        "LNP": 8,
-        "ONP": 9
-      },
-      "flags": [
+      "read": 11,
+      "differ": true,
+      "flags_some": [
         {
           "ahead": "GRN",
+          "ahead_n": 1,
           "of": "LNP",
+          "of_n": 8
+        },
+        {
+          "ahead": "GRN",
           "ahead_n": 3,
+          "of": "LNP",
           "of_n": 8
         }
       ],
-      "card_url": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=d920924b-7090-4a19-8e1c-955d60f6b356%2Falp_combined_wm_laverton_point%20cook_williamstown_1.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+      "card_url": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=d6b2042d-c77f-48f5-b671-46a36ce73fe9%2Falp_combined_wm%20point%20cook_1.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
     },
     {
       "area": "point-cook",
       "party": "GRN",
       "cards": 11,
-      "read": 5,
-      "ranks": {
-        "GRN": 1,
-        "ALP": 4,
-        "LNP": 5,
-        "ONP": 9
-      },
-      "card_url": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=60fcfa7f-d729-4071-a57b-3aa3ab329226%2Fthe%20greens%20multiple%201.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+      "read": 11,
+      "differ": true,
+      "card_url": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=88da6346-48cd-4d71-8e72-1b097964fcab%2Fthe%20greens%20combined%20tarneit%20werribee%20western%20metro%20point%20cook%202.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
     },
     {
       "area": "point-cook",
       "party": "LIB",
       "cards": 11,
-      "read": 5,
+      "read": 11,
       "ranks": {
         "LNP": 1,
         "ONP": 5,
@@ -6362,13 +6358,13 @@
           "of_n": 7
         }
       ],
-      "card_url": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=5cf0cfbb-dc25-4ff3-9a11-49daf799beae%2Fliberal_multiple_2.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+      "card_url": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=d77aafbb-3049-4fbd-a324-5a1be7a4c122%2Fliberal_combined_wmr%20point%20cook_2.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
     },
     {
       "area": "point-cook",
       "party": "ONP",
       "cards": 2,
-      "read": 1,
+      "read": 2,
       "ranks": {
         "ONP": 1,
         "LNP": 3,
@@ -6506,7 +6502,7 @@
       "area": "preston",
       "party": "ALP",
       "cards": 9,
-      "read": 3,
+      "read": 5,
       "ranks": {
         "ALP": 1,
         "GRN": 2,
@@ -6521,7 +6517,7 @@
           "of_n": 5
         }
       ],
-      "card_url": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=d6c6e2e2-d139-4ca3-8f92-1854f7d8e857%2Falp_combined_nm_northcote_preston_1.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+      "card_url": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=62968fb8-2ff9-4844-af69-f4c0e8de8b95%2Falp_combined_nm_pascoe%20vale_preston_1.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
     },
     {
       "area": "preston",
@@ -7356,14 +7352,9 @@
       "area": "tarneit",
       "party": "GRN",
       "cards": 11,
-      "read": 5,
-      "ranks": {
-        "GRN": 1,
-        "ALP": 6,
-        "LNP": 8,
-        "ONP": 12
-      },
-      "card_url": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=60fcfa7f-d729-4071-a57b-3aa3ab329226%2Fthe%20greens%20multiple%201.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+      "read": 11,
+      "differ": true,
+      "card_url": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=88da6346-48cd-4d71-8e72-1b097964fcab%2Fthe%20greens%20combined%20tarneit%20werribee%20western%20metro%20point%20cook%202.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
     },
     {
       "area": "tarneit",
@@ -7607,7 +7598,7 @@
       "area": "werribee",
       "party": "ALP",
       "cards": 10,
-      "read": 2,
+      "read": 3,
       "ranks": {
         "ALP": 1,
         "GRN": 2,
@@ -7628,14 +7619,9 @@
       "area": "werribee",
       "party": "GRN",
       "cards": 11,
-      "read": 5,
-      "ranks": {
-        "GRN": 1,
-        "ALP": 5,
-        "LNP": 6,
-        "ONP": 10
-      },
-      "card_url": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=60fcfa7f-d729-4071-a57b-3aa3ab329226%2Fthe%20greens%20multiple%201.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+      "read": 11,
+      "differ": true,
+      "card_url": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=88da6346-48cd-4d71-8e72-1b097964fcab%2Fthe%20greens%20combined%20tarneit%20werribee%20western%20metro%20point%20cook%202.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
     },
     {
       "area": "werribee",
@@ -7675,7 +7661,7 @@
       "area": "williamstown",
       "party": "ALP",
       "cards": 10,
-      "read": 2,
+      "read": 3,
       "ranks": {
         "ALP": 1,
         "GRN": 2,

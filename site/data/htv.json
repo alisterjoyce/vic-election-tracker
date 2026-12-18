@@ -17,15 +17,15 @@
   "registration_opens": "2026-11-10",
   "registration_closes": "2026-11-20",
   "source_url": "https://www.vec.vic.gov.au/voting/2026-state-election/how-to-vote-cards",
-  "last_checked": "2026-12-18T01:55:23Z",
-  "pending": 650,
+  "last_checked": "2026-12-18T10:59:48Z",
+  "pending": 560,
   "coverage": {
     "cards": 1425,
     "listings": 4817,
-    "orders_read": 3554,
+    "orders_read": 3627,
     "orders_image": 46,
     "orders_same_as": 151,
-    "orders_unreadable": 462,
+    "orders_unreadable": 479,
     "districts_with_cards": 88,
     "regions_with_cards": 8,
     "by_party": {
@@ -2313,10 +2313,14 @@
       "candidate": null,
       "orders": {
         "pascoe-vale": {
-          "status": "pending"
+          "status": "pending",
+          "tried": "2026-12-18",
+          "note": "the VEC's link to this card didn't open"
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "status": "pending",
+          "tried": "2026-12-18",
+          "note": "the VEC's link to this card didn't open"
         }
       }
     },
@@ -4140,12 +4144,61 @@
       ],
       "party": "ALP",
       "candidate": null,
+      "read_on": "2026-12-18",
       "orders": {
         "point-cook": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "HILAKARI, Mathew",
+            "ALLE, Kirti",
+            "KRISHNA PANDI, Ponraj",
+            "LAINE, Taylor",
+            "GRECH, Mark",
+            "KELLY, Paul",
+            "MEURE, Keith",
+            "REDDY, Raja",
+            "REID, Cameron"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 3,
+            "LNP": 8,
+            "ONP": 9
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 3,
+              "of_n": 8
+            }
+          ]
         },
         "western-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "E",
+            "D",
+            "B",
+            "I",
+            "H",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 4,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 4,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -9088,18 +9141,69 @@
       ],
       "party": "ALP",
       "candidate": null,
+      "read_on": "2026-12-18",
       "orders": {
         "point-cook": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "HILAKARI, Mathew",
+            "ALLE, Kirti",
+            "KRISHNA PANDI, Ponraj",
+            "LAINE, Taylor",
+            "GRECH, Mark",
+            "KELLY, Paul",
+            "MEURE, Keith",
+            "REDDY, Raja",
+            "REID, Cameron"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 3,
+            "LNP": 8,
+            "ONP": 9
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 3,
+              "of_n": 8
+            }
+          ]
         },
         "tarneit": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         },
         "werribee": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         },
         "western-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "E",
+            "D",
+            "B",
+            "I",
+            "H",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 4,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 4,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -14410,15 +14514,90 @@
       ],
       "party": "ALP",
       "candidate": null,
+      "read_on": "2026-12-18",
       "orders": {
         "point-cook": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "HILAKARI, Mathew",
+            "ALLE, Kirti",
+            "KRISHNA PANDI, Ponraj",
+            "LAINE, Taylor",
+            "GRECH, Mark",
+            "KELLY, Paul",
+            "MEURE, Keith",
+            "REDDY, Raja",
+            "REID, Cameron"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 3,
+            "LNP": 8,
+            "ONP": 9
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 3,
+              "of_n": 8
+            }
+          ]
         },
         "williamstown": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "HORNE, Melissa",
+            "HOCKING, Ben",
+            "MARTIN, Oskar",
+            "YARRA, Sagar Reddy",
+            "BRIFFA, Tony",
+            "GANNON, Gill",
+            "O'REGAN, Bruce",
+            "LINDEMANN, Paul",
+            "LOUGHNAN, Catherine"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 2,
+            "LNP": 8,
+            "ONP": 9
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 2,
+              "of_n": 8
+            }
+          ]
         },
         "western-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "E",
+            "D",
+            "B",
+            "I",
+            "H",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 4,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 4,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -14437,15 +14616,91 @@
       ],
       "party": "ALP",
       "candidate": null,
+      "read_on": "2026-12-18",
       "orders": {
         "point-cook": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "HILAKARI, Mathew",
+            "ALLE, Kirti",
+            "KRISHNA PANDI, Ponraj",
+            "LAINE, Taylor",
+            "GRECH, Mark",
+            "KELLY, Paul",
+            "MEURE, Keith",
+            "REDDY, Raja",
+            "REID, Cameron"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 3,
+            "LNP": 8,
+            "ONP": 9
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 3,
+              "of_n": 8
+            }
+          ]
         },
         "werribee": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "LISTER, John",
+            "KUMAR, Tushar",
+            "MUNRO, Sue",
+            "HOPPER, Paul",
+            "ORCHARD, Jeremy",
+            "KAYAGURLA, Sandhya",
+            "RAIZADA, Monica Sharma",
+            "CLARK, Reece",
+            "EMERSON, Matt",
+            "PATERAS, Paul"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 2,
+            "LNP": 8,
+            "ONP": 10
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 2,
+              "of_n": 8
+            }
+          ]
         },
         "western-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "E",
+            "D",
+            "B",
+            "I",
+            "H",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 4,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 4,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -19669,10 +19924,14 @@
       "candidate": null,
       "orders": {
         "pascoe-vale": {
-          "status": "pending"
+          "status": "pending",
+          "tried": "2026-12-18",
+          "note": "the VEC's link to this card didn't open"
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "status": "pending",
+          "tried": "2026-12-18",
+          "note": "the VEC's link to this card didn't open"
         }
       }
     },
@@ -20564,12 +20823,33 @@
       ],
       "party": "SAL",
       "candidate": null,
+      "read_on": "2026-12-18",
       "orders": {
         "pascoe-vale": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "ANDREWARTHA, Jacob",
+            "SHAMSILI, Yasemin",
+            "PANOPOULOS, Angelica",
+            "CIANFLONE, Anthony",
+            "TAGGAR, Rohit",
+            "HAUPT, Kerry",
+            "LAWRENCE, Stuart",
+            "ASHTON, Kathrine",
+            "HICKEY, Amanda",
+            "GANCI, Rosemarie Pauline"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 3,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 10
+          }
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -20705,12 +20985,43 @@
       ],
       "party": "VS",
       "candidate": null,
+      "read_on": "2026-12-18",
       "orders": {
         "point-cook": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "LAINE, Taylor",
+            "KRISHNA PANDI, Ponraj",
+            "HILAKARI, Mathew",
+            "GRECH, Mark",
+            "ALLE, Kirti",
+            "KELLY, Paul",
+            "REDDY, Raja",
+            "MEURE, Keith",
+            "REID, Cameron"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 2,
+            "ALP": 3,
+            "LNP": 7,
+            "ONP": 9
+          }
         },
         "western-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "D",
+            "I",
+            "B",
+            "F",
+            "E"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 2,
+            "ALP": 5
+          }
         }
       }
     },
@@ -21628,9 +21939,28 @@
       ],
       "party": "FF",
       "candidate": null,
+      "read_on": "2026-12-18",
       "orders": {
         "point-cook": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "MEURE, Keith",
+            "REID, Cameron",
+            "ALLE, Kirti",
+            "KELLY, Paul",
+            "REDDY, Raja",
+            "GRECH, Mark",
+            "HILAKARI, Mathew",
+            "KRISHNA PANDI, Ponraj",
+            "LAINE, Taylor"
+          ],
+          "via": "text",
+          "ranks": {
+            "ONP": 2,
+            "LNP": 5,
+            "ALP": 7,
+            "GRN": 8
+          }
         }
       }
     },
@@ -21853,18 +22183,52 @@
       ],
       "party": "GRN",
       "candidate": null,
+      "read_on": "2026-12-18",
       "orders": {
         "point-cook": {
-          "status": "pending"
+          "status": "partial",
+          "order": [
+            "KRISHNA PANDI, Ponraj"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1
+          }
         },
         "tarneit": {
-          "status": "pending"
+          "status": "partial",
+          "order": [
+            "RIFAI, A. Raheem"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1
+          }
         },
         "werribee": {
-          "status": "pending"
+          "status": "partial",
+          "order": [
+            "KUMAR, Tushar"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1
+          }
         },
         "western-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "I",
+            "D",
+            "F",
+            "L",
+            "E"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -21903,18 +22267,52 @@
       ],
       "party": "GRN",
       "candidate": null,
+      "read_on": "2026-12-18",
       "orders": {
         "point-cook": {
-          "status": "pending"
+          "status": "partial",
+          "order": [
+            "KRISHNA PANDI, Ponraj"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1
+          }
         },
         "tarneit": {
-          "status": "pending"
+          "status": "partial",
+          "order": [
+            "RIFAI, A. Raheem"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1
+          }
         },
         "werribee": {
-          "status": "pending"
+          "status": "partial",
+          "order": [
+            "KUMAR, Tushar"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1
+          }
         },
         "western-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "I",
+            "D",
+            "F",
+            "L",
+            "E"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -22413,10 +22811,14 @@
       "candidate": null,
       "orders": {
         "pascoe-vale": {
-          "status": "pending"
+          "status": "pending",
+          "tried": "2026-12-18",
+          "note": "the VEC's link to this card didn't open"
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "status": "pending",
+          "tried": "2026-12-18",
+          "note": "the VEC's link to this card didn't open"
         }
       }
     },
@@ -24712,12 +25114,51 @@
       ],
       "party": "LIB",
       "candidate": null,
+      "read_on": "2026-12-18",
       "orders": {
         "point-cook": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "REDDY, Raja",
+            "MEURE, Keith",
+            "KELLY, Paul",
+            "GRECH, Mark",
+            "REID, Cameron",
+            "ALLE, Kirti",
+            "HILAKARI, Mathew",
+            "KRISHNA PANDI, Ponraj",
+            "LAINE, Taylor"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 5,
+            "ALP": 7,
+            "GRN": 8
+          },
+          "flags": [
+            {
+              "ahead": "ONP",
+              "of": "ALP",
+              "ahead_n": 5,
+              "of_n": 7
+            }
+          ]
         },
         "western-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "C",
+            "L",
+            "A",
+            "K",
+            "H"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 4
+          }
         }
       }
     },
@@ -25781,10 +26222,14 @@
       "candidate": null,
       "orders": {
         "pascoe-vale": {
-          "status": "pending"
+          "status": "pending",
+          "tried": "2026-12-18",
+          "note": "the VEC's link to this card didn't open"
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "status": "pending",
+          "tried": "2026-12-18",
+          "note": "the VEC's link to this card didn't open"
         }
       }
     },
@@ -28733,10 +29178,14 @@
       "candidate": null,
       "orders": {
         "pascoe-vale": {
-          "status": "pending"
+          "status": "pending",
+          "tried": "2026-12-18",
+          "note": "the VEC's link to this card didn't open"
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "status": "pending",
+          "tried": "2026-12-18",
+          "note": "the VEC's link to this card didn't open"
         }
       }
     },
@@ -30302,12 +30751,51 @@
       ],
       "party": "LIB",
       "candidate": null,
+      "read_on": "2026-12-18",
       "orders": {
         "point-cook": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "REDDY, Raja",
+            "MEURE, Keith",
+            "KELLY, Paul",
+            "GRECH, Mark",
+            "REID, Cameron",
+            "ALLE, Kirti",
+            "HILAKARI, Mathew",
+            "KRISHNA PANDI, Ponraj",
+            "LAINE, Taylor"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 5,
+            "ALP": 7,
+            "GRN": 8
+          },
+          "flags": [
+            {
+              "ahead": "ONP",
+              "of": "ALP",
+              "ahead_n": 5,
+              "of_n": 7
+            }
+          ]
         },
         "western-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "C",
+            "L",
+            "A",
+            "K",
+            "H"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 4
+          }
         }
       }
     },
@@ -32819,6 +33307,7 @@
             "387",
             "390",
             "403",
+            "773",
             "800",
             "819",
             "1639",
@@ -33178,15 +33667,93 @@
       ],
       "party": "ALP",
       "candidate": null,
+      "read_on": "2026-12-18",
       "orders": {
         "pascoe-vale": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "CIANFLONE, Anthony",
+            "PANOPOULOS, Angelica",
+            "SHAMSILI, Yasemin",
+            "ANDREWARTHA, Jacob",
+            "TAGGAR, Rohit",
+            "HAUPT, Kerry",
+            "LAWRENCE, Stuart",
+            "HICKEY, Amanda",
+            "ASHTON, Kathrine",
+            "GANCI, Rosemarie Pauline"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 2,
+            "LNP": 5,
+            "ONP": 10
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 2,
+              "of_n": 5
+            }
+          ]
         },
         "preston": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "LAMBERT, Nathan",
+            "SANGARYA, Loki",
+            "ASHMORE, Serena",
+            "CHIN, Zheng",
+            "AL KATRANJI, Hamza",
+            "VALENCIA, Julio",
+            "FOWLES, William",
+            "BRYANT, Mark",
+            "DOWER, Simon",
+            "DATE, Tim",
+            "GUARDIANI, Franco"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 2,
+            "LNP": 5,
+            "ONP": 11
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 2,
+              "of_n": 5
+            }
+          ]
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "K",
+            "L",
+            "A",
+            "D",
+            "I",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 4,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 4,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -34918,12 +35485,61 @@
       ],
       "party": "ALP",
       "candidate": null,
+      "read_on": "2026-12-18",
       "orders": {
         "point-cook": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "HILAKARI, Mathew",
+            "ALLE, Kirti",
+            "KRISHNA PANDI, Ponraj",
+            "LAINE, Taylor",
+            "GRECH, Mark",
+            "KELLY, Paul",
+            "MEURE, Keith",
+            "REDDY, Raja",
+            "REID, Cameron"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 3,
+            "LNP": 8,
+            "ONP": 9
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 3,
+              "of_n": 8
+            }
+          ]
         },
         "western-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "E",
+            "D",
+            "B",
+            "I",
+            "H",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 4,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 4,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -35597,6 +36213,7 @@
             "387",
             "390",
             "403",
+            "773",
             "800",
             "819",
             "1639",
@@ -35616,11 +36233,13 @@
           ],
           "same_as": [
             "84",
+            "96",
             "103",
             "108",
             "244",
             "270",
             "271",
+            "274",
             "283",
             "284",
             "288",
@@ -35629,6 +36248,8 @@
             "304",
             "331",
             "347",
+            "357",
+            "358",
             "427",
             "1672"
           ],
@@ -36328,11 +36949,13 @@
           ],
           "same_as": [
             "84",
+            "96",
             "103",
             "108",
             "244",
             "270",
             "271",
+            "274",
             "283",
             "284",
             "288",
@@ -36341,6 +36964,8 @@
             "304",
             "331",
             "347",
+            "357",
+            "358",
             "427",
             "1672"
           ],
@@ -36676,12 +37301,61 @@
       ],
       "party": "ALP",
       "candidate": null,
+      "read_on": "2026-12-18",
       "orders": {
         "point-cook": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "HILAKARI, Mathew",
+            "ALLE, Kirti",
+            "KRISHNA PANDI, Ponraj",
+            "LAINE, Taylor",
+            "GRECH, Mark",
+            "KELLY, Paul",
+            "MEURE, Keith",
+            "REDDY, Raja",
+            "REID, Cameron"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 3,
+            "LNP": 8,
+            "ONP": 9
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 3,
+              "of_n": 8
+            }
+          ]
         },
         "western-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "E",
+            "D",
+            "B",
+            "I",
+            "H",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 4,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 4,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -36699,12 +37373,62 @@
       ],
       "party": "ALP",
       "candidate": null,
+      "read_on": "2026-12-18",
       "orders": {
         "pascoe-vale": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "CIANFLONE, Anthony",
+            "PANOPOULOS, Angelica",
+            "SHAMSILI, Yasemin",
+            "ANDREWARTHA, Jacob",
+            "TAGGAR, Rohit",
+            "HAUPT, Kerry",
+            "LAWRENCE, Stuart",
+            "HICKEY, Amanda",
+            "ASHTON, Kathrine",
+            "GANCI, Rosemarie Pauline"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 2,
+            "LNP": 5,
+            "ONP": 10
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 2,
+              "of_n": 5
+            }
+          ]
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "K",
+            "L",
+            "A",
+            "D",
+            "I",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 4,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 4,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -37144,9 +37868,11 @@
       ],
       "party": "IND",
       "candidate": "pakenham/raymond-french",
+      "read_on": "2026-12-18",
       "orders": {
         "pakenham": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -37330,12 +38056,26 @@
       ],
       "party": "ONP",
       "candidate": null,
+      "read_on": "2026-12-18",
       "orders": {
         "pakenham": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         },
         "eastern-victoria": {
-          "status": "pending"
+          "atl": [
+            "B",
+            "I",
+            "H",
+            "C",
+            "E"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ONP": 1,
+            "LNP": 4
+          }
         }
       }
     },
@@ -45606,12 +46346,26 @@
       ],
       "party": "ONP",
       "candidate": null,
+      "read_on": "2026-12-18",
       "orders": {
         "pascoe-vale": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "E",
+            "M",
+            "F",
+            "C",
+            "I"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ONP": 1,
+            "LNP": 4
+          }
         }
       }
     },
@@ -45666,12 +46420,43 @@
       ],
       "party": "ONP",
       "candidate": null,
+      "read_on": "2026-12-18",
       "orders": {
         "point-cook": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "REID, Cameron",
+            "MEURE, Keith",
+            "REDDY, Raja",
+            "GRECH, Mark",
+            "ALLE, Kirti",
+            "KELLY, Paul",
+            "HILAKARI, Mathew",
+            "KRISHNA PANDI, Ponraj",
+            "LAINE, Taylor"
+          ],
+          "via": "text",
+          "ranks": {
+            "ONP": 1,
+            "LNP": 3,
+            "ALP": 7,
+            "GRN": 8
+          }
         },
         "western-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "K",
+            "H",
+            "G",
+            "C",
+            "L"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ONP": 1,
+            "LNP": 4
+          }
         }
       }
     },
@@ -63637,18 +64422,89 @@
       ],
       "party": "GRN",
       "candidate": null,
+      "read_on": "2026-12-18",
       "orders": {
         "point-cook": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "KRISHNA PANDI, Ponraj",
+            "LAINE, Taylor",
+            "GRECH, Mark",
+            "HILAKARI, Mathew",
+            "REDDY, Raja",
+            "ALLE, Kirti",
+            "KELLY, Paul",
+            "MEURE, Keith",
+            "REID, Cameron"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 9
+          }
         },
         "tarneit": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "RIFAI, A. Raheem",
+            "ISLAM, SM Zaberul",
+            "VAN KEULEN, Leah",
+            "RAHN, Maurita",
+            "ELSBURY, Andrew",
+            "WIGHT, Dylan",
+            "MOINUDDIN, Aijaz",
+            "UPPARLAPALLE, Venkat Ram",
+            "AHMED, Rahima Ibrahim",
+            "SUDHAGANI, Sindhu",
+            "NIYONGABIRE, Horizana",
+            "VILLAGONZALO, Walter"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 6,
+            "LNP": 8,
+            "ONP": 12
+          }
         },
         "werribee": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "KUMAR, Tushar",
+            "MUNRO, Sue",
+            "RAIZADA, Monica Sharma",
+            "HOPPER, Paul",
+            "LISTER, John",
+            "CLARK, Reece",
+            "KAYAGURLA, Sandhya",
+            "ORCHARD, Jeremy",
+            "EMERSON, Matt",
+            "PATERAS, Paul"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 6,
+            "ONP": 10
+          }
         },
         "western-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "I",
+            "D",
+            "F",
+            "L",
+            "E"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -64989,18 +65845,89 @@
       ],
       "party": "GRN",
       "candidate": null,
+      "read_on": "2026-12-18",
       "orders": {
         "point-cook": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "KRISHNA PANDI, Ponraj",
+            "LAINE, Taylor",
+            "GRECH, Mark",
+            "HILAKARI, Mathew",
+            "REDDY, Raja",
+            "ALLE, Kirti",
+            "KELLY, Paul",
+            "MEURE, Keith",
+            "REID, Cameron"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 9
+          }
         },
         "tarneit": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "RIFAI, A. Raheem",
+            "ISLAM, SM Zaberul",
+            "VAN KEULEN, Leah",
+            "RAHN, Maurita",
+            "ELSBURY, Andrew",
+            "WIGHT, Dylan",
+            "MOINUDDIN, Aijaz",
+            "UPPARLAPALLE, Venkat Ram",
+            "AHMED, Rahima Ibrahim",
+            "SUDHAGANI, Sindhu",
+            "NIYONGABIRE, Horizana",
+            "VILLAGONZALO, Walter"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 6,
+            "LNP": 8,
+            "ONP": 12
+          }
         },
         "werribee": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "KUMAR, Tushar",
+            "MUNRO, Sue",
+            "RAIZADA, Monica Sharma",
+            "HOPPER, Paul",
+            "LISTER, John",
+            "CLARK, Reece",
+            "KAYAGURLA, Sandhya",
+            "ORCHARD, Jeremy",
+            "EMERSON, Matt",
+            "PATERAS, Paul"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 6,
+            "ONP": 10
+          }
         },
         "western-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "I",
+            "D",
+            "F",
+            "L",
+            "E"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -65925,18 +66852,89 @@
       ],
       "party": "GRN",
       "candidate": null,
+      "read_on": "2026-12-18",
       "orders": {
         "point-cook": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "KRISHNA PANDI, Ponraj",
+            "LAINE, Taylor",
+            "GRECH, Mark",
+            "HILAKARI, Mathew",
+            "REDDY, Raja",
+            "ALLE, Kirti",
+            "KELLY, Paul",
+            "MEURE, Keith",
+            "REID, Cameron"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 9
+          }
         },
         "tarneit": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "RIFAI, A. Raheem",
+            "ISLAM, SM Zaberul",
+            "VAN KEULEN, Leah",
+            "RAHN, Maurita",
+            "ELSBURY, Andrew",
+            "WIGHT, Dylan",
+            "MOINUDDIN, Aijaz",
+            "UPPARLAPALLE, Venkat Ram",
+            "AHMED, Rahima Ibrahim",
+            "SUDHAGANI, Sindhu",
+            "NIYONGABIRE, Horizana",
+            "VILLAGONZALO, Walter"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 6,
+            "LNP": 8,
+            "ONP": 12
+          }
         },
         "werribee": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "KUMAR, Tushar",
+            "MUNRO, Sue",
+            "RAIZADA, Monica Sharma",
+            "HOPPER, Paul",
+            "LISTER, John",
+            "CLARK, Reece",
+            "KAYAGURLA, Sandhya",
+            "ORCHARD, Jeremy",
+            "EMERSON, Matt",
+            "PATERAS, Paul"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 6,
+            "ONP": 10
+          }
         },
         "western-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "I",
+            "D",
+            "F",
+            "L",
+            "E"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -72575,18 +73573,63 @@
       ],
       "party": "GRN",
       "candidate": null,
+      "read_on": "2026-12-18",
       "orders": {
         "point-cook": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "KRISHNA PANDI, Ponraj",
+            "LAINE, Taylor",
+            "GRECH, Mark",
+            "HILAKARI, Mathew",
+            "REDDY, Raja",
+            "ALLE, Kirti",
+            "KELLY, Paul",
+            "MEURE, Keith",
+            "REID, Cameron"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 9
+          }
         },
         "tarneit": {
-          "status": "pending"
+          "status": "partial",
+          "order": [
+            "RIFAI, A. Raheem"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1
+          }
         },
         "werribee": {
-          "status": "pending"
+          "status": "partial",
+          "order": [
+            "KUMAR, Tushar"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1
+          }
         },
         "western-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "I",
+            "D",
+            "F",
+            "L",
+            "E"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -86781,9 +87824,11 @@
       ],
       "party": null,
       "candidate": null,
+      "read_on": "2026-12-18",
       "orders": {
         "pascoe-vale": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -86800,9 +87845,11 @@
       ],
       "party": null,
       "candidate": null,
+      "read_on": "2026-12-18",
       "orders": {
         "pascoe-vale": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -87536,9 +88583,29 @@
       ],
       "party": "LBT",
       "candidate": null,
+      "read_on": "2026-12-18",
       "orders": {
         "pakenham": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "HANDS, Kate",
+            "PICKERING, Warren",
+            "DYSON, Radmila",
+            "DAVIES, Stephanie",
+            "HAMALAINEN, Jesse",
+            "OGDEN, Lucas",
+            "FRENCH, Raymond",
+            "SOLIVEN, Alessandra",
+            "YAWARI, Nasser",
+            "GRIGG, Stephanie"
+          ],
+          "via": "text",
+          "ranks": {
+            "ONP": 2,
+            "LNP": 3,
+            "ALP": 8,
+            "GRN": 9
+          }
         }
       }
     },
@@ -88623,12 +89690,44 @@
       ],
       "party": "OTH",
       "candidate": null,
+      "read_on": "2026-12-18",
       "orders": {
         "pakenham": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "HAMALAINEN, Jesse",
+            "PICKERING, Warren",
+            "HANDS, Kate",
+            "DYSON, Radmila",
+            "FRENCH, Raymond",
+            "OGDEN, Lucas",
+            "DAVIES, Stephanie",
+            "SOLIVEN, Alessandra",
+            "YAWARI, Nasser",
+            "GRIGG, Stephanie"
+          ],
+          "via": "text",
+          "ranks": {
+            "ONP": 2,
+            "LNP": 4,
+            "ALP": 8,
+            "GRN": 9
+          }
         },
         "eastern-victoria": {
-          "status": "pending"
+          "atl": [
+            "E",
+            "C",
+            "B",
+            "I",
+            "H"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 2,
+            "ONP": 3
+          }
         }
       }
     },
@@ -88764,12 +89863,43 @@
       ],
       "party": "OTH",
       "candidate": null,
+      "read_on": "2026-12-18",
       "orders": {
         "point-cook": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "KELLY, Paul",
+            "GRECH, Mark",
+            "REDDY, Raja",
+            "MEURE, Keith",
+            "REID, Cameron",
+            "ALLE, Kirti",
+            "HILAKARI, Mathew",
+            "KRISHNA PANDI, Ponraj",
+            "LAINE, Taylor"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 3,
+            "ONP": 5,
+            "ALP": 7,
+            "GRN": 8
+          }
         },
         "western-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "A",
+            "L",
+            "C",
+            "K",
+            "H"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 3,
+            "ONP": 4
+          }
         }
       }
     },
@@ -88807,9 +89937,11 @@
       ],
       "party": "IND",
       "candidate": "pakenham/stephanie-davies",
+      "read_on": "2026-12-18",
       "orders": {
         "pakenham": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -91064,12 +92196,15 @@
       ],
       "party": "WEST",
       "candidate": null,
+      "read_on": "2026-12-18",
       "orders": {
         "point-cook": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         },
         "western-metropolitan": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -102569,9 +103704,11 @@
       ],
       "party": "IND",
       "candidate": "pakenham/lucas-ogden",
+      "read_on": "2026-12-18",
       "orders": {
         "pakenham": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -102947,12 +104084,15 @@
       ],
       "party": "OTH",
       "candidate": null,
+      "read_on": "2026-12-18",
       "orders": {
         "point-cook": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         },
         "western-metropolitan": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -109733,9 +110873,36 @@
       ],
       "party": "ALP",
       "candidate": null,
+      "read_on": "2026-12-18",
       "orders": {
         "point-cook": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "KRISHNA PANDI, Ponraj",
+            "HILAKARI, Mathew",
+            "ALLE, Kirti",
+            "LAINE, Taylor",
+            "GRECH, Mark",
+            "KELLY, Paul",
+            "MEURE, Keith",
+            "REDDY, Raja",
+            "REID, Cameron"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 2,
+            "LNP": 8,
+            "ONP": 9
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 1,
+              "of_n": 8
+            }
+          ]
         }
       }
     },
@@ -110222,12 +111389,51 @@
       ],
       "party": "LIB",
       "candidate": null,
+      "read_on": "2026-12-18",
       "orders": {
         "point-cook": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "REDDY, Raja",
+            "MEURE, Keith",
+            "KELLY, Paul",
+            "GRECH, Mark",
+            "REID, Cameron",
+            "ALLE, Kirti",
+            "HILAKARI, Mathew",
+            "KRISHNA PANDI, Ponraj",
+            "LAINE, Taylor"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 5,
+            "ALP": 7,
+            "GRN": 8
+          },
+          "flags": [
+            {
+              "ahead": "ONP",
+              "of": "ALP",
+              "ahead_n": 5,
+              "of_n": 7
+            }
+          ]
         },
         "western-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "C",
+            "L",
+            "A",
+            "K",
+            "H"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 4
+          }
         }
       }
     },
@@ -110625,12 +111831,51 @@
       ],
       "party": "LIB",
       "candidate": null,
+      "read_on": "2026-12-18",
       "orders": {
         "point-cook": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "REDDY, Raja",
+            "MEURE, Keith",
+            "KELLY, Paul",
+            "GRECH, Mark",
+            "REID, Cameron",
+            "ALLE, Kirti",
+            "HILAKARI, Mathew",
+            "KRISHNA PANDI, Ponraj",
+            "LAINE, Taylor"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 5,
+            "ALP": 7,
+            "GRN": 8
+          },
+          "flags": [
+            {
+              "ahead": "ONP",
+              "of": "ALP",
+              "ahead_n": 5,
+              "of_n": 7
+            }
+          ]
         },
         "western-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "C",
+            "L",
+            "A",
+            "K",
+            "H"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 4
+          }
         }
       }
     },
@@ -110671,12 +111916,51 @@
       ],
       "party": "LIB",
       "candidate": null,
+      "read_on": "2026-12-18",
       "orders": {
         "point-cook": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "REDDY, Raja",
+            "MEURE, Keith",
+            "KELLY, Paul",
+            "GRECH, Mark",
+            "REID, Cameron",
+            "ALLE, Kirti",
+            "HILAKARI, Mathew",
+            "KRISHNA PANDI, Ponraj",
+            "LAINE, Taylor"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 5,
+            "ALP": 7,
+            "GRN": 8
+          },
+          "flags": [
+            {
+              "ahead": "ONP",
+              "of": "ALP",
+              "ahead_n": 5,
+              "of_n": 7
+            }
+          ]
         },
         "western-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "C",
+            "L",
+            "A",
+            "K",
+            "H"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 4
+          }
         }
       }
     },
@@ -111421,15 +112705,19 @@
       ],
       "party": "WEST",
       "candidate": null,
+      "read_on": "2026-12-18",
       "orders": {
         "point-cook": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         },
         "williamstown": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         },
         "western-metropolitan": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -113195,15 +114483,93 @@
       ],
       "party": "ALP",
       "candidate": null,
+      "read_on": "2026-12-18",
       "orders": {
         "pascoe-vale": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "CIANFLONE, Anthony",
+            "PANOPOULOS, Angelica",
+            "SHAMSILI, Yasemin",
+            "ANDREWARTHA, Jacob",
+            "TAGGAR, Rohit",
+            "HAUPT, Kerry",
+            "LAWRENCE, Stuart",
+            "HICKEY, Amanda",
+            "ASHTON, Kathrine",
+            "GANCI, Rosemarie Pauline"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 2,
+            "LNP": 5,
+            "ONP": 10
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 2,
+              "of_n": 5
+            }
+          ]
         },
         "preston": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "LAMBERT, Nathan",
+            "SANGARYA, Loki",
+            "ASHMORE, Serena",
+            "CHIN, Zheng",
+            "AL KATRANJI, Hamza",
+            "VALENCIA, Julio",
+            "FOWLES, William",
+            "BRYANT, Mark",
+            "DOWER, Simon",
+            "DATE, Tim",
+            "GUARDIANI, Franco"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 2,
+            "LNP": 5,
+            "ONP": 11
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 2,
+              "of_n": 5
+            }
+          ]
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "K",
+            "L",
+            "A",
+            "D",
+            "I",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 4,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 4,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -113567,9 +114933,36 @@
       ],
       "party": "ALP",
       "candidate": null,
+      "read_on": "2026-12-18",
       "orders": {
         "point-cook": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "KRISHNA PANDI, Ponraj",
+            "HILAKARI, Mathew",
+            "ALLE, Kirti",
+            "LAINE, Taylor",
+            "GRECH, Mark",
+            "KELLY, Paul",
+            "MEURE, Keith",
+            "REDDY, Raja",
+            "REID, Cameron"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 2,
+            "LNP": 8,
+            "ONP": 9
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 1,
+              "of_n": 8
+            }
+          ]
         }
       }
     },
@@ -114344,12 +115737,51 @@
       ],
       "party": "LIB",
       "candidate": null,
+      "read_on": "2026-12-18",
       "orders": {
         "point-cook": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "REDDY, Raja",
+            "MEURE, Keith",
+            "KELLY, Paul",
+            "GRECH, Mark",
+            "REID, Cameron",
+            "ALLE, Kirti",
+            "HILAKARI, Mathew",
+            "KRISHNA PANDI, Ponraj",
+            "LAINE, Taylor"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 5,
+            "ALP": 7,
+            "GRN": 8
+          },
+          "flags": [
+            {
+              "ahead": "ONP",
+              "of": "ALP",
+              "ahead_n": 5,
+              "of_n": 7
+            }
+          ]
         },
         "western-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "C",
+            "L",
+            "A",
+            "K",
+            "H"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 4
+          }
         }
       }
     },
