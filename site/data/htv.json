@@ -17,15 +17,15 @@
   "registration_opens": "2026-11-10",
   "registration_closes": "2026-11-20",
   "source_url": "https://www.vec.vic.gov.au/voting/2026-state-election/how-to-vote-cards",
-  "last_checked": "2026-12-18T22:35:58Z",
-  "pending": 484,
+  "last_checked": "2026-12-19T01:50:59Z",
+  "pending": 409,
   "coverage": {
     "cards": 1425,
     "listings": 4817,
-    "orders_read": 3692,
+    "orders_read": 3750,
     "orders_image": 46,
-    "orders_same_as": 151,
-    "orders_unreadable": 490,
+    "orders_same_as": 154,
+    "orders_unreadable": 504,
     "districts_with_cards": 88,
     "regions_with_cards": 8,
     "by_party": {
@@ -430,12 +430,18 @@
       ],
       "party": "SFF",
       "candidate": null,
+      "read_on": "2026-12-19",
       "orders": {
         "ripon": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         },
         "western-victoria": {
-          "status": "pending"
+          "atl": [
+            "M"
+          ],
+          "via": "text",
+          "status": "read"
         }
       }
     },
@@ -2090,12 +2096,61 @@
       ],
       "party": "ALP",
       "candidate": null,
+      "read_on": "2026-12-19",
       "orders": {
         "ringwood": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "HALSE, Rachel",
+            "MILLS, Amy",
+            "WALKER, Lyndon",
+            "GARDNER, Jack",
+            "CUTTS, Prue",
+            "McGOWAN, Nick",
+            "NORTON, Christopher William",
+            "HUANG, Elaine",
+            "O'CONNOR, John"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 2,
+            "LNP": 6,
+            "ONP": 9
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 2,
+              "of_n": 6
+            }
+          ]
         },
         "north-eastern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "C",
+            "A",
+            "K",
+            "B",
+            "L",
+            "H"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 3,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 3,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -4910,12 +4965,64 @@
       ],
       "party": "ALP",
       "candidate": null,
+      "read_on": "2026-12-19",
       "orders": {
         "ripon": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "HAYLETT, Martha",
+            "WOJTKOWSKI, Krzysztof",
+            "QUINCE, Bernard",
+            "DRYLIE, Tim",
+            "BRENNAN-JONES, Taylah",
+            "SKRUZNY, Ronald",
+            "BARRY, Jeff",
+            "READ, Megan",
+            "ARMSTRONG, Jo",
+            "MCGRATH, Mark",
+            "ANDREI, Trevor Scott",
+            "BUXTON, Donna"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 4,
+            "LNP": 8,
+            "ONP": 12
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 4,
+              "of_n": 8
+            }
+          ]
         },
         "western-victoria": {
-          "status": "pending"
+          "atl": [
+            "C",
+            "D",
+            "A",
+            "M",
+            "E",
+            "F"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 3,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 3,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -5621,12 +5728,61 @@
       ],
       "party": "ALP",
       "candidate": null,
+      "read_on": "2026-12-19",
       "orders": {
         "richmond": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "MCKENZIE, Sarah",
+            "DITE, Chris",
+            "de VIETRI, Gabrielle",
+            "PEAD-PHILIPSON, Jack",
+            "MEYER, David",
+            "GRAY, Bernadette",
+            "APONSO, Charles",
+            "MAYNARD, Christine",
+            "RINDFLEISH, Harrison"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 3,
+            "LNP": 7,
+            "ONP": 9
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 3,
+              "of_n": 7
+            }
+          ]
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "K",
+            "L",
+            "A",
+            "D",
+            "I",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 4,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 4,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -7032,15 +7188,91 @@
       ],
       "party": "ALP",
       "candidate": null,
+      "read_on": "2026-12-19",
       "orders": {
         "ripon": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "HAYLETT, Martha",
+            "WOJTKOWSKI, Krzysztof",
+            "QUINCE, Bernard",
+            "DRYLIE, Tim",
+            "BRENNAN-JONES, Taylah",
+            "SKRUZNY, Ronald",
+            "BARRY, Jeff",
+            "READ, Megan",
+            "ARMSTRONG, Jo",
+            "MCGRATH, Mark",
+            "ANDREI, Trevor Scott",
+            "BUXTON, Donna"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 4,
+            "LNP": 8,
+            "ONP": 12
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 4,
+              "of_n": 8
+            }
+          ]
         },
         "wendouree": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "ADDISON, Juliana",
+            "BURNS, Ellen",
+            "COLLINS, Melissa",
+            "MEAGHER, Chris",
+            "RONAN, Gav",
+            "BYRNE, Ruth",
+            "ROBINSON, Stuart"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 2,
+            "LNP": 5,
+            "ONP": 7
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 2,
+              "of_n": 5
+            }
+          ]
         },
         "western-victoria": {
-          "status": "pending"
+          "atl": [
+            "C",
+            "D",
+            "A",
+            "M",
+            "E",
+            "F"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 3,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 3,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -13580,12 +13812,43 @@
       ],
       "party": "VS",
       "candidate": null,
+      "read_on": "2026-12-19",
       "orders": {
         "ringwood": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "GARDNER, Jack",
+            "MILLS, Amy",
+            "WALKER, Lyndon",
+            "HALSE, Rachel",
+            "CUTTS, Prue",
+            "NORTON, Christopher William",
+            "McGOWAN, Nick",
+            "HUANG, Elaine",
+            "O'CONNOR, John"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 2,
+            "ALP": 4,
+            "LNP": 7,
+            "ONP": 9
+          }
         },
         "north-eastern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "B",
+            "K",
+            "A",
+            "L",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 2,
+            "ALP": 5
+          }
         }
       }
     },
@@ -15815,15 +16078,87 @@
       ],
       "party": "ALP",
       "candidate": null,
+      "read_on": "2026-12-19",
       "orders": {
         "ringwood": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "HALSE, Rachel",
+            "MILLS, Amy",
+            "WALKER, Lyndon",
+            "GARDNER, Jack",
+            "CUTTS, Prue",
+            "McGOWAN, Nick",
+            "NORTON, Christopher William",
+            "HUANG, Elaine",
+            "O'CONNOR, John"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 2,
+            "LNP": 6,
+            "ONP": 9
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 2,
+              "of_n": 6
+            }
+          ]
         },
         "warrandyte": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "PATERSON, Rebecca",
+            "MURADIAN, Vanessa",
+            "STANLEY, John",
+            "SCHWAB, Caleb",
+            "WERNER, Nicole",
+            "BURNSIDE, Mark"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 2,
+            "LNP": 5,
+            "ONP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 2,
+              "of_n": 5
+            }
+          ]
         },
         "north-eastern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "C",
+            "A",
+            "K",
+            "B",
+            "L",
+            "H"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 3,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 3,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -19165,12 +19500,43 @@
       ],
       "party": "VS",
       "candidate": null,
+      "read_on": "2026-12-19",
       "orders": {
         "richmond": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "DITE, Chris",
+            "de VIETRI, Gabrielle",
+            "PEAD-PHILIPSON, Jack",
+            "MCKENZIE, Sarah",
+            "APONSO, Charles",
+            "GRAY, Bernadette",
+            "MEYER, David",
+            "MAYNARD, Christine",
+            "RINDFLEISH, Harrison"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 2,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 9
+          }
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "L",
+            "G",
+            "D",
+            "A",
+            "K"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 3,
+            "ALP": 5
+          }
         }
       }
     },
@@ -19449,12 +19815,46 @@
       ],
       "party": "VS",
       "candidate": null,
+      "read_on": "2026-12-19",
       "orders": {
         "ripon": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "BRENNAN-JONES, Taylah",
+            "DRYLIE, Tim",
+            "HAYLETT, Martha",
+            "QUINCE, Bernard",
+            "ANDREI, Trevor Scott",
+            "SKRUZNY, Ronald",
+            "WOJTKOWSKI, Krzysztof",
+            "READ, Megan",
+            "ARMSTRONG, Jo",
+            "BARRY, Jeff",
+            "MCGRATH, Mark",
+            "BUXTON, Donna"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 2,
+            "ALP": 3,
+            "LNP": 8,
+            "ONP": 12
+          }
         },
         "western-victoria": {
-          "status": "pending"
+          "atl": [
+            "G",
+            "J",
+            "A",
+            "D",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 3,
+            "ALP": 5
+          }
         }
       }
     },
@@ -21737,12 +22137,15 @@
       ],
       "party": "NAT",
       "candidate": null,
+      "read_on": "2026-12-19",
       "orders": {
         "ripon": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         },
         "western-victoria": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -23103,12 +23506,45 @@
       ],
       "party": "FF",
       "candidate": null,
+      "read_on": "2026-12-19",
       "orders": {
         "ringwood": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "HUANG, Elaine",
+            "O'CONNOR, John",
+            "NORTON, Christopher William",
+            "McGOWAN, Nick",
+            "HALSE, Rachel",
+            "CUTTS, Prue",
+            "WALKER, Lyndon",
+            "MILLS, Amy",
+            "GARDNER, Jack"
+          ],
+          "via": "text",
+          "ranks": {
+            "ONP": 2,
+            "LNP": 4,
+            "ALP": 5,
+            "GRN": 8
+          }
         },
         "north-eastern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "F",
+            "I",
+            "G",
+            "E",
+            "H",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ONP": 3,
+            "LNP": 5,
+            "ALP": 6
+          }
         }
       }
     },
@@ -23919,10 +24355,14 @@
       "candidate": null,
       "orders": {
         "richmond": {
-          "status": "pending"
+          "status": "pending",
+          "tried": "2026-12-19",
+          "note": "the VEC's link to this card didn't open"
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "status": "pending",
+          "tried": "2026-12-19",
+          "note": "the VEC's link to this card didn't open"
         }
       }
     },
@@ -25451,12 +25891,54 @@
       ],
       "party": "LIB",
       "candidate": null,
+      "read_on": "2026-12-19",
       "orders": {
         "ripon": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "READ, Megan",
+            "ARMSTRONG, Jo",
+            "BARRY, Jeff",
+            "SKRUZNY, Ronald",
+            "MCGRATH, Mark",
+            "WOJTKOWSKI, Krzysztof",
+            "BUXTON, Donna",
+            "ANDREI, Trevor Scott",
+            "QUINCE, Bernard",
+            "HAYLETT, Martha",
+            "DRYLIE, Tim",
+            "BRENNAN-JONES, Taylah"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 7,
+            "ALP": 10,
+            "GRN": 11
+          },
+          "flags": [
+            {
+              "ahead": "ONP",
+              "of": "ALP",
+              "ahead_n": 7,
+              "of_n": 10
+            }
+          ]
         },
         "western-victoria": {
-          "status": "pending"
+          "atl": [
+            "F",
+            "L",
+            "K",
+            "M",
+            "I"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 3
+          }
         }
       }
     },
@@ -26006,12 +26488,51 @@
       ],
       "party": "LIB",
       "candidate": null,
+      "read_on": "2026-12-19",
       "orders": {
         "ringwood": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "McGOWAN, Nick",
+            "NORTON, Christopher William",
+            "HUANG, Elaine",
+            "CUTTS, Prue",
+            "O'CONNOR, John",
+            "WALKER, Lyndon",
+            "HALSE, Rachel",
+            "MILLS, Amy",
+            "GARDNER, Jack"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 5,
+            "ALP": 7,
+            "GRN": 8
+          },
+          "flags": [
+            {
+              "ahead": "ONP",
+              "of": "ALP",
+              "ahead_n": 5,
+              "of_n": 7
+            }
+          ]
         },
         "north-eastern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "H",
+            "E",
+            "I",
+            "F",
+            "G"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 5
+          }
         }
       }
     },
@@ -27518,12 +28039,51 @@
       ],
       "party": "LIB",
       "candidate": null,
+      "read_on": "2026-12-19",
       "orders": {
         "ringwood": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "McGOWAN, Nick",
+            "NORTON, Christopher William",
+            "HUANG, Elaine",
+            "CUTTS, Prue",
+            "O'CONNOR, John",
+            "WALKER, Lyndon",
+            "HALSE, Rachel",
+            "MILLS, Amy",
+            "GARDNER, Jack"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 5,
+            "ALP": 7,
+            "GRN": 8
+          },
+          "flags": [
+            {
+              "ahead": "ONP",
+              "of": "ALP",
+              "ahead_n": 5,
+              "of_n": 7
+            }
+          ]
         },
         "north-eastern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "H",
+            "E",
+            "I",
+            "F",
+            "G"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 5
+          }
         }
       }
     },
@@ -28293,12 +28853,54 @@
       ],
       "party": "LIB",
       "candidate": null,
+      "read_on": "2026-12-19",
       "orders": {
         "ripon": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "READ, Megan",
+            "ARMSTRONG, Jo",
+            "BARRY, Jeff",
+            "SKRUZNY, Ronald",
+            "MCGRATH, Mark",
+            "WOJTKOWSKI, Krzysztof",
+            "BUXTON, Donna",
+            "ANDREI, Trevor Scott",
+            "QUINCE, Bernard",
+            "HAYLETT, Martha",
+            "DRYLIE, Tim",
+            "BRENNAN-JONES, Taylah"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 7,
+            "ALP": 10,
+            "GRN": 11
+          },
+          "flags": [
+            {
+              "ahead": "ONP",
+              "of": "ALP",
+              "ahead_n": 7,
+              "of_n": 10
+            }
+          ]
         },
         "western-victoria": {
-          "status": "pending"
+          "atl": [
+            "F",
+            "L",
+            "K",
+            "M",
+            "I"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 3
+          }
         }
       }
     },
@@ -30107,12 +30709,51 @@
       ],
       "party": "LIB",
       "candidate": null,
+      "read_on": "2026-12-19",
       "orders": {
         "richmond": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "APONSO, Charles",
+            "GRAY, Bernadette",
+            "MAYNARD, Christine",
+            "MEYER, David",
+            "RINDFLEISH, Harrison",
+            "PEAD-PHILIPSON, Jack",
+            "MCKENZIE, Sarah",
+            "de VIETRI, Gabrielle",
+            "DITE, Chris"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 5,
+            "ALP": 7,
+            "GRN": 8
+          },
+          "flags": [
+            {
+              "ahead": "ONP",
+              "of": "ALP",
+              "ahead_n": 5,
+              "of_n": 7
+            }
+          ]
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "C",
+            "H",
+            "E",
+            "M",
+            "I"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 3
+          }
         }
       }
     },
@@ -33453,9 +34094,11 @@
             "50",
             "52",
             "53",
+            "54",
             "79",
             "313",
             "318",
+            "375",
             "380",
             "397",
             "401",
@@ -33722,9 +34365,11 @@
             "50",
             "52",
             "53",
+            "54",
             "79",
             "313",
             "318",
+            "375",
             "380",
             "397",
             "401",
@@ -33976,9 +34621,11 @@
             "50",
             "52",
             "53",
+            "54",
             "79",
             "313",
             "318",
+            "375",
             "380",
             "397",
             "401",
@@ -34129,6 +34776,7 @@
             "72",
             "75",
             "80",
+            "121",
             "125",
             "128",
             "224",
@@ -34783,9 +35431,11 @@
             "50",
             "52",
             "53",
+            "54",
             "79",
             "313",
             "318",
+            "375",
             "380",
             "397",
             "401",
@@ -36723,12 +37373,61 @@
       ],
       "party": "ALP",
       "candidate": null,
+      "read_on": "2026-12-19",
       "orders": {
         "ringwood": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "HALSE, Rachel",
+            "MILLS, Amy",
+            "WALKER, Lyndon",
+            "GARDNER, Jack",
+            "CUTTS, Prue",
+            "McGOWAN, Nick",
+            "NORTON, Christopher William",
+            "HUANG, Elaine",
+            "O'CONNOR, John"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 2,
+            "LNP": 6,
+            "ONP": 9
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 2,
+              "of_n": 6
+            }
+          ]
         },
         "north-eastern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "C",
+            "A",
+            "K",
+            "B",
+            "L",
+            "H"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 3,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 3,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -37072,6 +37771,7 @@
             "72",
             "75",
             "80",
+            "121",
             "125",
             "128",
             "224",
@@ -37758,10 +38458,14 @@
       "candidate": null,
       "orders": {
         "richmond": {
-          "status": "pending"
+          "status": "pending",
+          "tried": "2026-12-19",
+          "note": "the VEC's link to this card didn't open"
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "status": "pending",
+          "tried": "2026-12-19",
+          "note": "the VEC's link to this card didn't open"
         }
       }
     },
@@ -39683,12 +40387,26 @@
       ],
       "party": "ONP",
       "candidate": null,
+      "read_on": "2026-12-19",
       "orders": {
         "ringwood": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         },
         "north-eastern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "G",
+            "F",
+            "I",
+            "E",
+            "H"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ONP": 1,
+            "LNP": 5
+          }
         }
       }
     },
@@ -39706,12 +40424,26 @@
       ],
       "party": "ONP",
       "candidate": null,
+      "read_on": "2026-12-19",
       "orders": {
         "richmond": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "E",
+            "M",
+            "F",
+            "C",
+            "I"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ONP": 1,
+            "LNP": 4
+          }
         }
       }
     },
@@ -40229,12 +40961,46 @@
       ],
       "party": "ONP",
       "candidate": null,
+      "read_on": "2026-12-19",
       "orders": {
         "ripon": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "BUXTON, Donna",
+            "MCGRATH, Mark",
+            "BARRY, Jeff",
+            "WOJTKOWSKI, Krzysztof",
+            "ARMSTRONG, Jo",
+            "READ, Megan",
+            "ANDREI, Trevor Scott",
+            "QUINCE, Bernard",
+            "SKRUZNY, Ronald",
+            "HAYLETT, Martha",
+            "DRYLIE, Tim",
+            "BRENNAN-JONES, Taylah"
+          ],
+          "via": "text",
+          "ranks": {
+            "ONP": 1,
+            "LNP": 5,
+            "ALP": 10,
+            "GRN": 11
+          }
         },
         "western-victoria": {
-          "status": "pending"
+          "atl": [
+            "K",
+            "M",
+            "N",
+            "I",
+            "F"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ONP": 1,
+            "LNP": 5
+          }
         }
       }
     },
@@ -48037,9 +48803,11 @@
       ],
       "party": "IND",
       "candidate": "ringwood/prue-cutts",
+      "read_on": "2026-12-19",
       "orders": {
         "ringwood": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -53189,10 +53957,14 @@
       "candidate": null,
       "orders": {
         "richmond": {
-          "status": "pending"
+          "status": "pending",
+          "tried": "2026-12-19",
+          "note": "the VEC's link to this card didn't open"
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "status": "pending",
+          "tried": "2026-12-19",
+          "note": "the VEC's link to this card didn't open"
         }
       }
     },
@@ -53362,10 +54134,14 @@
       "candidate": null,
       "orders": {
         "richmond": {
-          "status": "pending"
+          "status": "pending",
+          "tried": "2026-12-19",
+          "note": "the VEC's link to this card didn't open"
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "status": "pending",
+          "tried": "2026-12-19",
+          "note": "the VEC's link to this card didn't open"
         }
       }
     },
@@ -59536,9 +60312,11 @@
       ],
       "party": null,
       "candidate": null,
+      "read_on": "2026-12-19",
       "orders": {
         "richmond": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -60799,9 +61577,11 @@
       ],
       "party": null,
       "candidate": null,
+      "read_on": "2026-12-19",
       "orders": {
         "richmond": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -78546,15 +79326,77 @@
       ],
       "party": "LIB",
       "candidate": null,
+      "read_on": "2026-12-19",
       "orders": {
         "ringwood": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "McGOWAN, Nick",
+            "NORTON, Christopher William",
+            "HUANG, Elaine",
+            "CUTTS, Prue",
+            "O'CONNOR, John",
+            "WALKER, Lyndon",
+            "HALSE, Rachel",
+            "MILLS, Amy",
+            "GARDNER, Jack"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 5,
+            "ALP": 7,
+            "GRN": 8
+          },
+          "flags": [
+            {
+              "ahead": "ONP",
+              "of": "ALP",
+              "ahead_n": 5,
+              "of_n": 7
+            }
+          ]
         },
         "warrandyte": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "WERNER, Nicole",
+            "SCHWAB, Caleb",
+            "BURNSIDE, Mark",
+            "PATERSON, Rebecca",
+            "MURADIAN, Vanessa",
+            "STANLEY, John"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 3,
+            "ALP": 4,
+            "GRN": 5
+          },
+          "flags": [
+            {
+              "ahead": "ONP",
+              "of": "ALP",
+              "ahead_n": 3,
+              "of_n": 4
+            }
+          ]
         },
         "north-eastern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "H",
+            "E",
+            "I",
+            "F",
+            "G"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 5
+          }
         }
       }
     },
@@ -81095,9 +81937,28 @@
       ],
       "party": "AJP",
       "candidate": null,
+      "read_on": "2026-12-19",
       "orders": {
         "ringwood": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "WALKER, Lyndon",
+            "MILLS, Amy",
+            "CUTTS, Prue",
+            "GARDNER, Jack",
+            "HALSE, Rachel",
+            "NORTON, Christopher William",
+            "McGOWAN, Nick",
+            "HUANG, Elaine",
+            "O'CONNOR, John"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 2,
+            "ALP": 5,
+            "LNP": 7,
+            "ONP": 9
+          }
         }
       }
     },
@@ -81769,12 +82630,51 @@
       ],
       "party": "LIB",
       "candidate": null,
+      "read_on": "2026-12-19",
       "orders": {
         "ringwood": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "McGOWAN, Nick",
+            "NORTON, Christopher William",
+            "HUANG, Elaine",
+            "CUTTS, Prue",
+            "O'CONNOR, John",
+            "WALKER, Lyndon",
+            "HALSE, Rachel",
+            "MILLS, Amy",
+            "GARDNER, Jack"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 5,
+            "ALP": 7,
+            "GRN": 8
+          },
+          "flags": [
+            {
+              "ahead": "ONP",
+              "of": "ALP",
+              "ahead_n": 5,
+              "of_n": 7
+            }
+          ]
         },
         "north-eastern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "H",
+            "E",
+            "I",
+            "F",
+            "G"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 5
+          }
         }
       }
     },
@@ -89023,9 +89923,11 @@
       ],
       "party": "IND",
       "candidate": "richmond/christine-maynard",
+      "read_on": "2026-12-19",
       "orders": {
         "richmond": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -89488,12 +90390,47 @@
       ],
       "party": "LBT",
       "candidate": null,
+      "read_on": "2026-12-19",
       "orders": {
         "ripon": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "BARRY, Jeff",
+            "WOJTKOWSKI, Krzysztof",
+            "QUINCE, Bernard",
+            "BUXTON, Donna",
+            "ANDREI, Trevor Scott",
+            "MCGRATH, Mark",
+            "ARMSTRONG, Jo",
+            "READ, Megan",
+            "SKRUZNY, Ronald",
+            "HAYLETT, Martha",
+            "DRYLIE, Tim",
+            "BRENNAN-JONES, Taylah"
+          ],
+          "via": "text",
+          "ranks": {
+            "ONP": 4,
+            "LNP": 7,
+            "ALP": 10,
+            "GRN": 11
+          }
         },
         "western-victoria": {
-          "status": "pending"
+          "atl": [
+            "I",
+            "N",
+            "M",
+            "L",
+            "K",
+            "F"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ONP": 5,
+            "LNP": 6
+          }
         }
       }
     },
@@ -89529,9 +90466,28 @@
       ],
       "party": "LBT",
       "candidate": null,
+      "read_on": "2026-12-19",
       "orders": {
         "richmond": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "GRAY, Bernadette",
+            "RINDFLEISH, Harrison",
+            "APONSO, Charles",
+            "MEYER, David",
+            "MAYNARD, Christine",
+            "PEAD-PHILIPSON, Jack",
+            "MCKENZIE, Sarah",
+            "de VIETRI, Gabrielle",
+            "DITE, Chris"
+          ],
+          "via": "text",
+          "ranks": {
+            "ONP": 2,
+            "LNP": 3,
+            "ALP": 7,
+            "GRN": 8
+          }
         }
       }
     },
@@ -90404,12 +91360,15 @@
       ],
       "party": "OTH",
       "candidate": null,
+      "read_on": "2026-12-19",
       "orders": {
         "richmond": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -91039,12 +91998,43 @@
       ],
       "party": "OTH",
       "candidate": null,
+      "read_on": "2026-12-19",
       "orders": {
         "ringwood": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "NORTON, Christopher William",
+            "O'CONNOR, John",
+            "McGOWAN, Nick",
+            "HUANG, Elaine",
+            "CUTTS, Prue",
+            "WALKER, Lyndon",
+            "HALSE, Rachel",
+            "MILLS, Amy",
+            "GARDNER, Jack"
+          ],
+          "via": "text",
+          "ranks": {
+            "ONP": 2,
+            "LNP": 3,
+            "ALP": 7,
+            "GRN": 8
+          }
         },
         "north-eastern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "E",
+            "I",
+            "G",
+            "H",
+            "F"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ONP": 3,
+            "LNP": 4
+          }
         }
       }
     },
@@ -91177,12 +92167,15 @@
       ],
       "party": "OTH",
       "candidate": null,
+      "read_on": "2026-12-19",
       "orders": {
         "richmond": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -91399,9 +92392,28 @@
       ],
       "party": "IND",
       "candidate": "richmond/david-meyer",
+      "read_on": "2026-12-19",
       "orders": {
         "richmond": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "MEYER, David",
+            "PEAD-PHILIPSON, Jack",
+            "GRAY, Bernadette",
+            "APONSO, Charles",
+            "MCKENZIE, Sarah",
+            "MAYNARD, Christine",
+            "RINDFLEISH, Harrison",
+            "de VIETRI, Gabrielle",
+            "DITE, Chris"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 4,
+            "ALP": 5,
+            "ONP": 7,
+            "GRN": 8
+          }
         }
       }
     },
@@ -104841,12 +105853,51 @@
       ],
       "party": "LIB",
       "candidate": null,
+      "read_on": "2026-12-19",
       "orders": {
         "ringwood": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "McGOWAN, Nick",
+            "NORTON, Christopher William",
+            "HUANG, Elaine",
+            "CUTTS, Prue",
+            "O'CONNOR, John",
+            "WALKER, Lyndon",
+            "HALSE, Rachel",
+            "MILLS, Amy",
+            "GARDNER, Jack"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 5,
+            "ALP": 7,
+            "GRN": 8
+          },
+          "flags": [
+            {
+              "ahead": "ONP",
+              "of": "ALP",
+              "ahead_n": 5,
+              "of_n": 7
+            }
+          ]
         },
         "north-eastern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "H",
+            "E",
+            "I",
+            "F",
+            "G"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 5
+          }
         }
       }
     },
@@ -111941,12 +112992,61 @@
       ],
       "party": "ALP",
       "candidate": null,
+      "read_on": "2026-12-19",
       "orders": {
         "richmond": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "MCKENZIE, Sarah",
+            "DITE, Chris",
+            "de VIETRI, Gabrielle",
+            "PEAD-PHILIPSON, Jack",
+            "MEYER, David",
+            "GRAY, Bernadette",
+            "APONSO, Charles",
+            "MAYNARD, Christine",
+            "RINDFLEISH, Harrison"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 3,
+            "LNP": 7,
+            "ONP": 9
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 3,
+              "of_n": 7
+            }
+          ]
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "K",
+            "L",
+            "A",
+            "D",
+            "I",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 4,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 4,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -112586,12 +113686,51 @@
       ],
       "party": "LIB",
       "candidate": null,
+      "read_on": "2026-12-19",
       "orders": {
         "ringwood": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "McGOWAN, Nick",
+            "NORTON, Christopher William",
+            "HUANG, Elaine",
+            "CUTTS, Prue",
+            "O'CONNOR, John",
+            "WALKER, Lyndon",
+            "HALSE, Rachel",
+            "MILLS, Amy",
+            "GARDNER, Jack"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 5,
+            "ALP": 7,
+            "GRN": 8
+          },
+          "flags": [
+            {
+              "ahead": "ONP",
+              "of": "ALP",
+              "ahead_n": 5,
+              "of_n": 7
+            }
+          ]
         },
         "north-eastern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "H",
+            "E",
+            "I",
+            "F",
+            "G"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 5
+          }
         }
       }
     },
@@ -114605,6 +115744,7 @@
             "661",
             "663",
             "664",
+            "668",
             "671",
             "673",
             "827",
@@ -114824,12 +115964,61 @@
       ],
       "party": "GRN",
       "candidate": null,
+      "read_on": "2026-12-19",
       "orders": {
         "richmond": {
-          "status": "pending"
+          "status": "same_as",
+          "order": [
+            "de VIETRI, Gabrielle",
+            "DITE, Chris",
+            "MCKENZIE, Sarah",
+            "PEAD-PHILIPSON, Jack",
+            "MEYER, David",
+            "APONSO, Charles",
+            "GRAY, Bernadette",
+            "MAYNARD, Christine",
+            "RINDFLEISH, Harrison"
+          ],
+          "same_as": [
+            "952",
+            "956",
+            "959",
+            "965",
+            "976",
+            "1108",
+            "1126",
+            "1131",
+            "1133",
+            "1134",
+            "1138",
+            "1142",
+            "1154",
+            "1191",
+            "1199",
+            "1202",
+            "1207",
+            "1365",
+            "1366",
+            "1367",
+            "1369",
+            "1390"
+          ],
+          "note": "same order as the English card"
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "D",
+            "G",
+            "L",
+            "J",
+            "K"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -114847,12 +116036,61 @@
       ],
       "party": "GRN",
       "candidate": null,
+      "read_on": "2026-12-19",
       "orders": {
         "richmond": {
-          "status": "pending"
+          "status": "same_as",
+          "order": [
+            "de VIETRI, Gabrielle",
+            "DITE, Chris",
+            "MCKENZIE, Sarah",
+            "PEAD-PHILIPSON, Jack",
+            "MEYER, David",
+            "APONSO, Charles",
+            "GRAY, Bernadette",
+            "MAYNARD, Christine",
+            "RINDFLEISH, Harrison"
+          ],
+          "same_as": [
+            "952",
+            "956",
+            "959",
+            "965",
+            "976",
+            "1108",
+            "1126",
+            "1131",
+            "1133",
+            "1134",
+            "1138",
+            "1142",
+            "1154",
+            "1191",
+            "1199",
+            "1202",
+            "1207",
+            "1365",
+            "1366",
+            "1367",
+            "1369",
+            "1390"
+          ],
+          "note": "same order as the English card"
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "D",
+            "G",
+            "L",
+            "J",
+            "K"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -114870,12 +116108,61 @@
       ],
       "party": "GRN",
       "candidate": null,
+      "read_on": "2026-12-19",
       "orders": {
         "richmond": {
-          "status": "pending"
+          "status": "same_as",
+          "order": [
+            "de VIETRI, Gabrielle",
+            "DITE, Chris",
+            "MCKENZIE, Sarah",
+            "PEAD-PHILIPSON, Jack",
+            "MEYER, David",
+            "APONSO, Charles",
+            "GRAY, Bernadette",
+            "MAYNARD, Christine",
+            "RINDFLEISH, Harrison"
+          ],
+          "same_as": [
+            "952",
+            "956",
+            "959",
+            "965",
+            "976",
+            "1108",
+            "1126",
+            "1131",
+            "1133",
+            "1134",
+            "1138",
+            "1142",
+            "1154",
+            "1191",
+            "1199",
+            "1202",
+            "1207",
+            "1365",
+            "1366",
+            "1367",
+            "1369",
+            "1390"
+          ],
+          "note": "same order as the English card"
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "D",
+            "G",
+            "L",
+            "J",
+            "K"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -115644,9 +116931,11 @@
       ],
       "party": null,
       "candidate": null,
+      "read_on": "2026-12-19",
       "orders": {
         "richmond": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
