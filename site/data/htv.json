@@ -17,15 +17,15 @@
   "registration_opens": "2026-11-10",
   "registration_closes": "2026-11-20",
   "source_url": "https://www.vec.vic.gov.au/voting/2026-state-election/how-to-vote-cards",
-  "last_checked": "2026-12-19T21:50:58Z",
-  "pending": 268,
+  "last_checked": "2026-12-20T01:36:42Z",
+  "pending": 198,
   "coverage": {
     "cards": 1425,
     "listings": 4817,
-    "orders_read": 3863,
+    "orders_read": 3914,
     "orders_image": 46,
     "orders_same_as": 154,
-    "orders_unreadable": 532,
+    "orders_unreadable": 551,
     "districts_with_cards": 88,
     "regions_with_cards": 8,
     "by_party": {
@@ -2702,12 +2702,58 @@
       ],
       "party": "ALP",
       "candidate": null,
+      "read_on": "2026-12-20",
       "orders": {
         "thomastown": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "HALFPENNY, Bronwyn",
+            "TREWELLA, Gavin",
+            "REDDY, Priya",
+            "STOJCEVSKI, Belinda",
+            "RANCIE, Rob",
+            "ANTHONY, Nadia"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 2,
+            "LNP": 4,
+            "ONP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 2,
+              "of_n": 4
+            }
+          ]
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "K",
+            "L",
+            "A",
+            "D",
+            "I",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 4,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 4,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -6553,12 +6599,64 @@
       ],
       "party": "ALP",
       "candidate": null,
+      "read_on": "2026-12-20",
       "orders": {
         "tarneit": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "WIGHT, Dylan",
+            "MOINUDDIN, Aijaz",
+            "RAHN, Maurita",
+            "RIFAI, A. Raheem",
+            "ISLAM, SM Zaberul",
+            "VAN KEULEN, Leah",
+            "AHMED, Rahima Ibrahim",
+            "ELSBURY, Andrew",
+            "SUDHAGANI, Sindhu",
+            "UPPARLAPALLE, Venkat Ram",
+            "NIYONGABIRE, Horizana",
+            "VILLAGONZALO, Walter"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 4,
+            "LNP": 10,
+            "ONP": 12
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 4,
+              "of_n": 10
+            }
+          ]
         },
         "western-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "E",
+            "D",
+            "B",
+            "I",
+            "H",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 4,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 4,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -15205,15 +15303,94 @@
       ],
       "party": "ALP",
       "candidate": null,
+      "read_on": "2026-12-20",
       "orders": {
         "tarneit": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "WIGHT, Dylan",
+            "MOINUDDIN, Aijaz",
+            "RAHN, Maurita",
+            "RIFAI, A. Raheem",
+            "ISLAM, SM Zaberul",
+            "VAN KEULEN, Leah",
+            "AHMED, Rahima Ibrahim",
+            "ELSBURY, Andrew",
+            "SUDHAGANI, Sindhu",
+            "UPPARLAPALLE, Venkat Ram",
+            "NIYONGABIRE, Horizana",
+            "VILLAGONZALO, Walter"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 4,
+            "LNP": 10,
+            "ONP": 12
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 4,
+              "of_n": 10
+            }
+          ]
         },
         "werribee": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "LISTER, John",
+            "KUMAR, Tushar",
+            "MUNRO, Sue",
+            "HOPPER, Paul",
+            "ORCHARD, Jeremy",
+            "KAYAGURLA, Sandhya",
+            "RAIZADA, Monica Sharma",
+            "CLARK, Reece",
+            "EMERSON, Matt",
+            "PATERAS, Paul"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 2,
+            "LNP": 8,
+            "ONP": 10
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 2,
+              "of_n": 8
+            }
+          ]
         },
         "western-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "E",
+            "D",
+            "B",
+            "I",
+            "H",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 4,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 4,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -19269,12 +19446,40 @@
       ],
       "party": "VS",
       "candidate": null,
+      "read_on": "2026-12-20",
       "orders": {
         "thomastown": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "REDDY, Priya",
+            "TREWELLA, Gavin",
+            "HALFPENNY, Bronwyn",
+            "STOJCEVSKI, Belinda",
+            "RANCIE, Rob",
+            "ANTHONY, Nadia"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 2,
+            "ALP": 3,
+            "LNP": 4,
+            "ONP": 6
+          }
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "L",
+            "G",
+            "D",
+            "A",
+            "K"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 3,
+            "ALP": 5
+          }
         }
       }
     },
@@ -22323,12 +22528,46 @@
       ],
       "party": "VS",
       "candidate": null,
+      "read_on": "2026-12-20",
       "orders": {
         "tarneit": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "VAN KEULEN, Leah",
+            "RIFAI, A. Raheem",
+            "RAHN, Maurita",
+            "AHMED, Rahima Ibrahim",
+            "WIGHT, Dylan",
+            "ISLAM, SM Zaberul",
+            "MOINUDDIN, Aijaz",
+            "ELSBURY, Andrew",
+            "UPPARLAPALLE, Venkat Ram",
+            "SUDHAGANI, Sindhu",
+            "NIYONGABIRE, Horizana",
+            "VILLAGONZALO, Walter"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 2,
+            "ALP": 5,
+            "LNP": 9,
+            "ONP": 12
+          }
         },
         "western-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "D",
+            "I",
+            "B",
+            "F",
+            "E"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 2,
+            "ALP": 5
+          }
         }
       }
     },
@@ -23464,9 +23703,31 @@
       ],
       "party": "FF",
       "candidate": null,
+      "read_on": "2026-12-20",
       "orders": {
         "tarneit": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "NIYONGABIRE, Horizana",
+            "VILLAGONZALO, Walter",
+            "SUDHAGANI, Sindhu",
+            "MOINUDDIN, Aijaz",
+            "AHMED, Rahima Ibrahim",
+            "ELSBURY, Andrew",
+            "WIGHT, Dylan",
+            "RAHN, Maurita",
+            "ISLAM, SM Zaberul",
+            "RIFAI, A. Raheem",
+            "VAN KEULEN, Leah",
+            "UPPARLAPALLE, Venkat Ram"
+          ],
+          "via": "text",
+          "ranks": {
+            "ONP": 2,
+            "ALP": 7,
+            "GRN": 10,
+            "LNP": 12
+          }
         }
       }
     },
@@ -24321,12 +24582,41 @@
       ],
       "party": "FF",
       "candidate": null,
+      "read_on": "2026-12-20",
       "orders": {
         "thomastown": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "RANCIE, Rob",
+            "ANTHONY, Nadia",
+            "STOJCEVSKI, Belinda",
+            "HALFPENNY, Bronwyn",
+            "TREWELLA, Gavin",
+            "REDDY, Priya"
+          ],
+          "via": "text",
+          "ranks": {
+            "ONP": 2,
+            "LNP": 3,
+            "ALP": 4,
+            "GRN": 5
+          }
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "M",
+            "E",
+            "H",
+            "C",
+            "K"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ONP": 2,
+            "LNP": 4,
+            "ALP": 5
+          }
         }
       }
     },
@@ -25338,12 +25628,54 @@
       ],
       "party": "LIB",
       "candidate": null,
+      "read_on": "2026-12-20",
       "orders": {
         "tarneit": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "UPPARLAPALLE, Venkat Ram",
+            "NIYONGABIRE, Horizana",
+            "MOINUDDIN, Aijaz",
+            "ELSBURY, Andrew",
+            "ISLAM, SM Zaberul",
+            "AHMED, Rahima Ibrahim",
+            "VILLAGONZALO, Walter",
+            "SUDHAGANI, Sindhu",
+            "RAHN, Maurita",
+            "WIGHT, Dylan",
+            "RIFAI, A. Raheem",
+            "VAN KEULEN, Leah"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 7,
+            "ALP": 10,
+            "GRN": 11
+          },
+          "flags": [
+            {
+              "ahead": "ONP",
+              "of": "ALP",
+              "ahead_n": 7,
+              "of_n": 10
+            }
+          ]
         },
         "western-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "C",
+            "L",
+            "A",
+            "K",
+            "H"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 4
+          }
         }
       }
     },
@@ -29764,12 +30096,48 @@
       ],
       "party": "LIB",
       "candidate": null,
+      "read_on": "2026-12-20",
       "orders": {
         "thomastown": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "STOJCEVSKI, Belinda",
+            "RANCIE, Rob",
+            "ANTHONY, Nadia",
+            "HALFPENNY, Bronwyn",
+            "TREWELLA, Gavin",
+            "REDDY, Priya"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 3,
+            "ALP": 4,
+            "GRN": 5
+          },
+          "flags": [
+            {
+              "ahead": "ONP",
+              "of": "ALP",
+              "ahead_n": 3,
+              "of_n": 4
+            }
+          ]
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "C",
+            "H",
+            "E",
+            "M",
+            "I"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 3
+          }
         }
       }
     },
@@ -32625,12 +32993,54 @@
       ],
       "party": "LIB",
       "candidate": null,
+      "read_on": "2026-12-20",
       "orders": {
         "tarneit": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "UPPARLAPALLE, Venkat Ram",
+            "NIYONGABIRE, Horizana",
+            "MOINUDDIN, Aijaz",
+            "ELSBURY, Andrew",
+            "ISLAM, SM Zaberul",
+            "AHMED, Rahima Ibrahim",
+            "VILLAGONZALO, Walter",
+            "SUDHAGANI, Sindhu",
+            "RAHN, Maurita",
+            "WIGHT, Dylan",
+            "RIFAI, A. Raheem",
+            "VAN KEULEN, Leah"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 7,
+            "ALP": 10,
+            "GRN": 11
+          },
+          "flags": [
+            {
+              "ahead": "ONP",
+              "of": "ALP",
+              "ahead_n": 7,
+              "of_n": 10
+            }
+          ]
         },
         "western-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "C",
+            "L",
+            "A",
+            "K",
+            "H"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 4
+          }
         }
       }
     },
@@ -32831,12 +33241,48 @@
       ],
       "party": "LIB",
       "candidate": null,
+      "read_on": "2026-12-20",
       "orders": {
         "thomastown": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "STOJCEVSKI, Belinda",
+            "RANCIE, Rob",
+            "ANTHONY, Nadia",
+            "HALFPENNY, Bronwyn",
+            "TREWELLA, Gavin",
+            "REDDY, Priya"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 3,
+            "ALP": 4,
+            "GRN": 5
+          },
+          "flags": [
+            {
+              "ahead": "ONP",
+              "of": "ALP",
+              "ahead_n": 3,
+              "of_n": 4
+            }
+          ]
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "C",
+            "H",
+            "E",
+            "M",
+            "I"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 3
+          }
         }
       }
     },
@@ -33574,9 +34020,14 @@
       ],
       "party": "IND",
       "candidate": "tarneit/rahima-ibrahim-ahmed",
+      "read_on": "2026-12-20",
       "orders": {
         "tarneit": {
-          "status": "pending"
+          "status": "partial",
+          "order": [
+            "AHMED, Rahima Ibrahim"
+          ],
+          "via": "text"
         }
       }
     },
@@ -35563,9 +36014,14 @@
       ],
       "party": "IND",
       "candidate": "tarneit/aijaz-moinuddin",
+      "read_on": "2026-12-20",
       "orders": {
         "tarneit": {
-          "status": "pending"
+          "status": "partial",
+          "order": [
+            "MOINUDDIN, Aijaz"
+          ],
+          "via": "text"
         }
       }
     },
@@ -36170,6 +36626,7 @@
             "48",
             "51",
             "63",
+            "68",
             "72",
             "75",
             "80",
@@ -36455,12 +36912,58 @@
       ],
       "party": "ALP",
       "candidate": null,
+      "read_on": "2026-12-20",
       "orders": {
         "thomastown": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "HALFPENNY, Bronwyn",
+            "TREWELLA, Gavin",
+            "REDDY, Priya",
+            "STOJCEVSKI, Belinda",
+            "RANCIE, Rob",
+            "ANTHONY, Nadia"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 2,
+            "LNP": 4,
+            "ONP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 2,
+              "of_n": 4
+            }
+          ]
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "K",
+            "L",
+            "A",
+            "D",
+            "I",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 4,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 4,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -39222,6 +39725,7 @@
             "48",
             "51",
             "63",
+            "68",
             "72",
             "75",
             "80",
@@ -39265,6 +39769,7 @@
             "103",
             "105",
             "108",
+            "130",
             "244",
             "270",
             "271",
@@ -39277,6 +39782,7 @@
             "304",
             "331",
             "347",
+            "352",
             "354",
             "357",
             "358",
@@ -39372,12 +39878,64 @@
       ],
       "party": "ALP",
       "candidate": null,
+      "read_on": "2026-12-20",
       "orders": {
         "tarneit": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "WIGHT, Dylan",
+            "MOINUDDIN, Aijaz",
+            "RAHN, Maurita",
+            "RIFAI, A. Raheem",
+            "ISLAM, SM Zaberul",
+            "VAN KEULEN, Leah",
+            "AHMED, Rahima Ibrahim",
+            "ELSBURY, Andrew",
+            "SUDHAGANI, Sindhu",
+            "UPPARLAPALLE, Venkat Ram",
+            "NIYONGABIRE, Horizana",
+            "VILLAGONZALO, Walter"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 4,
+            "LNP": 10,
+            "ONP": 12
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 4,
+              "of_n": 10
+            }
+          ]
         },
         "western-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "E",
+            "D",
+            "B",
+            "I",
+            "H",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 4,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 4,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -40157,6 +40715,7 @@
             "103",
             "105",
             "108",
+            "130",
             "244",
             "270",
             "271",
@@ -40169,6 +40728,7 @@
             "304",
             "331",
             "347",
+            "352",
             "354",
             "357",
             "358",
@@ -43109,12 +43669,46 @@
       ],
       "party": "ONP",
       "candidate": null,
+      "read_on": "2026-12-20",
       "orders": {
         "tarneit": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "VILLAGONZALO, Walter",
+            "NIYONGABIRE, Horizana",
+            "ELSBURY, Andrew",
+            "UPPARLAPALLE, Venkat Ram",
+            "SUDHAGANI, Sindhu",
+            "AHMED, Rahima Ibrahim",
+            "ISLAM, SM Zaberul",
+            "MOINUDDIN, Aijaz",
+            "RAHN, Maurita",
+            "WIGHT, Dylan",
+            "RIFAI, A. Raheem",
+            "VAN KEULEN, Leah"
+          ],
+          "via": "text",
+          "ranks": {
+            "ONP": 1,
+            "LNP": 4,
+            "ALP": 10,
+            "GRN": 11
+          }
         },
         "western-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "K",
+            "H",
+            "G",
+            "C",
+            "L"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ONP": 1,
+            "LNP": 4
+          }
         }
       }
     },
@@ -49888,12 +50482,26 @@
       ],
       "party": "ONP",
       "candidate": null,
+      "read_on": "2026-12-20",
       "orders": {
         "thomastown": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "E",
+            "M",
+            "F",
+            "C",
+            "I"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ONP": 1,
+            "LNP": 4
+          }
         }
       }
     },
@@ -54640,12 +55248,64 @@
       ],
       "party": "ALP",
       "candidate": null,
+      "read_on": "2026-12-20",
       "orders": {
         "sydenham": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "RASIC, Uros",
+            "JANE, Maggie",
+            "KHAN, Shania",
+            "POON, Bruce",
+            "SINCLAIR, Brandon",
+            "MOUSSI, Nathalie",
+            "KERR, Maria",
+            "LANCASHIRE, Bruce",
+            "LANKALA KENDERLA, Laxmi",
+            "CROES, Nancy G",
+            "VANDENBERG, Ashleigh",
+            "BAUCH, Joh"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 2,
+            "LNP": 6,
+            "ONP": 12
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 2,
+              "of_n": 6
+            }
+          ]
         },
         "western-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "E",
+            "D",
+            "B",
+            "I",
+            "H",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 4,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 4,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -55027,12 +55687,64 @@
       ],
       "party": "ALP",
       "candidate": null,
+      "read_on": "2026-12-20",
       "orders": {
         "sydenham": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "RASIC, Uros",
+            "JANE, Maggie",
+            "KHAN, Shania",
+            "POON, Bruce",
+            "SINCLAIR, Brandon",
+            "MOUSSI, Nathalie",
+            "KERR, Maria",
+            "LANCASHIRE, Bruce",
+            "LANKALA KENDERLA, Laxmi",
+            "CROES, Nancy G",
+            "VANDENBERG, Ashleigh",
+            "BAUCH, Joh"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 2,
+            "LNP": 6,
+            "ONP": 12
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 2,
+              "of_n": 6
+            }
+          ]
         },
         "western-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "E",
+            "D",
+            "B",
+            "I",
+            "H",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 4,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 4,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -61229,9 +61941,11 @@
       ],
       "party": "AJP",
       "candidate": null,
+      "read_on": "2026-12-20",
       "orders": {
         "tarneit": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -63623,7 +64337,9 @@
       "candidate": null,
       "orders": {
         "sydenham": {
-          "status": "pending"
+          "status": "pending",
+          "tried": "2026-12-20",
+          "note": "the VEC's link to this card didn't open"
         }
       }
     },
@@ -68612,9 +69328,11 @@
       ],
       "party": "OTH",
       "candidate": null,
+      "read_on": "2026-12-20",
       "orders": {
         "sydenham": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -79415,9 +80133,11 @@
       ],
       "party": null,
       "candidate": null,
+      "read_on": "2026-12-20",
       "orders": {
         "tarneit": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -81909,9 +82629,14 @@
       ],
       "party": "IND",
       "candidate": "tarneit/rahima-ibrahim-ahmed",
+      "read_on": "2026-12-20",
       "orders": {
         "tarneit": {
-          "status": "pending"
+          "status": "partial",
+          "order": [
+            "AHMED, Rahima Ibrahim"
+          ],
+          "via": "text"
         }
       }
     },
@@ -81930,15 +82655,84 @@
       ],
       "party": "LIB",
       "candidate": null,
+      "read_on": "2026-12-20",
       "orders": {
         "tarneit": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "UPPARLAPALLE, Venkat Ram",
+            "NIYONGABIRE, Horizana",
+            "MOINUDDIN, Aijaz",
+            "ELSBURY, Andrew",
+            "ISLAM, SM Zaberul",
+            "AHMED, Rahima Ibrahim",
+            "VILLAGONZALO, Walter",
+            "SUDHAGANI, Sindhu",
+            "RAHN, Maurita",
+            "WIGHT, Dylan",
+            "RIFAI, A. Raheem",
+            "VAN KEULEN, Leah"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 7,
+            "ALP": 10,
+            "GRN": 11
+          },
+          "flags": [
+            {
+              "ahead": "ONP",
+              "of": "ALP",
+              "ahead_n": 7,
+              "of_n": 10
+            }
+          ]
         },
         "werribee": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "CLARK, Reece",
+            "ORCHARD, Jeremy",
+            "EMERSON, Matt",
+            "HOPPER, Paul",
+            "PATERAS, Paul",
+            "RAIZADA, Monica Sharma",
+            "KAYAGURLA, Sandhya",
+            "LISTER, John",
+            "KUMAR, Tushar",
+            "MUNRO, Sue"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 5,
+            "ALP": 8,
+            "GRN": 9
+          },
+          "flags": [
+            {
+              "ahead": "ONP",
+              "of": "ALP",
+              "ahead_n": 5,
+              "of_n": 8
+            }
+          ]
         },
         "western-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "C",
+            "L",
+            "A",
+            "K",
+            "H"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 4
+          }
         }
       }
     },
@@ -84000,9 +84794,11 @@
       ],
       "party": "AJP",
       "candidate": null,
+      "read_on": "2026-12-20",
       "orders": {
         "tarneit": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -84716,9 +85512,11 @@
       ],
       "party": "AJP",
       "candidate": null,
+      "read_on": "2026-12-20",
       "orders": {
         "sydenham": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -90308,9 +91106,11 @@
       ],
       "party": "OTH",
       "candidate": null,
+      "read_on": "2026-12-20",
       "orders": {
         "sydenham": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -93709,12 +94509,46 @@
       ],
       "party": "OTH",
       "candidate": null,
+      "read_on": "2026-12-20",
       "orders": {
         "sydenham": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "SINCLAIR, Brandon",
+            "LANCASHIRE, Bruce",
+            "MOUSSI, Nathalie",
+            "CROES, Nancy G",
+            "BAUCH, Joh",
+            "VANDENBERG, Ashleigh",
+            "KERR, Maria",
+            "LANKALA KENDERLA, Laxmi",
+            "POON, Bruce",
+            "RASIC, Uros",
+            "JANE, Maggie",
+            "KHAN, Shania"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 3,
+            "ONP": 5,
+            "ALP": 10,
+            "GRN": 11
+          }
         },
         "western-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "A",
+            "L",
+            "C",
+            "K",
+            "H"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 3,
+            "ONP": 4
+          }
         }
       }
     },
@@ -94336,9 +95170,11 @@
       ],
       "party": "IND",
       "candidate": "tarneit/sm-zaberul-islam",
+      "read_on": "2026-12-20",
       "orders": {
         "tarneit": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -96630,12 +97466,15 @@
       ],
       "party": "WEST",
       "candidate": null,
+      "read_on": "2026-12-20",
       "orders": {
         "sydenham": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         },
         "western-metropolitan": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -97287,12 +98126,15 @@
       ],
       "party": "WEST",
       "candidate": null,
+      "read_on": "2026-12-20",
       "orders": {
         "tarneit": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         },
         "western-metropolitan": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -108333,12 +109175,15 @@
       ],
       "party": "OTH",
       "candidate": null,
+      "read_on": "2026-12-20",
       "orders": {
         "sydenham": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         },
         "western-metropolitan": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -108382,12 +109227,15 @@
       ],
       "party": "OTH",
       "candidate": null,
+      "read_on": "2026-12-20",
       "orders": {
         "tarneit": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         },
         "western-metropolitan": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -115269,9 +116117,39 @@
       ],
       "party": "ALP",
       "candidate": null,
+      "read_on": "2026-12-20",
       "orders": {
         "tarneit": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "RIFAI, A. Raheem",
+            "WIGHT, Dylan",
+            "MOINUDDIN, Aijaz",
+            "RAHN, Maurita",
+            "ISLAM, SM Zaberul",
+            "VAN KEULEN, Leah",
+            "AHMED, Rahima Ibrahim",
+            "ELSBURY, Andrew",
+            "SUDHAGANI, Sindhu",
+            "UPPARLAPALLE, Venkat Ram",
+            "NIYONGABIRE, Horizana",
+            "VILLAGONZALO, Walter"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 2,
+            "LNP": 10,
+            "ONP": 12
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 1,
+              "of_n": 10
+            }
+          ]
         }
       }
     },
@@ -116264,12 +117142,54 @@
       ],
       "party": "LIB",
       "candidate": null,
+      "read_on": "2026-12-20",
       "orders": {
         "tarneit": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "UPPARLAPALLE, Venkat Ram",
+            "NIYONGABIRE, Horizana",
+            "MOINUDDIN, Aijaz",
+            "ELSBURY, Andrew",
+            "ISLAM, SM Zaberul",
+            "AHMED, Rahima Ibrahim",
+            "VILLAGONZALO, Walter",
+            "SUDHAGANI, Sindhu",
+            "RAHN, Maurita",
+            "WIGHT, Dylan",
+            "RIFAI, A. Raheem",
+            "VAN KEULEN, Leah"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 7,
+            "ALP": 10,
+            "GRN": 11
+          },
+          "flags": [
+            {
+              "ahead": "ONP",
+              "of": "ALP",
+              "ahead_n": 7,
+              "of_n": 10
+            }
+          ]
         },
         "western-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "C",
+            "L",
+            "A",
+            "K",
+            "H"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 4
+          }
         }
       }
     },
@@ -116535,12 +117455,54 @@
       ],
       "party": "LIB",
       "candidate": null,
+      "read_on": "2026-12-20",
       "orders": {
         "tarneit": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "UPPARLAPALLE, Venkat Ram",
+            "NIYONGABIRE, Horizana",
+            "MOINUDDIN, Aijaz",
+            "ELSBURY, Andrew",
+            "ISLAM, SM Zaberul",
+            "AHMED, Rahima Ibrahim",
+            "VILLAGONZALO, Walter",
+            "SUDHAGANI, Sindhu",
+            "RAHN, Maurita",
+            "WIGHT, Dylan",
+            "RIFAI, A. Raheem",
+            "VAN KEULEN, Leah"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 7,
+            "ALP": 10,
+            "GRN": 11
+          },
+          "flags": [
+            {
+              "ahead": "ONP",
+              "of": "ALP",
+              "ahead_n": 7,
+              "of_n": 10
+            }
+          ]
         },
         "western-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "C",
+            "L",
+            "A",
+            "K",
+            "H"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 4
+          }
         }
       }
     },
@@ -117116,15 +118078,19 @@
       ],
       "party": "WEST",
       "candidate": null,
+      "read_on": "2026-12-20",
       "orders": {
         "tarneit": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         },
         "werribee": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         },
         "western-metropolitan": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -117937,6 +118903,7 @@
             "606",
             "611",
             "624",
+            "632",
             "634",
             "647",
             "661",
@@ -117945,6 +118912,7 @@
             "668",
             "671",
             "673",
+            "684",
             "827",
             "828",
             "835",
@@ -119483,12 +120451,64 @@
       ],
       "party": "ALP",
       "candidate": null,
+      "read_on": "2026-12-20",
       "orders": {
         "sydenham": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "RASIC, Uros",
+            "JANE, Maggie",
+            "KHAN, Shania",
+            "POON, Bruce",
+            "SINCLAIR, Brandon",
+            "MOUSSI, Nathalie",
+            "KERR, Maria",
+            "LANCASHIRE, Bruce",
+            "LANKALA KENDERLA, Laxmi",
+            "CROES, Nancy G",
+            "VANDENBERG, Ashleigh",
+            "BAUCH, Joh"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 2,
+            "LNP": 6,
+            "ONP": 12
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 2,
+              "of_n": 6
+            }
+          ]
         },
         "western-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "E",
+            "D",
+            "B",
+            "I",
+            "H",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 4,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 4,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -119914,9 +120934,39 @@
       ],
       "party": "ALP",
       "candidate": null,
+      "read_on": "2026-12-20",
       "orders": {
         "tarneit": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "RIFAI, A. Raheem",
+            "WIGHT, Dylan",
+            "MOINUDDIN, Aijaz",
+            "RAHN, Maurita",
+            "ISLAM, SM Zaberul",
+            "VAN KEULEN, Leah",
+            "AHMED, Rahima Ibrahim",
+            "ELSBURY, Andrew",
+            "SUDHAGANI, Sindhu",
+            "UPPARLAPALLE, Venkat Ram",
+            "NIYONGABIRE, Horizana",
+            "VILLAGONZALO, Walter"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 2,
+            "LNP": 10,
+            "ONP": 12
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 1,
+              "of_n": 10
+            }
+          ]
         }
       }
     },
@@ -120636,12 +121686,64 @@
       ],
       "party": "ALP",
       "candidate": null,
+      "read_on": "2026-12-20",
       "orders": {
         "sydenham": {
-          "status": "pending"
+          "status": "read",
+          "order": [
+            "RASIC, Uros",
+            "JANE, Maggie",
+            "KHAN, Shania",
+            "POON, Bruce",
+            "SINCLAIR, Brandon",
+            "MOUSSI, Nathalie",
+            "KERR, Maria",
+            "LANCASHIRE, Bruce",
+            "LANKALA KENDERLA, Laxmi",
+            "CROES, Nancy G",
+            "VANDENBERG, Ashleigh",
+            "BAUCH, Joh"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 2,
+            "LNP": 6,
+            "ONP": 12
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 2,
+              "of_n": 6
+            }
+          ]
         },
         "western-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "E",
+            "D",
+            "B",
+            "I",
+            "H",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 4,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 4,
+              "of_n": 6
+            }
+          ]
         }
       }
     },

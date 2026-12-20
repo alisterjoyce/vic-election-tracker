@@ -10,14 +10,14 @@
   "status": "closed",
   "source_url": "https://www.vec.vic.gov.au/voting/2026-state-election/how-to-vote-cards",
   "registration_closes": "2026-11-20",
-  "last_checked": "2026-12-19T21:50:58Z",
+  "last_checked": "2026-12-20T01:36:42Z",
   "coverage": {
     "cards": 1425,
     "listings": 4817,
-    "orders_read": 3863,
+    "orders_read": 3914,
     "orders_image": 46,
     "orders_same_as": 154,
-    "orders_unreadable": 532,
+    "orders_unreadable": 551,
     "districts_with_cards": 88,
     "regions_with_cards": 8,
     "by_party": {
@@ -1562,9 +1562,9 @@
     "sydenham": {
       "house": "lower",
       "cards": 50,
-      "read": 34,
+      "read": 39,
       "same_as": 0,
-      "unreadable": 5,
+      "unreadable": 10,
       "parties": {
         "ALP": 12,
         "VS": 2,
@@ -1582,9 +1582,9 @@
     "tarneit": {
       "house": "lower",
       "cards": 44,
-      "read": 20,
+      "read": 36,
       "same_as": 0,
-      "unreadable": 1,
+      "unreadable": 8,
       "parties": {
         "ALP": 8,
         "VS": 2,
@@ -1603,9 +1603,9 @@
     "thomastown": {
       "house": "lower",
       "cards": 49,
-      "read": 32,
+      "read": 38,
       "same_as": 7,
-      "unreadable": 1,
+      "unreadable": 2,
       "parties": {
         "ALP": 10,
         "VS": 2,
@@ -1653,9 +1653,9 @@
     "werribee": {
       "house": "lower",
       "cards": 41,
-      "read": 21,
+      "read": 23,
       "same_as": 0,
-      "unreadable": 1,
+      "unreadable": 2,
       "parties": {
         "ALP": 10,
         "VS": 2,
@@ -1754,7 +1754,7 @@
     "northern-metropolitan": {
       "house": "upper",
       "cards": 201,
-      "read": 139,
+      "read": 146,
       "same_as": 3,
       "unreadable": 32,
       "parties": {
@@ -1842,9 +1842,9 @@
     "western-metropolitan": {
       "house": "upper",
       "cards": 197,
-      "read": 108,
+      "read": 123,
       "same_as": 2,
-      "unreadable": 35,
+      "unreadable": 40,
       "parties": {
         "ALP": 60,
         "IND": 1,
@@ -7264,7 +7264,7 @@
       "area": "sydenham",
       "party": "ALP",
       "cards": 12,
-      "read": 8,
+      "read": 12,
       "ranks": {
         "ALP": 1,
         "GRN": 2,
@@ -7332,22 +7332,23 @@
       "area": "tarneit",
       "party": "ALP",
       "cards": 8,
-      "read": 2,
-      "ranks": {
-        "ALP": 1,
-        "GRN": 4,
-        "LNP": 10,
-        "ONP": 12
-      },
-      "flags": [
+      "read": 7,
+      "differ": true,
+      "flags_some": [
         {
           "ahead": "GRN",
+          "ahead_n": 1,
           "of": "LNP",
+          "of_n": 10
+        },
+        {
+          "ahead": "GRN",
           "ahead_n": 4,
+          "of": "LNP",
           "of_n": 10
         }
       ],
-      "card_url": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=e6bb9d3f-62c6-4778-ad50-3a6d6f8aa294%2Falp_combined_wm_laverton_tarneit_1.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+      "card_url": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=60a2fff2-8fcd-43af-af57-48243b3c7e4a%2Falp_combined_wm%20tarneit_1-compressed.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
     },
     {
       "area": "tarneit",
@@ -7361,7 +7362,7 @@
       "area": "tarneit",
       "party": "LIB",
       "cards": 10,
-      "read": 5,
+      "read": 10,
       "ranks": {
         "LNP": 1,
         "ONP": 7,
@@ -7376,26 +7377,21 @@
           "of_n": 10
         }
       ],
-      "card_url": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=5cf0cfbb-dc25-4ff3-9a11-49daf799beae%2Fliberal_multiple_2.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+      "card_url": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=ed3d5c02-bc23-4034-964c-40db98089d18%2Fliberal_combined_wmr%20tarneit_2.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
     },
     {
       "area": "tarneit",
       "party": "ONP",
       "cards": 2,
-      "read": 1,
-      "ranks": {
-        "ONP": 1,
-        "LNP": 3,
-        "ALP": 6,
-        "GRN": 10
-      },
-      "card_url": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=ebe1ddc1-24c2-415a-8ec4-a62a4464030b%2Fonv%20-%20statewide%20-%20multiple%201%20b%26o.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+      "read": 2,
+      "differ": true,
+      "card_url": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=cc7d4d30-2614-48df-b19e-f3241024ccfc%2Fonv%20-%20combined%20-%20western%20metropolitan%20region%20-%20tarneit%20-%203.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
     },
     {
       "area": "thomastown",
       "party": "ALP",
       "cards": 10,
-      "read": 5,
+      "read": 7,
       "ranks": {
         "ALP": 1,
         "GRN": 2,
@@ -7410,7 +7406,7 @@
           "of_n": 4
         }
       ],
-      "card_url": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=d3c2ff94-67bb-41d6-9218-3d7b4c654dfd%2Falp_combined_nem_nm_mill%20park_thomastown_1.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+      "card_url": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=5bae8c89-4304-4a60-9483-b2460a5087cd%2Falp_combined_nm%20thomastown_1.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
     },
     {
       "area": "thomastown",
@@ -7429,7 +7425,7 @@
       "area": "thomastown",
       "party": "LIB",
       "cards": 7,
-      "read": 5,
+      "read": 7,
       "ranks": {
         "LNP": 1,
         "ONP": 3,
@@ -7444,7 +7440,7 @@
           "of_n": 4
         }
       ],
-      "card_url": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=5cf0cfbb-dc25-4ff3-9a11-49daf799beae%2Fliberal_multiple_2.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+      "card_url": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=db7c2fbe-1825-4397-910d-a5a5e8408ea2%2Fliberal_combined_nmr%20thomastown_2.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
     },
     {
       "area": "thomastown",
@@ -7599,7 +7595,7 @@
       "area": "werribee",
       "party": "ALP",
       "cards": 10,
-      "read": 3,
+      "read": 4,
       "ranks": {
         "ALP": 1,
         "GRN": 2,
@@ -7628,7 +7624,7 @@
       "area": "werribee",
       "party": "LIB",
       "cards": 8,
-      "read": 5,
+      "read": 6,
       "ranks": {
         "LNP": 1,
         "ONP": 5,
@@ -7643,7 +7639,7 @@
           "of_n": 8
         }
       ],
-      "card_url": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=5cf0cfbb-dc25-4ff3-9a11-49daf799beae%2Fliberal_multiple_2.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+      "card_url": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=2bbaecc2-d1ec-4838-9c74-84f6a2eee52d%2Fliberal_combined_wmr%20tarneit_wmr%20werribee_1.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
     },
     {
       "area": "werribee",
