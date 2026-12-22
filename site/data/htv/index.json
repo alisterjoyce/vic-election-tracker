@@ -10,70 +10,67 @@
   "status": "closed",
   "source_url": "https://www.vec.vic.gov.au/voting/2026-state-election/how-to-vote-cards",
   "registration_closes": "2026-11-20",
-  "last_checked": "2026-12-22T01:09:41Z",
+  "last_checked": "2026-12-22T12:26:36Z",
   "coverage": {
-    "cards": 1358,
-    "listings": 3801,
-    "orders_read": 1446,
+    "cards": 1425,
+    "listings": 4817,
+    "orders_read": 1474,
     "orders_image": 0,
     "orders_same_as": 99,
-    "orders_unreadable": 182,
+    "orders_unreadable": 237,
     "districts_with_cards": 88,
-    "regions_with_cards": 2,
+    "regions_with_cards": 8,
     "by_party": {
       "ALP": {
         "cards": 332,
         "districts": 88,
-        "regions": 2
+        "regions": 8
       },
       "LIB": {
-        "cards": 268,
+        "cards": 275,
         "districts": 77,
-        "regions": 2
+        "regions": 8
       },
       "GRN": {
-        "cards": 186,
+        "cards": 192,
         "districts": 88,
-        "regions": 2
+        "regions": 8
       },
       "VS": {
         "cards": 96,
         "districts": 88,
-        "regions": 2
+        "regions": 8
       },
       "IND": {
-        "cards": 90,
+        "cards": 94,
         "districts": 49,
-        "regions": 1
+        "regions": 4
       },
       "ONP": {
-        "cards": 88,
+        "cards": 89,
         "districts": 88,
-        "regions": 2
+        "regions": 8
       },
       "NONCAND": {
-        "cards": 66,
+        "cards": 83,
         "districts": 32,
-        "regions": 0
+        "regions": 5
       },
       "FF": {
-        "cards": 62,
+        "cards": 65,
         "districts": 65,
-        "regions": 1
-      },
-      "AJP": {
-        "cards": 47,
-        "districts": 40,
-        "regions": 1
+        "regions": 6
       },
       "OTH": {
-        "cards": 39,
+        "cards": 55,
         "districts": 24,
-        "regions": 2,
+        "regions": 8,
         "registered_by": [
           "Australian Democrats",
+          "Christian Alliance Party – Reform AU",
           "Citizens Party",
           "Heena Cheung",
+          "LOWE, Melissa",
           "Labour DLP",
           "Menzies for Climate Inc",
           "Prue Cutts",
@@ -81,50 +78,55 @@
           "Wai Man Raymond Chow"
         ]
       },
+      "AJP": {
+        "cards": 47,
+        "districts": 40,
+        "regions": 2
+      },
       "LBT": {
-        "cards": 24,
+        "cards": 28,
         "districts": 23,
-        "regions": 1
+        "regions": 3
       },
       "WEST": {
         "cards": 22,
         "districts": 12,
-        "regions": 0
+        "regions": 1
       },
       "NAT": {
         "cards": 19,
         "districts": 12,
-        "regions": 1
+        "regions": 3
       },
       "SAL": {
         "cards": 10,
         "districts": 6,
-        "regions": 0
-      },
-      "LCV": {
-        "cards": 4,
-        "districts": 5,
         "regions": 2
       },
+      "LCV": {
+        "cards": 8,
+        "districts": 5,
+        "regions": 8
+      },
       "SFF": {
-        "cards": 3,
+        "cards": 5,
         "districts": 2,
-        "regions": 1
+        "regions": 3
+      },
+      "UNNAMED": {
+        "cards": 4,
+        "districts": 0,
+        "regions": 3
       },
       "SUS": {
         "cards": 1,
         "districts": 0,
-        "regions": 2
-      },
-      "UNNAMED": {
-        "cards": 1,
-        "districts": 0,
-        "regions": 1
+        "regions": 8
       }
     },
     "no_card": {
       "lower": 41,
-      "upper": 235,
+      "upper": 17,
       "candidates_lower": 734,
       "candidates_upper": 303
     }
@@ -1754,57 +1756,136 @@
     },
     "northern-metropolitan": {
       "house": "upper",
-      "cards": 0,
-      "read": 0,
+      "cards": 201,
+      "read": 1,
       "same_as": 0,
-      "unreadable": 0,
-      "parties": {},
-      "no_card": 43
+      "unreadable": 11,
+      "parties": {
+        "ALP": 69,
+        "SUS": 1,
+        "VS": 12,
+        "LCV": 1,
+        "SAL": 2,
+        "FF": 6,
+        "LIB": 37,
+        "ONP": 12,
+        "GRN": 47,
+        "IND": 2,
+        "OTH": 4,
+        "NONCAND": 7,
+        "null": 1
+      },
+      "no_card": 5
     },
     "northern-victoria": {
       "house": "upper",
-      "cards": 0,
+      "cards": 131,
       "read": 0,
       "same_as": 0,
-      "unreadable": 0,
-      "parties": {},
-      "no_card": 37
+      "unreadable": 8,
+      "parties": {
+        "SFF": 1,
+        "NONCAND": 5,
+        "ALP": 23,
+        "VS": 12,
+        "SUS": 1,
+        "LCV": 1,
+        "NAT": 12,
+        "FF": 13,
+        "LIB": 17,
+        "ONP": 12,
+        "AJP": 13,
+        "GRN": 19,
+        "OTH": 2
+      },
+      "no_card": 3
     },
     "south-eastern-metropolitan": {
       "house": "upper",
-      "cards": 0,
-      "read": 0,
+      "cards": 181,
+      "read": 1,
       "same_as": 0,
-      "unreadable": 0,
-      "parties": {},
-      "no_card": 35
+      "unreadable": 8,
+      "parties": {
+        "ALP": 56,
+        "VS": 12,
+        "SUS": 1,
+        "LCV": 1,
+        "LIB": 54,
+        "ONP": 12,
+        "GRN": 25,
+        "LBT": 13,
+        "NONCAND": 1,
+        "OTH": 6
+      },
+      "no_card": 1
     },
     "southern-metropolitan": {
       "house": "upper",
-      "cards": 0,
-      "read": 0,
+      "cards": 171,
+      "read": 23,
       "same_as": 0,
-      "unreadable": 0,
-      "parties": {},
-      "no_card": 31
+      "unreadable": 12,
+      "parties": {
+        "ALP": 51,
+        "VS": 12,
+        "SUS": 1,
+        "LCV": 1,
+        "FF": 6,
+        "LIB": 55,
+        "NONCAND": 1,
+        "ONP": 12,
+        "GRN": 28,
+        "OTH": 2,
+        "null": 2
+      },
+      "no_card": 4
     },
     "western-metropolitan": {
       "house": "upper",
-      "cards": 0,
-      "read": 0,
+      "cards": 197,
+      "read": 3,
       "same_as": 0,
-      "unreadable": 0,
-      "parties": {},
-      "no_card": 43
+      "unreadable": 8,
+      "parties": {
+        "ALP": 60,
+        "IND": 1,
+        "SUS": 1,
+        "LCV": 1,
+        "VS": 12,
+        "GRN": 25,
+        "FF": 2,
+        "LIB": 41,
+        "ONP": 12,
+        "NONCAND": 3,
+        "OTH": 18,
+        "WEST": 21
+      },
+      "no_card": 0
     },
     "western-victoria": {
       "house": "upper",
-      "cards": 0,
+      "cards": 135,
       "read": 0,
       "same_as": 0,
-      "unreadable": 0,
-      "parties": {},
-      "no_card": 44
+      "unreadable": 8,
+      "parties": {
+        "SFF": 2,
+        "SAL": 8,
+        "ALP": 26,
+        "VS": 12,
+        "SUS": 1,
+        "LCV": 1,
+        "NAT": 5,
+        "LIB": 32,
+        "ONP": 12,
+        "IND": 1,
+        "GRN": 24,
+        "FF": 3,
+        "OTH": 6,
+        "LBT": 2
+      },
+      "no_card": 2
     }
   },
   "watch": [
