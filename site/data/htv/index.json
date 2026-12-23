@@ -10,35 +10,35 @@
   "status": "closed",
   "source_url": "https://www.vec.vic.gov.au/voting/2026-state-election/how-to-vote-cards",
   "registration_closes": "2026-11-20",
-  "last_checked": "2026-12-23T12:02:45Z",
+  "last_checked": "2026-12-23T23:40:08Z",
   "coverage": {
-    "cards": 1424,
-    "listings": 4773,
-    "orders_read": 2005,
+    "cards": 1425,
+    "listings": 4817,
+    "orders_read": 2057,
     "orders_image": 0,
-    "orders_same_as": 109,
-    "orders_unreadable": 275,
-    "districts_with_cards": 87,
+    "orders_same_as": 111,
+    "orders_unreadable": 278,
+    "districts_with_cards": 88,
     "regions_with_cards": 8,
     "by_party": {
       "ALP": {
         "cards": 332,
-        "districts": 87,
+        "districts": 88,
         "regions": 8
       },
       "LIB": {
         "cards": 275,
-        "districts": 76,
+        "districts": 77,
         "regions": 8
       },
       "GRN": {
         "cards": 192,
-        "districts": 87,
+        "districts": 88,
         "regions": 8
       },
       "VS": {
         "cards": 96,
-        "districts": 87,
+        "districts": 88,
         "regions": 8
       },
       "IND": {
@@ -48,7 +48,7 @@
       },
       "ONP": {
         "cards": 89,
-        "districts": 87,
+        "districts": 88,
         "regions": 8
       },
       "NONCAND": {
@@ -58,7 +58,7 @@
       },
       "FF": {
         "cards": 65,
-        "districts": 64,
+        "districts": 65,
         "regions": 6
       },
       "OTH": {
@@ -79,8 +79,8 @@
         ]
       },
       "AJP": {
-        "cards": 46,
-        "districts": 39,
+        "cards": 47,
+        "districts": 40,
         "regions": 2
       },
       "LBT": {
@@ -100,7 +100,7 @@
       },
       "SAL": {
         "cards": 10,
-        "districts": 5,
+        "districts": 6,
         "regions": 2
       },
       "LCV": {
@@ -125,7 +125,7 @@
       }
     },
     "no_card": {
-      "lower": 49,
+      "lower": 41,
       "upper": 17,
       "candidates_lower": 734,
       "candidates_upper": 303
@@ -667,12 +667,21 @@
     },
     "geelong": {
       "house": "lower",
-      "cards": 0,
-      "read": 0,
+      "cards": 44,
+      "read": 1,
       "same_as": 0,
       "unreadable": 0,
-      "parties": {},
-      "no_card": 8
+      "parties": {
+        "SAL": 2,
+        "ALP": 7,
+        "VS": 2,
+        "LIB": 10,
+        "ONP": 2,
+        "GRN": 19,
+        "FF": 1,
+        "AJP": 1
+      },
+      "no_card": 0
     },
     "gippsland-east": {
       "house": "lower",
@@ -1338,7 +1347,7 @@
     "prahran": {
       "house": "lower",
       "cards": 50,
-      "read": 28,
+      "read": 29,
       "same_as": 1,
       "unreadable": 2,
       "parties": {
@@ -1374,7 +1383,7 @@
     "richmond": {
       "house": "lower",
       "cards": 69,
-      "read": 18,
+      "read": 22,
       "same_as": 0,
       "unreadable": 1,
       "parties": {
@@ -1517,7 +1526,7 @@
     "st-albans": {
       "house": "lower",
       "cards": 41,
-      "read": 8,
+      "read": 10,
       "same_as": 0,
       "unreadable": 0,
       "parties": {
@@ -1536,7 +1545,7 @@
     "sunbury": {
       "house": "lower",
       "cards": 40,
-      "read": 8,
+      "read": 11,
       "same_as": 1,
       "unreadable": 1,
       "parties": {
@@ -1556,7 +1565,7 @@
     "sydenham": {
       "house": "lower",
       "cards": 50,
-      "read": 7,
+      "read": 9,
       "same_as": 0,
       "unreadable": 1,
       "parties": {
@@ -1598,7 +1607,7 @@
     "thomastown": {
       "house": "lower",
       "cards": 49,
-      "read": 10,
+      "read": 14,
       "same_as": 0,
       "unreadable": 0,
       "parties": {
@@ -1668,7 +1677,7 @@
     "williamstown": {
       "house": "lower",
       "cards": 40,
-      "read": 13,
+      "read": 14,
       "same_as": 0,
       "unreadable": 0,
       "parties": {
@@ -1748,9 +1757,9 @@
     "northern-metropolitan": {
       "house": "upper",
       "cards": 201,
-      "read": 1,
-      "same_as": 0,
-      "unreadable": 12,
+      "read": 21,
+      "same_as": 2,
+      "unreadable": 13,
       "parties": {
         "ALP": 69,
         "SUS": 1,
@@ -1814,7 +1823,7 @@
     "southern-metropolitan": {
       "house": "upper",
       "cards": 171,
-      "read": 44,
+      "read": 55,
       "same_as": 2,
       "unreadable": 17,
       "parties": {
@@ -1835,9 +1844,9 @@
     "western-metropolitan": {
       "house": "upper",
       "cards": 197,
-      "read": 3,
+      "read": 6,
       "same_as": 0,
-      "unreadable": 8,
+      "unreadable": 10,
       "parties": {
         "ALP": 60,
         "IND": 1,
@@ -3870,6 +3879,48 @@
         "ALP": 5,
         "GRN": 8
       },
+      "card_url": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=ebe1ddc1-24c2-415a-8ec4-a62a4464030b%2Fonv%20-%20statewide%20-%20multiple%201%20b%26o.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+    },
+    {
+      "area": "geelong",
+      "party": "ALP",
+      "cards": 7,
+      "read": 1,
+      "ranks": {
+        "ALP": 1,
+        "GRN": 2,
+        "LNP": 6,
+        "ONP": 8
+      },
+      "flags": [
+        {
+          "ahead": "GRN",
+          "of": "LNP",
+          "ahead_n": 2,
+          "of_n": 6
+        }
+      ],
+      "card_url": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=9db73664-5208-4e02-bd1e-21e505dbd766%2Fhtv-statewide_all%20template_a3_4pp_2026.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+    },
+    {
+      "area": "geelong",
+      "party": "GRN",
+      "cards": 19,
+      "read": 0,
+      "card_url": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=fec738f3-7cc3-4cfc-98c9-c6aa8f009357%2Fems%201106%20the%20greens%20combined%20geelong%20south%20barwon%20bellarine%20western%20victoria%201.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+    },
+    {
+      "area": "geelong",
+      "party": "LIB",
+      "cards": 10,
+      "read": 0,
+      "card_url": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=34a4d90d-f707-42f4-b132-618cb2e8f010%2Fliberal_combined_wvr%20geelong_2.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+    },
+    {
+      "area": "geelong",
+      "party": "ONP",
+      "cards": 2,
+      "read": 0,
       "card_url": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=ebe1ddc1-24c2-415a-8ec4-a62a4464030b%2Fonv%20-%20statewide%20-%20multiple%201%20b%26o.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
     },
     {
@@ -6309,11 +6360,11 @@
       "area": "prahran",
       "party": "ALP",
       "cards": 9,
-      "read": 1,
+      "read": 2,
       "ranks": {
         "ALP": 1
       },
-      "card_url": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=9db73664-5208-4e02-bd1e-21e505dbd766%2Fhtv-statewide_all%20template_a3_4pp_2026.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+      "card_url": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=2f73fbc8-7ec1-419e-b0c0-eb19a2775159%2Falp_combined_sm_albert%20park_prahran_1.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
     },
     {
       "area": "prahran",
@@ -6447,7 +6498,7 @@
       "area": "richmond",
       "party": "GRN",
       "cards": 40,
-      "read": 11,
+      "read": 14,
       "ranks": {
         "GRN": 1,
         "ALP": 3,
@@ -6984,14 +7035,14 @@
       "area": "st-albans",
       "party": "GRN",
       "cards": 13,
-      "read": 1,
+      "read": 3,
       "ranks": {
         "GRN": 1,
         "ALP": 4,
         "LNP": 5,
         "ONP": 9
       },
-      "card_url": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=60fcfa7f-d729-4071-a57b-3aa3ab329226%2Fthe%20greens%20multiple%201.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+      "card_url": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=49a14609-3074-49e7-a459-483132195854%2Fthe%20greens%20combined%20western%20metro%20niddrie%201.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
     },
     {
       "area": "st-albans",
@@ -7052,7 +7103,7 @@
       "area": "sunbury",
       "party": "GRN",
       "cards": 15,
-      "read": 1,
+      "read": 4,
       "ranks": {
         "GRN": 1,
         "ALP": 5,
@@ -7120,8 +7171,14 @@
       "area": "sydenham",
       "party": "GRN",
       "cards": 14,
-      "read": 0,
-      "card_url": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=55783289-1f83-45db-89d2-7270d48d4d99%2Fthe%20greens%20combined%20western%20metro%20laverton%201.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+      "read": 2,
+      "ranks": {
+        "GRN": 1,
+        "ALP": 5,
+        "LNP": 6,
+        "ONP": 12
+      },
+      "card_url": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=49a14609-3074-49e7-a459-483132195854%2Fthe%20greens%20combined%20western%20metro%20niddrie%201.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
     },
     {
       "area": "sydenham",
@@ -7250,7 +7307,7 @@
       "area": "thomastown",
       "party": "GRN",
       "cards": 27,
-      "read": 3,
+      "read": 6,
       "ranks": {
         "GRN": 1,
         "ALP": 3,
@@ -7522,7 +7579,7 @@
       "area": "williamstown",
       "party": "GRN",
       "cards": 13,
-      "read": 6,
+      "read": 7,
       "ranks": {
         "GRN": 1,
         "ALP": 5,
