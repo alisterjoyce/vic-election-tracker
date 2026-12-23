@@ -17,36 +17,36 @@
   "registration_opens": "2026-11-10",
   "registration_closes": "2026-11-20",
   "source_url": "https://www.vec.vic.gov.au/voting/2026-state-election/how-to-vote-cards",
-  "last_checked": "2026-12-22T23:40:32Z",
-  "pending": 2509,
+  "last_checked": "2026-12-23T12:02:45Z",
+  "pending": 2384,
   "coverage": {
-    "cards": 1425,
-    "listings": 4817,
-    "orders_read": 1941,
+    "cards": 1424,
+    "listings": 4773,
+    "orders_read": 2005,
     "orders_image": 0,
-    "orders_same_as": 110,
-    "orders_unreadable": 257,
-    "districts_with_cards": 88,
+    "orders_same_as": 109,
+    "orders_unreadable": 275,
+    "districts_with_cards": 87,
     "regions_with_cards": 8,
     "by_party": {
       "ALP": {
         "cards": 332,
-        "districts": 88,
+        "districts": 87,
         "regions": 8
       },
       "LIB": {
         "cards": 275,
-        "districts": 77,
+        "districts": 76,
         "regions": 8
       },
       "GRN": {
         "cards": 192,
-        "districts": 88,
+        "districts": 87,
         "regions": 8
       },
       "VS": {
         "cards": 96,
-        "districts": 88,
+        "districts": 87,
         "regions": 8
       },
       "IND": {
@@ -56,7 +56,7 @@
       },
       "ONP": {
         "cards": 89,
-        "districts": 88,
+        "districts": 87,
         "regions": 8
       },
       "NONCAND": {
@@ -66,7 +66,7 @@
       },
       "FF": {
         "cards": 65,
-        "districts": 65,
+        "districts": 64,
         "regions": 6
       },
       "OTH": {
@@ -87,8 +87,8 @@
         ]
       },
       "AJP": {
-        "cards": 47,
-        "districts": 40,
+        "cards": 46,
+        "districts": 39,
         "regions": 2
       },
       "LBT": {
@@ -108,7 +108,7 @@
       },
       "SAL": {
         "cards": 10,
-        "districts": 6,
+        "districts": 5,
         "regions": 2
       },
       "LCV": {
@@ -133,7 +133,7 @@
       }
     },
     "no_card": {
-      "lower": 41,
+      "lower": 49,
       "upper": 17,
       "candidates_lower": 734,
       "candidates_upper": 303
@@ -781,6 +781,7 @@
       ],
       "party": "ALP",
       "candidate": null,
+      "read_on": "2026-12-23",
       "orders": {
         "bass": {
           "status": "read",
@@ -809,9 +810,29 @@
           ]
         },
         "eastern-victoria": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "atl": [
+            "G",
+            "F",
+            "D",
+            "K",
+            "I",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 4,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 4,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -1001,33 +1022,12 @@
       "card_url": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=37578929-9f90-412f-962c-692d2098ed8f%2Fsa_combined_wv_geelong_1.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D",
       "file": "sa_combined_wv_geelong_1.pdf",
       "areas": [
-        "geelong",
         "western-victoria"
       ],
       "party": "SAL",
       "candidate": null,
       "read_on": "2026-12-15",
       "orders": {
-        "geelong": {
-          "status": "read",
-          "order": [
-            "GRULL, Brenden",
-            "VANDERPOL, Bree",
-            "FLYNN, Emilie",
-            "MACPHERSON, Pippa",
-            "COUZENS, Christine",
-            "POBJOY, Andy",
-            "BENGTSSON, Maria",
-            "DE LORENZO, John"
-          ],
-          "via": "text",
-          "ranks": {
-            "GRN": 3,
-            "ALP": 5,
-            "LNP": 6,
-            "ONP": 8
-          }
-        },
         "western-victoria": {
           "status": "pending"
         }
@@ -3364,41 +3364,12 @@
       "card_url": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=92bdbb0f-468b-4fb1-9160-5dc12df8429d%2Falp_combined_wv%20geelong_1.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D",
       "file": "alp_combined_wv geelong_1.pdf",
       "areas": [
-        "geelong",
         "western-victoria"
       ],
       "party": "ALP",
       "candidate": null,
       "read_on": "2026-12-15",
       "orders": {
-        "geelong": {
-          "status": "read",
-          "order": [
-            "COUZENS, Christine",
-            "FLYNN, Emilie",
-            "MACPHERSON, Pippa",
-            "GRULL, Brenden",
-            "VANDERPOL, Bree",
-            "POBJOY, Andy",
-            "BENGTSSON, Maria",
-            "DE LORENZO, John"
-          ],
-          "via": "text",
-          "ranks": {
-            "ALP": 1,
-            "GRN": 2,
-            "LNP": 6,
-            "ONP": 8
-          },
-          "flags": [
-            {
-              "ahead": "GRN",
-              "of": "LNP",
-              "ahead_n": 2,
-              "of_n": 6
-            }
-          ]
-        },
         "western-victoria": {
           "status": "pending"
         }
@@ -4312,6 +4283,7 @@
       ],
       "party": "ALP",
       "candidate": null,
+      "read_on": "2026-12-23",
       "orders": {
         "bass": {
           "status": "read",
@@ -4368,17 +4340,40 @@
           ]
         },
         "narre-warren-south": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "KOOMEN, Stefan",
+            "NAMBU, Jill",
+            "WATSON, Scott",
+            "McCRACKEN, Bailey",
+            "DENKER, Lydia",
+            "PETERSON, Norliah",
+            "CURRIE, Alan",
+            "HAMMOND, Trevor"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 2,
+            "LNP": 6,
+            "ONP": 8
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 2,
+              "of_n": 6
+            }
+          ]
         },
         "eastern-victoria": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         },
         "south-eastern-metropolitan": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -5335,6 +5330,7 @@
       ],
       "party": "ALP",
       "candidate": null,
+      "read_on": "2026-12-23",
       "orders": {
         "bass": {
           "status": "read",
@@ -5420,12 +5416,12 @@
           ]
         },
         "eastern-victoria": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         },
         "south-eastern-metropolitan": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -5515,7 +5511,6 @@
       "file": "alp_combined_wv_bellarine_geelong_lara_south barwon_1.pdf",
       "areas": [
         "bellarine",
-        "geelong",
         "lara",
         "south-barwon",
         "western-victoria"
@@ -5534,34 +5529,6 @@
             "WHITEHEAD, Callum",
             "MANUELL, Guy",
             "MCRAE, Ross"
-          ],
-          "via": "text",
-          "ranks": {
-            "ALP": 1,
-            "GRN": 2,
-            "LNP": 6,
-            "ONP": 8
-          },
-          "flags": [
-            {
-              "ahead": "GRN",
-              "of": "LNP",
-              "ahead_n": 2,
-              "of_n": 6
-            }
-          ]
-        },
-        "geelong": {
-          "status": "read",
-          "order": [
-            "COUZENS, Christine",
-            "FLYNN, Emilie",
-            "MACPHERSON, Pippa",
-            "GRULL, Brenden",
-            "VANDERPOL, Bree",
-            "POBJOY, Andy",
-            "BENGTSSON, Maria",
-            "DE LORENZO, John"
           ],
           "via": "text",
           "ranks": {
@@ -8645,7 +8612,6 @@
       "file": "alp_combined_wv_bellarine_geelong_1.pdf",
       "areas": [
         "bellarine",
-        "geelong",
         "western-victoria"
       ],
       "party": "ALP",
@@ -8663,34 +8629,6 @@
             "WHITEHEAD, Callum",
             "MANUELL, Guy",
             "MCRAE, Ross"
-          ],
-          "via": "text",
-          "ranks": {
-            "ALP": 1,
-            "GRN": 2,
-            "LNP": 6,
-            "ONP": 8
-          },
-          "flags": [
-            {
-              "ahead": "GRN",
-              "of": "LNP",
-              "ahead_n": 2,
-              "of_n": 6
-            }
-          ]
-        },
-        "geelong": {
-          "status": "read",
-          "order": [
-            "COUZENS, Christine",
-            "FLYNN, Emilie",
-            "MACPHERSON, Pippa",
-            "GRULL, Brenden",
-            "VANDERPOL, Bree",
-            "POBJOY, Andy",
-            "BENGTSSON, Maria",
-            "DE LORENZO, John"
           ],
           "via": "text",
           "ranks": {
@@ -10164,6 +10102,7 @@
       ],
       "party": "ALP",
       "candidate": null,
+      "read_on": "2026-12-23",
       "orders": {
         "bass": {
           "status": "read",
@@ -10220,12 +10159,12 @@
           ]
         },
         "eastern-victoria": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         },
         "south-eastern-metropolitan": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -10485,6 +10424,7 @@
       ],
       "party": "ALP",
       "candidate": null,
+      "read_on": "2026-12-23",
       "orders": {
         "bass": {
           "status": "read",
@@ -10542,12 +10482,12 @@
           ]
         },
         "eastern-victoria": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         },
         "south-eastern-metropolitan": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -10959,41 +10899,12 @@
       "card_url": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=ad4ebe2a-1236-4219-9cea-0ab161b4e0fe%2Falp_combined_wv_geelong_lara_1.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D",
       "file": "alp_combined_wv_geelong_lara_1.pdf",
       "areas": [
-        "geelong",
         "lara",
         "western-victoria"
       ],
       "party": "ALP",
       "candidate": null,
       "orders": {
-        "geelong": {
-          "status": "read",
-          "order": [
-            "COUZENS, Christine",
-            "FLYNN, Emilie",
-            "MACPHERSON, Pippa",
-            "GRULL, Brenden",
-            "VANDERPOL, Bree",
-            "POBJOY, Andy",
-            "BENGTSSON, Maria",
-            "DE LORENZO, John"
-          ],
-          "via": "text",
-          "ranks": {
-            "ALP": 1,
-            "GRN": 2,
-            "LNP": 6,
-            "ONP": 8
-          },
-          "flags": [
-            {
-              "ahead": "GRN",
-              "of": "LNP",
-              "ahead_n": 2,
-              "of_n": 6
-            }
-          ]
-        },
         "lara": {
           "status": "pending",
           "tried": "2026-12-21",
@@ -11237,7 +11148,6 @@
       "card_url": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=30088e05-8b08-45fb-915b-9f40b0e215cb%2Falp_combined_wv_geelong_south%20barwon_1.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D",
       "file": "alp_combined_wv_geelong_south barwon_1.pdf",
       "areas": [
-        "geelong",
         "south-barwon",
         "western-victoria"
       ],
@@ -11245,34 +11155,6 @@
       "candidate": null,
       "read_on": "2026-12-15",
       "orders": {
-        "geelong": {
-          "status": "read",
-          "order": [
-            "COUZENS, Christine",
-            "FLYNN, Emilie",
-            "MACPHERSON, Pippa",
-            "GRULL, Brenden",
-            "VANDERPOL, Bree",
-            "POBJOY, Andy",
-            "BENGTSSON, Maria",
-            "DE LORENZO, John"
-          ],
-          "via": "text",
-          "ranks": {
-            "ALP": 1,
-            "GRN": 2,
-            "LNP": 6,
-            "ONP": 8
-          },
-          "flags": [
-            {
-              "ahead": "GRN",
-              "of": "LNP",
-              "ahead_n": 2,
-              "of_n": 6
-            }
-          ]
-        },
         "south-barwon": {
           "status": "pending"
         },
@@ -12300,33 +12182,12 @@
       "card_url": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=c55b37db-2177-4ea1-b60f-e44fda833832%2Fvictorian%20socialists%20combined%20western%20victoria%20geelong%201.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D",
       "file": "victorian socialists combined western victoria geelong 1.pdf",
       "areas": [
-        "geelong",
         "western-victoria"
       ],
       "party": "VS",
       "candidate": null,
       "read_on": "2026-12-11",
       "orders": {
-        "geelong": {
-          "status": "read",
-          "order": [
-            "VANDERPOL, Bree",
-            "GRULL, Brenden",
-            "FLYNN, Emilie",
-            "MACPHERSON, Pippa",
-            "COUZENS, Christine",
-            "POBJOY, Andy",
-            "BENGTSSON, Maria",
-            "DE LORENZO, John"
-          ],
-          "via": "text",
-          "ranks": {
-            "GRN": 3,
-            "ALP": 5,
-            "LNP": 6,
-            "ONP": 8
-          }
-        },
         "western-victoria": {
           "status": "pending"
         }
@@ -13042,33 +12903,12 @@
       "card_url": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=68446135-0cdb-46e1-978a-11af3c6928ef%2Fsa_combined_geelong.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D",
       "file": "sa_combined_geelong.pdf",
       "areas": [
-        "geelong",
         "western-victoria"
       ],
       "party": "SAL",
       "candidate": null,
       "read_on": "2026-12-11",
       "orders": {
-        "geelong": {
-          "status": "read",
-          "order": [
-            "GRULL, Brenden",
-            "VANDERPOL, Bree",
-            "FLYNN, Emilie",
-            "MACPHERSON, Pippa",
-            "COUZENS, Christine",
-            "POBJOY, Andy",
-            "BENGTSSON, Maria",
-            "DE LORENZO, John"
-          ],
-          "via": "text",
-          "ranks": {
-            "GRN": 3,
-            "ALP": 5,
-            "LNP": 6,
-            "ONP": 8
-          }
-        },
         "western-victoria": {
           "status": "pending"
         }
@@ -13929,6 +13769,7 @@
       ],
       "party": "VS",
       "candidate": null,
+      "read_on": "2026-12-23",
       "orders": {
         "bass": {
           "status": "read",
@@ -13949,9 +13790,19 @@
           }
         },
         "eastern-victoria": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "atl": [
+            "A",
+            "J",
+            "K",
+            "F",
+            "G"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 3,
+            "ALP": 5
+          }
         }
       }
     },
@@ -15103,41 +14954,12 @@
       "card_url": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=34a4d90d-f707-42f4-b132-618cb2e8f010%2Fliberal_combined_wvr%20geelong_2.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D",
       "file": "liberal_combined_wvr geelong_2.pdf",
       "areas": [
-        "geelong",
         "western-victoria"
       ],
       "party": "LIB",
       "candidate": null,
       "read_on": "2026-12-11",
       "orders": {
-        "geelong": {
-          "status": "read",
-          "order": [
-            "POBJOY, Andy",
-            "BENGTSSON, Maria",
-            "DE LORENZO, John",
-            "MACPHERSON, Pippa",
-            "COUZENS, Christine",
-            "FLYNN, Emilie",
-            "VANDERPOL, Bree",
-            "GRULL, Brenden"
-          ],
-          "via": "text",
-          "ranks": {
-            "LNP": 1,
-            "ONP": 3,
-            "ALP": 5,
-            "GRN": 6
-          },
-          "flags": [
-            {
-              "ahead": "ONP",
-              "of": "ALP",
-              "ahead_n": 3,
-              "of_n": 5
-            }
-          ]
-        },
         "western-victoria": {
           "status": "pending"
         }
@@ -17343,6 +17165,7 @@
       ],
       "party": "LIB",
       "candidate": null,
+      "read_on": "2026-12-23",
       "orders": {
         "bass": {
           "status": "read",
@@ -17371,9 +17194,19 @@
           ]
         },
         "eastern-victoria": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "atl": [
+            "C",
+            "E",
+            "I",
+            "B",
+            "H"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 4
+          }
         }
       }
     },
@@ -19585,6 +19418,7 @@
       ],
       "party": "LIB",
       "candidate": null,
+      "read_on": "2026-12-23",
       "orders": {
         "bass": {
           "status": "read",
@@ -19613,9 +19447,19 @@
           ]
         },
         "eastern-victoria": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "atl": [
+            "C",
+            "E",
+            "I",
+            "B",
+            "H"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 4
+          }
         }
       }
     },
@@ -20107,41 +19951,12 @@
       "card_url": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=29c63e35-c4bc-474f-81db-2adf0c8c1818%2Fliberal_combined_wvr%20geelong_1.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D",
       "file": "liberal_combined_wvr geelong_1.pdf",
       "areas": [
-        "geelong",
         "western-victoria"
       ],
       "party": "LIB",
       "candidate": null,
       "read_on": "2026-12-11",
       "orders": {
-        "geelong": {
-          "status": "read",
-          "order": [
-            "POBJOY, Andy",
-            "BENGTSSON, Maria",
-            "DE LORENZO, John",
-            "MACPHERSON, Pippa",
-            "COUZENS, Christine",
-            "FLYNN, Emilie",
-            "VANDERPOL, Bree",
-            "GRULL, Brenden"
-          ],
-          "via": "text",
-          "ranks": {
-            "LNP": 1,
-            "ONP": 3,
-            "ALP": 5,
-            "GRN": 6
-          },
-          "flags": [
-            {
-              "ahead": "ONP",
-              "of": "ALP",
-              "ahead_n": 3,
-              "of_n": 5
-            }
-          ]
-        },
         "western-victoria": {
           "status": "pending"
         }
@@ -21018,6 +20833,7 @@
       ],
       "party": "FF",
       "candidate": null,
+      "read_on": "2026-12-23",
       "orders": {
         "bass": {
           "status": "read",
@@ -21038,9 +20854,22 @@
           }
         },
         "narracan": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "DETHLEFS, Geoff",
+            "LUCAS, Ben",
+            "FARNHAM, Wayne",
+            "LANGLEY, Jannette",
+            "WEAVER, Alyssa",
+            "PAGE, Moss"
+          ],
+          "via": "text",
+          "ranks": {
+            "ONP": 2,
+            "LNP": 3,
+            "ALP": 4,
+            "GRN": 5
+          }
         }
       }
     },
@@ -21592,7 +21421,6 @@
       "file": "alp_combined_wv_bellarine_geelong_lara_south barwon_tr2_1.pdf",
       "areas": [
         "bellarine",
-        "geelong",
         "lara",
         "south-barwon",
         "western-victoria"
@@ -21611,34 +21439,6 @@
             "WHITEHEAD, Callum",
             "MANUELL, Guy",
             "MCRAE, Ross"
-          ],
-          "via": "text",
-          "ranks": {
-            "ALP": 1,
-            "GRN": 2,
-            "LNP": 6,
-            "ONP": 8
-          },
-          "flags": [
-            {
-              "ahead": "GRN",
-              "of": "LNP",
-              "ahead_n": 2,
-              "of_n": 6
-            }
-          ]
-        },
-        "geelong": {
-          "status": "read",
-          "order": [
-            "COUZENS, Christine",
-            "FLYNN, Emilie",
-            "MACPHERSON, Pippa",
-            "GRULL, Brenden",
-            "VANDERPOL, Bree",
-            "POBJOY, Andy",
-            "BENGTSSON, Maria",
-            "DE LORENZO, John"
           ],
           "via": "text",
           "ranks": {
@@ -26037,7 +25837,7 @@
       ],
       "party": "ONP",
       "candidate": null,
-      "read_on": "2026-12-04",
+      "read_on": "2026-12-23",
       "orders": {
         "ashwood": {
           "status": "read",
@@ -26059,7 +25859,19 @@
           }
         },
         "southern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "D",
+            "E",
+            "H",
+            "F",
+            "B"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ONP": 1,
+            "LNP": 4
+          }
         }
       }
     },
@@ -26355,7 +26167,6 @@
         "evelyn",
         "footscray",
         "frankston",
-        "geelong",
         "gippsland-east",
         "gippsland-south",
         "glen-waverley",
@@ -27222,34 +27033,6 @@
               "of": "LNP",
               "ahead_n": 5,
               "of_n": 7
-            }
-          ]
-        },
-        "geelong": {
-          "status": "read",
-          "order": [
-            "COUZENS, Christine",
-            "FLYNN, Emilie",
-            "MACPHERSON, Pippa",
-            "GRULL, Brenden",
-            "VANDERPOL, Bree",
-            "POBJOY, Andy",
-            "BENGTSSON, Maria",
-            "DE LORENZO, John"
-          ],
-          "via": "text",
-          "ranks": {
-            "ALP": 1,
-            "GRN": 2,
-            "LNP": 6,
-            "ONP": 8
-          },
-          "flags": [
-            {
-              "ahead": "GRN",
-              "of": "LNP",
-              "ahead_n": 2,
-              "of_n": 6
             }
           ]
         },
@@ -29959,7 +29742,6 @@
         "evelyn",
         "footscray",
         "frankston",
-        "geelong",
         "gippsland-east",
         "gippsland-south",
         "glen-waverley",
@@ -30632,26 +30414,6 @@
             "LNP": 4,
             "ALP": 5,
             "GRN": 8
-          }
-        },
-        "geelong": {
-          "status": "read",
-          "order": [
-            "DE LORENZO, John",
-            "BENGTSSON, Maria",
-            "POBJOY, Andy",
-            "COUZENS, Christine",
-            "FLYNN, Emilie",
-            "MACPHERSON, Pippa",
-            "GRULL, Brenden",
-            "VANDERPOL, Bree"
-          ],
-          "via": "text",
-          "ranks": {
-            "ONP": 1,
-            "LNP": 3,
-            "ALP": 4,
-            "GRN": 5
           }
         },
         "gippsland-east": {
@@ -31896,6 +31658,7 @@
       ],
       "party": "GRN",
       "candidate": null,
+      "read_on": "2026-12-23",
       "orders": {
         "bass": {
           "status": "read",
@@ -31979,12 +31742,39 @@
           }
         },
         "narre-warren-south": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "NAMBU, Jill",
+            "McCRACKEN, Bailey",
+            "WATSON, Scott",
+            "KOOMEN, Stefan",
+            "PETERSON, Norliah",
+            "DENKER, Lydia",
+            "CURRIE, Alan",
+            "HAMMOND, Trevor"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 8
+          }
         },
         "south-eastern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "H",
+            "E",
+            "J",
+            "F",
+            "D"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -32128,15 +31918,15 @@
       ],
       "party": "ONP",
       "candidate": null,
+      "read_on": "2026-12-23",
       "orders": {
         "bass": {
           "status": "unreadable",
           "note": "unreadable, see card"
         },
         "eastern-victoria": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -32455,17 +32245,12 @@
       "card_url": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=a6a3c453-3a9e-471f-b0b1-c23245fde13e%2Fonv%20-%20combined%20-%20western%20victoria%20region%20-%20geelong%20-%202.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D",
       "file": "onv - combined - western victoria region - geelong - 2.pdf",
       "areas": [
-        "geelong",
         "western-victoria"
       ],
       "party": "ONP",
       "candidate": null,
       "read_on": "2026-12-11",
       "orders": {
-        "geelong": {
-          "status": "unreadable",
-          "note": "unreadable, see card"
-        },
         "western-victoria": {
           "status": "pending"
         }
@@ -33426,6 +33211,7 @@
       ],
       "party": "GRN",
       "candidate": null,
+      "read_on": "2026-12-23",
       "orders": {
         "ashwood": {
           "status": "read",
@@ -33506,29 +33292,97 @@
           }
         },
         "mulgrave": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "SCHOFIELD, Paul J",
+            "BUCHANAN, Connor",
+            "FOSTER, Eden",
+            "TRAN, Charles",
+            "THEODOSSOPOULOU, Fotini",
+            "COOK, Ian",
+            "DOBRZYNSKI, Stewart",
+            "REBBECHI, Cody"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 4,
+            "ONP": 8
+          }
         },
         "oakleigh": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "HSIEH, Hsiang-Han",
+            "BUGTER, Rowdy",
+            "DIMOPOULOS, Steve",
+            "JUNG, Martin",
+            "GRINTER, Matthew",
+            "CARTER, Brooke"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 4,
+            "ONP": 6
+          }
         },
         "ringwood": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "MILLS, Amy",
+            "CUTTS, Prue",
+            "GARDNER, Jack",
+            "WALKER, Lyndon",
+            "HALSE, Rachel",
+            "McGOWAN, Nick",
+            "NORTON, Christopher William",
+            "HUANG, Elaine",
+            "O'CONNOR, John"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 6,
+            "ONP": 9
+          }
         },
         "rowville": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "MASSEY, David",
+            "HIEMSTRA, Lars",
+            "SHAHBAZ, Muhammad",
+            "WILLIAMS, Max",
+            "ROBSON, Scott",
+            "DOBRZYNSKI, Fiona",
+            "WATT, Bradley"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 4,
+            "ONP": 7
+          }
         },
         "north-eastern-metropolitan": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "atl": [
+            "K",
+            "B",
+            "L",
+            "A",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -34583,6 +34437,7 @@
       ],
       "party": "GRN",
       "candidate": null,
+      "read_on": "2026-12-23",
       "orders": {
         "ashwood": {
           "status": "read",
@@ -34663,29 +34518,99 @@
           }
         },
         "hawthorn": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "ROCHA, Kylie",
+            "McENEARNEY, Tess",
+            "IBUKI, Shima",
+            "CROSBY, Clive",
+            "PESUTTO, John",
+            "NICOLL, Adam",
+            "PRIBILOVICS, Paul"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 7
+          }
         },
         "kew": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "CARTER, Jackie",
+            "LINCOLNE, Samantha",
+            "HALES, Juliet",
+            "TORNEY, Sophie",
+            "SUN, David",
+            "WILSON, Jess",
+            "LIANG, Man",
+            "DAVIS, Finlay",
+            "SEELEY, Ann",
+            "LAIRD, David"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 6,
+            "ONP": 10
+          }
         },
         "ringwood": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "MILLS, Amy",
+            "CUTTS, Prue",
+            "GARDNER, Jack",
+            "WALKER, Lyndon",
+            "HALSE, Rachel",
+            "McGOWAN, Nick",
+            "NORTON, Christopher William",
+            "HUANG, Elaine",
+            "O'CONNOR, John"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 6,
+            "ONP": 9
+          }
         },
         "warrandyte": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "MURADIAN, Vanessa",
+            "STANLEY, John",
+            "PATERSON, Rebecca",
+            "WERNER, Nicole",
+            "SCHWAB, Caleb",
+            "BURNSIDE, Mark"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 4,
+            "ONP": 6
+          }
         },
         "north-eastern-metropolitan": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "atl": [
+            "K",
+            "B",
+            "L",
+            "A",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -34759,6 +34684,7 @@
       ],
       "party": "GRN",
       "candidate": null,
+      "read_on": "2026-12-23",
       "orders": {
         "bass": {
           "status": "read",
@@ -34841,19 +34767,59 @@
           }
         },
         "narracan": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "WEAVER, Alyssa",
+            "PAGE, Moss",
+            "LANGLEY, Jannette",
+            "FARNHAM, Wayne",
+            "DETHLEFS, Geoff",
+            "LUCAS, Ben"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 4,
+            "ONP": 6
+          }
         },
         "pakenham": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "YAWARI, Nasser",
+            "GRIGG, Stephanie",
+            "SOLIVEN, Alessandra",
+            "DYSON, Radmila",
+            "OGDEN, Lucas",
+            "DAVIES, Stephanie",
+            "HANDS, Kate",
+            "HAMALAINEN, Jesse",
+            "FRENCH, Raymond",
+            "PICKERING, Warren"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 4,
+            "ONP": 10
+          }
         },
         "eastern-victoria": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "atl": [
+            "K",
+            "A",
+            "F",
+            "D",
+            "G"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -36764,6 +36730,7 @@
       ],
       "party": "GRN",
       "candidate": null,
+      "read_on": "2026-12-23",
       "orders": {
         "bass": {
           "status": "read",
@@ -36788,24 +36755,78 @@
           "note": "unreadable, see card"
         },
         "monbulk": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "BLAIR, Merran",
+            "WORMALD, Alyssa",
+            "BRIGGS, Noah",
+            "DE MARTINO, Daniela",
+            "FITZMAURICE, Clare",
+            "MANNERS, Craig",
+            "DOWELL, Adrian"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 7
+          }
         },
         "narracan": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "WEAVER, Alyssa",
+            "PAGE, Moss",
+            "LANGLEY, Jannette",
+            "FARNHAM, Wayne",
+            "DETHLEFS, Geoff",
+            "LUCAS, Ben"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 4,
+            "ONP": 6
+          }
         },
         "pakenham": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "YAWARI, Nasser",
+            "OGDEN, Lucas",
+            "GRIGG, Stephanie",
+            "FRENCH, Raymond",
+            "SOLIVEN, Alessandra",
+            "DYSON, Radmila",
+            "HANDS, Kate",
+            "HAMALAINEN, Jesse",
+            "DAVIES, Stephanie",
+            "PICKERING, Warren"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 6,
+            "ONP": 10
+          }
         },
         "eastern-victoria": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "atl": [
+            "K",
+            "A",
+            "F",
+            "D",
+            "G"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -36879,6 +36900,7 @@
       ],
       "party": "GRN",
       "candidate": null,
+      "read_on": "2026-12-23",
       "orders": {
         "ashwood": {
           "status": "read",
@@ -36958,17 +36980,57 @@
           }
         },
         "mulgrave": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "SCHOFIELD, Paul J",
+            "BUCHANAN, Connor",
+            "FOSTER, Eden",
+            "TRAN, Charles",
+            "THEODOSSOPOULOU, Fotini",
+            "COOK, Ian",
+            "DOBRZYNSKI, Stewart",
+            "REBBECHI, Cody"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 4,
+            "ONP": 8
+          }
         },
         "oakleigh": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "HSIEH, Hsiang-Han",
+            "BUGTER, Rowdy",
+            "DIMOPOULOS, Steve",
+            "JUNG, Martin",
+            "GRINTER, Matthew",
+            "CARTER, Brooke"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 4,
+            "ONP": 6
+          }
         },
         "south-eastern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "H",
+            "E",
+            "J",
+            "F",
+            "D"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -37250,6 +37312,7 @@
       ],
       "party": "GRN",
       "candidate": null,
+      "read_on": "2026-12-23",
       "orders": {
         "bass": {
           "status": "read",
@@ -37328,29 +37391,97 @@
           }
         },
         "monbulk": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "BLAIR, Merran",
+            "WORMALD, Alyssa",
+            "BRIGGS, Noah",
+            "DE MARTINO, Daniela",
+            "FITZMAURICE, Clare",
+            "MANNERS, Craig",
+            "DOWELL, Adrian"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 7
+          }
         },
         "morwell": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "HINE, Rochelle",
+            "ACREMAN, Natalie",
+            "LUND, Tracie",
+            "CAMERON, Martin",
+            "McPHEE, Ross",
+            "CLARKE, Brendan",
+            "MURPHY, Casey"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 4,
+            "ONP": 7
+          }
         },
         "narracan": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "WEAVER, Alyssa",
+            "PAGE, Moss",
+            "LANGLEY, Jannette",
+            "FARNHAM, Wayne",
+            "DETHLEFS, Geoff",
+            "LUCAS, Ben"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 4,
+            "ONP": 6
+          }
         },
         "pakenham": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "YAWARI, Nasser",
+            "GRIGG, Stephanie",
+            "SOLIVEN, Alessandra",
+            "DYSON, Radmila",
+            "OGDEN, Lucas",
+            "DAVIES, Stephanie",
+            "HANDS, Kate",
+            "HAMALAINEN, Jesse",
+            "FRENCH, Raymond",
+            "PICKERING, Warren"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 4,
+            "ONP": 10
+          }
         },
         "eastern-victoria": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "atl": [
+            "K",
+            "A",
+            "F",
+            "D",
+            "G"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -37374,6 +37505,7 @@
       ],
       "party": "GRN",
       "candidate": null,
+      "read_on": "2026-12-23",
       "orders": {
         "bass": {
           "status": "read",
@@ -37476,19 +37608,59 @@
           }
         },
         "mornington": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "TITCHER, Kai",
+            "BROWNLIE, Gene",
+            "GOFFIN, Melissa",
+            "MAHER, Adrian",
+            "MACDONALD, Kerry",
+            "CREWTHER, Chris",
+            "BEARDS, Ashli"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 6,
+            "ONP": 7
+          }
         },
         "nepean": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "HEALY, Sianan",
+            "ROBBINS, Kim",
+            "CHAMPION, Tamara",
+            "WILLCOCKS, Seth",
+            "TOSCANO, Joseph",
+            "SNOWBALL, Surbhi",
+            "MARSH, Anthony",
+            "BROWN, Mike",
+            "HERCUS, Darren"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 6,
+            "LNP": 7,
+            "ONP": 9
+          }
         },
         "eastern-victoria": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "atl": [
+            "K",
+            "A",
+            "F",
+            "D",
+            "G"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -37626,6 +37798,7 @@
       ],
       "party": "GRN",
       "candidate": null,
+      "read_on": "2026-12-23",
       "orders": {
         "bass": {
           "status": "read",
@@ -37684,19 +37857,56 @@
           }
         },
         "morwell": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "HINE, Rochelle",
+            "ACREMAN, Natalie",
+            "LUND, Tracie",
+            "CAMERON, Martin",
+            "McPHEE, Ross",
+            "CLARKE, Brendan",
+            "MURPHY, Casey"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 4,
+            "ONP": 7
+          }
         },
         "narracan": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "WEAVER, Alyssa",
+            "PAGE, Moss",
+            "LANGLEY, Jannette",
+            "FARNHAM, Wayne",
+            "DETHLEFS, Geoff",
+            "LUCAS, Ben"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 4,
+            "ONP": 6
+          }
         },
         "eastern-victoria": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "atl": [
+            "K",
+            "A",
+            "F",
+            "D",
+            "G"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -38125,6 +38335,7 @@
       ],
       "party": "VS",
       "candidate": null,
+      "read_on": "2026-12-23",
       "orders": {
         "bass": {
           "status": "read",
@@ -38221,39 +38432,137 @@
           }
         },
         "monbulk": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "BRIGGS, Noah",
+            "BLAIR, Merran",
+            "WORMALD, Alyssa",
+            "DE MARTINO, Daniela",
+            "FITZMAURICE, Clare",
+            "MANNERS, Craig",
+            "DOWELL, Adrian"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 2,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 7
+          }
         },
         "mornington": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "BROWNLIE, Gene",
+            "TITCHER, Kai",
+            "MACDONALD, Kerry",
+            "GOFFIN, Melissa",
+            "MAHER, Adrian",
+            "CREWTHER, Chris",
+            "BEARDS, Ashli"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 2,
+            "ALP": 3,
+            "LNP": 6,
+            "ONP": 7
+          }
         },
         "morwell": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "ACREMAN, Natalie",
+            "HINE, Rochelle",
+            "LUND, Tracie",
+            "McPHEE, Ross",
+            "CAMERON, Martin",
+            "CLARKE, Brendan",
+            "MURPHY, Casey"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 2,
+            "ALP": 3,
+            "LNP": 5,
+            "ONP": 7
+          }
         },
         "narracan": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "PAGE, Moss",
+            "WEAVER, Alyssa",
+            "LANGLEY, Jannette",
+            "FARNHAM, Wayne",
+            "LUCAS, Ben",
+            "DETHLEFS, Geoff"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 2,
+            "ALP": 3,
+            "LNP": 4,
+            "ONP": 5
+          }
         },
         "nepean": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "WILLCOCKS, Seth",
+            "HEALY, Sianan",
+            "CHAMPION, Tamara",
+            "SNOWBALL, Surbhi",
+            "ROBBINS, Kim",
+            "TOSCANO, Joseph",
+            "MARSH, Anthony",
+            "BROWN, Mike",
+            "HERCUS, Darren"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 2,
+            "ALP": 4,
+            "LNP": 7,
+            "ONP": 9
+          }
         },
         "pakenham": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "GRIGG, Stephanie",
+            "YAWARI, Nasser",
+            "SOLIVEN, Alessandra",
+            "FRENCH, Raymond",
+            "OGDEN, Lucas",
+            "DAVIES, Stephanie",
+            "HAMALAINEN, Jesse",
+            "DYSON, Radmila",
+            "HANDS, Kate",
+            "PICKERING, Warren"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 2,
+            "ALP": 3,
+            "LNP": 8,
+            "ONP": 10
+          }
         },
         "eastern-victoria": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "atl": [
+            "A",
+            "J",
+            "K",
+            "F",
+            "G"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 3,
+            "ALP": 5
+          }
         }
       }
     },
@@ -39283,7 +39592,6 @@
       "areas": [
         "bellarine",
         "eureka",
-        "geelong",
         "lara",
         "lowan",
         "melton",
@@ -39336,26 +39644,6 @@
             "ALP": 4,
             "LNP": 7,
             "ONP": 9
-          }
-        },
-        "geelong": {
-          "status": "read",
-          "order": [
-            "VANDERPOL, Bree",
-            "GRULL, Brenden",
-            "FLYNN, Emilie",
-            "MACPHERSON, Pippa",
-            "COUZENS, Christine",
-            "POBJOY, Andy",
-            "BENGTSSON, Maria",
-            "DE LORENZO, John"
-          ],
-          "via": "text",
-          "ranks": {
-            "GRN": 3,
-            "ALP": 5,
-            "LNP": 6,
-            "ONP": 8
           }
         },
         "lara": {
@@ -40427,7 +40715,6 @@
       "areas": [
         "bellarine",
         "eureka",
-        "geelong",
         "lara",
         "polwarth",
         "south-barwon",
@@ -40475,26 +40762,6 @@
             "ALP": 5,
             "LNP": 6,
             "ONP": 9
-          }
-        },
-        "geelong": {
-          "status": "read",
-          "order": [
-            "FLYNN, Emilie",
-            "GRULL, Brenden",
-            "VANDERPOL, Bree",
-            "MACPHERSON, Pippa",
-            "COUZENS, Christine",
-            "POBJOY, Andy",
-            "BENGTSSON, Maria",
-            "DE LORENZO, John"
-          ],
-          "via": "text",
-          "ranks": {
-            "GRN": 1,
-            "ALP": 5,
-            "LNP": 6,
-            "ONP": 8
           }
         },
         "lara": {
@@ -41532,6 +41799,7 @@
       ],
       "party": "GRN",
       "candidate": null,
+      "read_on": "2026-12-23",
       "orders": {
         "ashwood": {
           "status": "read",
@@ -41592,22 +41860,75 @@
           }
         },
         "hawthorn": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "ROCHA, Kylie",
+            "McENEARNEY, Tess",
+            "IBUKI, Shima",
+            "CROSBY, Clive",
+            "PESUTTO, John",
+            "NICOLL, Adam",
+            "PRIBILOVICS, Paul"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 7
+          }
         },
         "malvern": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "KATSIKIS, Georgia",
+            "LEONARD, Gavin",
+            "ZIGOURAS, Christina",
+            "MARTIN, Peter",
+            "HAMER, Amelia",
+            "SEGAL, David",
+            "BODE, Edward"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 7
+          }
         },
         "oakleigh": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "HSIEH, Hsiang-Han",
+            "BUGTER, Rowdy",
+            "DIMOPOULOS, Steve",
+            "JUNG, Martin",
+            "GRINTER, Matthew",
+            "CARTER, Brooke"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 4,
+            "ONP": 6
+          }
         },
         "southern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "K",
+            "G",
+            "B",
+            "C",
+            "A"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -41880,6 +42201,7 @@
       ],
       "party": "GRN",
       "candidate": null,
+      "read_on": "2026-12-23",
       "orders": {
         "ashwood": {
           "status": "read",
@@ -41940,22 +42262,75 @@
           }
         },
         "hawthorn": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "ROCHA, Kylie",
+            "McENEARNEY, Tess",
+            "IBUKI, Shima",
+            "CROSBY, Clive",
+            "PESUTTO, John",
+            "NICOLL, Adam",
+            "PRIBILOVICS, Paul"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 7
+          }
         },
         "malvern": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "KATSIKIS, Georgia",
+            "LEONARD, Gavin",
+            "ZIGOURAS, Christina",
+            "MARTIN, Peter",
+            "HAMER, Amelia",
+            "SEGAL, David",
+            "BODE, Edward"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 7
+          }
         },
         "oakleigh": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "HSIEH, Hsiang-Han",
+            "BUGTER, Rowdy",
+            "DIMOPOULOS, Steve",
+            "JUNG, Martin",
+            "GRINTER, Matthew",
+            "CARTER, Brooke"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 4,
+            "ONP": 6
+          }
         },
         "southern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "K",
+            "G",
+            "B",
+            "C",
+            "A"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -42020,7 +42395,6 @@
       "areas": [
         "bellarine",
         "eureka",
-        "geelong",
         "lowan",
         "polwarth",
         "south-barwon",
@@ -42069,26 +42443,6 @@
             "ALP": 5,
             "LNP": 6,
             "ONP": 9
-          }
-        },
-        "geelong": {
-          "status": "read",
-          "order": [
-            "FLYNN, Emilie",
-            "GRULL, Brenden",
-            "VANDERPOL, Bree",
-            "MACPHERSON, Pippa",
-            "COUZENS, Christine",
-            "POBJOY, Andy",
-            "BENGTSSON, Maria",
-            "DE LORENZO, John"
-          ],
-          "via": "text",
-          "ranks": {
-            "GRN": 1,
-            "ALP": 5,
-            "LNP": 6,
-            "ONP": 8
           }
         },
         "lowan": {
@@ -42356,7 +42710,6 @@
       "file": "the greens combined western victoria south barwon 1.pdf",
       "areas": [
         "bellarine",
-        "geelong",
         "lara",
         "polwarth",
         "south-barwon",
@@ -42376,26 +42729,6 @@
             "WHITEHEAD, Callum",
             "MANUELL, Guy",
             "MCRAE, Ross"
-          ],
-          "via": "text",
-          "ranks": {
-            "GRN": 1,
-            "ALP": 5,
-            "LNP": 6,
-            "ONP": 8
-          }
-        },
-        "geelong": {
-          "status": "read",
-          "order": [
-            "FLYNN, Emilie",
-            "GRULL, Brenden",
-            "VANDERPOL, Bree",
-            "MACPHERSON, Pippa",
-            "COUZENS, Christine",
-            "POBJOY, Andy",
-            "BENGTSSON, Maria",
-            "DE LORENZO, John"
           ],
           "via": "text",
           "ranks": {
@@ -42699,6 +43032,7 @@
       ],
       "party": "GRN",
       "candidate": null,
+      "read_on": "2026-12-23",
       "orders": {
         "ashwood": {
           "status": "read",
@@ -42740,27 +43074,100 @@
           }
         },
         "hawthorn": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "ROCHA, Kylie",
+            "McENEARNEY, Tess",
+            "IBUKI, Shima",
+            "CROSBY, Clive",
+            "PESUTTO, John",
+            "NICOLL, Adam",
+            "PRIBILOVICS, Paul"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 7
+          }
         },
         "kew": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "CARTER, Jackie",
+            "LINCOLNE, Samantha",
+            "HALES, Juliet",
+            "TORNEY, Sophie",
+            "SUN, David",
+            "WILSON, Jess",
+            "LIANG, Man",
+            "DAVIS, Finlay",
+            "SEELEY, Ann",
+            "LAIRD, David"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 6,
+            "ONP": 10
+          }
         },
         "malvern": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "KATSIKIS, Georgia",
+            "LEONARD, Gavin",
+            "ZIGOURAS, Christina",
+            "MARTIN, Peter",
+            "HAMER, Amelia",
+            "SEGAL, David",
+            "BODE, Edward"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 7
+          }
         },
         "richmond": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "de VIETRI, Gabrielle",
+            "DITE, Chris",
+            "MCKENZIE, Sarah",
+            "PEAD-PHILIPSON, Jack",
+            "MEYER, David",
+            "APONSO, Charles",
+            "GRAY, Bernadette",
+            "MAYNARD, Christine",
+            "RINDFLEISH, Harrison"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 6,
+            "ONP": 9
+          }
         },
         "southern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "K",
+            "G",
+            "B",
+            "C",
+            "A"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -43415,6 +43822,7 @@
       ],
       "party": "GRN",
       "candidate": null,
+      "read_on": "2026-12-23",
       "orders": {
         "ashwood": {
           "status": "read",
@@ -43511,22 +43919,76 @@
           }
         },
         "malvern": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "KATSIKIS, Georgia",
+            "LEONARD, Gavin",
+            "ZIGOURAS, Christina",
+            "MARTIN, Peter",
+            "HAMER, Amelia",
+            "SEGAL, David",
+            "BODE, Edward"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 7
+          }
         },
         "mulgrave": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "SCHOFIELD, Paul J",
+            "BUCHANAN, Connor",
+            "FOSTER, Eden",
+            "TRAN, Charles",
+            "THEODOSSOPOULOU, Fotini",
+            "COOK, Ian",
+            "DOBRZYNSKI, Stewart",
+            "REBBECHI, Cody"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 4,
+            "ONP": 8
+          }
         },
         "oakleigh": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "HSIEH, Hsiang-Han",
+            "BUGTER, Rowdy",
+            "DIMOPOULOS, Steve",
+            "JUNG, Martin",
+            "GRINTER, Matthew",
+            "CARTER, Brooke"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 4,
+            "ONP": 6
+          }
         },
         "southern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "K",
+            "G",
+            "B",
+            "C",
+            "A"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -44248,6 +44710,7 @@
       ],
       "party": "GRN",
       "candidate": null,
+      "read_on": "2026-12-23",
       "orders": {
         "ashwood": {
           "status": "read",
@@ -44289,27 +44752,100 @@
           }
         },
         "hawthorn": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "ROCHA, Kylie",
+            "McENEARNEY, Tess",
+            "IBUKI, Shima",
+            "CROSBY, Clive",
+            "PESUTTO, John",
+            "NICOLL, Adam",
+            "PRIBILOVICS, Paul"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 7
+          }
         },
         "kew": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "CARTER, Jackie",
+            "LINCOLNE, Samantha",
+            "HALES, Juliet",
+            "TORNEY, Sophie",
+            "SUN, David",
+            "WILSON, Jess",
+            "LIANG, Man",
+            "DAVIS, Finlay",
+            "SEELEY, Ann",
+            "LAIRD, David"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 6,
+            "ONP": 10
+          }
         },
         "malvern": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "KATSIKIS, Georgia",
+            "LEONARD, Gavin",
+            "ZIGOURAS, Christina",
+            "MARTIN, Peter",
+            "HAMER, Amelia",
+            "SEGAL, David",
+            "BODE, Edward"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 7
+          }
         },
         "richmond": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "de VIETRI, Gabrielle",
+            "DITE, Chris",
+            "MCKENZIE, Sarah",
+            "PEAD-PHILIPSON, Jack",
+            "MEYER, David",
+            "APONSO, Charles",
+            "GRAY, Bernadette",
+            "MAYNARD, Christine",
+            "RINDFLEISH, Harrison"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 6,
+            "ONP": 9
+          }
         },
         "southern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "K",
+            "G",
+            "B",
+            "C",
+            "A"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -44470,7 +45006,6 @@
       "areas": [
         "bellarine",
         "eureka",
-        "geelong",
         "lara",
         "polwarth",
         "south-barwon",
@@ -44502,26 +45037,6 @@
             "ALP": 5,
             "LNP": 6,
             "ONP": 9
-          }
-        },
-        "geelong": {
-          "status": "read",
-          "order": [
-            "FLYNN, Emilie",
-            "GRULL, Brenden",
-            "VANDERPOL, Bree",
-            "MACPHERSON, Pippa",
-            "COUZENS, Christine",
-            "POBJOY, Andy",
-            "BENGTSSON, Maria",
-            "DE LORENZO, John"
-          ],
-          "via": "text",
-          "ranks": {
-            "GRN": 1,
-            "ALP": 5,
-            "LNP": 6,
-            "ONP": 8
           }
         },
         "lara": {
@@ -44566,6 +45081,7 @@
       ],
       "party": "GRN",
       "candidate": null,
+      "read_on": "2026-12-23",
       "orders": {
         "ashwood": {
           "status": "unreadable",
@@ -44631,32 +45147,93 @@
           }
         },
         "hawthorn": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "ROCHA, Kylie",
+            "McENEARNEY, Tess",
+            "IBUKI, Shima",
+            "CROSBY, Clive",
+            "PESUTTO, John",
+            "NICOLL, Adam",
+            "PRIBILOVICS, Paul"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 7
+          }
         },
         "kew": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "CARTER, Jackie",
+            "LINCOLNE, Samantha",
+            "HALES, Juliet",
+            "TORNEY, Sophie",
+            "SUN, David",
+            "WILSON, Jess",
+            "LIANG, Man",
+            "DAVIS, Finlay",
+            "SEELEY, Ann",
+            "LAIRD, David"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 6,
+            "ONP": 10
+          }
         },
         "malvern": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "KATSIKIS, Georgia",
+            "LEONARD, Gavin",
+            "ZIGOURAS, Christina",
+            "MARTIN, Peter",
+            "HAMER, Amelia",
+            "SEGAL, David",
+            "BODE, Edward"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 7
+          }
         },
         "ringwood": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "MILLS, Amy",
+            "CUTTS, Prue",
+            "GARDNER, Jack",
+            "WALKER, Lyndon",
+            "HALSE, Rachel",
+            "McGOWAN, Nick",
+            "NORTON, Christopher William",
+            "HUANG, Elaine",
+            "O'CONNOR, John"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 6,
+            "ONP": 9
+          }
         },
         "north-eastern-metropolitan": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         },
         "southern-metropolitan": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -46384,7 +46961,6 @@
       "file": "the greens combined western victoria south barwon 1.pdf",
       "areas": [
         "bellarine",
-        "geelong",
         "lara",
         "polwarth",
         "south-barwon",
@@ -46404,26 +46980,6 @@
             "WHITEHEAD, Callum",
             "MANUELL, Guy",
             "MCRAE, Ross"
-          ],
-          "via": "text",
-          "ranks": {
-            "GRN": 1,
-            "ALP": 5,
-            "LNP": 6,
-            "ONP": 8
-          }
-        },
-        "geelong": {
-          "status": "read",
-          "order": [
-            "FLYNN, Emilie",
-            "GRULL, Brenden",
-            "VANDERPOL, Bree",
-            "MACPHERSON, Pippa",
-            "COUZENS, Christine",
-            "POBJOY, Andy",
-            "BENGTSSON, Maria",
-            "DE LORENZO, John"
           ],
           "via": "text",
           "ranks": {
@@ -46934,7 +47490,6 @@
       "areas": [
         "bellarine",
         "eureka",
-        "geelong",
         "lara",
         "polwarth",
         "south-barwon",
@@ -46982,26 +47537,6 @@
             "ALP": 5,
             "LNP": 6,
             "ONP": 9
-          }
-        },
-        "geelong": {
-          "status": "read",
-          "order": [
-            "FLYNN, Emilie",
-            "GRULL, Brenden",
-            "VANDERPOL, Bree",
-            "MACPHERSON, Pippa",
-            "COUZENS, Christine",
-            "POBJOY, Andy",
-            "BENGTSSON, Maria",
-            "DE LORENZO, John"
-          ],
-          "via": "text",
-          "ranks": {
-            "GRN": 1,
-            "ALP": 5,
-            "LNP": 6,
-            "ONP": 8
           }
         },
         "lara": {
@@ -47334,7 +47869,6 @@
       "areas": [
         "eureka",
         "footscray",
-        "geelong",
         "kororoit",
         "macedon",
         "melton",
@@ -47391,26 +47925,6 @@
             "ALP": 5,
             "LNP": 7,
             "ONP": 15
-          }
-        },
-        "geelong": {
-          "status": "read",
-          "order": [
-            "FLYNN, Emilie",
-            "GRULL, Brenden",
-            "VANDERPOL, Bree",
-            "MACPHERSON, Pippa",
-            "COUZENS, Christine",
-            "POBJOY, Andy",
-            "BENGTSSON, Maria",
-            "DE LORENZO, John"
-          ],
-          "via": "text",
-          "ranks": {
-            "GRN": 1,
-            "ALP": 5,
-            "LNP": 6,
-            "ONP": 8
           }
         },
         "kororoit": {
@@ -47832,7 +48346,6 @@
       "file": "the greens combined western victoria lara 1.pdf",
       "areas": [
         "eureka",
-        "geelong",
         "lara",
         "polwarth",
         "south-barwon",
@@ -47860,26 +48373,6 @@
             "ALP": 5,
             "LNP": 6,
             "ONP": 9
-          }
-        },
-        "geelong": {
-          "status": "read",
-          "order": [
-            "FLYNN, Emilie",
-            "GRULL, Brenden",
-            "VANDERPOL, Bree",
-            "MACPHERSON, Pippa",
-            "COUZENS, Christine",
-            "POBJOY, Andy",
-            "BENGTSSON, Maria",
-            "DE LORENZO, John"
-          ],
-          "via": "text",
-          "ranks": {
-            "GRN": 1,
-            "ALP": 5,
-            "LNP": 6,
-            "ONP": 8
           }
         },
         "lara": {
@@ -47910,7 +48403,6 @@
       "file": "the greens combined western victoria eureka 1.pdf",
       "areas": [
         "eureka",
-        "geelong",
         "lara",
         "macedon",
         "melton",
@@ -47941,26 +48433,6 @@
             "ALP": 5,
             "LNP": 6,
             "ONP": 9
-          }
-        },
-        "geelong": {
-          "status": "read",
-          "order": [
-            "FLYNN, Emilie",
-            "GRULL, Brenden",
-            "VANDERPOL, Bree",
-            "MACPHERSON, Pippa",
-            "COUZENS, Christine",
-            "POBJOY, Andy",
-            "BENGTSSON, Maria",
-            "DE LORENZO, John"
-          ],
-          "via": "text",
-          "ranks": {
-            "GRN": 1,
-            "ALP": 5,
-            "LNP": 6,
-            "ONP": 8
           }
         },
         "lara": {
@@ -49112,7 +49584,6 @@
         "evelyn",
         "footscray",
         "frankston",
-        "geelong",
         "gippsland-east",
         "gippsland-south",
         "glen-waverley",
@@ -49745,26 +50216,6 @@
             "ALP": 6,
             "LNP": 8,
             "ONP": 11
-          }
-        },
-        "geelong": {
-          "status": "read",
-          "order": [
-            "FLYNN, Emilie",
-            "GRULL, Brenden",
-            "VANDERPOL, Bree",
-            "MACPHERSON, Pippa",
-            "COUZENS, Christine",
-            "POBJOY, Andy",
-            "BENGTSSON, Maria",
-            "DE LORENZO, John"
-          ],
-          "via": "text",
-          "ranks": {
-            "GRN": 1,
-            "ALP": 5,
-            "LNP": 6,
-            "ONP": 8
           }
         },
         "gippsland-east": {
@@ -51400,6 +51851,7 @@
       ],
       "party": "GRN",
       "candidate": null,
+      "read_on": "2026-12-23",
       "orders": {
         "bass": {
           "status": "read",
@@ -51484,19 +51936,62 @@
           }
         },
         "morwell": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "HINE, Rochelle",
+            "ACREMAN, Natalie",
+            "LUND, Tracie",
+            "CAMERON, Martin",
+            "McPHEE, Ross",
+            "CLARKE, Brendan",
+            "MURPHY, Casey"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 4,
+            "ONP": 7
+          }
         },
         "narracan": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "WEAVER, Alyssa",
+            "PAGE, Moss",
+            "LANGLEY, Jannette",
+            "FARNHAM, Wayne",
+            "DETHLEFS, Geoff",
+            "LUCAS, Ben"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 4,
+            "ONP": 6
+          }
         },
         "ovens-valley": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "GILBERT, Benjamin",
+            "MANNING, Steve",
+            "LITCHFIELD, Sue",
+            "MURPHY, Bronwyn",
+            "SMITH, Jennifer",
+            "McCURDY, Tim",
+            "FIDGE, Julian",
+            "NORTON-SMITH, Carol",
+            "ROUEL, James"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 6,
+            "ONP": 9
+          }
         }
       }
     },
@@ -51511,7 +52006,6 @@
       "areas": [
         "bellarine",
         "eureka",
-        "geelong",
         "lara",
         "lowan",
         "polwarth",
@@ -51561,26 +52055,6 @@
             "ALP": 5,
             "LNP": 6,
             "ONP": 9
-          }
-        },
-        "geelong": {
-          "status": "read",
-          "order": [
-            "FLYNN, Emilie",
-            "GRULL, Brenden",
-            "VANDERPOL, Bree",
-            "MACPHERSON, Pippa",
-            "COUZENS, Christine",
-            "POBJOY, Andy",
-            "BENGTSSON, Maria",
-            "DE LORENZO, John"
-          ],
-          "via": "text",
-          "ranks": {
-            "GRN": 1,
-            "ALP": 5,
-            "LNP": 6,
-            "ONP": 8
           }
         },
         "lara": {
@@ -51966,6 +52440,7 @@
       ],
       "party": "GRN",
       "candidate": null,
+      "read_on": "2026-12-23",
       "orders": {
         "ashwood": {
           "status": "read",
@@ -52006,32 +52481,121 @@
           }
         },
         "hawthorn": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "ROCHA, Kylie",
+            "McENEARNEY, Tess",
+            "IBUKI, Shima",
+            "CROSBY, Clive",
+            "PESUTTO, John",
+            "NICOLL, Adam",
+            "PRIBILOVICS, Paul"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 7
+          }
         },
         "malvern": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "KATSIKIS, Georgia",
+            "LEONARD, Gavin",
+            "ZIGOURAS, Christina",
+            "MARTIN, Peter",
+            "HAMER, Amelia",
+            "SEGAL, David",
+            "BODE, Edward"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 7
+          }
         },
         "oakleigh": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "HSIEH, Hsiang-Han",
+            "BUGTER, Rowdy",
+            "DIMOPOULOS, Steve",
+            "JUNG, Martin",
+            "GRINTER, Matthew",
+            "CARTER, Brooke"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 4,
+            "ONP": 6
+          }
         },
         "prahran": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "DI CAMILLO, Angelica",
+            "DOUEIHI, Clayton",
+            "O'NEILL, G. Daniel",
+            "LEETON WATTS, George",
+            "DICKS, Max",
+            "MENADUE, Alan",
+            "HOPPER, Meghan",
+            "FINNIGAN, Tosh-Jake",
+            "WESTAWAY, Rachel",
+            "WONG, Nicholas",
+            "JONES, Daniel",
+            "JONAS, Morgan",
+            "VIRSU, Shaun"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 7,
+            "LNP": 9,
+            "ONP": 13
+          }
         },
         "richmond": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "de VIETRI, Gabrielle",
+            "DITE, Chris",
+            "MCKENZIE, Sarah",
+            "PEAD-PHILIPSON, Jack",
+            "MEYER, David",
+            "APONSO, Charles",
+            "GRAY, Bernadette",
+            "MAYNARD, Christine",
+            "RINDFLEISH, Harrison"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 6,
+            "ONP": 9
+          }
         },
         "southern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "K",
+            "G",
+            "B",
+            "C",
+            "A"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -52304,6 +52868,7 @@
       ],
       "party": "GRN",
       "candidate": null,
+      "read_on": "2026-12-23",
       "orders": {
         "ashwood": {
           "status": "read",
@@ -52344,37 +52909,143 @@
           }
         },
         "hawthorn": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "ROCHA, Kylie",
+            "McENEARNEY, Tess",
+            "IBUKI, Shima",
+            "CROSBY, Clive",
+            "PESUTTO, John",
+            "NICOLL, Adam",
+            "PRIBILOVICS, Paul"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 7
+          }
         },
         "kew": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "CARTER, Jackie",
+            "LINCOLNE, Samantha",
+            "HALES, Juliet",
+            "TORNEY, Sophie",
+            "SUN, David",
+            "WILSON, Jess",
+            "LIANG, Man",
+            "DAVIS, Finlay",
+            "SEELEY, Ann",
+            "LAIRD, David"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 6,
+            "ONP": 10
+          }
         },
         "malvern": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "KATSIKIS, Georgia",
+            "LEONARD, Gavin",
+            "ZIGOURAS, Christina",
+            "MARTIN, Peter",
+            "HAMER, Amelia",
+            "SEGAL, David",
+            "BODE, Edward"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 7
+          }
         },
         "oakleigh": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "HSIEH, Hsiang-Han",
+            "BUGTER, Rowdy",
+            "DIMOPOULOS, Steve",
+            "JUNG, Martin",
+            "GRINTER, Matthew",
+            "CARTER, Brooke"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 4,
+            "ONP": 6
+          }
         },
         "prahran": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "DI CAMILLO, Angelica",
+            "DOUEIHI, Clayton",
+            "O'NEILL, G. Daniel",
+            "LEETON WATTS, George",
+            "DICKS, Max",
+            "MENADUE, Alan",
+            "HOPPER, Meghan",
+            "FINNIGAN, Tosh-Jake",
+            "WESTAWAY, Rachel",
+            "WONG, Nicholas",
+            "JONES, Daniel",
+            "JONAS, Morgan",
+            "VIRSU, Shaun"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 7,
+            "LNP": 9,
+            "ONP": 13
+          }
         },
         "richmond": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "de VIETRI, Gabrielle",
+            "DITE, Chris",
+            "MCKENZIE, Sarah",
+            "PEAD-PHILIPSON, Jack",
+            "MEYER, David",
+            "APONSO, Charles",
+            "GRAY, Bernadette",
+            "MAYNARD, Christine",
+            "RINDFLEISH, Harrison"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 6,
+            "ONP": 9
+          }
         },
         "southern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "K",
+            "G",
+            "B",
+            "C",
+            "A"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -52388,7 +53059,6 @@
       "file": "the greens combined western victoria bellarine 1.pdf",
       "areas": [
         "bellarine",
-        "geelong",
         "polwarth",
         "south-barwon",
         "western-victoria"
@@ -52407,26 +53077,6 @@
             "WHITEHEAD, Callum",
             "MANUELL, Guy",
             "MCRAE, Ross"
-          ],
-          "via": "text",
-          "ranks": {
-            "GRN": 1,
-            "ALP": 5,
-            "LNP": 6,
-            "ONP": 8
-          }
-        },
-        "geelong": {
-          "status": "read",
-          "order": [
-            "FLYNN, Emilie",
-            "GRULL, Brenden",
-            "VANDERPOL, Bree",
-            "MACPHERSON, Pippa",
-            "COUZENS, Christine",
-            "POBJOY, Andy",
-            "BENGTSSON, Maria",
-            "DE LORENZO, John"
           ],
           "via": "text",
           "ranks": {
@@ -52816,7 +53466,6 @@
       "areas": [
         "bellarine",
         "eureka",
-        "geelong",
         "polwarth",
         "south-barwon",
         "western-victoria"
@@ -52863,26 +53512,6 @@
             "LNP": 3,
             "ALP": 6,
             "GRN": 8
-          }
-        },
-        "geelong": {
-          "status": "read",
-          "order": [
-            "BENGTSSON, Maria",
-            "DE LORENZO, John",
-            "POBJOY, Andy",
-            "MACPHERSON, Pippa",
-            "COUZENS, Christine",
-            "GRULL, Brenden",
-            "FLYNN, Emilie",
-            "VANDERPOL, Bree"
-          ],
-          "via": "text",
-          "ranks": {
-            "ONP": 2,
-            "LNP": 3,
-            "ALP": 5,
-            "GRN": 7
           }
         },
         "polwarth": {
@@ -53095,6 +53724,7 @@
       ],
       "party": "LIB",
       "candidate": null,
+      "read_on": "2026-12-23",
       "orders": {
         "ashwood": {
           "status": "read",
@@ -53179,17 +53809,52 @@
           ]
         },
         "ringwood": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "McGOWAN, Nick",
+            "NORTON, Christopher William",
+            "HUANG, Elaine",
+            "CUTTS, Prue",
+            "O'CONNOR, John",
+            "WALKER, Lyndon",
+            "HALSE, Rachel",
+            "MILLS, Amy",
+            "GARDNER, Jack"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 5,
+            "ALP": 7,
+            "GRN": 8
+          },
+          "flags": [
+            {
+              "ahead": "ONP",
+              "of": "ALP",
+              "ahead_n": 5,
+              "of_n": 7
+            }
+          ]
         },
         "north-eastern-metropolitan": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "atl": [
+            "H",
+            "E",
+            "I",
+            "F",
+            "G"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 5
+          }
         },
         "southern-metropolitan": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -53564,6 +54229,7 @@
       ],
       "party": "LIB",
       "candidate": null,
+      "read_on": "2026-12-23",
       "orders": {
         "bass": {
           "status": "read",
@@ -53620,12 +54286,34 @@
           ]
         },
         "eastern-victoria": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "atl": [
+            "C",
+            "E",
+            "I",
+            "B",
+            "H"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 4
+          }
         },
         "south-eastern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "K",
+            "I",
+            "L",
+            "A",
+            "J"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 4
+          }
         }
       }
     },
@@ -53799,7 +54487,6 @@
       "card_url": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=cf91c40c-fbfb-469b-bcce-556bc6730727%2Fliberal_combined_wvr%20geelong_wvr%20south%20barwon_1.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D",
       "file": "liberal_combined_wvr geelong_wvr south barwon_1.pdf",
       "areas": [
-        "geelong",
         "south-barwon",
         "western-victoria"
       ],
@@ -53807,34 +54494,6 @@
       "candidate": null,
       "read_on": "2026-12-11",
       "orders": {
-        "geelong": {
-          "status": "read",
-          "order": [
-            "POBJOY, Andy",
-            "BENGTSSON, Maria",
-            "DE LORENZO, John",
-            "MACPHERSON, Pippa",
-            "COUZENS, Christine",
-            "FLYNN, Emilie",
-            "VANDERPOL, Bree",
-            "GRULL, Brenden"
-          ],
-          "via": "text",
-          "ranks": {
-            "LNP": 1,
-            "ONP": 3,
-            "ALP": 5,
-            "GRN": 6
-          },
-          "flags": [
-            {
-              "ahead": "ONP",
-              "of": "ALP",
-              "ahead_n": 3,
-              "of_n": 5
-            }
-          ]
-        },
         "south-barwon": {
           "status": "pending"
         },
@@ -54524,6 +55183,7 @@
       ],
       "party": "LIB",
       "candidate": null,
+      "read_on": "2026-12-23",
       "orders": {
         "ashwood": {
           "status": "read",
@@ -54581,12 +55241,12 @@
           ]
         },
         "north-eastern-metropolitan": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         },
         "southern-metropolitan": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -54845,41 +55505,12 @@
       "card_url": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=6cc77c99-c7d1-45cc-bde4-137e6f52f37d%2Fliberal_combined_wvr%20geelong_wvr%20lara_1.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D",
       "file": "liberal_combined_wvr geelong_wvr lara_1.pdf",
       "areas": [
-        "geelong",
         "lara",
         "western-victoria"
       ],
       "party": "LIB",
       "candidate": null,
       "orders": {
-        "geelong": {
-          "status": "read",
-          "order": [
-            "POBJOY, Andy",
-            "BENGTSSON, Maria",
-            "DE LORENZO, John",
-            "MACPHERSON, Pippa",
-            "COUZENS, Christine",
-            "FLYNN, Emilie",
-            "VANDERPOL, Bree",
-            "GRULL, Brenden"
-          ],
-          "via": "text",
-          "ranks": {
-            "LNP": 1,
-            "ONP": 3,
-            "ALP": 5,
-            "GRN": 6
-          },
-          "flags": [
-            {
-              "ahead": "ONP",
-              "of": "ALP",
-              "ahead_n": 3,
-              "of_n": 5
-            }
-          ]
-        },
         "lara": {
           "status": "pending",
           "tried": "2026-12-21",
@@ -55211,43 +55842,6 @@
       }
     },
     {
-      "registration": "1261",
-      "registered_by": "Animal Justice Party",
-      "kind": "party",
-      "type": "Single",
-      "registered_on": "2026-11-16",
-      "card_url": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=47b14b73-b49f-4a01-b063-c8854f97f169%2Fgeelong.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D",
-      "file": "geelong.pdf",
-      "areas": [
-        "geelong"
-      ],
-      "party": "AJP",
-      "candidate": null,
-      "read_on": "2026-12-11",
-      "orders": {
-        "geelong": {
-          "status": "read",
-          "order": [
-            "MACPHERSON, Pippa",
-            "FLYNN, Emilie",
-            "VANDERPOL, Bree",
-            "COUZENS, Christine",
-            "GRULL, Brenden",
-            "POBJOY, Andy",
-            "BENGTSSON, Maria",
-            "DE LORENZO, John"
-          ],
-          "via": "text",
-          "ranks": {
-            "GRN": 2,
-            "ALP": 4,
-            "LNP": 6,
-            "ONP": 8
-          }
-        }
-      }
-    },
-    {
       "registration": "1262",
       "registered_by": "Liberal",
       "kind": "party",
@@ -55363,7 +55957,6 @@
       "file": "liberal_combined_wvr bellarine_wvr geelong_1.pdf",
       "areas": [
         "bellarine",
-        "geelong",
         "western-victoria"
       ],
       "party": "LIB",
@@ -55381,34 +55974,6 @@
             "POPE, Mitch",
             "KEOGH, Ronan",
             "WILLIAMS, Dom"
-          ],
-          "via": "text",
-          "ranks": {
-            "LNP": 1,
-            "ONP": 3,
-            "ALP": 5,
-            "GRN": 6
-          },
-          "flags": [
-            {
-              "ahead": "ONP",
-              "of": "ALP",
-              "ahead_n": 3,
-              "of_n": 5
-            }
-          ]
-        },
-        "geelong": {
-          "status": "read",
-          "order": [
-            "POBJOY, Andy",
-            "BENGTSSON, Maria",
-            "DE LORENZO, John",
-            "MACPHERSON, Pippa",
-            "COUZENS, Christine",
-            "FLYNN, Emilie",
-            "VANDERPOL, Bree",
-            "GRULL, Brenden"
           ],
           "via": "text",
           "ranks": {
@@ -56175,6 +56740,7 @@
       ],
       "party": "LIB",
       "candidate": null,
+      "read_on": "2026-12-23",
       "orders": {
         "ashwood": {
           "status": "read",
@@ -56204,12 +56770,45 @@
           ]
         },
         "oakleigh": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "JUNG, Martin",
+            "GRINTER, Matthew",
+            "CARTER, Brooke",
+            "DIMOPOULOS, Steve",
+            "HSIEH, Hsiang-Han",
+            "BUGTER, Rowdy"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 3,
+            "ALP": 4,
+            "GRN": 5
+          },
+          "flags": [
+            {
+              "ahead": "ONP",
+              "of": "ALP",
+              "ahead_n": 3,
+              "of_n": 4
+            }
+          ]
         },
         "southern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "F",
+            "E",
+            "I",
+            "D",
+            "B"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 4
+          }
         }
       }
     },
@@ -57662,7 +58261,6 @@
         "evelyn",
         "footscray",
         "frankston",
-        "geelong",
         "glen-waverley",
         "greenvale",
         "hastings",
@@ -58434,34 +59032,6 @@
               "of": "ALP",
               "ahead_n": 4,
               "of_n": 9
-            }
-          ]
-        },
-        "geelong": {
-          "status": "read",
-          "order": [
-            "POBJOY, Andy",
-            "BENGTSSON, Maria",
-            "DE LORENZO, John",
-            "MACPHERSON, Pippa",
-            "COUZENS, Christine",
-            "FLYNN, Emilie",
-            "VANDERPOL, Bree",
-            "GRULL, Brenden"
-          ],
-          "via": "text",
-          "ranks": {
-            "LNP": 1,
-            "ONP": 3,
-            "ALP": 5,
-            "GRN": 6
-          },
-          "flags": [
-            {
-              "ahead": "ONP",
-              "of": "ALP",
-              "ahead_n": 3,
-              "of_n": 5
             }
           ]
         },
@@ -60472,6 +61042,7 @@
       ],
       "party": "LIB",
       "candidate": null,
+      "read_on": "2026-12-23",
       "orders": {
         "ashwood": {
           "status": "read",
@@ -60501,12 +61072,46 @@
           ]
         },
         "hawthorn": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "PESUTTO, John",
+            "NICOLL, Adam",
+            "PRIBILOVICS, Paul",
+            "IBUKI, Shima",
+            "CROSBY, Clive",
+            "ROCHA, Kylie",
+            "McENEARNEY, Tess"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 3,
+            "ALP": 5,
+            "GRN": 6
+          },
+          "flags": [
+            {
+              "ahead": "ONP",
+              "of": "ALP",
+              "ahead_n": 3,
+              "of_n": 5
+            }
+          ]
         },
         "southern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "F",
+            "E",
+            "I",
+            "D",
+            "B"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 4
+          }
         }
       }
     },
@@ -60688,7 +61293,7 @@
       ],
       "party": "LIB",
       "candidate": null,
-      "read_on": "2026-12-04",
+      "read_on": "2026-12-23",
       "orders": {
         "ashwood": {
           "status": "read",
@@ -60718,7 +61323,19 @@
           ]
         },
         "southern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "F",
+            "E",
+            "I",
+            "D",
+            "B"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 4
+          }
         }
       }
     },
@@ -62514,6 +63131,7 @@
       ],
       "party": "GRN",
       "candidate": null,
+      "read_on": "2026-12-23",
       "orders": {
         "ashwood": {
           "status": "read",
@@ -62555,45 +63173,146 @@
           }
         },
         "hawthorn": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         },
         "kew": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "CARTER, Jackie",
+            "LINCOLNE, Samantha",
+            "HALES, Juliet",
+            "TORNEY, Sophie",
+            "SUN, David",
+            "WILSON, Jess",
+            "LIANG, Man",
+            "DAVIS, Finlay",
+            "SEELEY, Ann",
+            "LAIRD, David"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 6,
+            "ONP": 10
+          }
         },
         "malvern": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "KATSIKIS, Georgia",
+            "LEONARD, Gavin",
+            "ZIGOURAS, Christina",
+            "MARTIN, Peter",
+            "HAMER, Amelia",
+            "SEGAL, David",
+            "BODE, Edward"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 7
+          }
         },
         "melbourne": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "SANDELL, Ellen",
+            "VAN DEN LAMB, Jordan",
+            "YUSUF, Mohamed",
+            "JONES, Naomi",
+            "GRIFFITHS, Davydd",
+            "TUCKFIELD, Rowan",
+            "CAMILLO, Rafael",
+            "MCCATHIE, Rob",
+            "COURTIS, Phillip"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 7,
+            "ONP": 9
+          }
         },
         "northcote": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "GOME, Campbell",
+            "LARKIN, Kath",
+            "THEOPHANOUS, Kat",
+            "HILLMAN, Ian",
+            "AWAD, Lynda",
+            "CIMBARO, Richard",
+            "PENMAN, Jim",
+            "PILLEY, Clive",
+            "KAFEL, Hannah",
+            "BRADBURY, Christopher"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 5,
+            "ONP": 10
+          }
         },
         "prahran": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "DI CAMILLO, Angelica",
+            "DOUEIHI, Clayton",
+            "O'NEILL, G. Daniel",
+            "LEETON WATTS, George",
+            "DICKS, Max",
+            "MENADUE, Alan",
+            "HOPPER, Meghan",
+            "FINNIGAN, Tosh-Jake",
+            "WESTAWAY, Rachel",
+            "WONG, Nicholas",
+            "JONES, Daniel",
+            "JONAS, Morgan",
+            "VIRSU, Shaun"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 7,
+            "LNP": 9,
+            "ONP": 13
+          }
         },
         "richmond": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "de VIETRI, Gabrielle",
+            "DITE, Chris",
+            "MCKENZIE, Sarah",
+            "PEAD-PHILIPSON, Jack",
+            "MEYER, David",
+            "APONSO, Charles",
+            "GRAY, Bernadette",
+            "MAYNARD, Christine",
+            "RINDFLEISH, Harrison"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 6,
+            "ONP": 9
+          }
         },
         "northern-metropolitan": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         },
         "southern-metropolitan": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -62935,7 +63654,6 @@
       "file": "g90 the greens combined western victoria bellarine 2.pdf",
       "areas": [
         "bellarine",
-        "geelong",
         "polwarth",
         "south-barwon",
         "western-victoria"
@@ -62954,26 +63672,6 @@
             "WHITEHEAD, Callum",
             "MANUELL, Guy",
             "MCRAE, Ross"
-          ],
-          "via": "text",
-          "ranks": {
-            "GRN": 1,
-            "ALP": 5,
-            "LNP": 6,
-            "ONP": 8
-          }
-        },
-        "geelong": {
-          "status": "read",
-          "order": [
-            "FLYNN, Emilie",
-            "GRULL, Brenden",
-            "VANDERPOL, Bree",
-            "MACPHERSON, Pippa",
-            "COUZENS, Christine",
-            "POBJOY, Andy",
-            "BENGTSSON, Maria",
-            "DE LORENZO, John"
           ],
           "via": "text",
           "ranks": {
@@ -63009,7 +63707,6 @@
       "areas": [
         "bellarine",
         "eureka",
-        "geelong",
         "lowan",
         "polwarth",
         "south-barwon",
@@ -63060,26 +63757,6 @@
             "ONP": 9
           }
         },
-        "geelong": {
-          "status": "read",
-          "order": [
-            "FLYNN, Emilie",
-            "GRULL, Brenden",
-            "VANDERPOL, Bree",
-            "MACPHERSON, Pippa",
-            "COUZENS, Christine",
-            "POBJOY, Andy",
-            "BENGTSSON, Maria",
-            "DE LORENZO, John"
-          ],
-          "via": "text",
-          "ranks": {
-            "GRN": 1,
-            "ALP": 5,
-            "LNP": 6,
-            "ONP": 8
-          }
-        },
         "lowan": {
           "status": "pending",
           "tried": "2026-12-22",
@@ -63115,7 +63792,6 @@
       "file": "g36 the greens combined western victoria eureka 2.pdf",
       "areas": [
         "eureka",
-        "geelong",
         "lara",
         "macedon",
         "melton",
@@ -63146,26 +63822,6 @@
             "ALP": 4,
             "LNP": 6,
             "ONP": 9
-          }
-        },
-        "geelong": {
-          "status": "read",
-          "order": [
-            "FLYNN, Emilie",
-            "GRULL, Brenden",
-            "VANDERPOL, Bree",
-            "MACPHERSON, Pippa",
-            "COUZENS, Christine",
-            "POBJOY, Andy",
-            "BENGTSSON, Maria",
-            "DE LORENZO, John"
-          ],
-          "via": "text",
-          "ranks": {
-            "GRN": 1,
-            "ALP": 5,
-            "LNP": 6,
-            "ONP": 8
           }
         },
         "lara": {
@@ -65752,7 +66408,6 @@
       "areas": [
         "bellarine",
         "eureka",
-        "geelong",
         "lara",
         "lowan",
         "melton",
@@ -65805,26 +66460,6 @@
             "ALP": 5,
             "LNP": 6,
             "ONP": 9
-          }
-        },
-        "geelong": {
-          "status": "read",
-          "order": [
-            "FLYNN, Emilie",
-            "GRULL, Brenden",
-            "VANDERPOL, Bree",
-            "MACPHERSON, Pippa",
-            "COUZENS, Christine",
-            "POBJOY, Andy",
-            "BENGTSSON, Maria",
-            "DE LORENZO, John"
-          ],
-          "via": "text",
-          "ranks": {
-            "GRN": 1,
-            "ALP": 5,
-            "LNP": 6,
-            "ONP": 8
           }
         },
         "lara": {
@@ -66829,7 +67464,6 @@
         "evelyn",
         "footscray",
         "frankston",
-        "geelong",
         "glen-waverley",
         "greenvale",
         "hastings",
@@ -67601,34 +68235,6 @@
               "of": "ALP",
               "ahead_n": 4,
               "of_n": 9
-            }
-          ]
-        },
-        "geelong": {
-          "status": "read",
-          "order": [
-            "POBJOY, Andy",
-            "BENGTSSON, Maria",
-            "DE LORENZO, John",
-            "MACPHERSON, Pippa",
-            "COUZENS, Christine",
-            "FLYNN, Emilie",
-            "VANDERPOL, Bree",
-            "GRULL, Brenden"
-          ],
-          "via": "text",
-          "ranks": {
-            "LNP": 1,
-            "ONP": 3,
-            "ALP": 5,
-            "GRN": 6
-          },
-          "flags": [
-            {
-              "ahead": "ONP",
-              "of": "ALP",
-              "ahead_n": 3,
-              "of_n": 5
             }
           ]
         },
@@ -69266,7 +69872,6 @@
         "evelyn",
         "footscray",
         "frankston",
-        "geelong",
         "glen-waverley",
         "greenvale",
         "hastings",
@@ -70038,34 +70643,6 @@
               "of": "ALP",
               "ahead_n": 4,
               "of_n": 9
-            }
-          ]
-        },
-        "geelong": {
-          "status": "read",
-          "order": [
-            "POBJOY, Andy",
-            "BENGTSSON, Maria",
-            "DE LORENZO, John",
-            "MACPHERSON, Pippa",
-            "COUZENS, Christine",
-            "FLYNN, Emilie",
-            "VANDERPOL, Bree",
-            "GRULL, Brenden"
-          ],
-          "via": "text",
-          "ranks": {
-            "LNP": 1,
-            "ONP": 3,
-            "ALP": 5,
-            "GRN": 6
-          },
-          "flags": [
-            {
-              "ahead": "ONP",
-              "of": "ALP",
-              "ahead_n": 3,
-              "of_n": 5
             }
           ]
         },
@@ -71776,7 +72353,6 @@
         "evelyn",
         "footscray",
         "frankston",
-        "geelong",
         "glen-waverley",
         "greenvale",
         "hastings",
@@ -72548,34 +73124,6 @@
               "of": "ALP",
               "ahead_n": 4,
               "of_n": 9
-            }
-          ]
-        },
-        "geelong": {
-          "status": "read",
-          "order": [
-            "POBJOY, Andy",
-            "BENGTSSON, Maria",
-            "DE LORENZO, John",
-            "MACPHERSON, Pippa",
-            "COUZENS, Christine",
-            "FLYNN, Emilie",
-            "VANDERPOL, Bree",
-            "GRULL, Brenden"
-          ],
-          "via": "text",
-          "ranks": {
-            "LNP": 1,
-            "ONP": 3,
-            "ALP": 5,
-            "GRN": 6
-          },
-          "flags": [
-            {
-              "ahead": "ONP",
-              "of": "ALP",
-              "ahead_n": 3,
-              "of_n": 5
             }
           ]
         },
@@ -74012,7 +74560,6 @@
         "evelyn",
         "footscray",
         "frankston",
-        "geelong",
         "glen-waverley",
         "greenvale",
         "hastings",
@@ -74784,34 +75331,6 @@
               "of": "ALP",
               "ahead_n": 4,
               "of_n": 9
-            }
-          ]
-        },
-        "geelong": {
-          "status": "read",
-          "order": [
-            "POBJOY, Andy",
-            "BENGTSSON, Maria",
-            "DE LORENZO, John",
-            "MACPHERSON, Pippa",
-            "COUZENS, Christine",
-            "FLYNN, Emilie",
-            "VANDERPOL, Bree",
-            "GRULL, Brenden"
-          ],
-          "via": "text",
-          "ranks": {
-            "LNP": 1,
-            "ONP": 3,
-            "ALP": 5,
-            "GRN": 6
-          },
-          "flags": [
-            {
-              "ahead": "ONP",
-              "of": "ALP",
-              "ahead_n": 3,
-              "of_n": 5
             }
           ]
         },
@@ -77263,6 +77782,7 @@
             "1365",
             "1368",
             "1369",
+            "1390",
             "1656"
           ],
           "note": "same order as the English card"
@@ -77295,6 +77815,7 @@
             "1365",
             "1367",
             "1369",
+            "1390",
             "1656"
           ],
           "note": "same order as the English card"
@@ -77594,6 +78115,7 @@
             "1365",
             "1368",
             "1369",
+            "1390",
             "1656"
           ],
           "note": "same order as the English card"
@@ -77626,6 +78148,7 @@
             "1365",
             "1367",
             "1369",
+            "1390",
             "1656"
           ],
           "note": "same order as the English card"
@@ -77979,10 +78502,18 @@
           ],
           "same_as": [
             "956",
+            "967",
+            "1117",
+            "1123",
+            "1131",
             "1133",
             "1138",
+            "1142",
+            "1146",
             "1186",
-            "1190"
+            "1190",
+            "1202",
+            "1207"
           ],
           "note": "same order as the English card"
         },
@@ -78003,9 +78534,15 @@
           "same_as": [
             "942",
             "956",
+            "967",
+            "1131",
             "1133",
             "1138",
-            "1190"
+            "1142",
+            "1146",
+            "1190",
+            "1207",
+            "1390"
           ],
           "note": "same order as the English card"
         },
@@ -78024,11 +78561,20 @@
             "952",
             "956",
             "1108",
+            "1117",
+            "1123",
+            "1131",
             "1133",
+            "1136",
+            "1142",
+            "1146",
             "1164",
             "1186",
             "1187",
-            "1190"
+            "1190",
+            "1202",
+            "1207",
+            "1390"
           ],
           "note": "same order as the English card"
         },
@@ -78043,10 +78589,17 @@
             "CARTER, Brooke"
           ],
           "same_as": [
+            "953",
+            "1001",
+            "1117",
+            "1123",
+            "1136",
             "1164",
             "1186",
             "1187",
             "1190",
+            "1202",
+            "1207",
             "1363"
           ],
           "note": "same order as the English card"
@@ -78083,7 +78636,10 @@
             "1188",
             "1192",
             "1199",
-            "1369"
+            "1202",
+            "1207",
+            "1369",
+            "1390"
           ],
           "note": "same order as the English card"
         },
@@ -78578,6 +79134,7 @@
             "1365",
             "1368",
             "1369",
+            "1390",
             "1656"
           ],
           "note": "same order as the English card"
@@ -78610,6 +79167,7 @@
             "1365",
             "1367",
             "1369",
+            "1390",
             "1656"
           ],
           "note": "same order as the English card"
@@ -78890,6 +79448,9 @@
             "REBBECHI, Cody"
           ],
           "same_as": [
+            "953",
+            "1001",
+            "1136",
             "1190",
             "1363",
             "1550"
@@ -78928,6 +79489,7 @@
             "HAMMOND, Trevor"
           ],
           "same_as": [
+            "923",
             "1190",
             "1550"
           ],
@@ -78945,6 +79507,7 @@
             "WATT, Bradley"
           ],
           "same_as": [
+            "953",
             "1190",
             "1550"
           ],
@@ -79176,6 +79739,7 @@
             "1365",
             "1368",
             "1369",
+            "1390",
             "1656"
           ],
           "note": "same order as the English card"
@@ -79208,6 +79772,7 @@
             "1365",
             "1367",
             "1369",
+            "1390",
             "1656"
           ],
           "note": "same order as the English card"
@@ -79297,7 +79862,6 @@
       "areas": [
         "bellarine",
         "eureka",
-        "geelong",
         "lara",
         "lowan",
         "melton",
@@ -79340,39 +79904,6 @@
         "eureka": {
           "status": "unreadable",
           "note": "unreadable, see card"
-        },
-        "geelong": {
-          "status": "same_as",
-          "order": [
-            "FLYNN, Emilie",
-            "GRULL, Brenden",
-            "VANDERPOL, Bree",
-            "MACPHERSON, Pippa",
-            "COUZENS, Christine",
-            "POBJOY, Andy",
-            "BENGTSSON, Maria",
-            "DE LORENZO, John"
-          ],
-          "same_as": [
-            "1106",
-            "1125",
-            "1128",
-            "1145",
-            "1165",
-            "1172",
-            "1176",
-            "1181",
-            "1182",
-            "1190",
-            "1198",
-            "1208",
-            "1410",
-            "1411",
-            "1412",
-            "1657",
-            "1658"
-          ],
-          "note": "same order as the English card"
         },
         "lara": {
           "status": "pending",
@@ -79616,6 +80147,9 @@
             "REBBECHI, Cody"
           ],
           "same_as": [
+            "953",
+            "1001",
+            "1136",
             "1190",
             "1363",
             "1550"
@@ -79654,6 +80188,7 @@
             "HAMMOND, Trevor"
           ],
           "same_as": [
+            "923",
             "1190",
             "1550"
           ],
@@ -79671,6 +80206,7 @@
             "WATT, Bradley"
           ],
           "same_as": [
+            "953",
             "1190",
             "1550"
           ],
@@ -80131,6 +80667,7 @@
             "1365",
             "1368",
             "1369",
+            "1390",
             "1656"
           ],
           "note": "same order as the English card"
@@ -80163,6 +80700,7 @@
             "1365",
             "1367",
             "1369",
+            "1390",
             "1656"
           ],
           "note": "same order as the English card"
@@ -80801,6 +81339,7 @@
             "1365",
             "1368",
             "1369",
+            "1390",
             "1656"
           ],
           "note": "same order as the English card"
@@ -80833,6 +81372,7 @@
             "1365",
             "1367",
             "1369",
+            "1390",
             "1656"
           ],
           "note": "same order as the English card"
@@ -81132,6 +81672,7 @@
             "1365",
             "1368",
             "1369",
+            "1390",
             "1656"
           ],
           "note": "same order as the English card"
@@ -81164,6 +81705,7 @@
             "1365",
             "1367",
             "1369",
+            "1390",
             "1656"
           ],
           "note": "same order as the English card"
@@ -81829,7 +82371,7 @@
       ],
       "party": "LIB",
       "candidate": null,
-      "read_on": "2026-12-05",
+      "read_on": "2026-12-23",
       "orders": {
         "ashwood": {
           "status": "read",
@@ -81859,7 +82401,19 @@
           ]
         },
         "southern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "F",
+            "E",
+            "I",
+            "D",
+            "B"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 4
+          }
         }
       }
     },
@@ -82054,6 +82608,7 @@
       ],
       "party": "LIB",
       "candidate": null,
+      "read_on": "2026-12-23",
       "orders": {
         "ashwood": {
           "status": "read",
@@ -82111,12 +82666,12 @@
           ]
         },
         "north-eastern-metropolitan": {
-          "status": "pending",
-          "tried": "2026-12-22",
-          "note": "the VEC's link to this card didn't open"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         },
         "southern-metropolitan": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -83567,7 +84122,7 @@
       ],
       "party": "LIB",
       "candidate": null,
-      "read_on": "2026-12-06",
+      "read_on": "2026-12-23",
       "orders": {
         "ashwood": {
           "status": "read",
@@ -83597,7 +84152,19 @@
           ]
         },
         "southern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "F",
+            "E",
+            "I",
+            "D",
+            "B"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 4
+          }
         }
       }
     },
@@ -83997,7 +84564,6 @@
       "file": "the greens combined western victoria south barwon 2.pdf",
       "areas": [
         "bellarine",
-        "geelong",
         "lara",
         "polwarth",
         "south-barwon",
@@ -84017,26 +84583,6 @@
             "WHITEHEAD, Callum",
             "MANUELL, Guy",
             "MCRAE, Ross"
-          ],
-          "via": "text",
-          "ranks": {
-            "GRN": 1,
-            "ALP": 5,
-            "LNP": 6,
-            "ONP": 8
-          }
-        },
-        "geelong": {
-          "status": "read",
-          "order": [
-            "FLYNN, Emilie",
-            "GRULL, Brenden",
-            "VANDERPOL, Bree",
-            "MACPHERSON, Pippa",
-            "COUZENS, Christine",
-            "POBJOY, Andy",
-            "BENGTSSON, Maria",
-            "DE LORENZO, John"
           ],
           "via": "text",
           "ranks": {
@@ -84076,7 +84622,6 @@
       "file": "the greens combined wendouree eureka ripon western victoria 1.pdf",
       "areas": [
         "eureka",
-        "geelong",
         "lara",
         "lowan",
         "melton",
@@ -84108,26 +84653,6 @@
             "ALP": 5,
             "LNP": 6,
             "ONP": 9
-          }
-        },
-        "geelong": {
-          "status": "read",
-          "order": [
-            "FLYNN, Emilie",
-            "GRULL, Brenden",
-            "VANDERPOL, Bree",
-            "MACPHERSON, Pippa",
-            "COUZENS, Christine",
-            "POBJOY, Andy",
-            "BENGTSSON, Maria",
-            "DE LORENZO, John"
-          ],
-          "via": "text",
-          "ranks": {
-            "GRN": 1,
-            "ALP": 5,
-            "LNP": 6,
-            "ONP": 8
           }
         },
         "lara": {
@@ -85426,6 +85951,1273 @@
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-23",
+      "kind": "areas",
+      "registration": "893",
+      "registered_by": "Australian Labor Party",
+      "areas": [
+        "albert-park",
+        "ashwood",
+        "bass",
+        "bayswater",
+        "bellarine",
+        "benambra",
+        "bendigo-east",
+        "bendigo-west",
+        "bentleigh",
+        "berwick",
+        "box-hill",
+        "brighton",
+        "broadmeadows",
+        "brunswick",
+        "bulleen",
+        "bundoora",
+        "carrum",
+        "caulfield",
+        "clarinda",
+        "cranbourne",
+        "croydon",
+        "dandenong",
+        "eildon",
+        "eltham",
+        "essendon",
+        "eureka",
+        "euroa",
+        "evelyn",
+        "footscray",
+        "frankston",
+        "gippsland-east",
+        "gippsland-south",
+        "glen-waverley",
+        "greenvale",
+        "hastings",
+        "hawthorn",
+        "ivanhoe",
+        "kalkallo",
+        "kew",
+        "kororoit",
+        "lara",
+        "laverton",
+        "lowan",
+        "macedon",
+        "malvern",
+        "melbourne",
+        "melton",
+        "mildura",
+        "mill-park",
+        "monbulk",
+        "mordialloc",
+        "mornington",
+        "morwell",
+        "mulgrave",
+        "murray-plains",
+        "narracan",
+        "narre-warren-north",
+        "narre-warren-south",
+        "nepean",
+        "niddrie",
+        "northcote",
+        "oakleigh",
+        "ovens-valley",
+        "pakenham",
+        "pascoe-vale",
+        "point-cook",
+        "polwarth",
+        "prahran",
+        "preston",
+        "richmond",
+        "ringwood",
+        "ripon",
+        "rowville",
+        "sandringham",
+        "shepparton",
+        "south-barwon",
+        "south-west-coast",
+        "st-albans",
+        "sunbury",
+        "sydenham",
+        "tarneit",
+        "thomastown",
+        "warrandyte",
+        "wendouree",
+        "werribee",
+        "williamstown",
+        "yan-yean",
+        "eastern-victoria",
+        "north-eastern-metropolitan",
+        "northern-metropolitan",
+        "northern-victoria",
+        "south-eastern-metropolitan",
+        "southern-metropolitan",
+        "western-metropolitan",
+        "western-victoria"
+      ],
+      "detail": "was albert-park, ashwood, bass, bayswater, bellarine, benambra, bendigo-east, bendigo-west, bentleigh, berwick, box-hill, brighton, broadmeadows, brunswick, bulleen, bundoora, carrum, caulfield, clarinda, cranbourne, croydon, dandenong, eildon, eltham, essendon, eureka, euroa, evelyn, footscray, frankston, geelong, gippsland-east, gippsland-south, glen-waverley, greenvale, hastings, hawthorn, ivanhoe, kalkallo, kew, kororoit, lara, laverton, lowan, macedon, malvern, melbourne, melton, mildura, mill-park, monbulk, mordialloc, mornington, morwell, mulgrave, murray-plains, narracan, narre-warren-north, narre-warren-south, nepean, niddrie, northcote, oakleigh, ovens-valley, pakenham, pascoe-vale, point-cook, polwarth, prahran, preston, richmond, ringwood, ripon, rowville, sandringham, shepparton, south-barwon, south-west-coast, st-albans, sunbury, sydenham, tarneit, thomastown, warrandyte, wendouree, werribee, williamstown, yan-yean, eastern-victoria, north-eastern-metropolitan, northern-metropolitan, northern-victoria, south-eastern-metropolitan, southern-metropolitan, western-metropolitan, western-victoria"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "areas",
+      "registration": "921",
+      "registered_by": "One Nation Victoria",
+      "areas": [
+        "albert-park",
+        "ashwood",
+        "bass",
+        "bayswater",
+        "bellarine",
+        "benambra",
+        "bendigo-east",
+        "bendigo-west",
+        "bentleigh",
+        "berwick",
+        "box-hill",
+        "brighton",
+        "broadmeadows",
+        "brunswick",
+        "bulleen",
+        "bundoora",
+        "carrum",
+        "caulfield",
+        "clarinda",
+        "cranbourne",
+        "croydon",
+        "dandenong",
+        "eildon",
+        "eltham",
+        "essendon",
+        "eureka",
+        "euroa",
+        "evelyn",
+        "footscray",
+        "frankston",
+        "gippsland-east",
+        "gippsland-south",
+        "glen-waverley",
+        "greenvale",
+        "hastings",
+        "hawthorn",
+        "ivanhoe",
+        "kalkallo",
+        "kew",
+        "kororoit",
+        "lara",
+        "laverton",
+        "lowan",
+        "macedon",
+        "malvern",
+        "melbourne",
+        "melton",
+        "mildura",
+        "mill-park",
+        "monbulk",
+        "mordialloc",
+        "mornington",
+        "morwell",
+        "mulgrave",
+        "murray-plains",
+        "narracan",
+        "narre-warren-north",
+        "narre-warren-south",
+        "nepean",
+        "niddrie",
+        "northcote",
+        "oakleigh",
+        "ovens-valley",
+        "pakenham",
+        "pascoe-vale",
+        "point-cook",
+        "polwarth",
+        "prahran",
+        "preston",
+        "richmond",
+        "ringwood",
+        "ripon",
+        "rowville",
+        "sandringham",
+        "shepparton",
+        "south-barwon",
+        "south-west-coast",
+        "st-albans",
+        "sunbury",
+        "sydenham",
+        "tarneit",
+        "thomastown",
+        "warrandyte",
+        "wendouree",
+        "werribee",
+        "williamstown",
+        "yan-yean",
+        "eastern-victoria",
+        "north-eastern-metropolitan",
+        "northern-metropolitan",
+        "northern-victoria",
+        "south-eastern-metropolitan",
+        "southern-metropolitan",
+        "western-metropolitan",
+        "western-victoria"
+      ],
+      "detail": "was albert-park, ashwood, bass, bayswater, bellarine, benambra, bendigo-east, bendigo-west, bentleigh, berwick, box-hill, brighton, broadmeadows, brunswick, bulleen, bundoora, carrum, caulfield, clarinda, cranbourne, croydon, dandenong, eildon, eltham, essendon, eureka, euroa, evelyn, footscray, frankston, geelong, gippsland-east, gippsland-south, glen-waverley, greenvale, hastings, hawthorn, ivanhoe, kalkallo, kew, kororoit, lara, laverton, lowan, macedon, malvern, melbourne, melton, mildura, mill-park, monbulk, mordialloc, mornington, morwell, mulgrave, murray-plains, narracan, narre-warren-north, narre-warren-south, nepean, niddrie, northcote, oakleigh, ovens-valley, pakenham, pascoe-vale, point-cook, polwarth, prahran, preston, richmond, ringwood, ripon, rowville, sandringham, shepparton, south-barwon, south-west-coast, st-albans, sunbury, sydenham, tarneit, thomastown, warrandyte, wendouree, werribee, williamstown, yan-yean, eastern-victoria, north-eastern-metropolitan, northern-metropolitan, northern-victoria, south-eastern-metropolitan, southern-metropolitan, western-metropolitan, western-victoria"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "areas",
+      "registration": "1504",
+      "registered_by": "Liberal",
+      "areas": [
+        "albert-park",
+        "ashwood",
+        "bass",
+        "bayswater",
+        "bellarine",
+        "benambra",
+        "bentleigh",
+        "berwick",
+        "box-hill",
+        "brighton",
+        "broadmeadows",
+        "brunswick",
+        "bulleen",
+        "bundoora",
+        "carrum",
+        "caulfield",
+        "clarinda",
+        "cranbourne",
+        "croydon",
+        "dandenong",
+        "eildon",
+        "eltham",
+        "essendon",
+        "eureka",
+        "evelyn",
+        "footscray",
+        "frankston",
+        "glen-waverley",
+        "greenvale",
+        "hastings",
+        "hawthorn",
+        "ivanhoe",
+        "kalkallo",
+        "kew",
+        "kororoit",
+        "lara",
+        "laverton",
+        "macedon",
+        "malvern",
+        "melbourne",
+        "melton",
+        "mill-park",
+        "monbulk",
+        "mordialloc",
+        "mornington",
+        "mulgrave",
+        "narracan",
+        "narre-warren-north",
+        "narre-warren-south",
+        "nepean",
+        "niddrie",
+        "northcote",
+        "oakleigh",
+        "pakenham",
+        "pascoe-vale",
+        "point-cook",
+        "polwarth",
+        "prahran",
+        "preston",
+        "richmond",
+        "ringwood",
+        "ripon",
+        "rowville",
+        "sandringham",
+        "south-barwon",
+        "south-west-coast",
+        "st-albans",
+        "sunbury",
+        "sydenham",
+        "tarneit",
+        "thomastown",
+        "warrandyte",
+        "wendouree",
+        "werribee",
+        "williamstown",
+        "yan-yean",
+        "eastern-victoria",
+        "north-eastern-metropolitan",
+        "northern-metropolitan",
+        "northern-victoria",
+        "south-eastern-metropolitan",
+        "southern-metropolitan",
+        "western-metropolitan",
+        "western-victoria"
+      ],
+      "detail": "was albert-park, ashwood, bass, bayswater, bellarine, benambra, bentleigh, berwick, box-hill, brighton, broadmeadows, brunswick, bulleen, bundoora, carrum, caulfield, clarinda, cranbourne, croydon, dandenong, eildon, eltham, essendon, eureka, evelyn, footscray, frankston, geelong, glen-waverley, greenvale, hastings, hawthorn, ivanhoe, kalkallo, kew, kororoit, lara, laverton, macedon, malvern, melbourne, melton, mill-park, monbulk, mordialloc, mornington, mulgrave, narracan, narre-warren-north, narre-warren-south, nepean, niddrie, northcote, oakleigh, pakenham, pascoe-vale, point-cook, polwarth, prahran, preston, richmond, ringwood, ripon, rowville, sandringham, south-barwon, south-west-coast, st-albans, sunbury, sydenham, tarneit, thomastown, warrandyte, wendouree, werribee, williamstown, yan-yean, eastern-victoria, north-eastern-metropolitan, northern-metropolitan, northern-victoria, south-eastern-metropolitan, southern-metropolitan, western-metropolitan, western-victoria"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "areas",
+      "registration": "1190",
+      "registered_by": "The Greens",
+      "areas": [
+        "albert-park",
+        "ashwood",
+        "bass",
+        "bayswater",
+        "bellarine",
+        "benambra",
+        "bendigo-east",
+        "bendigo-west",
+        "bentleigh",
+        "berwick",
+        "box-hill",
+        "brighton",
+        "broadmeadows",
+        "brunswick",
+        "bulleen",
+        "bundoora",
+        "carrum",
+        "caulfield",
+        "clarinda",
+        "cranbourne",
+        "croydon",
+        "dandenong",
+        "eildon",
+        "eltham",
+        "essendon",
+        "eureka",
+        "euroa",
+        "evelyn",
+        "footscray",
+        "frankston",
+        "gippsland-east",
+        "gippsland-south",
+        "glen-waverley",
+        "greenvale",
+        "hastings",
+        "hawthorn",
+        "ivanhoe",
+        "kalkallo",
+        "kew",
+        "kororoit",
+        "lara",
+        "laverton",
+        "lowan",
+        "macedon",
+        "malvern",
+        "melbourne",
+        "melton",
+        "mildura",
+        "mill-park",
+        "monbulk",
+        "mordialloc",
+        "mornington",
+        "morwell",
+        "mulgrave",
+        "murray-plains",
+        "narracan",
+        "narre-warren-north",
+        "narre-warren-south",
+        "nepean",
+        "niddrie",
+        "northcote",
+        "oakleigh",
+        "ovens-valley",
+        "pakenham",
+        "pascoe-vale",
+        "point-cook",
+        "polwarth",
+        "prahran",
+        "preston",
+        "richmond",
+        "ringwood",
+        "ripon",
+        "rowville",
+        "sandringham",
+        "shepparton",
+        "south-barwon",
+        "south-west-coast",
+        "st-albans",
+        "sunbury",
+        "sydenham",
+        "tarneit",
+        "thomastown",
+        "warrandyte",
+        "wendouree",
+        "werribee",
+        "williamstown",
+        "yan-yean",
+        "eastern-victoria",
+        "north-eastern-metropolitan",
+        "northern-metropolitan",
+        "northern-victoria",
+        "south-eastern-metropolitan",
+        "southern-metropolitan",
+        "western-metropolitan",
+        "western-victoria"
+      ],
+      "detail": "was albert-park, ashwood, bass, bayswater, bellarine, benambra, bendigo-east, bendigo-west, bentleigh, berwick, box-hill, brighton, broadmeadows, brunswick, bulleen, bundoora, carrum, caulfield, clarinda, cranbourne, croydon, dandenong, eildon, eltham, essendon, eureka, euroa, evelyn, footscray, frankston, geelong, gippsland-east, gippsland-south, glen-waverley, greenvale, hastings, hawthorn, ivanhoe, kalkallo, kew, kororoit, lara, laverton, lowan, macedon, malvern, melbourne, melton, mildura, mill-park, monbulk, mordialloc, mornington, morwell, mulgrave, murray-plains, narracan, narre-warren-north, narre-warren-south, nepean, niddrie, northcote, oakleigh, ovens-valley, pakenham, pascoe-vale, point-cook, polwarth, prahran, preston, richmond, ringwood, ripon, rowville, sandringham, shepparton, south-barwon, south-west-coast, st-albans, sunbury, sydenham, tarneit, thomastown, warrandyte, wendouree, werribee, williamstown, yan-yean, eastern-victoria, north-eastern-metropolitan, northern-metropolitan, northern-victoria, south-eastern-metropolitan, southern-metropolitan, western-metropolitan, western-victoria"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "areas",
+      "registration": "1327",
+      "registered_by": "Liberal",
+      "areas": [
+        "albert-park",
+        "ashwood",
+        "bass",
+        "bayswater",
+        "bellarine",
+        "benambra",
+        "bentleigh",
+        "berwick",
+        "box-hill",
+        "brighton",
+        "broadmeadows",
+        "brunswick",
+        "bulleen",
+        "bundoora",
+        "carrum",
+        "caulfield",
+        "clarinda",
+        "cranbourne",
+        "croydon",
+        "dandenong",
+        "eildon",
+        "eltham",
+        "essendon",
+        "eureka",
+        "evelyn",
+        "footscray",
+        "frankston",
+        "glen-waverley",
+        "greenvale",
+        "hastings",
+        "hawthorn",
+        "ivanhoe",
+        "kalkallo",
+        "kew",
+        "kororoit",
+        "lara",
+        "laverton",
+        "macedon",
+        "malvern",
+        "melbourne",
+        "melton",
+        "mill-park",
+        "monbulk",
+        "mordialloc",
+        "mornington",
+        "mulgrave",
+        "narracan",
+        "narre-warren-north",
+        "narre-warren-south",
+        "nepean",
+        "niddrie",
+        "northcote",
+        "oakleigh",
+        "pakenham",
+        "pascoe-vale",
+        "point-cook",
+        "polwarth",
+        "prahran",
+        "preston",
+        "richmond",
+        "ringwood",
+        "ripon",
+        "rowville",
+        "sandringham",
+        "south-barwon",
+        "south-west-coast",
+        "st-albans",
+        "sunbury",
+        "sydenham",
+        "tarneit",
+        "thomastown",
+        "warrandyte",
+        "wendouree",
+        "werribee",
+        "williamstown",
+        "yan-yean",
+        "eastern-victoria",
+        "north-eastern-metropolitan",
+        "northern-metropolitan",
+        "northern-victoria",
+        "south-eastern-metropolitan",
+        "southern-metropolitan",
+        "western-metropolitan",
+        "western-victoria"
+      ],
+      "detail": "was albert-park, ashwood, bass, bayswater, bellarine, benambra, bentleigh, berwick, box-hill, brighton, broadmeadows, brunswick, bulleen, bundoora, carrum, caulfield, clarinda, cranbourne, croydon, dandenong, eildon, eltham, essendon, eureka, evelyn, footscray, frankston, geelong, glen-waverley, greenvale, hastings, hawthorn, ivanhoe, kalkallo, kew, kororoit, lara, laverton, macedon, malvern, melbourne, melton, mill-park, monbulk, mordialloc, mornington, mulgrave, narracan, narre-warren-north, narre-warren-south, nepean, niddrie, northcote, oakleigh, pakenham, pascoe-vale, point-cook, polwarth, prahran, preston, richmond, ringwood, ripon, rowville, sandringham, south-barwon, south-west-coast, st-albans, sunbury, sydenham, tarneit, thomastown, warrandyte, wendouree, werribee, williamstown, yan-yean, eastern-victoria, north-eastern-metropolitan, northern-metropolitan, northern-victoria, south-eastern-metropolitan, southern-metropolitan, western-metropolitan, western-victoria"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "areas",
+      "registration": "1508",
+      "registered_by": "Liberal",
+      "areas": [
+        "albert-park",
+        "ashwood",
+        "bass",
+        "bayswater",
+        "bellarine",
+        "benambra",
+        "bentleigh",
+        "berwick",
+        "box-hill",
+        "brighton",
+        "broadmeadows",
+        "brunswick",
+        "bulleen",
+        "bundoora",
+        "carrum",
+        "caulfield",
+        "clarinda",
+        "cranbourne",
+        "croydon",
+        "dandenong",
+        "eildon",
+        "eltham",
+        "essendon",
+        "eureka",
+        "evelyn",
+        "footscray",
+        "frankston",
+        "glen-waverley",
+        "greenvale",
+        "hastings",
+        "hawthorn",
+        "ivanhoe",
+        "kalkallo",
+        "kew",
+        "kororoit",
+        "lara",
+        "laverton",
+        "macedon",
+        "malvern",
+        "melbourne",
+        "melton",
+        "mill-park",
+        "monbulk",
+        "mordialloc",
+        "mornington",
+        "mulgrave",
+        "narracan",
+        "narre-warren-north",
+        "narre-warren-south",
+        "nepean",
+        "niddrie",
+        "northcote",
+        "oakleigh",
+        "pakenham",
+        "pascoe-vale",
+        "point-cook",
+        "polwarth",
+        "prahran",
+        "preston",
+        "richmond",
+        "ringwood",
+        "ripon",
+        "rowville",
+        "sandringham",
+        "south-barwon",
+        "south-west-coast",
+        "st-albans",
+        "sunbury",
+        "sydenham",
+        "tarneit",
+        "thomastown",
+        "warrandyte",
+        "wendouree",
+        "werribee",
+        "williamstown",
+        "yan-yean",
+        "eastern-victoria",
+        "north-eastern-metropolitan",
+        "northern-metropolitan",
+        "northern-victoria",
+        "south-eastern-metropolitan",
+        "southern-metropolitan",
+        "western-metropolitan",
+        "western-victoria"
+      ],
+      "detail": "was albert-park, ashwood, bass, bayswater, bellarine, benambra, bentleigh, berwick, box-hill, brighton, broadmeadows, brunswick, bulleen, bundoora, carrum, caulfield, clarinda, cranbourne, croydon, dandenong, eildon, eltham, essendon, eureka, evelyn, footscray, frankston, geelong, glen-waverley, greenvale, hastings, hawthorn, ivanhoe, kalkallo, kew, kororoit, lara, laverton, macedon, malvern, melbourne, melton, mill-park, monbulk, mordialloc, mornington, mulgrave, narracan, narre-warren-north, narre-warren-south, nepean, niddrie, northcote, oakleigh, pakenham, pascoe-vale, point-cook, polwarth, prahran, preston, richmond, ringwood, ripon, rowville, sandringham, south-barwon, south-west-coast, st-albans, sunbury, sydenham, tarneit, thomastown, warrandyte, wendouree, werribee, williamstown, yan-yean, eastern-victoria, north-eastern-metropolitan, northern-metropolitan, northern-victoria, south-eastern-metropolitan, southern-metropolitan, western-metropolitan, western-victoria"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "areas",
+      "registration": "1512",
+      "registered_by": "Liberal",
+      "areas": [
+        "albert-park",
+        "ashwood",
+        "bass",
+        "bayswater",
+        "bellarine",
+        "benambra",
+        "bentleigh",
+        "berwick",
+        "box-hill",
+        "brighton",
+        "broadmeadows",
+        "brunswick",
+        "bulleen",
+        "bundoora",
+        "carrum",
+        "caulfield",
+        "clarinda",
+        "cranbourne",
+        "croydon",
+        "dandenong",
+        "eildon",
+        "eltham",
+        "essendon",
+        "eureka",
+        "evelyn",
+        "footscray",
+        "frankston",
+        "glen-waverley",
+        "greenvale",
+        "hastings",
+        "hawthorn",
+        "ivanhoe",
+        "kalkallo",
+        "kew",
+        "kororoit",
+        "lara",
+        "laverton",
+        "macedon",
+        "malvern",
+        "melbourne",
+        "melton",
+        "mill-park",
+        "monbulk",
+        "mordialloc",
+        "mornington",
+        "mulgrave",
+        "narracan",
+        "narre-warren-north",
+        "narre-warren-south",
+        "nepean",
+        "niddrie",
+        "northcote",
+        "oakleigh",
+        "pakenham",
+        "pascoe-vale",
+        "point-cook",
+        "polwarth",
+        "prahran",
+        "preston",
+        "richmond",
+        "ringwood",
+        "ripon",
+        "rowville",
+        "sandringham",
+        "south-barwon",
+        "south-west-coast",
+        "st-albans",
+        "sunbury",
+        "sydenham",
+        "tarneit",
+        "thomastown",
+        "warrandyte",
+        "wendouree",
+        "werribee",
+        "williamstown",
+        "yan-yean",
+        "eastern-victoria",
+        "north-eastern-metropolitan",
+        "northern-metropolitan",
+        "northern-victoria",
+        "south-eastern-metropolitan",
+        "southern-metropolitan",
+        "western-metropolitan",
+        "western-victoria"
+      ],
+      "detail": "was albert-park, ashwood, bass, bayswater, bellarine, benambra, bentleigh, berwick, box-hill, brighton, broadmeadows, brunswick, bulleen, bundoora, carrum, caulfield, clarinda, cranbourne, croydon, dandenong, eildon, eltham, essendon, eureka, evelyn, footscray, frankston, geelong, glen-waverley, greenvale, hastings, hawthorn, ivanhoe, kalkallo, kew, kororoit, lara, laverton, macedon, malvern, melbourne, melton, mill-park, monbulk, mordialloc, mornington, mulgrave, narracan, narre-warren-north, narre-warren-south, nepean, niddrie, northcote, oakleigh, pakenham, pascoe-vale, point-cook, polwarth, prahran, preston, richmond, ringwood, ripon, rowville, sandringham, south-barwon, south-west-coast, st-albans, sunbury, sydenham, tarneit, thomastown, warrandyte, wendouree, werribee, williamstown, yan-yean, eastern-victoria, north-eastern-metropolitan, northern-metropolitan, northern-victoria, south-eastern-metropolitan, southern-metropolitan, western-metropolitan, western-victoria"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "areas",
+      "registration": "1513",
+      "registered_by": "Liberal",
+      "areas": [
+        "albert-park",
+        "ashwood",
+        "bass",
+        "bayswater",
+        "bellarine",
+        "benambra",
+        "bentleigh",
+        "berwick",
+        "box-hill",
+        "brighton",
+        "broadmeadows",
+        "brunswick",
+        "bulleen",
+        "bundoora",
+        "carrum",
+        "caulfield",
+        "clarinda",
+        "cranbourne",
+        "croydon",
+        "dandenong",
+        "eildon",
+        "eltham",
+        "essendon",
+        "eureka",
+        "evelyn",
+        "footscray",
+        "frankston",
+        "glen-waverley",
+        "greenvale",
+        "hastings",
+        "hawthorn",
+        "ivanhoe",
+        "kalkallo",
+        "kew",
+        "kororoit",
+        "lara",
+        "laverton",
+        "macedon",
+        "malvern",
+        "melbourne",
+        "melton",
+        "mill-park",
+        "monbulk",
+        "mordialloc",
+        "mornington",
+        "mulgrave",
+        "narracan",
+        "narre-warren-north",
+        "narre-warren-south",
+        "nepean",
+        "niddrie",
+        "northcote",
+        "oakleigh",
+        "pakenham",
+        "pascoe-vale",
+        "point-cook",
+        "polwarth",
+        "prahran",
+        "preston",
+        "richmond",
+        "ringwood",
+        "ripon",
+        "rowville",
+        "sandringham",
+        "south-barwon",
+        "south-west-coast",
+        "st-albans",
+        "sunbury",
+        "sydenham",
+        "tarneit",
+        "thomastown",
+        "warrandyte",
+        "wendouree",
+        "werribee",
+        "williamstown",
+        "yan-yean",
+        "eastern-victoria",
+        "north-eastern-metropolitan",
+        "northern-metropolitan",
+        "northern-victoria",
+        "south-eastern-metropolitan",
+        "southern-metropolitan",
+        "western-metropolitan",
+        "western-victoria"
+      ],
+      "detail": "was albert-park, ashwood, bass, bayswater, bellarine, benambra, bentleigh, berwick, box-hill, brighton, broadmeadows, brunswick, bulleen, bundoora, carrum, caulfield, clarinda, cranbourne, croydon, dandenong, eildon, eltham, essendon, eureka, evelyn, footscray, frankston, geelong, glen-waverley, greenvale, hastings, hawthorn, ivanhoe, kalkallo, kew, kororoit, lara, laverton, macedon, malvern, melbourne, melton, mill-park, monbulk, mordialloc, mornington, mulgrave, narracan, narre-warren-north, narre-warren-south, nepean, niddrie, northcote, oakleigh, pakenham, pascoe-vale, point-cook, polwarth, prahran, preston, richmond, ringwood, ripon, rowville, sandringham, south-barwon, south-west-coast, st-albans, sunbury, sydenham, tarneit, thomastown, warrandyte, wendouree, werribee, williamstown, yan-yean, eastern-victoria, north-eastern-metropolitan, northern-metropolitan, northern-victoria, south-eastern-metropolitan, southern-metropolitan, western-metropolitan, western-victoria"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "areas",
+      "registration": "266",
+      "registered_by": "Australian Labor Party",
+      "areas": [
+        "bellarine",
+        "lara",
+        "south-barwon",
+        "western-victoria"
+      ],
+      "detail": "was bellarine, geelong, lara, south-barwon, western-victoria"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "areas",
+      "registration": "342",
+      "registered_by": "Australian Labor Party",
+      "areas": [
+        "bellarine",
+        "western-victoria"
+      ],
+      "detail": "was bellarine, geelong, western-victoria"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "areas",
+      "registration": "758",
+      "registered_by": "Australian Labor Party",
+      "areas": [
+        "bellarine",
+        "lara",
+        "south-barwon",
+        "western-victoria"
+      ],
+      "detail": "was bellarine, geelong, lara, south-barwon, western-victoria"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "areas",
+      "registration": "1032",
+      "registered_by": "Victorian Socialists",
+      "areas": [
+        "bellarine",
+        "eureka",
+        "lara",
+        "lowan",
+        "melton",
+        "polwarth",
+        "ripon",
+        "south-barwon",
+        "south-west-coast",
+        "wendouree",
+        "western-victoria"
+      ],
+      "detail": "was bellarine, eureka, geelong, lara, lowan, melton, polwarth, ripon, south-barwon, south-west-coast, wendouree, western-victoria"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "areas",
+      "registration": "1125",
+      "registered_by": "The Greens",
+      "areas": [
+        "bellarine",
+        "eureka",
+        "lowan",
+        "polwarth",
+        "south-barwon",
+        "south-west-coast",
+        "western-victoria"
+      ],
+      "detail": "was bellarine, eureka, geelong, lowan, polwarth, south-barwon, south-west-coast, western-victoria"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "areas",
+      "registration": "1128",
+      "registered_by": "The Greens",
+      "areas": [
+        "bellarine",
+        "lara",
+        "polwarth",
+        "south-barwon",
+        "western-victoria"
+      ],
+      "detail": "was bellarine, geelong, lara, polwarth, south-barwon, western-victoria"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "areas",
+      "registration": "1145",
+      "registered_by": "The Greens",
+      "areas": [
+        "bellarine",
+        "eureka",
+        "lara",
+        "polwarth",
+        "south-barwon",
+        "western-victoria"
+      ],
+      "detail": "was bellarine, eureka, geelong, lara, polwarth, south-barwon, western-victoria"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "areas",
+      "registration": "1165",
+      "registered_by": "The Greens",
+      "areas": [
+        "bellarine",
+        "lara",
+        "polwarth",
+        "south-barwon",
+        "western-victoria"
+      ],
+      "detail": "was bellarine, geelong, lara, polwarth, south-barwon, western-victoria"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "areas",
+      "registration": "1265",
+      "registered_by": "Liberal",
+      "areas": [
+        "bellarine",
+        "western-victoria"
+      ],
+      "detail": "was bellarine, geelong, western-victoria"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "areas",
+      "registration": "1172",
+      "registered_by": "The Greens",
+      "areas": [
+        "bellarine",
+        "eureka",
+        "lara",
+        "polwarth",
+        "south-barwon",
+        "western-victoria"
+      ],
+      "detail": "was bellarine, eureka, geelong, lara, polwarth, south-barwon, western-victoria"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "areas",
+      "registration": "1198",
+      "registered_by": "The Greens",
+      "areas": [
+        "bellarine",
+        "eureka",
+        "lara",
+        "lowan",
+        "polwarth",
+        "south-barwon",
+        "south-west-coast",
+        "western-victoria"
+      ],
+      "detail": "was bellarine, eureka, geelong, lara, lowan, polwarth, south-barwon, south-west-coast, western-victoria"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "areas",
+      "registration": "1208",
+      "registered_by": "The Greens",
+      "areas": [
+        "bellarine",
+        "polwarth",
+        "south-barwon",
+        "western-victoria"
+      ],
+      "detail": "was bellarine, geelong, polwarth, south-barwon, western-victoria"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "areas",
+      "registration": "1214",
+      "registered_by": "Family First",
+      "areas": [
+        "bellarine",
+        "eureka",
+        "polwarth",
+        "south-barwon",
+        "western-victoria"
+      ],
+      "detail": "was bellarine, eureka, geelong, polwarth, south-barwon, western-victoria"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "areas",
+      "registration": "1106",
+      "registered_by": "The Greens",
+      "areas": [
+        "bellarine",
+        "eureka",
+        "lara",
+        "polwarth",
+        "south-barwon",
+        "western-victoria"
+      ],
+      "detail": "was bellarine, eureka, geelong, lara, polwarth, south-barwon, western-victoria"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "areas",
+      "registration": "1410",
+      "registered_by": "The Greens",
+      "areas": [
+        "bellarine",
+        "polwarth",
+        "south-barwon",
+        "western-victoria"
+      ],
+      "detail": "was bellarine, geelong, polwarth, south-barwon, western-victoria"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "areas",
+      "registration": "1411",
+      "registered_by": "The Greens",
+      "areas": [
+        "bellarine",
+        "eureka",
+        "lowan",
+        "polwarth",
+        "south-barwon",
+        "south-west-coast",
+        "western-victoria"
+      ],
+      "detail": "was bellarine, eureka, geelong, lowan, polwarth, south-barwon, south-west-coast, western-victoria"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "areas",
+      "registration": "1489",
+      "registered_by": "The Greens",
+      "areas": [
+        "bellarine",
+        "eureka",
+        "lara",
+        "lowan",
+        "melton",
+        "polwarth",
+        "ripon",
+        "south-barwon",
+        "south-west-coast",
+        "wendouree",
+        "western-victoria"
+      ],
+      "detail": "was bellarine, eureka, geelong, lara, lowan, melton, polwarth, ripon, south-barwon, south-west-coast, wendouree, western-victoria"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "areas",
+      "registration": "1554",
+      "registered_by": "The Greens",
+      "areas": [
+        "bellarine",
+        "eureka",
+        "lara",
+        "lowan",
+        "melton",
+        "polwarth",
+        "ripon",
+        "south-barwon",
+        "south-west-coast",
+        "western-victoria"
+      ],
+      "detail": "was bellarine, eureka, geelong, lara, lowan, melton, polwarth, ripon, south-barwon, south-west-coast, western-victoria"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "areas",
+      "registration": "1657",
+      "registered_by": "The Greens",
+      "areas": [
+        "bellarine",
+        "lara",
+        "polwarth",
+        "south-barwon",
+        "western-victoria"
+      ],
+      "detail": "was bellarine, geelong, lara, polwarth, south-barwon, western-victoria"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "areas",
+      "registration": "1176",
+      "registered_by": "The Greens",
+      "areas": [
+        "eureka",
+        "footscray",
+        "kororoit",
+        "macedon",
+        "melton",
+        "sunbury",
+        "sydenham",
+        "western-victoria"
+      ],
+      "detail": "was eureka, footscray, geelong, kororoit, macedon, melton, sunbury, sydenham, western-victoria"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "areas",
+      "registration": "1181",
+      "registered_by": "The Greens",
+      "areas": [
+        "eureka",
+        "lara",
+        "polwarth",
+        "south-barwon",
+        "western-victoria"
+      ],
+      "detail": "was eureka, geelong, lara, polwarth, south-barwon, western-victoria"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "areas",
+      "registration": "1182",
+      "registered_by": "The Greens",
+      "areas": [
+        "eureka",
+        "lara",
+        "macedon",
+        "melton",
+        "polwarth",
+        "south-barwon",
+        "wendouree",
+        "western-victoria"
+      ],
+      "detail": "was eureka, geelong, lara, macedon, melton, polwarth, south-barwon, wendouree, western-victoria"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "areas",
+      "registration": "1412",
+      "registered_by": "The Greens",
+      "areas": [
+        "eureka",
+        "lara",
+        "macedon",
+        "melton",
+        "polwarth",
+        "south-barwon",
+        "wendouree",
+        "western-victoria"
+      ],
+      "detail": "was eureka, geelong, lara, macedon, melton, polwarth, south-barwon, wendouree, western-victoria"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "areas",
+      "registration": "1658",
+      "registered_by": "The Greens",
+      "areas": [
+        "eureka",
+        "lara",
+        "lowan",
+        "melton",
+        "polwarth",
+        "ripon",
+        "south-barwon",
+        "wendouree",
+        "western-victoria"
+      ],
+      "detail": "was eureka, geelong, lara, lowan, melton, polwarth, ripon, south-barwon, wendouree, western-victoria"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "areas",
+      "registration": "404",
+      "registered_by": "Australian Labor Party",
+      "areas": [
+        "lara",
+        "western-victoria"
+      ],
+      "detail": "was geelong, lara, western-victoria"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "areas",
+      "registration": "1253",
+      "registered_by": "Liberal",
+      "areas": [
+        "lara",
+        "western-victoria"
+      ],
+      "detail": "was geelong, lara, western-victoria"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "areas",
+      "registration": "409",
+      "registered_by": "Australian Labor Party",
+      "areas": [
+        "south-barwon",
+        "western-victoria"
+      ],
+      "detail": "was geelong, south-barwon, western-victoria"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "areas",
+      "registration": "1237",
+      "registered_by": "Liberal",
+      "areas": [
+        "south-barwon",
+        "western-victoria"
+      ],
+      "detail": "was geelong, south-barwon, western-victoria"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "areas",
+      "registration": "40",
+      "registered_by": "Socialist Alliance",
+      "areas": [
+        "western-victoria"
+      ],
+      "detail": "was geelong, western-victoria"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "areas",
+      "registration": "115",
+      "registered_by": "Australian Labor Party",
+      "areas": [
+        "western-victoria"
+      ],
+      "detail": "was geelong, western-victoria"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "areas",
+      "registration": "434",
+      "registered_by": "Victorian Socialists",
+      "areas": [
+        "western-victoria"
+      ],
+      "detail": "was geelong, western-victoria"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "areas",
+      "registration": "461",
+      "registered_by": "Socialist Alliance",
+      "areas": [
+        "western-victoria"
+      ],
+      "detail": "was geelong, western-victoria"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "areas",
+      "registration": "540",
+      "registered_by": "Liberal",
+      "areas": [
+        "western-victoria"
+      ],
+      "detail": "was geelong, western-victoria"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "areas",
+      "registration": "692",
+      "registered_by": "Liberal",
+      "areas": [
+        "western-victoria"
+      ],
+      "detail": "was geelong, western-victoria"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "areas",
+      "registration": "938",
+      "registered_by": "One Nation Victoria",
+      "areas": [
+        "western-victoria"
+      ],
+      "detail": "was geelong, western-victoria"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "removed",
+      "registration": "1261",
+      "registered_by": "Animal Justice Party",
+      "areas": [
+        "geelong"
+      ],
+      "card_url": "https://www.vec.vic.gov.au/api/sitecore/HtvcResults/ViewCard?blobPath=47b14b73-b49f-4a01-b063-c8854f97f169%2Fgeelong.pdf&settingsItemId=%7B001D8F7A-28BA-45B7-897A-F0A24F37AEC3%7D"
+    },
     {
       "date": "2026-12-22",
       "kind": "areas",
@@ -89845,582 +91637,6 @@
         "northern-metropolitan"
       ],
       "detail": "was brunswick, melbourne"
-    },
-    {
-      "date": "2026-12-22",
-      "kind": "areas",
-      "registration": "297",
-      "registered_by": "Australian Labor Party",
-      "areas": [
-        "brunswick",
-        "melbourne",
-        "richmond",
-        "northern-metropolitan"
-      ],
-      "detail": "was brunswick, melbourne, richmond"
-    },
-    {
-      "date": "2026-12-22",
-      "kind": "areas",
-      "registration": "340",
-      "registered_by": "Australian Labor Party",
-      "areas": [
-        "brunswick",
-        "northcote",
-        "northern-metropolitan"
-      ],
-      "detail": "was brunswick, northcote"
-    },
-    {
-      "date": "2026-12-22",
-      "kind": "areas",
-      "registration": "387",
-      "registered_by": "Australian Labor Party",
-      "areas": [
-        "brunswick",
-        "richmond",
-        "northern-metropolitan"
-      ],
-      "detail": "was brunswick, richmond"
-    },
-    {
-      "date": "2026-12-22",
-      "kind": "areas",
-      "registration": "390",
-      "registered_by": "Australian Labor Party",
-      "areas": [
-        "brunswick",
-        "pascoe-vale",
-        "northern-metropolitan"
-      ],
-      "detail": "was brunswick, pascoe-vale"
-    },
-    {
-      "date": "2026-12-22",
-      "kind": "areas",
-      "registration": "462",
-      "registered_by": "Victorian Socialists",
-      "areas": [
-        "brunswick",
-        "northern-metropolitan"
-      ],
-      "detail": "was brunswick"
-    },
-    {
-      "date": "2026-12-22",
-      "kind": "areas",
-      "registration": "827",
-      "registered_by": "Liberal",
-      "areas": [
-        "brunswick",
-        "northern-metropolitan"
-      ],
-      "detail": "was brunswick"
-    },
-    {
-      "date": "2026-12-22",
-      "kind": "areas",
-      "registration": "828",
-      "registered_by": "Liberal",
-      "areas": [
-        "brunswick",
-        "northern-metropolitan"
-      ],
-      "detail": "was brunswick"
-    },
-    {
-      "date": "2026-12-22",
-      "kind": "areas",
-      "registration": "898",
-      "registered_by": "One Nation Victoria",
-      "areas": [
-        "brunswick",
-        "northern-metropolitan"
-      ],
-      "detail": "was brunswick"
-    },
-    {
-      "date": "2026-12-22",
-      "kind": "areas",
-      "registration": "956",
-      "registered_by": "The Greens",
-      "areas": [
-        "brunswick",
-        "hawthorn",
-        "kew",
-        "malvern",
-        "melbourne",
-        "northcote",
-        "prahran",
-        "richmond",
-        "northern-metropolitan"
-      ],
-      "detail": "was brunswick, hawthorn, kew, malvern, melbourne, northcote, prahran, richmond"
-    },
-    {
-      "date": "2026-12-22",
-      "kind": "areas",
-      "registration": "965",
-      "registered_by": "The Greens",
-      "areas": [
-        "brunswick",
-        "essendon",
-        "melbourne",
-        "northcote",
-        "pascoe-vale",
-        "richmond",
-        "northern-metropolitan"
-      ],
-      "detail": "was brunswick, essendon, melbourne, northcote, pascoe-vale, richmond"
-    },
-    {
-      "date": "2026-12-22",
-      "kind": "areas",
-      "registration": "976",
-      "registered_by": "The Greens",
-      "areas": [
-        "brunswick",
-        "ivanhoe",
-        "kew",
-        "northcote",
-        "pascoe-vale",
-        "preston",
-        "richmond",
-        "northern-metropolitan"
-      ],
-      "detail": "was brunswick, ivanhoe, kew, northcote, pascoe-vale, preston, richmond"
-    },
-    {
-      "date": "2026-12-22",
-      "kind": "areas",
-      "registration": "1126",
-      "registered_by": "The Greens",
-      "areas": [
-        "brunswick",
-        "hawthorn",
-        "ivanhoe",
-        "kew",
-        "northcote",
-        "pascoe-vale",
-        "preston",
-        "richmond",
-        "northern-metropolitan",
-        "southern-metropolitan"
-      ],
-      "detail": "was brunswick, hawthorn, ivanhoe, kew, northcote, pascoe-vale, preston, richmond"
-    },
-    {
-      "date": "2026-12-22",
-      "kind": "areas",
-      "registration": "1366",
-      "registered_by": "The Greens",
-      "areas": [
-        "brunswick",
-        "essendon",
-        "hawthorn",
-        "kew",
-        "melbourne",
-        "northcote",
-        "pascoe-vale",
-        "prahran",
-        "richmond",
-        "northern-metropolitan"
-      ],
-      "detail": "was brunswick, essendon, hawthorn, kew, melbourne, northcote, pascoe-vale, prahran, richmond"
-    },
-    {
-      "date": "2026-12-22",
-      "kind": "areas",
-      "registration": "392",
-      "registered_by": "Australian Labor Party",
-      "areas": [
-        "bundoora",
-        "thomastown",
-        "north-eastern-metropolitan",
-        "northern-metropolitan"
-      ],
-      "detail": "was bundoora, thomastown, north-eastern-metropolitan"
-    },
-    {
-      "date": "2026-12-22",
-      "kind": "areas",
-      "registration": "1148",
-      "registered_by": "The Greens",
-      "areas": [
-        "bundoora",
-        "eildon",
-        "eltham",
-        "ivanhoe",
-        "kalkallo",
-        "mill-park",
-        "preston",
-        "thomastown",
-        "yan-yean",
-        "north-eastern-metropolitan",
-        "northern-metropolitan"
-      ],
-      "detail": "was bundoora, eildon, eltham, ivanhoe, kalkallo, mill-park, preston, thomastown, yan-yean, north-eastern-metropolitan"
-    },
-    {
-      "date": "2026-12-22",
-      "kind": "areas",
-      "registration": "1203",
-      "registered_by": "The Greens",
-      "areas": [
-        "bundoora",
-        "eildon",
-        "eltham",
-        "euroa",
-        "kalkallo",
-        "mill-park",
-        "thomastown",
-        "yan-yean",
-        "northern-victoria"
-      ],
-      "detail": "was bundoora, eildon, eltham, euroa, kalkallo, mill-park, thomastown, yan-yean"
-    },
-    {
-      "date": "2026-12-22",
-      "kind": "areas",
-      "registration": "82",
-      "registered_by": "Australian Labor Party",
-      "areas": [
-        "carrum",
-        "south-eastern-metropolitan"
-      ],
-      "detail": "was carrum"
-    },
-    {
-      "date": "2026-12-22",
-      "kind": "areas",
-      "registration": "309",
-      "registered_by": "Australian Labor Party",
-      "areas": [
-        "carrum",
-        "narre-warren-south",
-        "south-eastern-metropolitan"
-      ],
-      "detail": "was carrum, narre-warren-south"
-    },
-    {
-      "date": "2026-12-22",
-      "kind": "areas",
-      "registration": "316",
-      "registered_by": "Australian Labor Party",
-      "areas": [
-        "carrum",
-        "mordialloc",
-        "south-eastern-metropolitan"
-      ],
-      "detail": "was carrum, mordialloc"
-    },
-    {
-      "date": "2026-12-22",
-      "kind": "areas",
-      "registration": "385",
-      "registered_by": "Australian Labor Party",
-      "areas": [
-        "carrum",
-        "frankston",
-        "south-eastern-metropolitan"
-      ],
-      "detail": "was carrum, frankston"
-    },
-    {
-      "date": "2026-12-22",
-      "kind": "areas",
-      "registration": "418",
-      "registered_by": "Victorian Socialists",
-      "areas": [
-        "carrum",
-        "south-eastern-metropolitan"
-      ],
-      "detail": "was carrum"
-    },
-    {
-      "date": "2026-12-22",
-      "kind": "areas",
-      "registration": "444",
-      "registered_by": "Legalise Cannabis Victoria",
-      "areas": [
-        "carrum",
-        "northern-victoria"
-      ],
-      "detail": "was carrum"
-    },
-    {
-      "date": "2026-12-22",
-      "kind": "areas",
-      "registration": "453",
-      "registered_by": "Legalise Cannabis Victoria",
-      "areas": [
-        "carrum",
-        "cranbourne",
-        "frankston",
-        "mordialloc",
-        "narre-warren-north",
-        "south-eastern-metropolitan"
-      ],
-      "detail": "was carrum, cranbourne, frankston, mordialloc, narre-warren-north"
-    },
-    {
-      "date": "2026-12-22",
-      "kind": "areas",
-      "registration": "619",
-      "registered_by": "Liberal",
-      "areas": [
-        "carrum",
-        "south-eastern-metropolitan"
-      ],
-      "detail": "was carrum"
-    },
-    {
-      "date": "2026-12-22",
-      "kind": "areas",
-      "registration": "621",
-      "registered_by": "Liberal",
-      "areas": [
-        "carrum",
-        "south-eastern-metropolitan"
-      ],
-      "detail": "was carrum"
-    },
-    {
-      "date": "2026-12-22",
-      "kind": "areas",
-      "registration": "885",
-      "registered_by": "One Nation Victoria",
-      "areas": [
-        "carrum",
-        "south-eastern-metropolitan"
-      ],
-      "detail": "was carrum"
-    },
-    {
-      "date": "2026-12-22",
-      "kind": "areas",
-      "registration": "899",
-      "registered_by": "The Greens",
-      "areas": [
-        "carrum",
-        "cranbourne",
-        "frankston",
-        "hastings",
-        "mordialloc",
-        "narre-warren-south",
-        "south-eastern-metropolitan"
-      ],
-      "detail": "was carrum, cranbourne, frankston, hastings, mordialloc, narre-warren-south"
-    },
-    {
-      "date": "2026-12-22",
-      "kind": "areas",
-      "registration": "901",
-      "registered_by": "The Greens",
-      "areas": [
-        "carrum",
-        "frankston",
-        "hastings",
-        "mornington",
-        "south-eastern-metropolitan"
-      ],
-      "detail": "was carrum, frankston, hastings, mornington"
-    },
-    {
-      "date": "2026-12-22",
-      "kind": "areas",
-      "registration": "1002",
-      "registered_by": "The Greens",
-      "areas": [
-        "carrum",
-        "clarinda",
-        "dandenong",
-        "mordialloc",
-        "sandringham",
-        "south-eastern-metropolitan"
-      ],
-      "detail": "was carrum, clarinda, dandenong, mordialloc, sandringham"
-    },
-    {
-      "date": "2026-12-22",
-      "kind": "areas",
-      "registration": "1107",
-      "registered_by": "The Greens",
-      "areas": [
-        "carrum",
-        "cranbourne",
-        "dandenong",
-        "frankston",
-        "hastings",
-        "mordialloc",
-        "mornington",
-        "narre-warren-south",
-        "south-eastern-metropolitan"
-      ],
-      "detail": "was carrum, cranbourne, dandenong, frankston, hastings, mordialloc, mornington, narre-warren-south"
-    },
-    {
-      "date": "2026-12-22",
-      "kind": "areas",
-      "registration": "1235",
-      "registered_by": "Liberal",
-      "areas": [
-        "carrum",
-        "narre-warren-south",
-        "south-eastern-metropolitan"
-      ],
-      "detail": "was carrum, narre-warren-south"
-    },
-    {
-      "date": "2026-12-22",
-      "kind": "areas",
-      "registration": "1236",
-      "registered_by": "Liberal",
-      "areas": [
-        "carrum",
-        "mordialloc",
-        "south-eastern-metropolitan"
-      ],
-      "detail": "was carrum, mordialloc"
-    },
-    {
-      "date": "2026-12-22",
-      "kind": "areas",
-      "registration": "1238",
-      "registered_by": "Liberal",
-      "areas": [
-        "carrum",
-        "frankston",
-        "south-eastern-metropolitan"
-      ],
-      "detail": "was carrum, frankston"
-    },
-    {
-      "date": "2026-12-22",
-      "kind": "areas",
-      "registration": "1061",
-      "registered_by": "Libertarian (formerly Liberal Democrats)",
-      "areas": [
-        "carrum",
-        "south-eastern-metropolitan"
-      ],
-      "detail": "was carrum"
-    },
-    {
-      "date": "2026-12-22",
-      "kind": "areas",
-      "registration": "87",
-      "registered_by": "Australian Labor Party",
-      "areas": [
-        "caulfield",
-        "southern-metropolitan"
-      ],
-      "detail": "was caulfield"
-    },
-    {
-      "date": "2026-12-22",
-      "kind": "areas",
-      "registration": "242",
-      "registered_by": "Australian Labor Party",
-      "areas": [
-        "caulfield",
-        "oakleigh",
-        "southern-metropolitan"
-      ],
-      "detail": "was caulfield, oakleigh"
-    },
-    {
-      "date": "2026-12-22",
-      "kind": "areas",
-      "registration": "243",
-      "registered_by": "Australian Labor Party",
-      "areas": [
-        "caulfield",
-        "prahran",
-        "southern-metropolitan"
-      ],
-      "detail": "was caulfield, prahran"
-    },
-    {
-      "date": "2026-12-22",
-      "kind": "areas",
-      "registration": "305",
-      "registered_by": "Australian Labor Party",
-      "areas": [
-        "caulfield",
-        "malvern",
-        "oakleigh",
-        "southern-metropolitan"
-      ],
-      "detail": "was caulfield, malvern, oakleigh"
-    },
-    {
-      "date": "2026-12-22",
-      "kind": "areas",
-      "registration": "373",
-      "registered_by": "Australian Labor Party",
-      "areas": [
-        "caulfield",
-        "malvern",
-        "southern-metropolitan"
-      ],
-      "detail": "was caulfield, malvern"
-    },
-    {
-      "date": "2026-12-22",
-      "kind": "areas",
-      "registration": "312",
-      "registered_by": "Victorian Socialists",
-      "areas": [
-        "caulfield",
-        "southern-metropolitan"
-      ],
-      "detail": "was caulfield"
-    },
-    {
-      "date": "2026-12-22",
-      "kind": "areas",
-      "registration": "520",
-      "registered_by": "Family First",
-      "areas": [
-        "caulfield",
-        "southern-metropolitan"
-      ],
-      "detail": "was caulfield"
-    },
-    {
-      "date": "2026-12-22",
-      "kind": "areas",
-      "registration": "675",
-      "registered_by": "Liberal",
-      "areas": [
-        "caulfield",
-        "southern-metropolitan"
-      ],
-      "detail": "was caulfield"
-    },
-    {
-      "date": "2026-12-22",
-      "kind": "areas",
-      "registration": "693",
-      "registered_by": "Liberal",
-      "areas": [
-        "caulfield",
-        "southern-metropolitan"
-      ],
-      "detail": "was caulfield"
-    },
-    {
-      "date": "2026-12-22",
-      "kind": "areas",
-      "registration": "794",
-      "registered_by": "Australian Labor Party",
-      "areas": [
-        "caulfield",
-        "prahran",
-        "southern-metropolitan"
-      ],
-      "detail": "was caulfield, prahran"
     }
   ]
 }
