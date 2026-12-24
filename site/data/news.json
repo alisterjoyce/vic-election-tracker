@@ -8,8 +8,14 @@
       "sources": "Source (outlet, the Bing News search, the leader searches, or articles added by hand) -> {status: ok | error | skipped, via: feed | sitemap | Bing News search | news_manual.json, url (what was read), page (the outlet's election page, if any), items (items read this run), last_7_days (election headlines from it dated in the last 7 days), message}"
     }
   },
-  "updated": "2026-12-24T12:16:19Z",
+  "updated": "2026-12-24T23:30:23Z",
   "statewide": [
+    {
+      "title": "Election was an \"unusual one\"",
+      "outlet": "The Warragul and Drouin Gazette",
+      "published": "2026-12-24T14:01:00Z",
+      "url": "https://www.thegazette.com.au/election-was-an-unusual-one/"
+    },
     {
       "title": "Children to face adult courts after Christmas Eve crime bill rush, but bail changes deferred",
       "outlet": "The Age",
@@ -27,6 +33,12 @@
       "outlet": "Australian Financial Review",
       "published": "2026-12-24T04:21:15Z",
       "url": "https://www.afr.com/politics/the-rich-listers-who-backed-the-victorian-liberals-to-help-crush-labor-20261224-p61ohi?ref=rss&utm_medium=rss&utm_source=rss_politics"
+    },
+    {
+      "title": "Jess Wilson delivers her first legislative wins in a bold Christmas sitting",
+      "outlet": "thetimes",
+      "published": "2026-12-24T04:21:00Z",
+      "url": "https://www.thetimes.com.au/world/54612-jess-wilson-delivers-her-first-legislative-wins-in-a-bold-christmas-sitting"
     },
     {
       "title": "Wilson’s bail laws at risk as Victorian parliament resumes",
@@ -297,18 +309,6 @@
       "outlet": "The Age",
       "published": "2026-12-20T09:00:00Z",
       "url": "https://www.theage.com.au/national/victoria/jess-wilson-s-to-do-list-design-grime-and-punishment-20261220-p61ntg.html?ref=rss&utm_medium=rss&utm_source=rss_national_victoria"
-    },
-    {
-      "title": "One Nation warns Jess Wilson over crime bills: ‘Slogans are not legislation’",
-      "outlet": "The Australian",
-      "published": "2026-12-19T21:50:00Z",
-      "url": "https://www.theaustralian.com.au/nation/politics/one-nation-warns-jess-wilson-over-crime-bills-slogans-are-not-legislation/news-story/97b7a9efec10ffab652224f74b8a987e"
-    },
-    {
-      "title": "Max Chandler-Mather weighs Griffith tilt as Greens plot Queensland resurrection",
-      "outlet": "The Australian",
-      "published": "2026-12-19T18:20:00Z",
-      "url": "https://www.theaustralian.com.au/nation/very-involved-max-chandlermather-weighs-griffith-tilt-as-greens-plot-queensland-resurrection/news-story/f59116926626b52c90ddf68586000dde"
     }
   ],
   "seats": {
@@ -1760,6 +1760,12 @@
         "url": "https://www.sbs.com.au/news/article/jess-wilson-victoria-landslide-upper-house-roadblock-christmas-bills-explained/nqhtlflmo"
       },
       {
+        "title": "Jess Wilson delivers her first legislative wins in a bold Christmas sitting",
+        "outlet": "thetimes",
+        "published": "2026-12-24T04:21:00Z",
+        "url": "https://www.thetimes.com.au/world/54612-jess-wilson-delivers-her-first-legislative-wins-in-a-bold-christmas-sitting"
+      },
+      {
         "title": "Wilson’s bail laws at risk as Victorian parliament resumes",
         "outlet": "Australian Financial Review",
         "published": "2026-12-23T23:27:26Z",
@@ -1800,12 +1806,6 @@
         "outlet": "The Australian",
         "published": "2026-12-23T08:00:00Z",
         "url": "https://www.theaustralian.com.au/nation/victorias-jess-wilson-backs-gas-and-cuts-off-snowy-20/audio/874d4e10aae4a6d9b3ac567841c70bac"
-      },
-      {
-        "title": "Jess Wilson fails in bid to pass protest laws ahead of Invasion Day rally as Victorian Greens, Labor and One Nation join forces",
-        "outlet": "Guardian Australia",
-        "published": "2026-12-23T02:50:06Z",
-        "url": "https://www.theguardian.com/australia-news/2026/dec/23/jess-wilson-protest-laws-invasion-day-rally-as-greens-labor-one-nation-join-forces-ntwnfb"
       }
     ],
     "kororoit": [],
@@ -2379,6 +2379,12 @@
       }
     ],
     "narracan": [
+      {
+        "title": "Election was an \"unusual one\"",
+        "outlet": "The Warragul and Drouin Gazette",
+        "published": "2026-12-24T14:01:00Z",
+        "url": "https://www.thegazette.com.au/election-was-an-unusual-one/"
+      },
       {
         "title": "Narracan result declared",
         "outlet": "The Warragul and Drouin Gazette",
@@ -3515,7 +3521,7 @@
       "url": "https://www.abc.net.au/news/feed/51120/rss.xml",
       "via": "feed and Bing News search",
       "items": 37,
-      "last_7_days": 2
+      "last_7_days": 1
     },
     "The Age": {
       "status": "ok",
@@ -3539,7 +3545,7 @@
       "url": "https://www.theguardian.com/australia-news/victorian-politics/rss",
       "via": "feed",
       "items": 20,
-      "last_7_days": 15
+      "last_7_days": 14
     },
     "SBS News": {
       "status": "ok",
@@ -3553,7 +3559,7 @@
       "page": "https://www.nine.com.au/australia-news/vic",
       "url": "https://www.nine.com.au/sitemaps/news/brands/nine",
       "via": "sitemap",
-      "items": 152,
+      "items": 170,
       "last_7_days": 0
     },
     "7News": {
@@ -3645,7 +3651,7 @@
       "status": "ok",
       "url": "https://www.bing.com/news/search?q=site%3Anews.com.au+%22Victorian+election%22",
       "via": "Bing News search",
-      "items": 35,
+      "items": 36,
       "message": "robots.txt disallows the whole site (checked 16 Nov 2026); no feed or sitemap can be read",
       "last_7_days": 2
     },
@@ -3653,7 +3659,7 @@
       "status": "ok",
       "url": "https://www.dailymail.co.uk/auhome/index.rss",
       "via": "feed",
-      "items": 79,
+      "items": 83,
       "last_7_days": 0
     },
     "Bendigo Advertiser": {
@@ -3714,9 +3720,9 @@
       "status": "ok",
       "url": "https://www.bing.com/news/search",
       "via": "Bing News search",
-      "items": 57,
+      "items": 53,
       "message": "10 searches for 5 party leaders",
-      "last_7_days": 10
+      "last_7_days": 3
     },
     "Added by hand": {
       "status": "ok",
@@ -3732,7 +3738,7 @@
       "via": "Bing News search",
       "items": 176,
       "message": "176 searches for 88 districts, plus 2 statewide",
-      "last_7_days": 24
+      "last_7_days": 10
     },
     "Google News": {
       "status": "skipped",
