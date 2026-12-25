@@ -15,7 +15,7 @@
       "reconciliation_electiontracker": "Written by scripts/refresh.py after the ABC step: candidacies listed by electiontracker.au (open data, CC BY 4.0) compared with candidates.json and regions.json tickets. {date (Melbourne), source, data_url, credit, totals: {listed, active, missing_from_tracker}, missing_from_tracker: [{contest, chamber, name, party, status, note?}]}. Report only: names are never added from it, and only name, party, contest and status are read"
     }
   },
-  "last_updated": "2026-12-24T23:30:26Z",
+  "last_updated": "2026-12-25T12:11:06Z",
   "election_date": "2026-11-28",
   "previous_election": {
     "date": "2022-11-26",
@@ -134,13 +134,13 @@
     "polls": {
       "status": "ok",
       "url": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_2026_Victorian_state_election",
-      "last_success": "2026-12-24T23:18:47Z",
+      "last_success": "2026-12-25T11:52:43Z",
       "message": "85 polls"
     },
     "vec_candidates": {
       "status": "ok",
       "url": "https://www.vec.vic.gov.au/voting/2026-state-election",
-      "last_success": "2026-12-24T12:08:03Z",
+      "last_success": "2026-12-25T12:00:11Z",
       "message": "1037 candidates (734 Assembly, 303 Council); ballot order published; 1037 matched, 0 new, 0 withdrawn, 0 change(s) since the last check",
       "ballot_drawn": true,
       "changes": 0
@@ -148,13 +148,13 @@
     "wikipedia_candidates": {
       "url": "https://en.wikipedia.org/wiki/Candidates_of_the_2026_Victorian_state_election",
       "status": "ok",
-      "last_success": "2026-12-24T23:18:54Z",
+      "last_success": "2026-12-25T11:52:44Z",
       "message": "730 assembly and 321 council names read; 0 assembly and 0 council added"
     },
     "abc_guide": {
       "url": "https://www.abc.net.au/news/elections/vic/2026/guide/electorates",
       "status": "ok",
-      "last_success": "2026-12-24T23:21:38Z",
+      "last_success": "2026-12-25T11:55:19Z",
       "message": "88 district pages, 0 districts updated; 0 candidates added, 4 not on the VEC's list (not added), 1 confirmed, 0 superseded"
     },
     "sportsbet": {
@@ -165,36 +165,36 @@
     "htv": {
       "url": "https://www.vec.vic.gov.au/voting/2026-state-election/how-to-vote-cards",
       "status": "ok",
-      "last_success": "2026-12-24T23:25:10Z",
-      "message": "1425 cards registered (4817 district or region listings); 2217 orders read, 292 unreadable, 2179 still to read; 41 Assembly and 17 Council candidates with no card",
-      "changes": 0
+      "last_success": "2026-12-25T12:06:01Z",
+      "message": "1404 cards registered (4485 district or region listings); 2265 orders read, 277 unreadable, 1812 still to read; 41 Assembly and 102 Council candidates with no card",
+      "changes": 322
     },
     "news": {
       "status": "ok",
       "url": "https://www.bing.com/news/search",
-      "last_success": "2026-12-24T23:30:26Z",
-      "message": "50 statewide, 505 seat items"
+      "last_success": "2026-12-25T12:11:06Z",
+      "message": "50 statewide, 504 seat items"
     },
     "changelog": {
       "status": "ok",
-      "last_success": "2026-12-24T23:30:26Z",
+      "last_success": "2026-12-25T12:11:06Z",
       "message": "1 new entries"
     },
     "electiontracker": {
       "url": "https://electiontracker.au/data/vic2026/candidates.json",
       "status": "ok",
-      "last_success": "2026-12-24T23:21:39Z",
+      "last_success": "2026-12-25T11:55:20Z",
       "message": "4 active candidacies; 0 not in the tracker"
     },
     "aeforecasts": {
       "url": "https://www.aeforecasts.com/forecast-api/election-summary/2026vic/regular",
       "status": "ok",
-      "last_success": "2026-12-24T23:21:45Z",
+      "last_success": "2026-12-25T11:55:24Z",
       "message": "Model of 2026-11-28T06:16:11Z (Final pre-election forecast), 88 districts"
     },
     "redbridge": {
       "url": "https://redbridgegroup.com.au/post-sitemap.xml",
-      "status": "ok",
+      "status": "error",
       "last_success": "2026-12-24T23:21:49Z",
       "newer": [
         {
@@ -202,11 +202,11 @@
           "lastmod": "2026-11-11"
         }
       ],
-      "message": "1 page(s) newer than the model held (2026-10-26)"
+      "message": "HTTPSConnectionPool(host='redbridgegroup.com.au', port=443): Max retries exceeded with url: /post-sitemap.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='redbridgegroup.com.au', port=443) at 0x7f8720e22ed0>, 'Connection to redbridgegroup.com.au timed out. (connect timeout=30)'))"
     },
     "profiles": {
       "status": "ok",
-      "last_success": "2026-12-24T23:30:26Z",
+      "last_success": "2026-12-25T12:11:06Z",
       "stranded": [],
       "message": "1043 profiles; 0 without an active candidacy; 6 of candidates who withdrew or didn't nominate (kept)",
       "moved": [],
@@ -222,13 +222,13 @@
     "electiontracker_retirements": {
       "url": "https://electiontracker.au/data/vic2026/retirements.json",
       "status": "ok",
-      "last_success": "2026-12-24T23:21:40Z",
+      "last_success": "2026-12-25T11:55:21Z",
       "message": "28 listed; 0 flags set; 0 to check by hand"
     },
     "electiontracker_policies": {
       "url": "https://electiontracker.au/data/vic2026/policies.json",
       "status": "ok",
-      "last_success": "2026-12-24T23:21:42Z",
+      "last_success": "2026-12-25T11:55:24Z",
       "message": "74 party-issue records, 364 sourced claims"
     },
     "aggregate_bludgertrack": {
@@ -246,7 +246,7 @@
     "aggregate_electiontracker": {
       "url": "https://electiontracker.au/data/vic2026/poll-average.json",
       "status": "ok",
-      "last_success": "2026-12-24T23:18:54Z",
+      "last_success": "2026-12-25T11:52:44Z",
       "message": "as of 2026-11-26: ALP 20.6, LNP 32.8, ONP 20.0, GRN 15.1, OTH 11.5"
     },
     "vec_voting_centres": {
@@ -258,7 +258,7 @@
     "vec_early_votes": {
       "url": "https://www.vec.vic.gov.au/voting/2026-state-election/voting-statistics",
       "status": "ok",
-      "last_success": "2026-12-24T23:25:24Z",
+      "last_success": "2026-12-25T12:06:07Z",
       "message": "24 days to 2026-12-11; 88 districts"
     },
     "pollbludger_guide": {
@@ -270,7 +270,7 @@
     "electiontracker_polls": {
       "url": "https://electiontracker.au/data/vic2026/polls.json",
       "status": "ok",
-      "last_success": "2026-12-24T23:18:47Z",
+      "last_success": "2026-12-25T11:52:43Z",
       "message": "42 polls in the ledger"
     }
   },
