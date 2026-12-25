@@ -8,8 +8,14 @@
       "sources": "Source (outlet, the Bing News search, the leader searches, or articles added by hand) -> {status: ok | error | skipped, via: feed | sitemap | Bing News search | news_manual.json, url (what was read), page (the outlet's election page, if any), items (items read this run), last_7_days (election headlines from it dated in the last 7 days), message}"
     }
   },
-  "updated": "2026-12-25T12:11:02Z",
+  "updated": "2026-12-25T23:30:18Z",
   "statewide": [
+    {
+      "title": "Jess Wilson warns One Nation over ‘unreasonable’ demands as Victorian bail bill stalls",
+      "outlet": "news.com.au",
+      "published": "2026-12-25T13:18:00Z",
+      "url": "https://www.news.com.au/national/victoria/courts-law/jess-wilson-warns-one-nation-over-unreasonable-demands-as-victorian-bail-bill-stalls/news-story/4318f9be34060a65acc924afed51d8f3"
+    },
     {
       "title": "Rough start for Wilson government’s agenda",
       "outlet": "The Age",
@@ -303,12 +309,6 @@
       "outlet": "The Age",
       "published": "2026-12-20T12:00:00Z",
       "url": "https://www.theage.com.au/topic/victorian-election-jdw"
-    },
-    {
-      "title": "Jess Wilson’s Victoria. From Apology and Treaty to rejection",
-      "outlet": "Michael West Media",
-      "published": "2026-12-20T10:30:00Z",
-      "url": "https://michaelwest.com.au/jess-wilsons-victoria-from-apology-and-treaty-to-hate/"
     }
   ],
   "seats": {
@@ -566,12 +566,6 @@
         "outlet": "Bendigo Advertiser",
         "published": "2026-11-13T19:30:00Z",
         "url": "https://www.bendigoadvertiser.com.au/story/9390420/bendigo-labor-candidates-fight-to-retain-party-heartland/?src=rss"
-      },
-      {
-        "title": "Maree Edwards's departure leaves Labor heartland exposed, three months from election",
-        "outlet": "ABC News",
-        "published": "2026-08-27T19:15:00Z",
-        "url": "https://www.abc.net.au/news/2026-08-28/maree-edwards-labor-bendigo-jacinta-allan-state-election/107088088"
       }
     ],
     "bentleigh": [
@@ -677,6 +671,12 @@
       }
     ],
     "brighton": [
+      {
+        "title": "A note to new Victorian A-G James Newbury: One Nation holding up your crime reforms isn’t being difficult - it’s being responsible",
+        "outlet": "News24",
+        "published": "2026-12-25T10:00:00Z",
+        "url": "https://www.news24.com.au/opinion/a-note-to-new-victorian-ag-james-newbury-one-nation-holding-up-your-crime-reforms-isnt-being-difficult-its-being-responsible/news-story/15078182a121f622035c9f18bc91fb48"
+      },
       {
         "title": "Measured pragmatist or culture warrior? Two sides of Jess Wilson on show as new Victorian premier",
         "outlet": "Guardian Australia",
@@ -1742,6 +1742,12 @@
     ],
     "kew": [
       {
+        "title": "Jess Wilson warns One Nation over ‘unreasonable’ demands as Victorian bail bill stalls",
+        "outlet": "news.com.au",
+        "published": "2026-12-25T13:18:00Z",
+        "url": "https://www.news.com.au/national/victoria/courts-law/jess-wilson-warns-one-nation-over-unreasonable-demands-as-victorian-bail-bill-stalls/news-story/4318f9be34060a65acc924afed51d8f3"
+      },
+      {
         "title": "Rough start for Wilson government’s agenda",
         "outlet": "The Age",
         "published": "2026-12-25T09:00:00Z",
@@ -1794,12 +1800,6 @@
         "outlet": "MacroBusiness",
         "published": "2026-12-23T14:00:00Z",
         "url": "https://www.macrobusiness.com.au/2026/12/stop-the-privatisation-of-melbournes-sewage-system/"
-      },
-      {
-        "title": "Victoria voted Labor out. What will Jess Wilson put in its place?",
-        "outlet": "thetimes",
-        "published": "2026-12-23T09:32:00Z",
-        "url": "https://www.thetimes.com.au/world/54528-victoria-voted-labor-out-what-will-jess-wilson-put-in-its-place"
       }
     ],
     "kororoit": [],
@@ -2862,6 +2862,12 @@
         "url": "https://www.greenleft.org.au/2026/1468/analysis/gabrielle-de-vietri-victorian-greens-bring-hope-back-politics"
       },
       {
+        "title": "Victoria's Greens sweep inner city Melbourne as Labor vote collapses",
+        "outlet": "ABC News",
+        "published": "2026-11-28T16:30:00Z",
+        "url": "https://www.abc.net.au/news/2026-11-29/greens-celebrate-historic-victorian-success/107438624"
+      },
+      {
         "title": "Coalition to privatise Melbourne sewage plants and sell state land and renewables if it wins election",
         "outlet": "Guardian Australia",
         "published": "2026-11-26T18:35:00Z",
@@ -3539,7 +3545,7 @@
       "url": "https://www.theguardian.com/australia-news/victorian-politics/rss",
       "via": "feed",
       "items": 20,
-      "last_7_days": 11
+      "last_7_days": 10
     },
     "SBS News": {
       "status": "ok",
@@ -3553,7 +3559,7 @@
       "page": "https://www.nine.com.au/australia-news/vic",
       "url": "https://www.nine.com.au/sitemaps/news/brands/nine",
       "via": "sitemap",
-      "items": 108,
+      "items": 125,
       "last_7_days": 0
     },
     "7News": {
@@ -3579,7 +3585,7 @@
       "via": "Bing News search",
       "items": 12,
       "message": "robots.txt disallows the whole site (checked 16 Nov 2026)",
-      "last_7_days": 2
+      "last_7_days": 3
     },
     "The Australian": {
       "status": "ok",
@@ -3594,7 +3600,7 @@
       "url": "https://www.afr.com/rss/politics.xml",
       "via": "feed",
       "items": 20,
-      "last_7_days": 2
+      "last_7_days": 1
     },
     "AAP": {
       "status": "ok",
@@ -3647,13 +3653,13 @@
       "via": "Bing News search",
       "items": 35,
       "message": "robots.txt disallows the whole site (checked 16 Nov 2026); no feed or sitemap can be read",
-      "last_7_days": 1
+      "last_7_days": 2
     },
     "Daily Mail Australia": {
       "status": "ok",
       "url": "https://www.dailymail.co.uk/auhome/index.rss",
       "via": "feed",
-      "items": 86,
+      "items": 89,
       "last_7_days": 0
     },
     "Bendigo Advertiser": {
@@ -3714,9 +3720,9 @@
       "status": "ok",
       "url": "https://www.bing.com/news/search",
       "via": "Bing News search",
-      "items": 51,
+      "items": 54,
       "message": "10 searches for 5 party leaders",
-      "last_7_days": 3
+      "last_7_days": 9
     },
     "Added by hand": {
       "status": "ok",
@@ -3732,7 +3738,7 @@
       "via": "Bing News search",
       "items": 176,
       "message": "176 searches for 88 districts, plus 2 statewide",
-      "last_7_days": 8
+      "last_7_days": 5
     },
     "Google News": {
       "status": "skipped",
