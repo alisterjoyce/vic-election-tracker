@@ -17,15 +17,15 @@
   "registration_opens": "2026-11-10",
   "registration_closes": "2026-11-20",
   "source_url": "https://www.vec.vic.gov.au/voting/2026-state-election/how-to-vote-cards",
-  "last_checked": "2026-12-25T23:21:34Z",
-  "pending": 2016,
+  "last_checked": "2026-12-26T11:29:31Z",
+  "pending": 1909,
   "coverage": {
     "cards": 1425,
     "listings": 4817,
-    "orders_read": 2362,
+    "orders_read": 2447,
     "orders_image": 0,
     "orders_same_as": 141,
-    "orders_unreadable": 298,
+    "orders_unreadable": 320,
     "districts_with_cards": 88,
     "regions_with_cards": 8,
     "by_party": {
@@ -2497,6 +2497,7 @@
       ],
       "party": "ALP",
       "candidate": null,
+      "read_on": "2026-12-26",
       "orders": {
         "bentleigh": {
           "status": "read",
@@ -2525,9 +2526,29 @@
           ]
         },
         "southern-metropolitan": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "atl": [
+            "A",
+            "C",
+            "K",
+            "B",
+            "G",
+            "F"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 3,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 3,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -2949,6 +2970,7 @@
       ],
       "party": "ALP",
       "candidate": null,
+      "read_on": "2026-12-26",
       "orders": {
         "bendigo-east": {
           "status": "read",
@@ -2980,9 +3002,29 @@
           ]
         },
         "northern-victoria": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "atl": [
+            "C",
+            "I",
+            "L",
+            "K",
+            "E",
+            "J"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 4,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 4,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -3069,6 +3111,7 @@
       ],
       "party": "ALP",
       "candidate": null,
+      "read_on": "2026-12-26",
       "orders": {
         "bendigo-west": {
           "status": "read",
@@ -3098,9 +3141,29 @@
           ]
         },
         "northern-victoria": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "atl": [
+            "C",
+            "I",
+            "L",
+            "K",
+            "E",
+            "J"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 4,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 4,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -4822,6 +4885,7 @@
       ],
       "party": "ALP",
       "candidate": null,
+      "read_on": "2026-12-26",
       "orders": {
         "bentleigh": {
           "status": "read",
@@ -4877,19 +4941,16 @@
           ]
         },
         "sandringham": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         },
         "south-eastern-metropolitan": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         },
         "southern-metropolitan": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -5208,6 +5269,7 @@
       ],
       "party": "ALP",
       "candidate": null,
+      "read_on": "2026-12-26",
       "orders": {
         "bentleigh": {
           "status": "read",
@@ -5236,14 +5298,55 @@
           ]
         },
         "oakleigh": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "DIMOPOULOS, Steve",
+            "HSIEH, Hsiang-Han",
+            "BUGTER, Rowdy",
+            "JUNG, Martin",
+            "GRINTER, Matthew",
+            "CARTER, Brooke"
+          ],
+          "via": "text",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 2,
+            "LNP": 4,
+            "ONP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 2,
+              "of_n": 4
+            }
+          ]
         },
         "southern-metropolitan": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "atl": [
+            "A",
+            "C",
+            "K",
+            "B",
+            "G",
+            "F"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 3,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 3,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -7623,6 +7726,7 @@
       ],
       "party": "VS",
       "candidate": null,
+      "read_on": "2026-12-26",
       "orders": {
         "bendigo-west": {
           "status": "read",
@@ -7644,9 +7748,19 @@
           }
         },
         "northern-victoria": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "atl": [
+            "M",
+            "K",
+            "I",
+            "L",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 2,
+            "ALP": 5
+          }
         }
       }
     },
@@ -8051,6 +8165,7 @@
       ],
       "party": "VS",
       "candidate": null,
+      "read_on": "2026-12-26",
       "orders": {
         "bendigo-east": {
           "status": "read",
@@ -8074,9 +8189,19 @@
           }
         },
         "northern-victoria": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "atl": [
+            "M",
+            "K",
+            "I",
+            "L",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 2,
+            "ALP": 5
+          }
         }
       }
     },
@@ -9112,6 +9237,7 @@
       ],
       "party": "ALP",
       "candidate": null,
+      "read_on": "2026-12-26",
       "orders": {
         "bendigo-east": {
           "status": "read",
@@ -9170,9 +9296,29 @@
           ]
         },
         "northern-victoria": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "atl": [
+            "C",
+            "I",
+            "L",
+            "K",
+            "E",
+            "J"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 4,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 4,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -14197,6 +14343,7 @@
       ],
       "party": "NAT",
       "candidate": null,
+      "read_on": "2026-12-26",
       "orders": {
         "bendigo-east": {
           "status": "unreadable",
@@ -14219,47 +14366,51 @@
           "note": "unreadable, see card"
         },
         "lowan": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         },
         "mildura": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         },
         "morwell": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         },
         "murray-plains": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         },
         "ovens-valley": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         },
         "ripon": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         },
         "shepparton": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         },
         "northern-victoria": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "atl": [
+            "J",
+            "F",
+            "D",
+            "H",
+            "E"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 4
+          }
         },
         "western-victoria": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -14277,15 +14428,15 @@
       ],
       "party": "NAT",
       "candidate": null,
+      "read_on": "2026-12-26",
       "orders": {
         "bendigo-east": {
           "status": "unreadable",
           "note": "unreadable, see card"
         },
         "northern-victoria": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -14813,15 +14964,15 @@
       ],
       "party": "NAT",
       "candidate": null,
+      "read_on": "2026-12-26",
       "orders": {
         "bendigo-west": {
           "status": "unreadable",
           "note": "unreadable, see card"
         },
         "northern-victoria": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -16334,6 +16485,7 @@
       ],
       "party": "FF",
       "candidate": null,
+      "read_on": "2026-12-26",
       "orders": {
         "bendigo-west": {
           "status": "read",
@@ -16355,9 +16507,8 @@
           }
         },
         "northern-victoria": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -18266,6 +18417,7 @@
       ],
       "party": "LIB",
       "candidate": null,
+      "read_on": "2026-12-26",
       "orders": {
         "benambra": {
           "status": "read",
@@ -18297,9 +18449,19 @@
           ]
         },
         "northern-victoria": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "atl": [
+            "J",
+            "D",
+            "F",
+            "H",
+            "E"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 4
+          }
         }
       }
     },
@@ -22148,6 +22310,7 @@
       ],
       "party": "FF",
       "candidate": null,
+      "read_on": "2026-12-26",
       "orders": {
         "benambra": {
           "status": "read",
@@ -22171,9 +22334,8 @@
           }
         },
         "northern-victoria": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -22348,6 +22510,7 @@
       ],
       "party": "FF",
       "candidate": null,
+      "read_on": "2026-12-26",
       "orders": {
         "bendigo-west": {
           "status": "read",
@@ -22369,9 +22532,8 @@
           }
         },
         "northern-victoria": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -22389,6 +22551,7 @@
       ],
       "party": "FF",
       "candidate": null,
+      "read_on": "2026-12-26",
       "orders": {
         "bendigo-east": {
           "status": "read",
@@ -22412,9 +22575,8 @@
           }
         },
         "northern-victoria": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -23115,6 +23277,8 @@
           "same_as": [
             "74",
             "78",
+            "83",
+            "256",
             "268",
             "275",
             "292",
@@ -23308,6 +23472,8 @@
           "same_as": [
             "74",
             "78",
+            "83",
+            "256",
             "268",
             "275",
             "292",
@@ -24246,6 +24412,8 @@
           "same_as": [
             "74",
             "78",
+            "83",
+            "256",
             "268",
             "275",
             "292",
@@ -27214,15 +27382,25 @@
       ],
       "party": "ONP",
       "candidate": null,
+      "read_on": "2026-12-26",
       "orders": {
         "bendigo-west": {
           "status": "unreadable",
           "note": "unreadable, see card"
         },
         "northern-victoria": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "atl": [
+            "H",
+            "E",
+            "D",
+            "A",
+            "G"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ONP": 1
+          }
         }
       }
     },
@@ -27401,15 +27579,25 @@
       ],
       "party": "ONP",
       "candidate": null,
+      "read_on": "2026-12-26",
       "orders": {
         "bendigo-east": {
           "status": "unreadable",
           "note": "unreadable, see card"
         },
         "northern-victoria": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "atl": [
+            "H",
+            "E",
+            "D",
+            "A",
+            "G"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ONP": 1
+          }
         }
       }
     },
@@ -31163,6 +31351,7 @@
       ],
       "party": "ALP",
       "candidate": null,
+      "read_on": "2026-12-26",
       "orders": {
         "bendigo-east": {
           "status": "read",
@@ -31221,9 +31410,29 @@
           ]
         },
         "northern-victoria": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "atl": [
+            "C",
+            "I",
+            "L",
+            "K",
+            "E",
+            "J"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 4,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 4,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -34054,15 +34263,25 @@
       ],
       "party": "ONP",
       "candidate": null,
+      "read_on": "2026-12-26",
       "orders": {
         "benambra": {
           "status": "unreadable",
           "note": "unreadable, see card"
         },
         "northern-victoria": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "atl": [
+            "H",
+            "E",
+            "D",
+            "A",
+            "G"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ONP": 1
+          }
         }
       }
     },
@@ -40477,6 +40696,7 @@
       ],
       "party": "GRN",
       "candidate": null,
+      "read_on": "2026-12-26",
       "orders": {
         "benambra": {
           "status": "read",
@@ -40558,19 +40778,58 @@
           }
         },
         "narracan": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "WEAVER, Alyssa",
+            "PAGE, Moss",
+            "LANGLEY, Jannette",
+            "FARNHAM, Wayne",
+            "DETHLEFS, Geoff",
+            "LUCAS, Ben"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 4,
+            "ONP": 6
+          }
         },
         "ovens-valley": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "GILBERT, Benjamin",
+            "MANNING, Steve",
+            "LITCHFIELD, Sue",
+            "MURPHY, Bronwyn",
+            "SMITH, Jennifer",
+            "McCURDY, Tim",
+            "FIDGE, Julian",
+            "NORTON-SMITH, Carol",
+            "ROUEL, James"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 6,
+            "ONP": 9
+          }
         },
         "eastern-victoria": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "atl": [
+            "K",
+            "A",
+            "F",
+            "D",
+            "G"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -40857,6 +41116,7 @@
       ],
       "party": "AJP",
       "candidate": null,
+      "read_on": "2026-12-26",
       "orders": {
         "bendigo-west": {
           "status": "read",
@@ -40878,9 +41138,11 @@
           }
         },
         "northern-victoria": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "atl": [
+            "I"
+          ],
+          "via": "text",
+          "status": "read"
         }
       }
     },
@@ -40967,15 +41229,18 @@
       ],
       "party": "AJP",
       "candidate": null,
+      "read_on": "2026-12-26",
       "orders": {
         "bendigo-east": {
           "status": "unreadable",
           "note": "unreadable, see card"
         },
         "northern-victoria": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "atl": [
+            "I"
+          ],
+          "via": "text",
+          "status": "read"
         }
       }
     },
@@ -40993,15 +41258,18 @@
       ],
       "party": "AJP",
       "candidate": null,
+      "read_on": "2026-12-26",
       "orders": {
         "benambra": {
           "status": "unreadable",
           "note": "unreadable, see card"
         },
         "northern-victoria": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "atl": [
+            "I"
+          ],
+          "via": "text",
+          "status": "read"
         }
       }
     },
@@ -41387,6 +41655,7 @@
       ],
       "party": "VS",
       "candidate": null,
+      "read_on": "2026-12-26",
       "orders": {
         "benambra": {
           "status": "read",
@@ -41489,39 +41758,140 @@
           }
         },
         "macedon": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "WILSON, Catherine",
+            "MCRAE MCLEOD, Marley",
+            "KORINFSKY, Natalie",
+            "DEATH, Annette",
+            "BONANNO, Dom",
+            "SETON, Michael",
+            "KENDALL, Kate",
+            "MAYNE, Bernadette",
+            "PAROLIN, Damien"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 2,
+            "ALP": 4,
+            "LNP": 7,
+            "ONP": 9
+          }
         },
         "mildura": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "NAYEF, Renee",
+            "CLEMENTS, Katie",
+            "FRIES, Vanessa",
+            "ZIGOURAS, Stella",
+            "BENHAM, Jade",
+            "NTAHOMVUKIYE, Joselyne",
+            "COOPER, Guy"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 2,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 7
+          }
         },
         "murray-plains": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "SANIF, Asyiqin",
+            "COOK, Zoe",
+            "COLLARD, Peita",
+            "GRUNDY, Christine",
+            "HOSKING, Brett",
+            "MCDONALD, Ewan",
+            "SMITH, Garner"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 2,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 7
+          }
         },
         "ovens-valley": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "MURPHY, Bronwyn",
+            "GILBERT, Benjamin",
+            "LITCHFIELD, Sue",
+            "MANNING, Steve",
+            "SMITH, Jennifer",
+            "McCURDY, Tim",
+            "FIDGE, Julian",
+            "NORTON-SMITH, Carol",
+            "ROUEL, James"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 2,
+            "ALP": 5,
+            "LNP": 6,
+            "ONP": 9
+          }
         },
         "shepparton": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "HOCKING, Karen",
+            "VERNEY, Grace",
+            "COSTA, Lou",
+            "MURPHY-GINGER, Faith",
+            "FIN, Cayla",
+            "VARKEY, Johnson",
+            "SALI, Shane",
+            "WHITE, Alison",
+            "BRYANT, Phillip"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 2,
+            "ALP": 5,
+            "LNP": 7,
+            "ONP": 9
+          }
         },
         "yan-yean": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "BELL, Andrew",
+            "MOHAMMED, Gufran",
+            "OKATAN, Sinan",
+            "KATHAGE, Lauren",
+            "DOW, Amanda",
+            "CHEERS, Troy",
+            "HALL, James",
+            "JOHNSON, Jeremy"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 2,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 8
+          }
         },
         "northern-victoria": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "atl": [
+            "M",
+            "K",
+            "I",
+            "L",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 2,
+            "ALP": 5
+          }
         }
       }
     },
@@ -47294,6 +47664,7 @@
       ],
       "party": "GRN",
       "candidate": null,
+      "read_on": "2026-12-26",
       "orders": {
         "bendigo-east": {
           "status": "read",
@@ -47356,34 +47727,121 @@
           }
         },
         "macedon": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "MCRAE MCLEOD, Marley",
+            "KORINFSKY, Natalie",
+            "WILSON, Catherine",
+            "DEATH, Annette",
+            "SETON, Michael",
+            "BONANNO, Dom",
+            "KENDALL, Kate",
+            "MAYNE, Bernadette",
+            "PAROLIN, Damien"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 7,
+            "ONP": 9
+          }
         },
         "murray-plains": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "COOK, Zoe",
+            "SANIF, Asyiqin",
+            "COLLARD, Peita",
+            "GRUNDY, Christine",
+            "HOSKING, Brett",
+            "MCDONALD, Ewan",
+            "SMITH, Garner"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 7
+          }
         },
         "ovens-valley": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "GILBERT, Benjamin",
+            "MANNING, Steve",
+            "LITCHFIELD, Sue",
+            "MURPHY, Bronwyn",
+            "SMITH, Jennifer",
+            "McCURDY, Tim",
+            "FIDGE, Julian",
+            "NORTON-SMITH, Carol",
+            "ROUEL, James"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 6,
+            "ONP": 9
+          }
         },
         "shepparton": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "VERNEY, Grace",
+            "COSTA, Lou",
+            "HOCKING, Karen",
+            "MURPHY-GINGER, Faith",
+            "FIN, Cayla",
+            "VARKEY, Johnson",
+            "SALI, Shane",
+            "WHITE, Alison",
+            "BRYANT, Phillip"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 7,
+            "ONP": 9
+          }
         },
         "yan-yean": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "MOHAMMED, Gufran",
+            "BELL, Andrew",
+            "OKATAN, Sinan",
+            "KATHAGE, Lauren",
+            "DOW, Amanda",
+            "CHEERS, Troy",
+            "HALL, James",
+            "JOHNSON, Jeremy"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 8
+          }
         },
         "northern-victoria": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "atl": [
+            "K",
+            "I",
+            "M",
+            "L",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -48195,6 +48653,7 @@
       ],
       "party": "GRN",
       "candidate": null,
+      "read_on": "2026-12-26",
       "orders": {
         "benambra": {
           "status": "read",
@@ -48276,19 +48735,61 @@
           }
         },
         "ovens-valley": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "GILBERT, Benjamin",
+            "MANNING, Steve",
+            "LITCHFIELD, Sue",
+            "MURPHY, Bronwyn",
+            "SMITH, Jennifer",
+            "McCURDY, Tim",
+            "FIDGE, Julian",
+            "NORTON-SMITH, Carol",
+            "ROUEL, James"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 6,
+            "ONP": 9
+          }
         },
         "shepparton": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "VERNEY, Grace",
+            "COSTA, Lou",
+            "HOCKING, Karen",
+            "MURPHY-GINGER, Faith",
+            "FIN, Cayla",
+            "VARKEY, Johnson",
+            "SALI, Shane",
+            "WHITE, Alison",
+            "BRYANT, Phillip"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 7,
+            "ONP": 9
+          }
         },
         "northern-victoria": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "atl": [
+            "K",
+            "I",
+            "M",
+            "L",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -48540,6 +49041,7 @@
       ],
       "party": "GRN",
       "candidate": null,
+      "read_on": "2026-12-26",
       "orders": {
         "bendigo-east": {
           "status": "read",
@@ -48582,19 +49084,64 @@
           }
         },
         "macedon": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "MCRAE MCLEOD, Marley",
+            "KORINFSKY, Natalie",
+            "WILSON, Catherine",
+            "DEATH, Annette",
+            "SETON, Michael",
+            "BONANNO, Dom",
+            "KENDALL, Kate",
+            "MAYNE, Bernadette",
+            "PAROLIN, Damien"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 7,
+            "ONP": 9
+          }
         },
         "ripon": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "DRYLIE, Tim",
+            "BRENNAN-JONES, Taylah",
+            "HAYLETT, Martha",
+            "QUINCE, Bernard",
+            "READ, Megan",
+            "ARMSTRONG, Jo",
+            "WOJTKOWSKI, Krzysztof",
+            "MCGRATH, Mark",
+            "SKRUZNY, Ronald",
+            "BARRY, Jeff",
+            "ANDREI, Trevor Scott",
+            "BUXTON, Donna"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 5,
+            "ONP": 12
+          }
         },
         "northern-victoria": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "atl": [
+            "K",
+            "I",
+            "M",
+            "L",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -48951,22 +49498,22 @@
         },
         "macedon": {
           "status": "pending",
-          "tried": "2026-12-25",
+          "tried": "2026-12-26",
           "note": "the VEC's link to this card didn't open"
         },
         "murray-plains": {
           "status": "pending",
-          "tried": "2026-12-25",
+          "tried": "2026-12-26",
           "note": "the VEC's link to this card didn't open"
         },
         "ripon": {
           "status": "pending",
-          "tried": "2026-12-25",
+          "tried": "2026-12-26",
           "note": "the VEC's link to this card didn't open"
         },
         "northern-victoria": {
           "status": "pending",
-          "tried": "2026-12-25",
+          "tried": "2026-12-26",
           "note": "the VEC's link to this card didn't open"
         }
       }
@@ -49620,6 +50167,7 @@
       ],
       "party": "GRN",
       "candidate": null,
+      "read_on": "2026-12-26",
       "orders": {
         "bendigo-east": {
           "status": "read",
@@ -49682,34 +50230,121 @@
           }
         },
         "macedon": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "MCRAE MCLEOD, Marley",
+            "KORINFSKY, Natalie",
+            "WILSON, Catherine",
+            "DEATH, Annette",
+            "SETON, Michael",
+            "BONANNO, Dom",
+            "KENDALL, Kate",
+            "MAYNE, Bernadette",
+            "PAROLIN, Damien"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 7,
+            "ONP": 9
+          }
         },
         "murray-plains": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "COOK, Zoe",
+            "SANIF, Asyiqin",
+            "COLLARD, Peita",
+            "GRUNDY, Christine",
+            "HOSKING, Brett",
+            "MCDONALD, Ewan",
+            "SMITH, Garner"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 7
+          }
         },
         "ovens-valley": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "GILBERT, Benjamin",
+            "MANNING, Steve",
+            "LITCHFIELD, Sue",
+            "MURPHY, Bronwyn",
+            "SMITH, Jennifer",
+            "McCURDY, Tim",
+            "FIDGE, Julian",
+            "NORTON-SMITH, Carol",
+            "ROUEL, James"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 6,
+            "ONP": 9
+          }
         },
         "shepparton": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "VERNEY, Grace",
+            "COSTA, Lou",
+            "HOCKING, Karen",
+            "MURPHY-GINGER, Faith",
+            "FIN, Cayla",
+            "VARKEY, Johnson",
+            "SALI, Shane",
+            "WHITE, Alison",
+            "BRYANT, Phillip"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 7,
+            "ONP": 9
+          }
         },
         "yan-yean": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "MOHAMMED, Gufran",
+            "BELL, Andrew",
+            "OKATAN, Sinan",
+            "KATHAGE, Lauren",
+            "DOW, Amanda",
+            "CHEERS, Troy",
+            "HALL, James",
+            "JOHNSON, Jeremy"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 8
+          }
         },
         "northern-victoria": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "atl": [
+            "K",
+            "I",
+            "M",
+            "L",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -50169,6 +50804,7 @@
       ],
       "party": "GRN",
       "candidate": null,
+      "read_on": "2026-12-26",
       "orders": {
         "benambra": {
           "status": "read",
@@ -50211,14 +50847,40 @@
           }
         },
         "ovens-valley": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "GILBERT, Benjamin",
+            "MANNING, Steve",
+            "LITCHFIELD, Sue",
+            "MURPHY, Bronwyn",
+            "SMITH, Jennifer",
+            "McCURDY, Tim",
+            "FIDGE, Julian",
+            "NORTON-SMITH, Carol",
+            "ROUEL, James"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 6,
+            "ONP": 9
+          }
         },
         "northern-victoria": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "atl": [
+            "K",
+            "I",
+            "M",
+            "L",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -50880,6 +51542,7 @@
       ],
       "party": "GRN",
       "candidate": null,
+      "read_on": "2026-12-26",
       "orders": {
         "bendigo-east": {
           "status": "read",
@@ -50922,29 +51585,102 @@
           }
         },
         "mildura": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "CLEMENTS, Katie",
+            "FRIES, Vanessa",
+            "NAYEF, Renee",
+            "ZIGOURAS, Stella",
+            "BENHAM, Jade",
+            "NTAHOMVUKIYE, Joselyne",
+            "COOPER, Guy"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 7
+          }
         },
         "murray-plains": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "COOK, Zoe",
+            "SANIF, Asyiqin",
+            "COLLARD, Peita",
+            "GRUNDY, Christine",
+            "HOSKING, Brett",
+            "MCDONALD, Ewan",
+            "SMITH, Garner"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 7
+          }
         },
         "ripon": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "DRYLIE, Tim",
+            "BRENNAN-JONES, Taylah",
+            "HAYLETT, Martha",
+            "QUINCE, Bernard",
+            "READ, Megan",
+            "ARMSTRONG, Jo",
+            "WOJTKOWSKI, Krzysztof",
+            "MCGRATH, Mark",
+            "SKRUZNY, Ronald",
+            "BARRY, Jeff",
+            "ANDREI, Trevor Scott",
+            "BUXTON, Donna"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 5,
+            "ONP": 12
+          }
         },
         "shepparton": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "VERNEY, Grace",
+            "COSTA, Lou",
+            "HOCKING, Karen",
+            "MURPHY-GINGER, Faith",
+            "FIN, Cayla",
+            "VARKEY, Johnson",
+            "SALI, Shane",
+            "WHITE, Alison",
+            "BRYANT, Phillip"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 7,
+            "ONP": 9
+          }
         },
         "northern-victoria": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "atl": [
+            "K",
+            "I",
+            "M",
+            "L",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -51202,6 +51938,7 @@
       ],
       "party": "GRN",
       "candidate": null,
+      "read_on": "2026-12-26",
       "orders": {
         "bendigo-east": {
           "status": "read",
@@ -51244,19 +51981,64 @@
           }
         },
         "macedon": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "MCRAE MCLEOD, Marley",
+            "KORINFSKY, Natalie",
+            "WILSON, Catherine",
+            "DEATH, Annette",
+            "SETON, Michael",
+            "BONANNO, Dom",
+            "KENDALL, Kate",
+            "MAYNE, Bernadette",
+            "PAROLIN, Damien"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 7,
+            "ONP": 9
+          }
         },
         "ripon": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "DRYLIE, Tim",
+            "BRENNAN-JONES, Taylah",
+            "HAYLETT, Martha",
+            "QUINCE, Bernard",
+            "READ, Megan",
+            "ARMSTRONG, Jo",
+            "WOJTKOWSKI, Krzysztof",
+            "MCGRATH, Mark",
+            "SKRUZNY, Ronald",
+            "BARRY, Jeff",
+            "ANDREI, Trevor Scott",
+            "BUXTON, Donna"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 5,
+            "ONP": 12
+          }
         },
         "northern-victoria": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "atl": [
+            "K",
+            "I",
+            "M",
+            "L",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -51279,6 +52061,7 @@
       ],
       "party": "GRN",
       "candidate": null,
+      "read_on": "2026-12-26",
       "orders": {
         "benambra": {
           "status": "read",
@@ -51360,19 +52143,58 @@
           }
         },
         "narracan": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "WEAVER, Alyssa",
+            "PAGE, Moss",
+            "LANGLEY, Jannette",
+            "FARNHAM, Wayne",
+            "DETHLEFS, Geoff",
+            "LUCAS, Ben"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 4,
+            "ONP": 6
+          }
         },
         "ovens-valley": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "GILBERT, Benjamin",
+            "MANNING, Steve",
+            "LITCHFIELD, Sue",
+            "MURPHY, Bronwyn",
+            "SMITH, Jennifer",
+            "McCURDY, Tim",
+            "FIDGE, Julian",
+            "NORTON-SMITH, Carol",
+            "ROUEL, James"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 6,
+            "ONP": 9
+          }
         },
         "eastern-victoria": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "atl": [
+            "K",
+            "A",
+            "F",
+            "D",
+            "G"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -51626,6 +52448,7 @@
       ],
       "party": "GRN",
       "candidate": null,
+      "read_on": "2026-12-26",
       "orders": {
         "bendigo-east": {
           "status": "read",
@@ -51687,24 +52510,83 @@
           }
         },
         "macedon": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "MCRAE MCLEOD, Marley",
+            "KORINFSKY, Natalie",
+            "WILSON, Catherine",
+            "DEATH, Annette",
+            "SETON, Michael",
+            "BONANNO, Dom",
+            "KENDALL, Kate",
+            "MAYNE, Bernadette",
+            "PAROLIN, Damien"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 7,
+            "ONP": 9
+          }
         },
         "murray-plains": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "COOK, Zoe",
+            "SANIF, Asyiqin",
+            "COLLARD, Peita",
+            "GRUNDY, Christine",
+            "HOSKING, Brett",
+            "MCDONALD, Ewan",
+            "SMITH, Garner"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 7
+          }
         },
         "ripon": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "DRYLIE, Tim",
+            "BRENNAN-JONES, Taylah",
+            "HAYLETT, Martha",
+            "QUINCE, Bernard",
+            "READ, Megan",
+            "ARMSTRONG, Jo",
+            "WOJTKOWSKI, Krzysztof",
+            "MCGRATH, Mark",
+            "SKRUZNY, Ronald",
+            "BARRY, Jeff",
+            "ANDREI, Trevor Scott",
+            "BUXTON, Donna"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 5,
+            "ONP": 12
+          }
         },
         "northern-victoria": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "atl": [
+            "K",
+            "I",
+            "M",
+            "L",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -51729,6 +52611,7 @@
       ],
       "party": "GRN",
       "candidate": null,
+      "read_on": "2026-12-26",
       "orders": {
         "bendigo-east": {
           "status": "read",
@@ -51811,29 +52694,107 @@
           }
         },
         "kalkallo": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "TIWARI, Payal",
+            "MILLETT, Courtney",
+            "LYNCH, Matthew",
+            "ISLAM, Rebeca",
+            "SPENCE, Ros",
+            "DADISHO, Eddie",
+            "DOBSON, Jeanette",
+            "STEANS, Troy"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 6,
+            "ONP": 8
+          }
         },
         "macedon": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "MCRAE MCLEOD, Marley",
+            "KORINFSKY, Natalie",
+            "WILSON, Catherine",
+            "DEATH, Annette",
+            "SETON, Michael",
+            "BONANNO, Dom",
+            "KENDALL, Kate",
+            "MAYNE, Bernadette",
+            "PAROLIN, Damien"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 7,
+            "ONP": 9
+          }
         },
         "ripon": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "DRYLIE, Tim",
+            "BRENNAN-JONES, Taylah",
+            "HAYLETT, Martha",
+            "QUINCE, Bernard",
+            "READ, Megan",
+            "ARMSTRONG, Jo",
+            "WOJTKOWSKI, Krzysztof",
+            "MCGRATH, Mark",
+            "SKRUZNY, Ronald",
+            "BARRY, Jeff",
+            "ANDREI, Trevor Scott",
+            "BUXTON, Donna"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 5,
+            "ONP": 12
+          }
         },
         "sunbury": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "GRANGER-BROWN, Lauren",
+            "BREMNER, Adam",
+            "MOHR, Rohanna",
+            "VINE, Geoff",
+            "BULL, Josh",
+            "COTTOM, Simmone",
+            "BETHI, Bhasker Reddy",
+            "STAFFORD, John",
+            "MEDCRAFT, Steve Jack",
+            "BATRES, Elmer",
+            "DABROWSKI, Elita"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5,
+            "LNP": 6,
+            "ONP": 11
+          }
         },
         "northern-victoria": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "atl": [
+            "K",
+            "I",
+            "M",
+            "L",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -51957,6 +52918,7 @@
       ],
       "party": "GRN",
       "candidate": null,
+      "read_on": "2026-12-26",
       "orders": {
         "bendigo-east": {
           "status": "read",
@@ -51999,37 +52961,141 @@
           }
         },
         "lowan": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "MORAN, Jeff",
+            "DOWNEY, Jos",
+            "PAVLOVICH, Sue",
+            "HYSLOP, Karen",
+            "BUTLER, Kieran",
+            "KEALY, Emma",
+            "ELMES, Lee-Ann",
+            "PARTRIDGE, Andrew"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 6,
+            "ONP": 8
+          }
         },
         "macedon": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "MCRAE MCLEOD, Marley",
+            "KORINFSKY, Natalie",
+            "WILSON, Catherine",
+            "DEATH, Annette",
+            "SETON, Michael",
+            "BONANNO, Dom",
+            "KENDALL, Kate",
+            "MAYNE, Bernadette",
+            "PAROLIN, Damien"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 7,
+            "ONP": 9
+          }
         },
         "mildura": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "CLEMENTS, Katie",
+            "FRIES, Vanessa",
+            "NAYEF, Renee",
+            "ZIGOURAS, Stella",
+            "BENHAM, Jade",
+            "NTAHOMVUKIYE, Joselyne",
+            "COOPER, Guy"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 7
+          }
         },
         "polwarth": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "HOLDEN, Jesse",
+            "TOLLEY, Lula",
+            "HUSSEIN, Hutch",
+            "RIORDAN, Richard",
+            "COLLA, Vince",
+            "CARBINS, Brenton",
+            "MALCOLM, Anna"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 4,
+            "ONP": 7
+          }
         },
         "ripon": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "DRYLIE, Tim",
+            "BRENNAN-JONES, Taylah",
+            "HAYLETT, Martha",
+            "QUINCE, Bernard",
+            "READ, Megan",
+            "ARMSTRONG, Jo",
+            "WOJTKOWSKI, Krzysztof",
+            "MCGRATH, Mark",
+            "SKRUZNY, Ronald",
+            "BARRY, Jeff",
+            "ANDREI, Trevor Scott",
+            "BUXTON, Donna"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 5,
+            "ONP": 12
+          }
         },
         "wendouree": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "BURNS, Ellen",
+            "COLLINS, Melissa",
+            "MEAGHER, Chris",
+            "ADDISON, Juliana",
+            "RONAN, Gav",
+            "BYRNE, Ruth",
+            "ROBINSON, Stuart"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 7
+          }
         },
         "western-victoria": {
-          "status": "pending"
+          "atl": [
+            "A",
+            "J",
+            "G",
+            "H",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -52208,6 +53274,7 @@
       ],
       "party": "GRN",
       "candidate": null,
+      "read_on": "2026-12-26",
       "orders": {
         "bendigo-east": {
           "status": "read",
@@ -52269,24 +53336,83 @@
           }
         },
         "macedon": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "MCRAE MCLEOD, Marley",
+            "KORINFSKY, Natalie",
+            "WILSON, Catherine",
+            "DEATH, Annette",
+            "SETON, Michael",
+            "BONANNO, Dom",
+            "KENDALL, Kate",
+            "MAYNE, Bernadette",
+            "PAROLIN, Damien"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 7,
+            "ONP": 9
+          }
         },
         "murray-plains": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "COOK, Zoe",
+            "SANIF, Asyiqin",
+            "COLLARD, Peita",
+            "GRUNDY, Christine",
+            "HOSKING, Brett",
+            "MCDONALD, Ewan",
+            "SMITH, Garner"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 4,
+            "LNP": 5,
+            "ONP": 7
+          }
         },
         "ripon": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "DRYLIE, Tim",
+            "BRENNAN-JONES, Taylah",
+            "HAYLETT, Martha",
+            "QUINCE, Bernard",
+            "READ, Megan",
+            "ARMSTRONG, Jo",
+            "WOJTKOWSKI, Krzysztof",
+            "MCGRATH, Mark",
+            "SKRUZNY, Ronald",
+            "BARRY, Jeff",
+            "ANDREI, Trevor Scott",
+            "BUXTON, Donna"
+          ],
+          "via": "text",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 3,
+            "LNP": 5,
+            "ONP": 12
+          }
         },
         "northern-victoria": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "atl": [
+            "K",
+            "I",
+            "M",
+            "L",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -83723,6 +84849,7 @@
             "974",
             "988",
             "1168",
+            "1175",
             "1190"
           ],
           "note": "same order as the English card"
@@ -84134,6 +85261,7 @@
             "974",
             "988",
             "1168",
+            "1175",
             "1190"
           ],
           "note": "same order as the English card"
@@ -85238,6 +86366,7 @@
             "974",
             "988",
             "1168",
+            "1175",
             "1190"
           ],
           "note": "same order as the English card"
@@ -85920,6 +87049,7 @@
             "974",
             "988",
             "1168",
+            "1175",
             "1190"
           ],
           "note": "same order as the English card"
@@ -86273,6 +87403,7 @@
           ],
           "same_as": [
             "1125",
+            "1177",
             "1190",
             "1198",
             "1411"
@@ -86318,6 +87449,7 @@
             "1145",
             "1165",
             "1172",
+            "1177",
             "1190",
             "1208",
             "1410",
@@ -86343,6 +87475,13 @@
             "BUXTON, Donna"
           ],
           "same_as": [
+            "1144",
+            "1166",
+            "1170",
+            "1174",
+            "1175",
+            "1177",
+            "1179",
             "1190"
           ],
           "note": "same order as the English card"
@@ -86407,6 +87546,7 @@
             "1145",
             "1165",
             "1172",
+            "1177",
             "1198",
             "1208",
             "1410",
@@ -87153,6 +88293,7 @@
             "974",
             "988",
             "1168",
+            "1175",
             "1190"
           ],
           "note": "same order as the English card"
@@ -87987,6 +89128,7 @@
             "974",
             "988",
             "1168",
+            "1175",
             "1190"
           ],
           "note": "same order as the English card"
@@ -88398,6 +89540,7 @@
             "974",
             "988",
             "1168",
+            "1175",
             "1190"
           ],
           "note": "same order as the English card"
@@ -88656,6 +89799,7 @@
       ],
       "party": "NAT",
       "candidate": null,
+      "read_on": "2026-12-26",
       "orders": {
         "bendigo-east": {
           "status": "read",
@@ -88795,52 +89939,215 @@
           ]
         },
         "lowan": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "KEALY, Emma",
+            "ELMES, Lee-Ann",
+            "HYSLOP, Karen",
+            "PARTRIDGE, Andrew",
+            "BUTLER, Kieran",
+            "PAVLOVICH, Sue",
+            "MORAN, Jeff",
+            "DOWNEY, Jos"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 4,
+            "ALP": 6,
+            "GRN": 7
+          },
+          "flags": [
+            {
+              "ahead": "ONP",
+              "of": "ALP",
+              "ahead_n": 4,
+              "of_n": 6
+            }
+          ]
         },
         "mildura": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "BENHAM, Jade",
+            "NTAHOMVUKIYE, Joselyne",
+            "COOPER, Guy",
+            "ZIGOURAS, Stella",
+            "CLEMENTS, Katie",
+            "NAYEF, Renee",
+            "FRIES, Vanessa"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 3,
+            "ALP": 4,
+            "GRN": 5
+          },
+          "flags": [
+            {
+              "ahead": "ONP",
+              "of": "ALP",
+              "ahead_n": 3,
+              "of_n": 4
+            }
+          ]
         },
         "morwell": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "CAMERON, Martin",
+            "CLARKE, Brendan",
+            "MURPHY, Casey",
+            "McPHEE, Ross",
+            "LUND, Tracie",
+            "HINE, Rochelle",
+            "ACREMAN, Natalie"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 3,
+            "ALP": 5,
+            "GRN": 6
+          },
+          "flags": [
+            {
+              "ahead": "ONP",
+              "of": "ALP",
+              "ahead_n": 3,
+              "of_n": 5
+            }
+          ]
         },
         "murray-plains": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "HOSKING, Brett",
+            "MCDONALD, Ewan",
+            "SMITH, Garner",
+            "GRUNDY, Christine",
+            "SANIF, Asyiqin",
+            "COOK, Zoe",
+            "COLLARD, Peita"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 3,
+            "ALP": 4,
+            "GRN": 6
+          },
+          "flags": [
+            {
+              "ahead": "ONP",
+              "of": "ALP",
+              "ahead_n": 3,
+              "of_n": 4
+            }
+          ]
         },
         "ovens-valley": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "McCURDY, Tim",
+            "ROUEL, James",
+            "MANNING, Steve",
+            "NORTON-SMITH, Carol",
+            "FIDGE, Julian",
+            "SMITH, Jennifer",
+            "GILBERT, Benjamin",
+            "LITCHFIELD, Sue",
+            "MURPHY, Bronwyn"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 2,
+            "ALP": 6,
+            "GRN": 7
+          },
+          "flags": [
+            {
+              "ahead": "ONP",
+              "of": "ALP",
+              "ahead_n": 2,
+              "of_n": 6
+            }
+          ]
         },
         "ripon": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "ARMSTRONG, Jo",
+            "READ, Megan",
+            "BARRY, Jeff",
+            "SKRUZNY, Ronald",
+            "MCGRATH, Mark",
+            "BUXTON, Donna",
+            "WOJTKOWSKI, Krzysztof",
+            "QUINCE, Bernard",
+            "HAYLETT, Martha",
+            "DRYLIE, Tim",
+            "ANDREI, Trevor Scott",
+            "BRENNAN-JONES, Taylah"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 6,
+            "ALP": 9,
+            "GRN": 10
+          },
+          "flags": [
+            {
+              "ahead": "ONP",
+              "of": "ALP",
+              "ahead_n": 6,
+              "of_n": 9
+            }
+          ]
         },
         "shepparton": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "status": "read",
+          "order": [
+            "SALI, Shane",
+            "WHITE, Alison",
+            "BRYANT, Phillip",
+            "VARKEY, Johnson",
+            "COSTA, Lou",
+            "FIN, Cayla",
+            "VERNEY, Grace",
+            "HOCKING, Karen",
+            "MURPHY-GINGER, Faith"
+          ],
+          "via": "text",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 3,
+            "ALP": 6,
+            "GRN": 7
+          },
+          "flags": [
+            {
+              "ahead": "ONP",
+              "of": "ALP",
+              "ahead_n": 3,
+              "of_n": 6
+            }
+          ]
         },
         "eastern-victoria": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         },
         "northern-victoria": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         },
         "western-victoria": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -88859,6 +90166,7 @@
       ],
       "party": "NAT",
       "candidate": null,
+      "read_on": "2026-12-26",
       "orders": {
         "bendigo-east": {
           "status": "unreadable",
@@ -88869,9 +90177,8 @@
           "note": "unreadable, see card"
         },
         "northern-victoria": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -90160,6 +91467,7 @@
       ],
       "party": "NAT",
       "candidate": null,
+      "read_on": "2026-12-26",
       "orders": {
         "bendigo-east": {
           "status": "unreadable",
@@ -90170,9 +91478,8 @@
           "note": "unreadable, see card"
         },
         "northern-victoria": {
-          "status": "pending",
-          "tried": "2026-12-25",
-          "note": "the VEC's link to this card didn't open"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
