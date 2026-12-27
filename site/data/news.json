@@ -8,8 +8,14 @@
       "sources": "Source (outlet, the Bing News search, the leader searches, or articles added by hand) -> {status: ok | error | skipped, via: feed | sitemap | Bing News search | news_manual.json, url (what was read), page (the outlet's election page, if any), items (items read this run), last_7_days (election headlines from it dated in the last 7 days), message}"
     }
   },
-  "updated": "2026-12-26T22:44:43Z",
+  "updated": "2026-12-27T02:19:26Z",
   "statewide": [
+    {
+      "title": "How Jess Wilson plans to fix Victoria’s $165 billion debt",
+      "outlet": "Ticker News",
+      "published": "2026-12-26T13:28:00Z",
+      "url": "https://tickernews.co/how-jess-wilson-plans-to-fix-victorias-165-billion-debt/"
+    },
     {
       "title": "Jess Wilson warns One Nation over ‘unreasonable’ demands as Victorian bail bill stalls",
       "outlet": "news.com.au",
@@ -303,12 +309,6 @@
       "outlet": "The Nightly",
       "published": "2026-12-20T16:00:00Z",
       "url": "https://thenightly.com.au/australia/victoria/welcome-to-country-speaker-asks-vic-premier-jess-wilson-to-reconsider-abolishing-indigenous-treaty--c-23325860"
-    },
-    {
-      "title": "Meet the new generation of MPs riding the Liberal wave to Victoria’s most culturally diverse parliament ever",
-      "outlet": "Guardian Australia",
-      "published": "2026-12-20T14:00:10Z",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/21/victoria-new-generation-liberal-mps-most-culturally-diverse-parliament-ever-ntwnfb"
     }
   ],
   "seats": {
@@ -1760,6 +1760,12 @@
     ],
     "kew": [
       {
+        "title": "How Jess Wilson plans to fix Victoria’s $165 billion debt",
+        "outlet": "Ticker News",
+        "published": "2026-12-26T13:28:00Z",
+        "url": "https://tickernews.co/how-jess-wilson-plans-to-fix-victorias-165-billion-debt/"
+      },
+      {
         "title": "Jess Wilson warns One Nation over ‘unreasonable’ demands as Victorian bail bill stalls",
         "outlet": "news.com.au",
         "published": "2026-12-25T13:18:00Z",
@@ -1812,12 +1818,6 @@
         "outlet": "Guardian Australia",
         "published": "2026-12-23T20:00:00Z",
         "url": "https://www.theguardian.com/australia-news/2026/dec/24/jess-wilson-victoria-coalition-government-lower-upper-house-debate-one-nation-greens-labor"
-      },
-      {
-        "title": "Jess Wilson Pushes Key Bills through Victorian Parliament in 2026",
-        "outlet": "The Silicon Review",
-        "published": "2026-12-23T16:00:00Z",
-        "url": "https://thesiliconreview.com/2026/12/australia/jess-wilson-pushes-key-bills-through-victorian-parliament-in-2026"
       }
     ],
     "kororoit": [],
@@ -3583,7 +3583,7 @@
       "page": "https://www.nine.com.au/australia-news/vic",
       "url": "https://www.nine.com.au/sitemaps/news/brands/nine",
       "via": "sitemap",
-      "items": 119,
+      "items": 73,
       "last_7_days": 0
     },
     "7News": {
@@ -3591,7 +3591,7 @@
       "page": "https://7news.com.au/news/vic/vic-election-2026",
       "url": "https://7news.com.au/news/vic/vic-election-2026/feed",
       "via": "feed",
-      "items": 41,
+      "items": 42,
       "last_7_days": 1
     },
     "Sky News Australia": {
@@ -3683,7 +3683,7 @@
       "status": "ok",
       "url": "https://www.dailymail.co.uk/auhome/index.rss",
       "via": "feed",
-      "items": 82,
+      "items": 90,
       "last_7_days": 0
     },
     "Bendigo Advertiser": {
@@ -3744,9 +3744,9 @@
       "status": "ok",
       "url": "https://www.bing.com/news/search",
       "via": "Bing News search",
-      "items": 56,
+      "items": 59,
       "message": "10 searches for 5 party leaders",
-      "last_7_days": 9
+      "last_7_days": 10
     },
     "Added by hand": {
       "status": "ok",
