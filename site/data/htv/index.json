@@ -10,61 +10,61 @@
   "status": "closed",
   "source_url": "https://www.vec.vic.gov.au/voting/2026-state-election/how-to-vote-cards",
   "registration_closes": "2026-11-20",
-  "last_checked": "2027-01-01T00:00:13Z",
+  "last_checked": "2027-01-01T13:21:58Z",
   "coverage": {
-    "cards": 1417,
-    "listings": 4646,
-    "orders_read": 2189,
+    "cards": 1425,
+    "listings": 4817,
+    "orders_read": 2216,
     "orders_image": 0,
-    "orders_same_as": 131,
-    "orders_unreadable": 262,
+    "orders_same_as": 133,
+    "orders_unreadable": 273,
     "districts_with_cards": 88,
-    "regions_with_cards": 7,
+    "regions_with_cards": 8,
     "by_party": {
       "ALP": {
         "cards": 332,
         "districts": 88,
-        "regions": 7
+        "regions": 8
       },
       "LIB": {
-        "cards": 274,
+        "cards": 275,
         "districts": 77,
-        "regions": 7
+        "regions": 8
       },
       "GRN": {
-        "cards": 191,
+        "cards": 192,
         "districts": 88,
-        "regions": 7
+        "regions": 8
       },
       "VS": {
         "cards": 96,
         "districts": 88,
-        "regions": 7
+        "regions": 8
       },
       "IND": {
-        "cards": 93,
+        "cards": 94,
         "districts": 48,
-        "regions": 4
+        "regions": 5
       },
       "ONP": {
         "cards": 89,
         "districts": 88,
-        "regions": 7
+        "regions": 8
       },
       "NONCAND": {
-        "cards": 82,
+        "cards": 83,
         "districts": 31,
-        "regions": 4
+        "regions": 5
       },
       "FF": {
         "cards": 65,
         "districts": 65,
-        "regions": 5
+        "regions": 6
       },
       "OTH": {
-        "cards": 54,
+        "cards": 55,
         "districts": 25,
-        "regions": 7,
+        "regions": 8,
         "registered_by": [
           "Australian Democrats",
           "Christian Alliance Party – Reform AU",
@@ -104,9 +104,9 @@
         "regions": 2
       },
       "LCV": {
-        "cards": 7,
+        "cards": 8,
         "districts": 5,
-        "regions": 7
+        "regions": 8
       },
       "SFF": {
         "cards": 5,
@@ -114,19 +114,19 @@
         "regions": 3
       },
       "UNNAMED": {
-        "cards": 2,
+        "cards": 4,
         "districts": 0,
-        "regions": 2
+        "regions": 3
       },
       "SUS": {
         "cards": 1,
         "districts": 0,
-        "regions": 7
+        "regions": 8
       }
     },
     "no_card": {
       "lower": 42,
-      "upper": 44,
+      "upper": 16,
       "candidates_lower": 734,
       "candidates_upper": 303
     }
@@ -1821,12 +1821,25 @@
     },
     "southern-metropolitan": {
       "house": "upper",
-      "cards": 0,
-      "read": 0,
-      "same_as": 0,
-      "unreadable": 0,
-      "parties": {},
-      "no_card": 31
+      "cards": 171,
+      "read": 27,
+      "same_as": 2,
+      "unreadable": 11,
+      "parties": {
+        "ALP": 51,
+        "VS": 12,
+        "SUS": 1,
+        "LCV": 1,
+        "FF": 6,
+        "LIB": 55,
+        "NONCAND": 1,
+        "ONP": 12,
+        "GRN": 28,
+        "IND": 1,
+        "null": 2,
+        "OTH": 1
+      },
+      "no_card": 3
     },
     "western-metropolitan": {
       "house": "upper",
