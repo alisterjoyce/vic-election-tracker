@@ -17,15 +17,15 @@
   "registration_opens": "2026-11-10",
   "registration_closes": "2026-11-20",
   "source_url": "https://www.vec.vic.gov.au/voting/2026-state-election/how-to-vote-cards",
-  "last_checked": "2027-01-01T13:21:58Z",
-  "pending": 2195,
+  "last_checked": "2027-01-02T00:26:36Z",
+  "pending": 2152,
   "coverage": {
     "cards": 1425,
     "listings": 4817,
-    "orders_read": 2216,
+    "orders_read": 2249,
     "orders_image": 0,
-    "orders_same_as": 133,
-    "orders_unreadable": 273,
+    "orders_same_as": 135,
+    "orders_unreadable": 281,
     "districts_with_cards": 88,
     "regions_with_cards": 8,
     "by_party": {
@@ -708,7 +708,7 @@
       ],
       "party": "ALP",
       "candidate": null,
-      "read_on": "2026-12-31",
+      "read_on": "2027-01-02",
       "orders": {
         "bayswater": {
           "status": "read",
@@ -739,7 +739,29 @@
           ]
         },
         "north-eastern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "C",
+            "A",
+            "K",
+            "B",
+            "L",
+            "H"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 3,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 3,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -5695,7 +5717,7 @@
       ],
       "party": "ALP",
       "candidate": null,
-      "read_on": "2026-12-31",
+      "read_on": "2027-01-02",
       "orders": {
         "bayswater": {
           "status": "read",
@@ -5753,10 +5775,12 @@
           ]
         },
         "eastern-victoria": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         },
         "north-eastern-metropolitan": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -7309,7 +7333,7 @@
       ],
       "party": "VS",
       "candidate": null,
-      "read_on": "2026-12-31",
+      "read_on": "2027-01-02",
       "orders": {
         "bayswater": {
           "status": "read",
@@ -7332,7 +7356,19 @@
           }
         },
         "north-eastern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "B",
+            "K",
+            "A",
+            "L",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 2,
+            "ALP": 5
+          }
         }
       }
     },
@@ -9719,7 +9755,7 @@
       ],
       "party": "ALP",
       "candidate": null,
-      "read_on": "2026-12-31",
+      "read_on": "2027-01-02",
       "orders": {
         "bayswater": {
           "status": "read",
@@ -9777,10 +9813,12 @@
           ]
         },
         "north-eastern-metropolitan": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         },
         "south-eastern-metropolitan": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -9927,7 +9965,7 @@
       ],
       "party": "ALP",
       "candidate": null,
-      "read_on": "2026-12-31",
+      "read_on": "2027-01-02",
       "orders": {
         "bayswater": {
           "status": "read",
@@ -9987,7 +10025,29 @@
           ]
         },
         "north-eastern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "C",
+            "A",
+            "K",
+            "B",
+            "L",
+            "H"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 3,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 3,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -11575,7 +11635,7 @@
       ],
       "party": "ALP",
       "candidate": null,
-      "read_on": "2026-12-31",
+      "read_on": "2027-01-02",
       "orders": {
         "bayswater": {
           "status": "read",
@@ -11634,7 +11694,29 @@
           ]
         },
         "north-eastern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "C",
+            "A",
+            "K",
+            "B",
+            "L",
+            "H"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 3,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 3,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -14938,7 +15020,7 @@
       ],
       "party": "FF",
       "candidate": null,
-      "read_on": "2026-12-31",
+      "read_on": "2027-01-02",
       "orders": {
         "bayswater": {
           "status": "read",
@@ -14961,7 +15043,21 @@
           }
         },
         "north-eastern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "F",
+            "I",
+            "G",
+            "E",
+            "H",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ONP": 3,
+            "LNP": 5,
+            "ALP": 6
+          }
         }
       }
     },
@@ -17445,7 +17541,7 @@
       ],
       "party": "LIB",
       "candidate": null,
-      "read_on": "2026-12-31",
+      "read_on": "2027-01-02",
       "orders": {
         "bayswater": {
           "status": "read",
@@ -17476,7 +17572,19 @@
           ]
         },
         "north-eastern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "H",
+            "E",
+            "I",
+            "F",
+            "G"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 5
+          }
         }
       }
     },
@@ -18280,7 +18388,7 @@
       ],
       "party": "LIB",
       "candidate": null,
-      "read_on": "2026-12-31",
+      "read_on": "2027-01-02",
       "orders": {
         "bayswater": {
           "status": "read",
@@ -18311,7 +18419,19 @@
           ]
         },
         "north-eastern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "H",
+            "E",
+            "I",
+            "F",
+            "G"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 5
+          }
         }
       }
     },
@@ -19589,6 +19709,7 @@
       ],
       "party": "LIB",
       "candidate": null,
+      "read_on": "2027-01-02",
       "orders": {
         "bass": {
           "status": "read",
@@ -19617,7 +19738,19 @@
           ]
         },
         "eastern-victoria": {
-          "status": "pending"
+          "atl": [
+            "C",
+            "E",
+            "I",
+            "B",
+            "H"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 4
+          }
         }
       }
     },
@@ -21736,8 +21869,21 @@
           ]
         },
         "north-eastern-metropolitan": {
-          "status": "unreadable",
-          "note": "unreadable, see card"
+          "status": "same_as",
+          "atl": [
+            "C",
+            "A",
+            "K",
+            "B",
+            "L",
+            "H"
+          ],
+          "same_as": [
+            "30",
+            "380",
+            "414"
+          ],
+          "note": "same order as the English card"
         },
         "southern-metropolitan": {
           "status": "same_as",
@@ -21903,8 +22049,21 @@
           ]
         },
         "north-eastern-metropolitan": {
-          "status": "unreadable",
-          "note": "unreadable, see card"
+          "status": "same_as",
+          "atl": [
+            "C",
+            "A",
+            "K",
+            "B",
+            "L",
+            "H"
+          ],
+          "same_as": [
+            "30",
+            "380",
+            "414"
+          ],
+          "note": "same order as the English card"
         },
         "southern-metropolitan": {
           "status": "same_as",
@@ -23667,7 +23826,7 @@
       ],
       "party": "ALP",
       "candidate": null,
-      "read_on": "2026-12-31",
+      "read_on": "2027-01-02",
       "orders": {
         "bayswater": {
           "status": "read",
@@ -23698,7 +23857,29 @@
           ]
         },
         "north-eastern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "C",
+            "A",
+            "K",
+            "B",
+            "L",
+            "H"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ALP": 1,
+            "GRN": 3,
+            "LNP": 6
+          },
+          "flags": [
+            {
+              "ahead": "GRN",
+              "of": "LNP",
+              "ahead_n": 3,
+              "of_n": 6
+            }
+          ]
         }
       }
     },
@@ -25320,14 +25501,26 @@
       ],
       "party": "ONP",
       "candidate": null,
-      "read_on": "2026-12-31",
+      "read_on": "2027-01-02",
       "orders": {
         "bayswater": {
           "status": "unreadable",
           "note": "unreadable, see card"
         },
         "north-eastern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "G",
+            "F",
+            "I",
+            "E",
+            "H"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "ONP": 1,
+            "LNP": 5
+          }
         }
       }
     },
@@ -31896,6 +32089,7 @@
       ],
       "party": "GRN",
       "candidate": null,
+      "read_on": "2027-01-02",
       "orders": {
         "bass": {
           "status": "read",
@@ -31999,7 +32193,19 @@
           }
         },
         "south-eastern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "H",
+            "E",
+            "J",
+            "F",
+            "D"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -32143,13 +32349,15 @@
       ],
       "party": "ONP",
       "candidate": null,
+      "read_on": "2027-01-02",
       "orders": {
         "bass": {
           "status": "unreadable",
           "note": "unreadable, see card"
         },
         "eastern-victoria": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -32359,7 +32567,7 @@
       ],
       "party": "GRN",
       "candidate": null,
-      "read_on": "2026-12-31",
+      "read_on": "2027-01-02",
       "orders": {
         "bayswater": {
           "status": "read",
@@ -32461,7 +32669,19 @@
           }
         },
         "north-eastern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "K",
+            "B",
+            "L",
+            "A",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -33042,7 +33262,7 @@
       ],
       "party": "GRN",
       "candidate": null,
-      "read_on": "2026-12-31",
+      "read_on": "2027-01-02",
       "orders": {
         "bayswater": {
           "status": "read",
@@ -33162,7 +33382,19 @@
           }
         },
         "north-eastern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "K",
+            "B",
+            "L",
+            "A",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -33711,7 +33943,7 @@
       ],
       "party": "GRN",
       "candidate": null,
-      "read_on": "2026-12-31",
+      "read_on": "2027-01-02",
       "orders": {
         "bayswater": {
           "status": "read",
@@ -33812,7 +34044,19 @@
           }
         },
         "south-eastern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "H",
+            "E",
+            "J",
+            "F",
+            "D"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -34403,7 +34647,7 @@
       ],
       "party": "GRN",
       "candidate": null,
-      "read_on": "2026-12-31",
+      "read_on": "2027-01-02",
       "orders": {
         "bayswater": {
           "status": "read",
@@ -34524,7 +34768,19 @@
           }
         },
         "north-eastern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "K",
+            "B",
+            "L",
+            "A",
+            "C"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -35159,7 +35415,7 @@
       ],
       "party": "GRN",
       "candidate": null,
-      "read_on": "2026-12-31",
+      "read_on": "2027-01-02",
       "orders": {
         "bass": {
           "status": "read",
@@ -35282,7 +35538,19 @@
           }
         },
         "eastern-victoria": {
-          "status": "pending"
+          "atl": [
+            "K",
+            "A",
+            "F",
+            "D",
+            "G"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -37435,7 +37703,7 @@
       ],
       "party": "GRN",
       "candidate": null,
-      "read_on": "2026-12-31",
+      "read_on": "2027-01-02",
       "orders": {
         "bass": {
           "status": "read",
@@ -37519,7 +37787,19 @@
           }
         },
         "eastern-victoria": {
-          "status": "pending"
+          "atl": [
+            "K",
+            "A",
+            "F",
+            "D",
+            "G"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -38066,7 +38346,7 @@
       ],
       "party": "GRN",
       "candidate": null,
-      "read_on": "2026-12-31",
+      "read_on": "2027-01-02",
       "orders": {
         "bass": {
           "status": "read",
@@ -38223,7 +38503,19 @@
           }
         },
         "eastern-victoria": {
-          "status": "pending"
+          "atl": [
+            "K",
+            "A",
+            "F",
+            "D",
+            "G"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -38247,7 +38539,7 @@
       ],
       "party": "GRN",
       "candidate": null,
-      "read_on": "2026-12-31",
+      "read_on": "2027-01-02",
       "orders": {
         "bass": {
           "status": "read",
@@ -38390,7 +38682,19 @@
           }
         },
         "eastern-victoria": {
-          "status": "pending"
+          "atl": [
+            "K",
+            "A",
+            "F",
+            "D",
+            "G"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -38556,7 +38860,7 @@
       ],
       "party": "GRN",
       "candidate": null,
-      "read_on": "2026-12-31",
+      "read_on": "2027-01-02",
       "orders": {
         "bass": {
           "status": "read",
@@ -38652,7 +38956,19 @@
           }
         },
         "eastern-victoria": {
-          "status": "pending"
+          "atl": [
+            "K",
+            "A",
+            "F",
+            "D",
+            "G"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -39083,7 +39399,7 @@
       ],
       "party": "VS",
       "candidate": null,
-      "read_on": "2026-12-31",
+      "read_on": "2027-01-02",
       "orders": {
         "bass": {
           "status": "read",
@@ -39298,7 +39614,19 @@
           }
         },
         "eastern-victoria": {
-          "status": "pending"
+          "atl": [
+            "A",
+            "J",
+            "K",
+            "F",
+            "G"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 3,
+            "ALP": 5
+          }
         }
       }
     },
@@ -43506,7 +43834,7 @@
       ],
       "party": "GRN",
       "candidate": null,
-      "read_on": "2027-01-01",
+      "read_on": "2027-01-02",
       "orders": {
         "ashwood": {
           "status": "read",
@@ -43623,7 +43951,19 @@
           }
         },
         "southern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "K",
+            "G",
+            "B",
+            "C",
+            "A"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -44644,7 +44984,7 @@
       ],
       "party": "GRN",
       "candidate": null,
-      "read_on": "2027-01-01",
+      "read_on": "2027-01-02",
       "orders": {
         "ashwood": {
           "status": "read",
@@ -44767,7 +45107,19 @@
           }
         },
         "southern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "K",
+            "G",
+            "B",
+            "C",
+            "A"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -45659,7 +46011,9 @@
           }
         },
         "southern-metropolitan": {
-          "status": "pending"
+          "status": "pending",
+          "tried": "2027-01-02",
+          "note": "the VEC's link to this card didn't open"
         }
       }
     },
@@ -46350,7 +46704,7 @@
       ],
       "party": "GRN",
       "candidate": null,
-      "read_on": "2027-01-01",
+      "read_on": "2027-01-02",
       "orders": {
         "ashwood": {
           "status": "read",
@@ -46473,7 +46827,19 @@
           }
         },
         "southern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "K",
+            "G",
+            "B",
+            "C",
+            "A"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -46799,7 +47165,7 @@
       ],
       "party": "GRN",
       "candidate": null,
-      "read_on": "2027-01-01",
+      "read_on": "2027-01-02",
       "orders": {
         "ashwood": {
           "status": "unreadable",
@@ -46950,7 +47316,8 @@
           "note": "unreadable, see card"
         },
         "southern-metropolitan": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -55027,7 +55394,7 @@
       ],
       "party": "GRN",
       "candidate": null,
-      "read_on": "2027-01-01",
+      "read_on": "2027-01-02",
       "orders": {
         "ashwood": {
           "status": "read",
@@ -55170,7 +55537,19 @@
           }
         },
         "southern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "K",
+            "G",
+            "B",
+            "C",
+            "A"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -55463,7 +55842,7 @@
       ],
       "party": "GRN",
       "candidate": null,
-      "read_on": "2027-01-01",
+      "read_on": "2027-01-02",
       "orders": {
         "ashwood": {
           "status": "read",
@@ -55628,7 +56007,19 @@
           }
         },
         "southern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "K",
+            "G",
+            "B",
+            "C",
+            "A"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "GRN": 1,
+            "ALP": 5
+          }
         }
       }
     },
@@ -56419,7 +56810,7 @@
       ],
       "party": "LIB",
       "candidate": null,
-      "read_on": "2027-01-01",
+      "read_on": "2027-01-02",
       "orders": {
         "ashwood": {
           "status": "read",
@@ -56548,7 +56939,8 @@
           }
         },
         "southern-metropolitan": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -56924,7 +57316,7 @@
       ],
       "party": "LIB",
       "candidate": null,
-      "read_on": "2026-12-31",
+      "read_on": "2027-01-02",
       "orders": {
         "bass": {
           "status": "read",
@@ -56981,10 +57373,34 @@
           ]
         },
         "eastern-victoria": {
-          "status": "pending"
+          "atl": [
+            "C",
+            "E",
+            "I",
+            "B",
+            "H"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 4
+          }
         },
         "south-eastern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "K",
+            "I",
+            "L",
+            "A",
+            "J"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 4
+          }
         }
       }
     },
@@ -57853,7 +58269,7 @@
       ],
       "party": "LIB",
       "candidate": null,
-      "read_on": "2027-01-01",
+      "read_on": "2027-01-02",
       "orders": {
         "ashwood": {
           "status": "read",
@@ -57915,7 +58331,8 @@
           "note": "unreadable, see card"
         },
         "southern-metropolitan": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -59486,6 +59903,7 @@
       ],
       "party": "LIB",
       "candidate": null,
+      "read_on": "2027-01-02",
       "orders": {
         "ashwood": {
           "status": "read",
@@ -59541,7 +59959,19 @@
           ]
         },
         "southern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "F",
+            "E",
+            "I",
+            "D",
+            "B"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 4
+          }
         }
       }
     },
@@ -63967,6 +64397,7 @@
       ],
       "party": "LIB",
       "candidate": null,
+      "read_on": "2027-01-02",
       "orders": {
         "ashwood": {
           "status": "read",
@@ -64023,7 +64454,19 @@
           ]
         },
         "southern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "F",
+            "E",
+            "I",
+            "D",
+            "B"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 4
+          }
         }
       }
     },
@@ -64170,6 +64613,7 @@
       ],
       "party": "LIB",
       "candidate": null,
+      "read_on": "2027-01-02",
       "orders": {
         "ashwood": {
           "status": "read",
@@ -64199,7 +64643,19 @@
           ]
         },
         "southern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "F",
+            "E",
+            "I",
+            "D",
+            "B"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 4
+          }
         }
       }
     },
@@ -66184,7 +66640,7 @@
       ],
       "party": "GRN",
       "candidate": null,
-      "read_on": "2027-01-01",
+      "read_on": "2027-01-02",
       "orders": {
         "ashwood": {
           "status": "read",
@@ -66364,7 +66820,8 @@
           "note": "unreadable, see card"
         },
         "southern-metropolitan": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -87104,6 +87561,7 @@
       ],
       "party": "LIB",
       "candidate": null,
+      "read_on": "2027-01-02",
       "orders": {
         "ashwood": {
           "status": "read",
@@ -87133,7 +87591,19 @@
           ]
         },
         "southern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "F",
+            "E",
+            "I",
+            "D",
+            "B"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 4
+          }
         }
       }
     },
@@ -87304,7 +87774,7 @@
       ],
       "party": "LIB",
       "candidate": null,
-      "read_on": "2027-01-01",
+      "read_on": "2027-01-02",
       "orders": {
         "ashwood": {
           "status": "read",
@@ -87366,7 +87836,8 @@
           "note": "unreadable, see card"
         },
         "southern-metropolitan": {
-          "status": "pending"
+          "status": "unreadable",
+          "note": "unreadable, see card"
         }
       }
     },
@@ -88842,6 +89313,7 @@
       ],
       "party": "LIB",
       "candidate": null,
+      "read_on": "2027-01-02",
       "orders": {
         "ashwood": {
           "status": "read",
@@ -88871,7 +89343,19 @@
           ]
         },
         "southern-metropolitan": {
-          "status": "pending"
+          "atl": [
+            "F",
+            "E",
+            "I",
+            "D",
+            "B"
+          ],
+          "via": "text",
+          "status": "read",
+          "ranks": {
+            "LNP": 1,
+            "ONP": 4
+          }
         }
       }
     },
